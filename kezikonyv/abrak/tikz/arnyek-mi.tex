@@ -1,0 +1,20 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm, height=7.5cm, xmin=0, xmax=10, ymin=0, ymax=10, axis lines=left,
+  xtick=\empty, ytick=\empty, xlabel={idő}, ylabel={szint}, xlabel style={font=\footnotesize, text=peSzurke}, ylabel style={font=\footnotesize, text=peSzurke}, clip=false]
+\addplot[name path=hasz, domain=0:10, samples=80, line width=2pt, color=peKiemel] {9/(1+exp(-1.4*(x-2.5)))};
+\addplot[name path=kep, domain=0:10, samples=80, line width=2pt, color=peKek] {8.6/(1+exp(-0.9*(x-6)))};
+\addplot[peKiemelH, opacity=0.8] fill between[of=hasz and kep, soft clip={domain=0.6:9.5}];
+\node[font=\footnotesize\bfseries, text=peKiemel!85!black, anchor=west] at (axis cs:3.4,8.4) {a munkatársak MI-használata};
+\node[font=\footnotesize\bfseries, text=peKek, anchor=west] at (axis cs:7.2,6.2) {szervezeti képességek};
+\node[font=\cimbetu\normalsize, text=pePiros] at (axis cs:4.3,4.6) {ÁRNYÉK-MI};
+\node[font=\scriptsize, text=peSotet, align=center] at (axis cs:4.3,3.6) {adatszivárgás · homályos felelősség ·\\elvesztegetett tanulás};
+\draw[nyil, pePiros, line width=1.2pt] (axis cs:5.4,1.0) -- (axis cs:4.6,2.9);
+\node[pirosdoboz=36mm, font=\scriptsize, anchor=north] at (axis cs:5.4,1.0) {\textbf{tiltás:} a használat\\rejtve folytatódik};
+\draw[nyil, peZold, line width=1.2pt] (axis cs:8.3,1.0) -- (axis cs:6.4,4.2);
+\node[zolddoboz=40mm, font=\scriptsize, anchor=north] at (axis cs:8.3,1.0) {\textbf{felzárkózás:} biztonságos\\eszköz, szabály, képzés};
+\end{axis}
+\end{tikzpicture}
+\end{document}

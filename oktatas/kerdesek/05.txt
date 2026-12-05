@@ -218,3 +218,49 @@ E: Melyik dimenzióhoz tartozik a kérdés: „Van-e megfogalmazott elképzelés
 
 I+: A kézikönyv kitalált csapatának profiljában az eszközhasználat előrébb tart, mint a felelős használat szabályai és a mérés.
 = Ez a kommunikációs csapatokban jellemző kiegyensúlyozatlanság.
+
+@ sec-erettseg-arnyek
+E: Mi az árnyék-MI?
++ A munkatársak által a szervezet tudta, jóváhagyása vagy szabályai nélkül használt MI-eszközök összessége.
+- Az MI által készített, sötét tónusú képek.
+- A szervezet hivatalos, de titkos MI-rendszere.
+- Az MI által okozott áramszünetek.
+= Az árnyék-IT új változata, amelyet a generatív MI ingyenes eszközei tettek tömegessé.
+
+E: A Microsoft és a LinkedIn 2024-es felmérése szerint az MI-t használó tudásmunkások hány százaléka vitt be saját eszközt a munkahelyére?
++ 78%
+- 25%
+- 39%
+- 100%
+= A tudásmunkások háromnegyede használt MI-t, és sokan nem kaptak hozzá képzést.
+
+E: Mi volt a Samsung 2023-as tilalmának közvetlen előzménye?
++ Mérnökök bizalmas forráskódot és megbeszélésanyagot töltöttek fel a ChatGPT-be.
+- Egy hacker feltörte a vállalat MI-rendszerét.
+- A ChatGPT reklámot tett közzé a Samsung nevében.
+- A munkatársak megtagadták az MI használatát.
+= A tilalom ideiglenesnek indult; közben a vállalat saját, belső eszközöket fejlesztett.
+
+P: Párosítsd az árnyék-MI kockázatát a leírásával!
+~ adatszivárgás :: bizalmas adat kerül külső szolgáltatóhoz
+~ felelősségi homály :: senki sem tudja, mit írt gép, és ki ellenőrizte
+~ elvesztegetett tanulás :: az egyéni ötletekből nem lesz közös tudás
+= A tartós megoldás a felzárkózás: biztonságos eszköz, szabály és képzés.
+
+@ sec-erettseg-mit
+E: Melyik modellből erednek az érettségi modellek?
++ A szoftverfejlesztési képességérettségi modellből (CMM)
+- A CRISP-DM-ből
+- A Gartner-modellből
+- Az OWASP AIMA-ból
+= A Carnegie Mellon Egyetemen kidolgozott CMM öt szintben írta le a fejlesztő szervezetek fejlődését.
+
+E: Mi volt a Michigani Egyetem saját MI-szolgáltatásának három vezérlő szempontja?
++ méltányos hozzáférés, akadálymentesség, adatvédelem
+- sebesség, ár, reklám
+- tiltás, ellenőrzés, büntetés
+- látványosság, népszerűség, gyorsaság
+= Az egyetem nem tiltotta, hanem becsatornázta a meglévő igényt.
+
+I-: Az érettségi lépcsőn a szintek közötti átlépést jellemzően egy újabb, fejlettebb eszköz beszerzése viszi előre.
+= Jellemzően szervezeti lépések viszik előre: közös kísérletezés, írott szabály, mérés és felelősök, tanulási rend.

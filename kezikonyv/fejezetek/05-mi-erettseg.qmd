@@ -2,19 +2,46 @@
 
 ![](../abrak/gen/terkep-05.svg){width=100%}
 
+::: {.tortenet title="Amikor a forráskód a csevegőablakba került"}
+2023 tavaszán a dél-koreai Samsung egyik legnagyobb részlegében a mérnökök gyorsan rájöttek, mennyi időt spórolhat nekik a ChatGPT. Az egyikük egy hibás adatbázis javításához kért segítséget, és bemásolta a csevegőablakba a bizalmas forráskódot. Egy másik munkatárs egy teljes megbeszélés anyagát töltötte fel, hogy a gép készítsen belőle emlékeztetőt. Senki nem akart ártani; egyszerűen dolgozni akartak, gyorsabban. Csakhogy az adatok így a vállalat falain kívülre, egy külső szolgáltató szervereire kerültek.
+
+Néhány héttel később, 2023 májusában a Samsung körlevélben megtiltotta a generatív MI-szolgáltatások használatát a céges eszközökön és hálózatokon, és fegyelmi következményeket helyezett kilátásba [@techcrunch2023samsung]. Egy belső felmérés szerint a munkatársak mintegy kétharmada maga is biztonsági kockázatnak tartotta az eszközöket. A tiltás ugyanakkor ideiglenesnek indult: a vállalat közben saját, belső MI-eszközök fejlesztésébe kezdett, hogy a munkatársak biztonságos környezetben használhassák a technológiát.
+
+A Samsung-történet nem arról szól, hogy a mérnökök felelőtlenek voltak, hanem arról, hogy a szervezet *nem volt felkészülve* arra, amit a munkatársai már csináltak. Az eszközhasználat megelőzte a szabályokat, a tudást és a biztonságos infrastruktúrát. Az érettségi modellek pontosan ezt a fajta kiegyensúlyozatlanságot teszik láthatóvá, mielőtt baj lenne belőle.
+:::
+
 Az MI nem kapcsoló, amelyet egy szervezet egyszer felkapcsol, és onnantól minden másképp működik. Fejlődési út, amelyen a szervezetek különböző pontokon állnak. Az egyik kommunikációs csapatban néhány munkatárs a saját fiókjával, szabályok nélkül kísérletezik. A másikban közös eszközök, közös tudásbázis és rögzített jóváhagyási rend van. A harmadikban az MI már a mérés, a tervezés és a gyártás minden lépésébe beépült. Ugyanaz a projekt az egyik helyen sikeres, a másikon kudarcot vall, mert a szervezet nem volt rá felkészülve. Ez a fejezet az érettségi modelleket mutatja be, amelyekkel felmérhető, hol tart egy szervezet, és merre érdemes lépnie.
 
 ::: {.cel}
 A fejezet végére képes leszel
 
-- elmagyarázni, mire valók az érettségi modellek, és mik a korlátaik;
+- elmagyarázni az „árnyék-MI” jelenségét és kockázatait, és megindokolni, miért nem a tiltás a megoldás;
+- elmagyarázni, honnan erednek és mire valók az érettségi modellek, és mik a korlátaik;
 - összehasonlítani három elterjedt MI-érettségi keretet (Gartner, MITRE, OWASP AIMA);
 - egy kommunikációs szervezet MI-érettségét felmérni a stratégia, a szervezet, az emberek, az adatok, a technológia, a felelős használat és az eredmények dimenzióiban;
 - a felmérés eredményéből a következő lépéseket meghatározni;
 - felismerni, miért nem a technológia a leggyakoribb szűk keresztmetszet.
 :::
 
-Először azt tisztázzuk, mit mér egy érettségi modell, és mit nem, mert a modellek könnyen önigazoló pontszámgyártássá válhatnak. Ezután három elterjedt keretet hasonlítunk össze. Végül egy kommunikációs szervezetekre szabott felmérési szempontrendszert mutatunk be, amely a gyakorlati útmutató önértékelő alkalmazásának alapja.
+Először azt a jelenséget vizsgáljuk meg, amely az érettségi felmérést ma sürgetővé teszi: a szervezetek munkatársai gyakran előbb kezdik használni az MI-t, mint ahogy a szervezet felkészülne rá. Utána azt tisztázzuk, mit mér egy érettségi modell, és mit nem, mert a modellek könnyen önigazoló pontszámgyártássá válhatnak. Ezután három elterjedt keretet hasonlítunk össze. Végül egy kommunikációs szervezetekre szabott felmérési szempontrendszert mutatunk be, amely a gyakorlati útmutató önértékelő alkalmazásának alapja.
+
+## Az árnyék-MI: amikor a munkatársak megelőzik a szervezetet {#sec-erettseg-arnyek}
+
+A Samsung esete nem kivétel, hanem a jellemző helyzet tünete. A Microsoft és a LinkedIn 2024-es, 31 országra kiterjedő felmérése szerint a tudásmunkások háromnegyede már használt MI-t a munkájában, és az MI-t használók 78%-a saját, a munkáltató által nem biztosított eszközt vitt be a munkahelyére [@microsoft2024wti]. A felhasználók kevesebb mint fele kapott ehhez képzést a munkáltatójától, és sokan nem szívesen vallották be, hogy a legfontosabb feladataikhoz is MI-t használnak. A vezetők jelentős része ugyanakkor úgy érezte, hogy a szervezetnek nincs terve és elképzelése az MI bevezetésére.
+
+::: {.fogalom title="Árnyék-MI"}
+Az **árnyék-MI** (*shadow AI*) a munkatársak által a szervezet tudta, jóváhagyása vagy szabályai nélkül használt MI-eszközök összessége. Az informatikában régóta ismert „árnyék-IT” jelenségének új változata, amelyet a generatív MI ingyenes, böngészőből elérhető eszközei tettek tömegessé.
+:::
+
+Az árnyék-MI három kockázatot hordoz ([-@fig-arnyek-mi]. ábra). Az első az **adatszivárgás**: bizalmas dokumentumok, személyes adatok vagy még nyilvánosságra nem hozott információk kerülnek külső szolgáltatókhoz. A második a **minőség és a felelősség homálya**: senki nem tudja, melyik szöveg készült géppel, ki ellenőrizte, és ki felel érte. A harmadik az **elvesztegetett tanulás**: a munkatársak egyénileg rájönnek hasznos megoldásokra, de a tudás nem válik közössé, és a szervezet nem fejlődik.
+
+![Az árnyék-MI keletkezése. Az eszközhasználat gyorsan nő, a szervezeti képességek (szabályok, tudás, biztonságos eszközök) lassabban követik; a kettő közötti rés az árnyék-MI terepe. A tiltás a használatot nem szünteti meg, csak még inkább árnyékba szorítja; a rés a képességek felzárkóztatásával zárható.](../abrak/gen/arnyek-mi.svg){#fig-arnyek-mi width=95%}
+
+A tiltás ritkán működik tartósan: a munkatársak a saját telefonjukon, otthonról folytatják, és a használat csak még inkább rejtve marad. A Samsung is ideiglenesnek szánta a tilalmat, amíg biztonságos belső eszközöket nem tud adni. A tartós megoldás az, ha a szervezet *felzárkózik* a munkatársaihoz: biztonságos eszközöket, világos szabályokat és képzést biztosít, és a már meglévő egyéni tudást közössé teszi. Ehhez kell tudnia, hol tart. Erre valók az érettségi modellek.
+
+::: {.jogyakorlat title="Biztonságos saját eszköz az egész egyetemnek (University of Michigan)"}
+A Michigani Egyetem 2023 nyarán, egy egyetemi szakértői bizottság ajánlására döntött úgy, hogy a tanév kezdetére minden hallgató, oktató és munkatárs számára saját generatív MI-szolgáltatást biztosít [@educause2024umich]. Az augusztusban elindított három szolgáltatás közül az egyik egy általános csevegőfelület volt, a másik egy olyan eszköz, amellyel a felhasználók saját dokumentumaikból építhettek asszisztenst, a harmadik pedig fejlesztői környezet. A döntést három szempont vezérelte: a méltányos hozzáférés (ne csak az fizetős előfizetéssel rendelkezők használhassák), az akadálymentesség (a felület képernyőolvasóval is működjön) és az adatvédelem (a megosztott adatok ne kerüljenek a modellek tanítóadataiba). Az egyetem ezzel nem tiltotta, hanem *becsatornázta* a már meglévő igényt, és a használatot biztonságos, szabályozott keretbe terelte. A gyakorlat egy kommunikációs szervezetre is átvihető: ha a munkatársaknak van jó, jóváhagyott eszközük, kevésbé fordulnak a saját fiókjukhoz.
+:::
 
 ## Mit mér egy érettségi modell? {#sec-erettseg-mit}
 
@@ -22,7 +49,7 @@ Először azt tisztázzuk, mit mér egy érettségi modell, és mit nem, mert a 
 Az **érettségi modell** (*maturity model*) egy szervezet képességeinek fejlettségét írja le egymásra épülő szintekben és tartalmi dimenziókban. Célja, hogy a szervezet felmérje jelenlegi helyzetét, kijelölje a kívánt célállapotot, és a kettő közötti hiányokból fejlesztési sorrendet alakítson ki.
 :::
 
-Az érettségi modellek a szoftverfejlesztésből (a CMM, majd a CMMI modellcsaládból) terjedtek el, és ma szinte minden szervezeti képességre létezik ilyen. Közös bennük, hogy **szinteket** (a kezdetlegestől az optimalizáltig) és **dimenziókat** (stratégia, szervezet, adat, technológia stb.) különböztetnek meg. Közös gyengeségük is van: könnyen válnak öncélúvá. Egy szervezet a magasabb pontszám kedvéért dokumentumokat gyárt, ahelyett hogy valódi képességet építene. Az érettségi felmérés ezért akkor hasznos, ha **beszélgetést indít** a szervezetben: mit tudunk, mit nem, mi akadályoz. Egy évente egyszer kitöltött kérdőív ezt nem pótolja.
+Az érettségi modellek a szoftverfejlesztésből terjedtek el. A Carnegie Mellon Egyetem Szoftvermérnöki Intézetében kidolgozott képességérettségi modell (*Capability Maturity Model*, CMM) a kilencvenes évek elején öt szintben írta le, hogyan jut el egy fejlesztő szervezet a kaotikus, egyéni hőstetteken alapuló működéstől a mért és folyamatosan javított folyamatokig [@paulk1993cmm]. A modellből később a CMMI modellcsalád nőtt ki, és ma szinte minden szervezeti képességre létezik érettségi modell. Közös bennük, hogy **szinteket** (a kezdetlegestől az optimalizáltig) és **dimenziókat** (stratégia, szervezet, adat, technológia stb.) különböztetnek meg. Közös gyengeségük is van, amelyre a szakirodalom régóta figyelmeztet: gyakran nem elég világos, mire épülnek a szintek, és könnyen válnak öncélúvá [@roglinger2012]. Egy szervezet a magasabb pontszám kedvéért dokumentumokat gyárt, ahelyett hogy valódi képességet építene. Az érettségi felmérés ezért akkor hasznos, ha **beszélgetést indít** a szervezetben: mit tudunk, mit nem, mi akadályoz. Egy évente egyszer kitöltött kérdőív ezt nem pótolja.
 
 ::: {.hiba title="Az érettség mint verseny"}
 Az érettségi szint nem verseny, és nem kell minden dimenzióban a legmagasabb szintre törekedni. Egy háromfős kommunikációs csapatnak nincs szüksége ugyanarra az MI-irányítási rendszerre, mint egy nagyvállalatnak. A MITRE modell készítői maguk is hangsúlyozzák, hogy nem minden szervezetnek kell minden területen a legfelső szintet elérnie [@mitre2023aimm]. A cél az, hogy a szervezet a saját feladataihoz illő szinten legyen, és a dimenziók ne legyenek nagyon kiegyensúlyozatlanok. Kockázatos például, ha a technológia fejlett, a felelős használat szabályai viszont hiányoznak.
@@ -80,6 +107,10 @@ A három keret egyike sem kommunikációs szervezetekre készült. A gyakorlati 
 
 : Az érettségi szintek kommunikációs csapatra szabott leírása {#tbl-erettseg-szintek}
 
+A szintek közötti átlépés jellemzően nem újabb eszközön, hanem egy-egy szervezeti lépésen múlik ([-@fig-erettsegi-ut]. ábra). Az első szintről a másodikra a közös kísérletezés, a harmadikra az írott szabályok és a jóváhagyott eszközök, a negyedikre a mérés és a felelősök kijelölése, az ötödikre a folyamatos tanulás rendje visz el.
+
+![Az érettségi lépcső: a szintek közötti átlépést jellemzően szervezeti lépések viszik előre, nem újabb eszközök. Az árnyék-MI az első két szinten a legjellemzőbb.](../abrak/gen/erettsegi-ut.svg){#fig-erettsegi-ut width=100%}
+
 ::: {.eset eset="A" title="A – Az egyetemi szerkesztőség profilja"}
 Az egyetemi szerkesztőség a felmérést közösen, egy szerkesztőségi ülésen végzi el. A legmagasabb pontot az eszközök kapják (3): a munkatársak közös, jóváhagyott MI-munkakörnyezetet használnak. Az adatok és a tudásbázis (3) is jól állnak: a perszónák, a márkaalapok és a szerkesztési elvek közös tárhelyen vannak, és az MI-eszközök elérik őket. A mérés (2) és a felelős használat (2) viszont elmarad: a jelölésre és az ellenőrzésre még nincs írott szabály, és senki nem méri, mennyi időt takarít meg a csapat. A következő lépés tehát nem újabb eszköz, hanem egy rövid szabályzat (jelölés, ellenőrzés, adatvédelem) és egy egyszerű mérési napló. A szerkesztőség munkarendjét a Gyakorlati útmutató esettanulmánya mutatja be.
 :::
@@ -118,8 +149,10 @@ Egy {{létszám}} fős kommunikációs csapat MI-érettségi felmérését kész
 
 ::: {.vita}
 1. Mérhető-e egyáltalán egy kommunikációs csapat MI-érettsége, vagy a felmérés óhatatlanul a látható, dokumentálható dolgokat jutalmazza?
-2. Lehet-e egy szervezet „túl érett”, vagyis túlságosan ráhagyatkozni az MI-re a kommunikációban?
-3. Ha a munkatársak saját fiókkal, szabályok nélkül használják az MI-t, és jó eredményt érnek el, miért kellene ezt szabályozni?
+2. Helyes döntés volt-e a Samsung tilalma? Mit tett volna másként egy magasabb érettségi szinten álló szervezet?
+3. Ha a munkatársak titkolják az MI-használatukat, milyen vezetői és kommunikációs eszközökkel lehet ezt nyílttá tenni?
+4. Lehet-e egy szervezet „túl érett”, vagyis túlságosan ráhagyatkozni az MI-re a kommunikációban?
+5. Ha a munkatársak saját fiókkal, szabályok nélkül használják az MI-t, és jó eredményt érnek el, miért kellene ezt szabályozni?
 :::
 
 ::: {.kutatas}
@@ -133,18 +166,23 @@ Egy {{létszám}} fős kommunikációs csapat MI-érettségi felmérését kész
 2. Nevezd meg a MITRE MI-érettségi modell hat pillérét!
 3. Hány értékelési területet határoz meg az OWASP AIMA 1.0, és milyen szemszögből közelít?
 4. Miért mond többet a profil kiegyensúlyozatlansága, mint az átlagos szint?
+5. Mi az árnyék-MI, és melyik három kockázatot hordozza?
+6. Mi volt a Michigani Egyetem saját MI-szolgáltatásának három vezérlő szempontja?
 
 ::: {.megoldas}
 1. Jó arra, hogy a szervezet felmérje a helyzetét, beszélgetést indítson és fejlesztési sorrendet alakítson ki; nem jó öncélú pontszámgyűjtésre vagy szervezetek közötti versenyre.
 2. Etikus, méltányos és felelős használat; stratégia és erőforrások; szervezet; technológiai feltételek; adatok; teljesítmény és alkalmazás.
 3. Nyolcat; a biztonság, a megbízhatóság és a megfelelőség szemszögéből.
 4. Mert a kockázat ott keletkezik, ahol egyes dimenziók (például az eszközök) jóval előrébb tartanak másoknál (például a felelős használatnál vagy a tudásnál).
+5. A munkatársak által a szervezet tudta, jóváhagyása vagy szabályai nélkül használt MI-eszközök összessége; kockázatai az adatszivárgás, a minőség és a felelősség homálya, valamint az elvesztegetett szervezeti tanulás.
+6. Méltányos hozzáférés, akadálymentesség és adatvédelem.
 :::
 :::
 
 ::: {.forras}
 - A MITRE modell és értékelő eszköz [@mitre2023aimm] nyilvános, és a kommunikációs csapatok önértékeléséhez is jó kiindulópont.
 - Az OWASP AIMA [@owasp2025aima] a felelős és biztonságos MI-használat részleteihez ad szempontokat.
+- A Microsoft és a LinkedIn felmérése [@microsoft2024wti] az árnyék-MI elterjedtségéről, a Michigani Egyetem esettanulmánya [@educause2024umich] a becsatornázás jó gyakorlatáról szól; Paulk és munkatársai [-@paulk1993cmm] az érettségi modellek ősét írják le, Röglinger és munkatársai [-@roglinger2012] a modellek kritikáját adják.
 - A NIST MI-kockázatkezelési keretrendszere [@nist2023airmf] a kockázatkezelés átfogó, nemzetközileg elfogadott kerete.
 :::
 

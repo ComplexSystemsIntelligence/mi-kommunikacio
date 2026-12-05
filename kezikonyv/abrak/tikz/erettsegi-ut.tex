@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={draw=white, line width=1.5pt, text width=27mm, align=center, font=\footnotesize, anchor=south west, inner sep=4pt},
+  atl/.style={font=\scriptsize, text width=27mm, align=center, fill=white, draw=peKiemel, rounded corners=2pt, inner sep=3pt, text=peSotet}]
+\foreach \i/\c/\t/\d in {0/peLila/1. Kezdeti/{egyéni, alkalmi kísérletezés},
+                         1/peKozep/2. Kipróbáló/{néhány közös eszköz, informális szabályok},
+                         2/peKek/3. Meghatározott/{jóváhagyott eszközök, írott szabályok, tudásbázis},
+                         3/peSotet/4. Irányított/{közös munkafolyamatok, mérés, felelősök},
+                         4/peZold/5. Optimalizáló/{folyamatos tanulás és megújulás}}{
+  \node[lep, fill=\c, text=white, minimum height={(1.2+\i*0.75)*1cm}] (s\i) at (\i*3.15,0) {\textbf{\t}\\[2pt]\d};
+}
+\foreach \i/\t in {0/{közös kísérletezés,\\megosztott promptok},1/{írott szabály,\\jóváhagyott eszköz},2/{mérés, kijelölt\\felelősök, képzés},3/{tanulási rend,\\rendszeres megújítás}}{
+  \pgfmathsetmacro{\y}{1.6+\i*0.75+0.9}
+  \node[atl, anchor=south] at (\i*3.15+2.9,\y) {\t};
+}
+\draw[decorate, decoration={brace, amplitude=6pt, mirror}, line width=1pt, pePiros] (0,-0.15) -- node[below=7pt, font=\scriptsize\bfseries, text=pePiros] {az árnyék-MI jellemző terepe} (6.2,-0.15);
+\node[felirat, anchor=west] at (9.6,-0.45) {narancs keret: a következő szintre vivő szervezeti lépés};
+\end{tikzpicture}
+\end{document}
