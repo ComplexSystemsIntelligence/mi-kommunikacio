@@ -232,3 +232,31 @@ E: Mire kérdez rá az audit átláthatósági szempontja?
 - Mennyire gyors az eszköz.
 - Ki a modell fejlesztője.
 = Az átláthatóság az AI Act 50. cikkéhez is kapcsolódik.
+
+@ sec-etika-tares
+E: Mi a TARES-teszt öt kérdése?
++ igazmondás, hitelesség, tisztelet, méltányosság, társadalmi felelősség
+- jótékonyság, ártalommentesség, autonómia, igazságosság, megmagyarázhatóság
+- adatvédelem, torzítás, átláthatóság, felügyelet, jogi megfelelés
+- cél, közönség, üzenet, csatorna, mérés
+= Baker és Martinson a meggyőző kommunikáció etikájára dolgozta ki; a második lista Floridi és Cowls MI-etikai elveit, a harmadik az etikai audit szempontjait adja.
+I+: A TARES-teszt „méltányosság” kérdése azt vizsgálja, nem használjuk-e ki a címzett hátrányos helyzetét.
+= A sebezhetőség célzása a gépi személyre szabásnál különösen nagy kockázat.
+
+@ sec-etika-torzitas
+E: Mit mutatott ki a Gender Shades-vizsgálat?
++ A kereskedelmi arcelemzők a sötét bőrű nőknél sokkal nagyobb hibaaránnyal dolgoztak, mint a világos bőrű férfiaknál.
+- Az arcelemzők minden csoportnál egyformán pontosak voltak.
+- Az arcelemzők pontosabbak voltak a nőknél.
+- A hibák csak rossz minőségű képeknél jelentkeztek.
+= A hibaarány a sötét bőrű nőknél 34,7 százalékig, a világos bőrű férfiaknál legfeljebb 0,8 százalékig terjedt.
+E: Suresh és Guttag keretrendszerében melyik torzítás a Gender Shades fő tanulsága?
++ értékelési torzítás: a tesztadat nem volt reprezentatív
+- történeti torzítás
+- bevezetési torzítás
+- tanulási torzítás
+= A gyakran használt tesztadatbázisok túlnyomórészt világos bőrű arcokból álltak, így a hiba a mérésben nem látszott.
+
+@ sec-etika-audit
+I+: Amszterdam és Helsinki 2020-ban elsőként indított nyilvános MI-nyilvántartást a városi szolgáltatásokban használt algoritmusokról.
+= A nyilvántartás minden rendszer célját, adatait, emberi felügyeletét, vizsgált kockázatait és elérhetőségét közli.

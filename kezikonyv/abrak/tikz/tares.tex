@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  bet/.style={circle, minimum size=13mm, font=\cimbetu\Large, text=white},
+  kerd/.style={font=\footnotesize, text width=48mm, align=left, anchor=west},
+  mi/.style={font=\scriptsize, text width=58mm, align=left, anchor=west, text=peSotet}]
+\node[font=\cimbetu\small, text=peSotet, anchor=west] at (1.0,0.9) {kérdés};
+\node[font=\cimbetu\small, text=peKiemel!80!black, anchor=west] at (7.0,0.9) {mit tesz hozzá a gép?};
+\foreach \i/\b/\c/\k/\m in {
+ 0/T/peKek/{\textbf{Igazmondás}: igaz-e, nem kelt-e hamis benyomást?}/{hallucináció, kitalált forrás $\rightarrow$ tényellenőrzés},
+ 1/A/peKozep/{\textbf{Hitelesség}: vállaljuk-e, és az szól-e, aki mondja?}/{gépi közreműködés $\rightarrow$ jelölés, felelős szerző},
+ 2/R/peLila/{\textbf{Tisztelet}: mérlegelő emberként kezeljük-e?}/{személyre szabás $\rightarrow$ nyíltság, választhatóság},
+ 3/E/peKiemel/{\textbf{Méltányosság}: nem használunk-e ki hátrányt?}/{sebezhetőség célzása $\rightarrow$ tilalom},
+ 4/S/peZold/{\textbf{Társadalmi felelősség}: szolgálja-e a közjót?}/{tömeges tartalom, egységesedés $\rightarrow$ mérték}}{
+  \node[bet, fill=\c] at (0,-\i*1.5) {\b};
+  \node[kerd] at (1.0,-\i*1.5) {\k};
+  \node[mi] at (7.0,-\i*1.5) {\m};
+}
+\end{tikzpicture}
+\end{document}

@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-14.svg){width=100%}
 
+::: {.tortenet title="A fehér maszk"}
+Joy Buolamwini az MIT Media Labban egy interaktív művészeti installáción dolgozott, amely kamerával követte a résztvevők arcát. A rendszer az ő arcát nem ismerte fel, a világosabb bőrű kollégáiét igen. Amikor a projektet nyilvánosan be kellett mutatni, a csapat egyik világos bőrű tagjára kellett hagyatkozniuk. Buolamwini kísérletképpen fehér maszkot tett fel: a gép azonnal „látta” az arcát.
+
+A véletlen felfedezésből kutatás lett. Buolamwini és Timnit Gebru 2018-ban három nagy technológiai cég kereskedelmi arcelemző rendszerét vizsgálta meg egy olyan képgyűjteményen, amelyben a nemek és a bőrtónusok kiegyensúlyozottan szerepeltek [@buolamwini2018]. A világos bőrű férfiak nemét a rendszerek legfeljebb 0,8 százalékos hibával állapították meg; a sötét bőrű nőknél a hibaarány elérte a 34,7 százalékot. A gyakran használt tesztadatbázisok túlnyomórészt világos bőrű arcokból álltak, így a fejlesztők méréseiben a hiba nem is látszott.
+
+Az eset a gépi rendszerek etikájának talán legfontosabb tanulságát hordozza: a torzítás nem feltétlenül rossz szándékból születik, hanem abból, hogy *kit nem vettünk figyelembe*, amikor az adatot gyűjtöttük és a rendszert mértük. A kommunikációs szakmában ugyanez a helyzet: ha a gépi szöveg, kép vagy ajánlás minőségét csak a „tipikus” közönségen ellenőrizzük, a hibák éppen azokat érik, akiket amúgy is a legnehezebb elérni.
+:::
+
 A könyv minden fejezetében felmerültek etikai kérdések: a gépi szöveg jelölése, a hang egységesedése, a szintetikus perszónák torzításai, a deepfake, a chatbotért viselt felelősség, a manipulatív személyre szabás, az érzelemfelismerés, az ágensek felügyelete. Az etika ebben a könyvben nem külön blokk, hanem minden témába beépített reflexió. Ez a fejezet ezeket a szálakat fogja össze három irányból. Először az MI-etika elveit tekinti át, amelyek a döntésekhez közös nyelvet adnak. Utána a szabályozást, elsősorban az EU MI-rendeletét és az adatvédelmi rendeletet, amelyek a kötelező kereteket rögzítik. Végül a dezinformációt, amely a kommunikátor felelősségének talán legfontosabb terepe. A fejezet végén egy gyakorlati eszköz, az etikai audit áll.
 
 ::: {.cel}
@@ -29,6 +37,18 @@ A kommunikációban az elvek konkrét kérdésekké fordíthatók:
 | Megmagyarázhatóság | Tudja-e a közönség, hogy MI vesz részt a kommunikációban, és tudjuk-e, ki felel érte? |
 
 : Az MI-etika öt alapelve kommunikációs kérdésekként {#tbl-etika-elvek}
+
+### Az etikus meggyőzés próbája: a TARES-teszt {#sec-etika-tares}
+
+Az MI-etika általános elvei mellett a kommunikációs szakmának saját etikai hagyománya is van. Baker és Martinson a meggyőző kommunikáció (reklám, közönségkapcsolatok, kampány) etikájára dolgozta ki a **TARES-tesztet**, amely öt kérdést tesz fel minden meggyőző üzenetnek [@baker2001tares]. A teszt különösen alkalmas a gépi kommunikáció vizsgálatára, mert nem a technológiára, hanem a közönséggel való viszonyra kérdez rá ([-@fig-tares]. ábra).
+
+1. **Igazmondás** (*Truthfulness*): igaz-e az üzenet, és nem kelt-e hamis benyomást elhallgatással vagy félrevezető hangsúlyokkal?
+2. **Hitelesség** (*Authenticity*): vállaljuk-e az üzenetet és a mögötte álló szándékot; az, aki az üzenetet küldi, valóban az-e, akinek mondja magát?
+3. **Tisztelet** (*Respect*): a címzettet önálló, mérlegelő emberként kezeljük-e, nem pedig eszközként?
+4. **Méltányosság** (*Equity*): egyenlő-e a helyzet a küldő és a címzett között, vagy kihasználjuk a címzett tudásbeli, érzelmi vagy élethelyzeti hátrányát?
+5. **Társadalmi felelősség** (*Social responsibility*): szolgálja-e az üzenet a közjót, vagy legalább nem árt-e neki?
+
+![A TARES-teszt [@baker2001tares] az MI-vel támogatott kommunikációra alkalmazva. Mind az öt kérdésre igennel kell tudni felelni; a gépi közreműködés minden kérdéshez új szempontot ad (jelölés, hallucináció, személyre szabás, sebezhetőség, információs tér).](../abrak/gen/tares.svg){#fig-tares width=100%}
 
 ## Szabályozás {#sec-etika-szabalyozas}
 
@@ -84,6 +104,10 @@ A Pannon Egyetemen rektori utasítás szabályozza az MI-alapú rendszerek haszn
 
 Az **algoritmikus torzítás** azt jelenti, hogy egy MI-rendszer szisztematikusan eltérő, méltánytalan eredményt ad különböző csoportokra. Broussard könyve sok példán mutatja be, hogyan épülnek be a faji, nemi és fogyatékossággal kapcsolatos előítéletek a technológiába. Szerinte ezek nem egyszerű „hibák”, amelyeket egy javítással el lehet tüntetni, hanem a társadalmi egyenlőtlenségek technológiai tükröződései [@broussard2023]. Bender és munkatársai a nagy nyelvi modellek esetében arra figyelmeztettek, hogy a hatalmas, válogatás nélkül gyűjtött tanítóadatok a domináns nézőpontokat felülreprezentálják, és a modellek ezeket a torzításokat felerősítve adhatják vissza [@bender2021].
 
+Suresh és Guttag keretrendszere azt mutatja meg, hogy a torzítás nem egyetlen ponton keletkezik, hanem egy gépi tanulási rendszer teljes életciklusa során [@suresh2021harms]. A források a **történeti** torzítástól (a világ maga egyenlőtlen, és az adat ezt tükrözi) a **reprezentációs** torzításon (egyes csoportok alulreprezentáltak a mintában), a **mérési** torzításon (a mért mutató nem ugyanazt jelenti minden csoportban) és az **értékelési** torzításon (a tesztadat nem reprezentatív, ahogy a Gender Shades esetében) át a **bevezetési** torzításig terjednek (a rendszert más célra vagy más közönségen használják, mint amire készült). A [-@fig-torzitas-forrasai]. ábra ezt a láncot egy kommunikációs példán mutatja be.
+
+![A torzítás forrásai egy gépi rendszer életciklusa során [@suresh2021harms], egy egyetemi beiskolázási kampány példáján. A torzítás bármelyik szakaszban beléphet, és a későbbi szakaszok felerősíthetik; ezért a vizsgálatnak az egész láncra ki kell terjednie, nem csak a modellre.](../abrak/gen/torzitas-forrasai.svg){#fig-torzitas-forrasai width=100%}
+
 A kommunikációban a torzítás több formában jelenik meg:
 
 - **reprezentációs torzítás:** sztereotip képek és szövegek (a „professzor” mindig idős férfi, a „nővér” mindig nő, [-@sec-vizualis]. fejezet);
@@ -102,6 +126,16 @@ A kommunikátornak három szerepe van a dezinformációval szemben.
 1. **Nem terjeszt.** Minden tényállítást ellenőriz, a gépi szöveget is ([-@sec-szovegiras]. fejezet), és nem tesz közzé ellenőrizetlen tartalmat, akkor sem, ha az a szervezet érdekét szolgálná.
 2. **Védekezik.** Felkészül a szervezetet érő dezinformációra és hamisításra, válságtervvel ([-@sec-generativ-media]. fejezet).
 3. **Erősít.** Hozzájárul a közönség ellenálló képességéhez. Roozenbeek és munkatársai kimutatták, hogy a manipulációs technikákat bemutató rövid „oltóvideók” (*prebunking*) javították az emberek képességét a félrevezető tartalmak felismerésére, egy nagy videómegosztó platformon végzett terepkísérletben is [@roozenbeek2022]. Az MI ugyanakkor a jó oldalon is használható: Costello és munkatársai kísérletében a személyre szabott, bizonyítékokon alapuló gépi párbeszéd tartósan csökkentette az összeesküvés-elméletekben való hitet [@costello2024].
+
+::: {.jogyakorlat title="Nyilvános algoritmusnyilvántartás: Amszterdam és Helsinki"}
+2020 szeptemberében Amszterdam és Helsinki elsőként a világon nyilvános **MI-nyilvántartást** indított, „ablakot” azokra a mesterséges intelligenciát alkalmazó rendszerekre, amelyeket a városok a szolgáltatásaikban használnak [@haataja2020registers]. A nyilvántartás minden rendszerről közérthető leírást ad: mire használják, milyen adatokból tanult, hogyan használják fel az emberek a gépi előrejelzést, hogyan vizsgálták a torzítás és más kockázatok lehetőségét, és kihez lehet fordulni kérdéssel vagy panasszal. Az első bejegyzések között szerepelt a parkolási szabályok ellenőrzése, a lakossági bejelentések automatikus kategorizálása és egy egészségügyi tanácsadó chatbot. A nyilvántartás eleinte csak néhány rendszert tartalmazott, és a részvétel önkéntes volt, a cél azonban egyértelmű: a bizalom építése az átláthatóságon keresztül, és a lakosság bevonása az algoritmusokról szóló vitába.
+
+**Mit vehet át egy egyetem vagy más intézmény?**
+
+- Nyilvános, közérthető lista azokról az MI-eszközökről, amelyeket a szervezet a közönséggel való kommunikációban használ (chatbot, ajánló, gépi fordítás, gépi szövegírás).
+- Minden eszközhöz: cél, adat, emberi felügyelet, a vizsgált kockázatok és egy elérhetőség.
+- A lista maga is kommunikációs eszköz: megelőzi a gyanút, és fórumot ad a kritikának.
+:::
 
 ## Az etikai audit {#sec-etika-audit}
 
@@ -133,6 +167,7 @@ A fesztivál stábja a személyre szabott programajánlót ([-@sec-szemelyre-sza
 2. A tiltott gyakorlatok között szerepel a manipulatív technika, amely „jelentős kárt” okoz. Hol kezdődik a jelentős kár a kommunikációban?
 3. Felelős-e egy kommunikációs szakember azért, ha a munkája során használt MI-eszköz torzít, de erről nem tudott?
 4. A dezinformáció elleni küzdelemben a gép a probléma része és a megoldás része is lehet. Melyik oldal erősebb ma?
+5. Alkalmazd a TARES-tesztet egy gépi segítséggel írt, személyre szabott beiskolázási levélre! Melyik kérdésnél a legnehezebb igennel felelni?
 :::
 
 ::: {.kutatas}
@@ -147,12 +182,16 @@ A fesztivál stábja a személyre szabott programajánlót ([-@sec-szemelyre-sza
 2. Sorold fel az AI Act négy kockázati szintjét!
 3. Mit ír elő az AI Act 4. cikke, és mióta alkalmazandó?
 4. Mit mutattak ki Vosoughi, Roy és Aral a hamis hírek terjedéséről?
+5. Mi a TARES-teszt öt kérdése?
+6. Mit mutatott ki a Gender Shades-vizsgálat, és miért nem vették észre korábban a fejlesztők a problémát?
 
 ::: {.megoldas}
 1. Jótékonyság, ártalommentesség, autonómia, igazságosság, megmagyarázhatóság.
 2. Tiltott gyakorlatok, nagy kockázatú rendszerek, átláthatósági kötelezettségek alá eső rendszerek, minimális kockázatú rendszerek.
 3. Az MI-jártassági kötelezettséget: a szolgáltatóknak és alkalmazóknak gondoskodniuk kell munkatársaik megfelelő MI-jártasságáról; 2025. február 2. óta alkalmazandó.
 4. A hamis hírek gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak, és ebben az emberi megosztás szerepe nagyobb, mint az automatizált fiókoké.
+5. Igazmondás, hitelesség, tisztelet, méltányosság, társadalmi felelősség.
+6. A kereskedelmi arcelemzők a sötét bőrű nőknél akár 34,7 százalékos, a világos bőrű férfiaknál legfeljebb 0,8 százalékos hibával dolgoztak; a gyakran használt tesztadatbázisok túlnyomórészt világos bőrű arcokból álltak, ezért a mérés nem mutatta a hibát (értékelési torzítás).
 :::
 :::
 
@@ -160,6 +199,8 @@ A fesztivál stábja a személyre szabott programajánlót ([-@sec-szemelyre-sza
 - Az AI Act [@aiact2024] és a módosító rendelet [@omnibus2026] hivatalos szövege az EUR-Lexen érhető el; a C. függelék összefoglalja a kommunikációs vonatkozásokat.
 - Floridi és Cowls [-@floridi2019] az MI-etikai elvek egységes kerete.
 - Broussard [-@broussard2023] az algoritmikus torzításról; Vosoughi, Roy és Aral [-@vosoughi2018] a hamis hírek terjedéséről.
+- Buolamwini és Gebru [-@buolamwini2018] a Gender Shades-vizsgálatról; Suresh és Guttag [-@suresh2021harms] a torzítás forrásairól.
+- Baker és Martinson [-@baker2001tares] az etikus meggyőzés TARES-tesztjéről.
 - A NIST MI-kockázatkezelési keretrendszere [@nist2023airmf] gyakorlati útmutató a kockázatok kezeléséhez.
 :::
 
