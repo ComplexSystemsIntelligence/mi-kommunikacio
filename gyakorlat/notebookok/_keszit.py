@@ -9,12 +9,12 @@ import sys
 REPO = "ComplexSystemsIntelligence/mi-kommunikacio"
 HERE = Path(__file__).parent
 
-LOGO = ('<img src="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/assets/logo/pe-cimer-nevjel-fekvo-kek.png" '
-        'alt="Pannon Egyetem – University of Pannonia" height="56">\n\n')
+LOGO = ('<a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/"><img src="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/assets/logo/pe-cimer-nevjel-fekvo-kek.png" '
+        'alt="Pannon Egyetem – University of Pannonia" height="56"></a>\n\n')
 
 def colab(nev):
     return LOGO + (f"[Megnyitás a Google Colabban](https://colab.research.google.com/github/{REPO}/blob/main/gyakorlat/notebookok/{nev}) · "
-            "*MI a kommunikációban – gyakorlati útmutató* · © 2026 Abonyi János, Pannon Egyetem · kód: MIT, szöveg: CC BY-NC-SA 4.0")
+            "[A kurzus főoldala](https://complexsystemsintelligence.github.io/mi-kommunikacio/) · [Gyakorlati útmutató](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/) · *MI a kommunikációban* · © 2026 Abonyi János, Pannon Egyetem · kód: MIT, szöveg: CC BY-NC-SA 4.0")
 
 STILUS = '''import numpy as np
 import matplotlib.pyplot as plt

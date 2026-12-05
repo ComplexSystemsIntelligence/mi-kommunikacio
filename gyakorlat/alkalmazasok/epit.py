@@ -11,7 +11,7 @@ logo_svg = src.parents[2] / "_shared" / "logo" / "pe-cimer-nevjel-fekvo-feher.sv
 logo = ""
 if logo_svg.exists():
     b64 = base64.b64encode(logo_svg.read_bytes()).decode("ascii")
-    logo = (f'<a class="pe-logo" href="https://uni-pannon.hu/" target="_blank" rel="noopener" title="Pannon Egyetem">'
+    logo = (f'<a class="pe-logo" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/" target="_top" title="Vissza a gyakorlati útmutatóhoz">'
             f'<img src="data:image/svg+xml;base64,{b64}" alt="Pannon Egyetem"></a><div class="szoveg">')
 for f in sorted(src.glob("*.html")):
     t = f.read_text(encoding="utf-8").replace("/*KOZOS_CSS*/", css).replace("/*KOZOS_JS*/", js)

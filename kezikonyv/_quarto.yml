@@ -37,19 +37,21 @@ book:
         href: index.qmd
       - text: "Gyakorlati útmutató"
         href: https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/
+      - text: "Órai anyagok"
+        href: https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/
     right:
       - text: "Összes tankönyv"
         href: https://complexsystemsintelligence.github.io/#textbooks
   sidebar:
     style: docked
     logo: assets/logo/pe-cimer-nevjel-fekvo-kek.svg
-    logo-alt: "Pannon Egyetem"
+    logo-alt: "MI a kommunikációban – a kurzus főoldala"
     logo-href: https://complexsystemsintelligence.github.io/mi-kommunikacio/
     collapse-level: 1
   page-navigation: true
   page-footer:
     left: "© 2026 Abonyi János · Pannon Egyetem · CC BY-NC-SA 4.0"
-    right: "[Gyakorlati útmutató](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/)"
+    right: "[A kurzus főoldala](https://complexsystemsintelligence.github.io/mi-kommunikacio/){target=\"_self\"} · [Gyakorlati útmutató](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/){target=\"_self\"} · [Órai anyagok](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/){target=\"_self\"} · [Összes tankönyv](https://complexsystemsintelligence.github.io/#textbooks){target=\"_self\"}"
   chapters:
     - index.qmd
     - part: "I. rész – Kommunikáció az MI korában"

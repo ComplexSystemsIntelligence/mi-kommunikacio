@@ -24,6 +24,14 @@ CSS = """
 :root{--kek:#285780;--sotet:#1B3A57;--halvany:#E9F0F6;--kiemel:#E07B39;--zold:#2E7D5B;--zoldh:#E3F2EA;--piros:#B03A2E;--pirosh:#F8E3E0;--szurke:#5A6B7B;--szoveg:#1F2933}
 *{box-sizing:border-box}
 body{margin:0;font-family:'IBM Plex Sans','Segoe UI',system-ui,-apple-system,sans-serif;color:var(--szoveg);background:#F7F9FB;font-size:17px;line-height:1.5}
+.sorozatsav{background:#285780;border-bottom:3px solid #1B3A57;font-family:'Raleway','IBM Plex Sans',sans-serif}
+.sorozatsav .belso-sav{max-width:1040px;margin:0 auto;padding:.55rem 18px;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;align-items:center}
+.sorozatsav a{color:#fff;text-decoration:none;font-weight:600;opacity:.9;font-size:.95rem}
+.sorozatsav a:hover,.sorozatsav a[aria-current]{opacity:1;text-decoration:underline}
+.sorozatsav .sav-cim{font-weight:800;font-size:1.05rem;opacity:1;margin-right:.4rem}
+.sorozatsav .sav-fo{margin-left:auto;border:1px solid rgba(255,255,255,.55);border-radius:3px;padding:.1rem .5rem}
+@media (max-width:640px){.sorozatsav .sav-fo{margin-left:0}}
+footer{max-width:860px;margin:0 auto;padding:0 18px 30px;font-size:.85rem;color:var(--szurke)}
 header{background:var(--kek);color:#fff;padding:12px 20px;position:relative;overflow:hidden;display:flex;align-items:center;gap:18px}
 header::after{content:"";position:absolute;right:-50px;top:0;bottom:0;width:190px;background:var(--kiemel);transform:skewX(-20deg);opacity:.9}
 header .pe-logo{flex:0 0 auto;position:relative;z-index:1;padding-right:16px;border-right:1px solid rgba(255,255,255,.35)}
@@ -83,7 +91,7 @@ def logo_html(gy: Path, cfg: dict) -> str:
         p = gy / rel
         if p.exists():
             b64 = base64.b64encode(p.read_bytes()).decode("ascii")
-            return (f'<a class="pe-logo" href="https://uni-pannon.hu/" target="_blank" rel="noopener" title="Pannon Egyetem">'
+            return (f'<a class="pe-logo" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" title="MI a kommunikációban – a kurzus főoldala">'
                     f'<img src="data:image/svg+xml;base64,{b64}" alt="Pannon Egyetem – University of Pannonia"></a>')
     return ""
 
@@ -126,7 +134,7 @@ def oldal(cim: str, alcim: str, torzs: str, logo: str, extra_head: str = "") -> 
     return f"""<!DOCTYPE html>
 <html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(cim)}</title><style>{CSS}</style>{extra_head}</head>
-<body><header>{logo}<div class="szoveg"><h1>{html.escape(cim)}</h1><p>{html.escape(alcim)}</p></div></header>
+<body><nav class="sorozatsav" aria-label="Sorozatnavigáció"><div class="belso-sav"><a class="sav-cim" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">MI a kommunikációban</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/">Kézikönyv</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/">Gyakorlati útmutató</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" aria-current="page">Órai anyagok</a><a class="sav-fo" href="https://complexsystemsintelligence.github.io/#textbooks">Összes tankönyv</a></div></nav><header>{logo}<div class="szoveg"><h1>{html.escape(cim)}</h1><p>{html.escape(alcim)}</p></div></header>
 {torzs}
 </body></html>
 """
@@ -169,7 +177,7 @@ def fo(argv=None):
             kon = {"rovid": cfg["rovid"], "hivatkozasok": hiv}
             torzs = (f'<main><section id="bevezeto"><h2>{n}. fejezet: {html.escape(fej.cim)}</h2></section>'
                      f'<div id="tartalom"></div></main>'
-                     f'<footer><a href="../index.html">Az összes óra anyagai</a> · <a href="{html.escape(fej.url)}">A fejezet a tankönyvben</a> · '
+                     f'<footer><a href="../index.html">Az összes óra anyagai</a> · <a href="{html.escape(fej.url)}" target="_blank" rel="noopener">A fejezet a tankönyvben</a> · '
                      f'{html.escape(cfg["konyvcim"])} – {html.escape(cfg["szerzo"])}, Pannon Egyetem</footer>'
                      f'<script>window.BANK={json.dumps(bank, ensure_ascii=False)};window.KONYV={json.dumps(kon, ensure_ascii=False)};</script>'
                      f'<script>{js}</script>')
@@ -183,8 +191,8 @@ def fo(argv=None):
         if resz and resz != akt_resz:
             tabla.append(f'<tr><th colspan="3">{html.escape(resz)}</th></tr>')
             akt_resz = resz
-        dl = f'<a href="diasorok/{stem}.pptx">PPTX</a> · <a href="diasorok/{stem}.pdf">PDF</a>'
-        tt = f'<a href="{teszt[0]}">teszt ({teszt[1]} kérdés)</a>' if teszt else "–"
+        dl = f'<a href="diasorok/{stem}.pptx">PPTX</a> · <a href="diasorok/{stem}.pdf" target="_blank" rel="noopener">PDF</a>'
+        tt = f'<a href="{teszt[0]}" target="_blank" rel="noopener">teszt ({teszt[1]} kérdés)</a>' if teszt else "–"
         tabla.append(f'<tr><td class="sz">{n}.</td><td>{html.escape(cimsz)}</td><td>{dl}<br>{tt}</td></tr>')
     torzs = (f"""<main><section><h2>Órai diasorok és önellenőrző tesztek</h2>
 <p>A <a href="{html.escape(cfg['web'])}">{html.escape(cfg['konyvcim'])}</a> című nyílt tankönyv minden fejezetéhez tartozik egy órai diasor és egy önellenőrző teszt.</p>
@@ -192,7 +200,7 @@ def fo(argv=None):
 a tankönyv ábrái, natív (szerkeszthető) képletek, fogalmak, példák, buktatók, interaktív kísérletek QR-kóddal, szakaszonkénti ellenőrző kérdések,
 összefoglalás és önellenőrző kérdések. Az <em>előadói jegyzetek</em> a tankönyv megfelelő szövegrészét, tanítási javaslatokat és a kérdések
 megoldását tartalmazzák. A PDF-változat a diák képe, a jegyzetek nélkül.</p>
-<p><strong>Tesztek.</strong> Fejezetenként egy kérdésbank; minden indításkor 20–30 kérdés kerül véletlenszerű sorsolásra a 35–37 kérdéses bankból, a fejezet szakaszait arányosan lefedve.
+<p><strong>Tesztek.</strong> Fejezetenként egy kérdésbank; minden indításkor 20–30 kérdés kerül véletlenszerű sorsolásra a fejezetenként 39–52 kérdéses bankból, a fejezet szakaszait arányosan lefedve.
 Minden válasz után magyarázat és a tankönyv megfelelő szakaszára mutató hivatkozás jelenik meg. Az eredmény csak a böngészőben tárolódik.</p>
 </section>
 <section><table><thead><tr><th></th><th>Fejezet</th><th>Anyagok</th></tr></thead><tbody>

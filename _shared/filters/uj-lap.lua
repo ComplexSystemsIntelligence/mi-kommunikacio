@@ -3,8 +3,8 @@
 -- A Colab-, Binder-, notebook-, Python-forrás-, alkalmazás- és GitHub-forráshivatkozások,
 -- valamint minden más webhelyre mutató hivatkozás target="_blank" rel="noopener"
 -- attribútumot kap, így az olvasó kipróbálhatja a kódot, és közben az eredeti lapon
--- tovább olvashatja a könyvet. A könyvön belüli és a sorozat többi kötetére mutató
--- hivatkozások ugyanazon a lapon maradnak. Csak HTML-kimenetre hat.
+-- tovább olvashatja a könyvet. A köteten belüli (relatív) hivatkozások ugyanazon a lapon
+-- maradnak; a navigációs sáv és a lábléc nem a szövegtörzs része, ezért ott sem változik semmi. Csak HTML-kimenetre hat.
 
 local SOROZAT = "complexsystemsintelligence.github.io"
 
@@ -14,6 +14,8 @@ local PROGRAM = {
   "^apps/", "/apps/", "^alkalmazasok/", "/alkalmazasok/",
   "^notebooks/", "/notebooks/", "^notebookok/", "/notebookok/",
   "github%.com/[^/]+/[^/]+/blob/", "github%.com/[^/]+/[^/]+/tree/", "github%.com/[^/]+/[^/]+/raw/",
+  "%.pdf$", "%.pdf[?#]", "%.pptx$", "%.epub$", "%.zip$",
+  "/oktatas/tesztek/", "^oktatas/tesztek/", "/oktatas/diasorok/",
 }
 
 local function uj_lapon(href)
@@ -25,7 +27,9 @@ local function uj_lapon(href)
     if kis:find(minta) then return true end
   end
   local gazda = kis:match("^https?://([^/?#]+)")
-  return gazda ~= nil and gazda ~= SOROZAT
+  -- a sorozaton belül a másik kötetre vagy az órai anyagokra mutató (abszolút) hivatkozás is
+  -- új lapon nyílik, így az olvasó nem veszíti el a helyét; a kötet saját lapjai relatívak
+  return gazda ~= nil
 end
 
 function Link(el)
