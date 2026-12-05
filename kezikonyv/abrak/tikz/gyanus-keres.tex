@@ -1,0 +1,23 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  kerd/.style={diamond, aspect=2.4, draw=peSotet, fill=peSarga!18, line width=1pt, font=\footnotesize, align=center, inner sep=1pt, text width=30mm},
+  lep/.style={doboz=36mm, minimum height=11mm, font=\footnotesize}]
+\node[lep] (a) at (0,0) {\textbf{kérés érkezik}\\üzenet, hívás, videó};
+\node[kerd] (q) at (0,-2.6) {pénz, adat vagy\\nyilvános nyilatkozat?\\sürgetés, titoktartás?};
+\draw[nyil] (a) -- (q);
+\node[zolddoboz=36mm, minimum height=11mm, font=\footnotesize] (n) at (6.0,-2.6) {szokásos eljárás};
+\draw[nyil] (q) -- node[above, font=\scriptsize]{nem} (n);
+\node[lep] (v) at (0,-5.2) {\textbf{sávon kívüli ellenőrzés}\\ismert számon visszahívás};
+\draw[nyil] (q) -- node[right, font=\scriptsize]{igen} (v);
+\node[lep] (k) at (0,-7.0) {\textbf{ellenőrző kérdés}\\csak a valódi személy tudja};
+\draw[nyil] (v) -- (k);
+\node[kerd] (m) at (0,-9.5) {megerősítve?};
+\draw[nyil] (k) -- (m);
+\node[zolddoboz=40mm, minimum height=11mm, font=\footnotesize] (j) at (6.0,-9.5) {\textbf{végrehajtás}\\kétszemélyes jóváhagyással};
+\draw[nyil] (m) -- node[above, font=\scriptsize]{igen} (j);
+\node[pirosdoboz=40mm, minimum height=11mm, font=\footnotesize] (b) at (0,-12.0) {\textbf{bejelentés}\\biztonság, kommunikáció};
+\draw[nyil] (m) -- node[right, font=\scriptsize]{nem} (b);
+\end{tikzpicture}
+\end{document}

@@ -221,3 +221,31 @@ E: Mit tartalmaz a jogi és platformlépés?
 - A hamis videó újraközlését cáfolattal.
 - A sajtó kizárását.
 = Ez párhuzamosan fut a nyilvános kommunikációval.
+
+@ sec-generativ-media-beoltas
+E: Mi a beoltáselmélet (prebunking) két összetevője?
++ előzetes figyelmeztetés és gyengített minta előzetes cáfolattal
+- tény utáni cáfolat és jogi lépés
+- tartalomeltávolítás és jelölés
+- deepfake-felismerő szoftver és képzés
+= McGuire és Papageorgis óta a beoltás a várható támadás jelzéséből és a manipuláció gyengített, előre cáfolt mintájából áll.
+I+: Roozenbeek és munkatársai valós YouTube-hirdetési környezetben is kimutatták a beoltó videók hatását.
+= A rövid animációk javították a manipulációs technikák felismerését, politikai beállítódástól függetlenül.
+I-: Az előzetes cáfolat csak akkor hatásos, ha a közönség már találkozott a hamis tartalommal.
+= Éppen az a lényege, hogy a hamis tartalom előtt érkezik.
+
+@ sec-generativ-media-deepfake
+E: Mi oszlatta el az Arup hongkongi munkatársának kezdeti gyanúját?
++ egy videóértekezlet, amelyen a pénzügyi igazgató és kollégák hamisított változata vett részt
+- egy aláírt hivatalos levél
+- egy banki visszaigazolás
+- a jogi osztály jóváhagyása
+= A csalók a „saját szememmel láttam” élményét hamisították; a csalás a központtal való egyeztetéskor derült ki.
+
+@ sec-generativ-media-szabalyozas
+E: Mit tett a Ferrari vezetője a gyanús hívásnál?
++ olyan kérdést tett fel, amelyre csak a valódi vezérigazgató tudhatta a választ
+- deepfake-felismerő programmal vizsgálta a hangot
+- azonnal értesítette a rendőrséget
+- teljesítette a kérést, de utólag jelezte
+= A sávon kívüli ellenőrzés egyszerű, olcsó és hatékony, ha előre rögzített eljárás része.

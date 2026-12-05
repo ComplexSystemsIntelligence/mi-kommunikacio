@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-09.svg){width=100%}
 
+::: {.tortenet title="Egy videóhívás, tizenöt utalás"}
+2024 januárjában a brit Arup mérnöki tervezőcég hongkongi irodájának egyik pénzügyi munkatársa levelet kapott, amely a londoni pénzügyi igazgatótól érkezett, és egy „bizalmas tranzakcióról” szólt. A munkatárs gyanakodott: adathalászatra gondolt. A kétségeit egy videóértekezlet oszlatta el, amelyen ott volt a pénzügyi igazgató és több ismerős kolléga is. Látta az arcukat, hallotta a hangjukat, és az utasítás egyértelmű volt. Egy héten belül tizenöt utalással összesen kétszázmillió hongkongi dollárt, nagyjából huszonötmillió amerikai dollárt küldött öt helyi bankszámlára [@scmp2024arup].
+
+A csalás csak akkor derült ki, amikor a munkatárs a központtal egyeztetett. A hongkongi rendőrség később úgy foglalta össze: a többszereplős értekezleten mindenki, akit látott, hamis volt. A résztvevőket a csalók nyilvánosan elérhető felvételekből, előadásokból és interjúkból állították elő. A cég megerősítette, hogy hamisított hangokat és képeket használtak.
+
+A történet tanulsága kommunikációs is, nem csak informatikai biztonsági. A csalók a bizalom legerősebb jelét, a „saját szememmel láttam” élményét hamisították. A munkatárs gyanakvását éppen az a csatorna szerelte le, amelyet a legmegbízhatóbbnak tartunk. Ez a fejezet arról szól, hogyan használhatja egy szervezet felelősen a szintetikus hangot és videót, és hogyan védekezhet, amikor ugyanez az eszköz ellene fordul.
+:::
+
 A szintetikus hang és videó néhány év alatt a kutatólaborokból a mindennapi eszközök közé került. Egy rövid hangminta elég ahhoz, hogy a gép bárki hangján beszéljen. Egy fénykép és egy szöveg elég ahhoz, hogy egy beszélő fej videója elkészüljön. Szöveges leírásból pedig valószerű, mozgó jelenetek születnek. A kommunikációs szakmának ez egyszerre lehetőség és fenyegetés. Lehetőség, mert olcsóbbá válik a narráció, a fordítás, az akadálymentes változat és a videógyártás. Fenyegetés, mert ugyanez az eszköz alkalmas arra, hogy egy vezető szájába soha el nem hangzott mondatokat adjon, vagy egy intézmény nevében hamis felhívást terjesszen. Ez a fejezet mindkét oldalt tárgyalja: a felelős alkotói használatot és a védekezést.
 
 ::: {.cel}
@@ -53,8 +61,38 @@ Köbis, Doležalová és Soraperra előre regisztrált kísérlete szerint az em
 
 A kommunikációs gyakorlat következtetése egyértelmű: a „figyelj a jelekre” típusú tanácsok (furcsa pislogás, elmosódott fogak, rossz szájmozgás) egyre kevésbé működnek, ahogy a technológia fejlődik. A védekezés nem az emberi szemre, hanem **ellenőrzési eljárásokra** épüljön. Ezek a forrás ellenőrzése, a hivatalos csatornák egyeztetése, az eredetigazolás (C2PA [@c2pa2024]) és a gyors, hiteles reagálás.
 
+### Előzetes védekezés: a pszichológiai beoltás {#sec-generativ-media-beoltas}
+
+Ha az emberi szem nem megbízható, a szervezet a közönségét előre is felkészítheti. A **beoltáselmélet** (*inoculation theory*) McGuire és Papageorgis hatvan évvel ezelőtti kísérleteiből ered: a meggyőződéseinket úgy tehetjük ellenállóbbá a későbbi meggyőzési kísérletekkel szemben, ahogy a védőoltás a szervezetet, azaz a „kórokozó” gyengített adagjával és annak előzetes cáfolatával [@mcguire1961]. A beavatkozásnak két összetevője van: egy **előzetes figyelmeztetés**, hogy támadás várható, és egy **gyengített minta** a várható manipulációból, a cáfolattal együtt. Ezt nevezi ma a szakirodalom *prebunkingnak*, előzetes cáfolatnak, szemben a tény utáni cáfolattal (*debunking*).
+
+Roozenbeek és munkatársai a módszert tömeges léptékben is kipróbálták: másfél perces animációs videókat készítettek öt gyakori manipulációs technikáról (érzelmi manipuláció, összefüggéstelenség, hamis kettősség, bűnbakképzés, személyeskedés), és hat kontrollált kísérletben, majd egy valós YouTube-hirdetési környezetben vizsgálták a hatásukat [@roozenbeek2022]. A videók javították a manipulációs technikák felismerését és a megosztási döntések minőségét, politikai beállítódástól függetlenül.
+
+A szervezeti kommunikáció számára ebből gyakorlati teendők következnek ([-@fig-beoltas]. ábra). Egy egyetem vagy cég előre közölheti a munkatársaival és a közönségével, hogy
+
+- melyek a hivatalos csatornái, és hol ellenőrizhető egy bejelentés;
+- mit *nem* fog soha kérni (például pénzátutalást videóhívásban, jelszót, sürgős titkos intézkedést);
+- milyen jelei vannak a megszemélyesítéses csalásnak (sürgetés, titoktartás kérése, szokatlan csatorna).
+
+Az ilyen előzetes tájékoztatás olcsó, és éppen azt a pillanatot erősíti meg, amikor egy hamis felvétel hihetőnek tűnik.
+
+![A pszichológiai beoltás logikája a szervezeti kommunikációban. Az előzetes figyelmeztetés és a gyengített, előre cáfolt minta együtt építi fel a közönség ellenálló képességét, mielőtt a valódi hamisítvány megérkezik.](../abrak/gen/beoltas.svg){#fig-beoltas width=100%}
+
 ::: {.hiba title="Szakértői szemmel felismerem"}
 A kommunikációs szakemberek gyakran túlbecsülik a saját felismerési képességüket. A kísérletek szerint éppen ez a túlzott magabiztosság teszi az embereket sebezhetővé [@kobis2021]. Egy gyanús felvételnél ne a saját ítéletedre hagyatkozz. Kövesd a szervezet ellenőrzési eljárását: kérdezd meg az érintettet hivatalos csatornán, keresd az eredeti forrást, és ellenőrizd az eredetigazolást.
+:::
+
+::: {.jogyakorlat title="Egy kérdés, amelyre a gép nem tudta a választ"}
+2024 júliusában a Ferrari egyik felsővezetője WhatsApp-üzeneteket kapott a cég vezérigazgatójától: nagy felvásárlásról szóltak, és teljes diszkréciót kértek. A szám ismeretlen volt, a profilkép más. Ezután hívás következett, a vezérigazgató hangján, a jellegzetes dél-olasz akcentussal, egy sürgős, devizafedezeti ügyletről. A vezető gyanút fogott, és udvariasan közölte, hogy azonosítania kell a hívót. Megkérdezte, mi volt a címe annak a könyvnek, amelyet a vezérigazgató néhány nappal korábban ajánlott neki. A hívó nem tudta, és bontotta a vonalat [@bloomberg2024ferrari].
+
+A történetből szervezeti eljárás készíthető. A Ferrari vezetője ösztönösen azt tette, amit a biztonsági szakma **sávon kívüli ellenőrzésnek** nevez: a kérés hitelességét nem azon a csatornán ellenőrizte, amelyen az érkezett ([-@fig-gyanus-keres]. ábra).
+
+![Gyanús kérés ellenőrzése. A sürgetés, a titoktartás és a pénzügyi vagy hírnévkockázat együttesen jelzi, hogy a kérést sávon kívül kell ellenőrizni: ismert számon visszahívva, csak a valódi személy által tudható kérdéssel, és kétszemélyes jóváhagyással.](../abrak/gen/gyanus-keres.svg){#fig-gyanus-keres width=100%}
+
+**Mit vehet át egy kommunikációs csapat?**
+
+- Írásban rögzített szabály: videóhívásban vagy üzenetben érkező, pénzt, adatot vagy nyilvános nyilatkozatot kérő utasítást mindig ismert, független csatornán kell megerősíteni.
+- Előre egyeztetett ellenőrzési mód a vezetők és a kommunikációs csapat között (visszahívás, közös tudáson alapuló kérdés).
+- A sürgetés és a titoktartás kérése ne gyorsítsa, hanem lassítsa a döntést.
 :::
 
 ## Szabályozás: átláthatóság és jelölés {#sec-generativ-media-szabalyozas}
@@ -103,6 +141,7 @@ Két nappal a fesztivál előtt egy videó kezd terjedni a közösségi médiáb
 2. A „hazug osztalék” jelensége miatt a valódi felvételek is gyanússá válnak. Hogyan őrizheti meg egy szervezet a hitelességét ilyen környezetben?
 3. Elég-e a jelölés, ha a közönség a jelölést nem veszi észre, vagy nem érti?
 4. Kinek kellene felelnie a hamisított tartalmak terjedéséért: a készítőnek, a platformnak vagy a megosztóknak?
+5. Az Arup munkatársa gyanakodott, mégis utalt. Mi a felelőssége ebben a szervezet eljárásainak, és mi az egyénnek?
 :::
 
 ::: {.kutatas}
@@ -116,18 +155,23 @@ Két nappal a fesztivál előtt egy videó kezd terjedni a közösségi médiáb
 2. Mit jelent a „hazug osztalék”?
 3. Mit mutatott ki Köbis, Doležalová és Soraperra kísérlete?
 4. Sorold fel az AI Act 50. cikkének négy átláthatósági kötelezettségét!
+5. Mi a beoltáselmélet két összetevője?
+6. Mit jelent a sávon kívüli ellenőrzés?
 
 ::: {.megoldas}
 1. A szintetikus média minden gépi úton előállított vagy átalakított médiatartalom; a deepfake ennek az a része, amely létező személyekre, helyekre, eseményekre hasonlít, és valódinak tűnhet.
 2. Azt, hogy ha a közönség tudja, hogy bármi hamisítható, a valódi, kínos felvételekre is rá lehet fogni, hogy hamisak.
 3. Az emberek nem tudják megbízhatóan felismerni a deepfake videókat, a figyelemfelhívás és az anyagi ösztönzés sem javít ezen, inkább a hamisat vélik valódinak, és túlbecsülik a saját képességüket.
 4. A géppel való interakció jelzése; a szintetikus kimenet géppel olvasható jelölése; az érzelemfelismerés és a biometrikus kategorizálás közlése; a deepfake-ek és a közérdekű ügyekről szóló gépi szövegek jelölése.
+5. Az előzetes figyelmeztetés a várható támadásról, és a gyengített minta a manipulációból, előzetes cáfolattal együtt.
+6. A kérés hitelességét nem azon a csatornán ellenőrizzük, amelyen érkezett, hanem egy ismert, független csatornán (például ismert számon visszahívva).
 :::
 :::
 
 ::: {.forras}
 - Chesney és Citron [-@chesney2019] a deepfake-ek társadalmi és jogi kockázatainak alapvető elemzése.
 - Köbis, Doležalová és Soraperra [-@kobis2021] az emberi felismerési képesség korlátairól.
+- McGuire és Papageorgis [-@mcguire1961] a beoltáselmélet eredetéről; Roozenbeek és munkatársai [-@roozenbeek2022] az előzetes cáfolat tömeges alkalmazásáról.
 - Az MI-rendelet 50. cikke [@aiact2024] és a módosító rendelet [@omnibus2026] a jelölési kötelezettségek forrása.
 :::
 

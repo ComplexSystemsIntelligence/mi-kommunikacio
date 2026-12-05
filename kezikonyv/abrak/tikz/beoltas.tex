@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[doboz=40mm, minimum height=16mm, font=\footnotesize] (a) at (0,1.1) {\textbf{1. előzetes figyelmeztetés}\\„hamis felvételek várhatók\\a nevünkben”};
+\node[kiemeltdoboz=40mm, minimum height=16mm, font=\footnotesize] (b) at (0,-1.1) {\textbf{2. gyengített minta}\\egy jellegzetes trükk\\és annak cáfolata};
+\node[zolddoboz=42mm, minimum height=22mm, font=\footnotesize] (c) at (5.6,0) {\textbf{ellenálló közönség}\\felismeri a technikát,\\a hivatalos csatornán ellenőriz};
+\draw[nyil] (a.east) -- (c.west); \draw[nyil] (b.east) -- (c.west);
+\node[pirosdoboz=36mm, minimum height=16mm, font=\footnotesize] (d) at (10.8,0) {\textbf{valódi hamisítvány}\\megérkezik};
+\draw[nyil, pePiros, line width=1.5pt] (d.west) -- (c.east) node[midway, above, font=\scriptsize, text=pePiros] {később};
+\node[font=\cimbetu\small, text=peSotet] at (0,2.6) {előre, nyugodt időben};
+\node[font=\cimbetu\small, text=pePiros] at (10.8,1.5) {válsághelyzetben};
+\node[font=\scriptsize, text=peSzurke, text width=110mm, align=center] at (5.4,-2.6) {szervezeti tartalom: hivatalos csatornák listája $\cdot$ mit nem kérünk soha $\cdot$ a csalás jelei (sürgetés, titoktartás, szokatlan csatorna)};
+\end{tikzpicture}
+\end{document}
