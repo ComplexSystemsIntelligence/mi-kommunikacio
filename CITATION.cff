@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Ha a művet felhasználod, kérlek, így hivatkozz rá. / If you use this work, please cite it as below."
-title: "MI a kommunikációban – kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze"
+title: "MI a kommunikációban – kézikönyv és gyakorlati útmutató. Az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze"
 abstract: >-
   Nyílt hozzáférésű magyar nyelvű kézikönyv és gyakorlati útmutató kommunikációs szakembereknek és
   mesterszakos hallgatóknak arról, hogyan alakítja át a mesterséges intelligencia a kommunikációt:
@@ -29,7 +29,7 @@ keywords:
   - textbook
 preferred-citation:
   type: book
-  title: "MI a kommunikációban – kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze"
+  title: "MI a kommunikációban – kézikönyv és gyakorlati útmutató. Az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze"
   authors:
     - family-names: Abonyi
       given-names: János

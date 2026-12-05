@@ -7,7 +7,9 @@
 
 # MI a kommunikációban
 
-**Kézikönyv és gyakorlati útmutató – az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze**  
+### *Az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze*
+
+**Kézikönyv és gyakorlati útmutató**  
 Abonyi János · Pannon Egyetem, Veszprém, 2026
 
 Egy hír ma ritkán jut el egyenesen az olvasóhoz: nyelvi modell segít megírni, kereső foglalja össze, ajánlórendszer dönti el, kinek mutatja meg, és chatbot válaszol rá a szervezet nevében. A könyv ezen az úton vezet végig – a kortárs kutatásoktól, a saját hang megőrzésétől és a jó kérdésektől a szöveg, a kép, a hang és a párbeszéd gépi segítséggel végzett alkotásán és a bevonáson át a felelős döntésekig és a mérésig. A gyakorlati útmutató mindezt kézbe adja: böngészős alkalmazások, Colab-notebookok és promptból készített elemzések, vibe coding- és marketingútmutató, skillek és projektek, programozási előismeret nélkül.
@@ -135,7 +137,7 @@ A könyvek szövege, ábrái, a diasorok, a tesztek és a skillek: [CC BY-NC-SA 
 ```bibtex
 @book{abonyi2026mikommunikacio,
   author    = {Abonyi, János},
-  title     = {MI a kommunikációban -- kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze},
+  title     = {MI a kommunikációban -- kézikönyv és gyakorlati útmutató. Az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze},
   publisher = {Pannon Egyetem},
   address   = {Veszprém},
   year      = {2026},

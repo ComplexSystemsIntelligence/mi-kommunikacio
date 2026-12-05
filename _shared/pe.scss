@@ -96,3 +96,18 @@ details.megoldas > summary { cursor: pointer; color: $pe-zold; font-weight: 600;
 // A Pannon Egyetem logója az oldalsávban és a borítókép a nyitóoldalon
 .sidebar-logo { max-width: 190px; margin: .2rem 0 .6rem; }
 .quarto-cover-image { border: 1px solid #d8dee6; box-shadow: 0 3px 14px rgba(27, 58, 87, .18); border-radius: 2px; }
+
+// Alcím a címblokkban: külön sorban, dőlt, narancs oldalsávval
+.quarto-title .subtitle, #title-block-header .subtitle {
+  font-family: "IBM Plex Serif", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  color: #285780;
+  border-left: 5px solid #E07B39;
+  padding: 2px 0 2px 14px;
+  margin: .6rem 0 1rem;
+  max-width: 40rem;
+  hyphens: none;
+}
