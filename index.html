@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MI a kommunikációban – Abonyi János</title>
+<meta name="description" content="Nyílt hozzáférésű kézikönyv és gyakorlati útmutató az adattudományról és a mesterséges intelligenciáról mint kommunikációs technikáról: MI-közvetített kommunikáció, saját hang, generatív média, chatbotok, etika, mérés.">
+<style>
+@font-face{font-family:'Raleway';font-weight:900;src:url(kezikonyv/assets/fonts/raleway-900.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Raleway';font-weight:700;src:url(kezikonyv/assets/fonts/raleway-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'IBM Plex Serif';font-weight:400;src:url(kezikonyv/assets/fonts/ibm-plex-serif-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'IBM Plex Sans';font-weight:400;src:url(kezikonyv/assets/fonts/ibm-plex-sans-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'IBM Plex Sans';font-weight:600;src:url(kezikonyv/assets/fonts/ibm-plex-sans-600.woff2) format('woff2');font-display:swap}
+:root{--kek:#285780;--sotet:#1B3A57;--kozep:#4F7FAD;--halvany:#E6EEF6;--kiemel:#E07B39;--szoveg:#1F2933;--szurke:#5B6573}
+*{box-sizing:border-box}
+body{margin:0;font-family:'IBM Plex Serif',Georgia,serif;color:var(--szoveg);line-height:1.6;background:#fff}
+a{color:var(--kek)}
+header{background:var(--kek);color:#fff;position:relative;overflow:hidden;padding:64px 24px 88px}
+header::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-40px;height:90px;background:var(--kiemel);transform:skewY(-3deg);transform-origin:left}
+header::before{content:"";position:absolute;left:-5%;right:-5%;bottom:-160px;height:188px;background:#fff;transform:skewY(-3deg);transform-origin:left;z-index:1}
+.belso{max-width:1040px;margin:0 auto;position:relative;z-index:2}
+header .logo{display:inline-block;margin:0 0 26px}
+header .logo img{height:58px;width:auto;display:block}
+.sorozat{font-family:'IBM Plex Sans',sans-serif;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin:0 0 12px}
+h1{font-family:'Raleway',sans-serif;font-weight:900;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;margin:0 0 16px}
+.alcim{font-family:'IBM Plex Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.35;max-width:720px;margin:4px 0 22px;padding:2px 0 2px 18px;border-left:5px solid var(--kiemel);hyphens:none}
+.kotetek{font-family:'Raleway',sans-serif;font-weight:800;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px;opacity:.9}
+.kotetek span{color:var(--kiemel);margin:0 .4em}
+.szerzo{font-family:'IBM Plex Sans',sans-serif;font-weight:600;margin:0}
+main{max-width:1040px;margin:0 auto;padding:24px 24px 48px}
+.bevezeto{font-size:1.08rem;max-width:820px}
+.kartyak{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin:32px 0}
+.kartya{border:1px solid #d8dee6;border-top:6px solid var(--kek);border-radius:4px;padding:22px 24px;background:#fff;display:flex;gap:22px;align-items:flex-start}
+.borito{flex:0 0 118px}
+.borito img{width:118px;height:auto;display:block;border:1px solid #d8dee6;box-shadow:0 3px 12px rgba(27,58,87,.18)}
+.tartalom{min-width:0}
+.kartya.gyak{border-top-color:var(--kiemel)}
+.kartya h2{font-family:'Raleway',sans-serif;font-weight:900;color:var(--sotet);font-size:1.5rem;margin:0 0 8px}
+.kartya p{margin:0 0 14px}
+.gombok{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.gomb{font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;padding:9px 16px;border-radius:3px;border:1.5px solid var(--kek);color:var(--kek)}
+.gomb.fo{background:var(--kek);color:#fff}
+.gomb:hover{background:var(--sotet);border-color:var(--sotet);color:#fff}
+h3{font-family:'Raleway',sans-serif;font-weight:700;color:var(--sotet);font-size:1.25rem;margin:36px 0 10px}
+ol.reszek{padding-left:1.3em;columns:2;column-gap:40px}
+ol.reszek li{break-inside:avoid;margin-bottom:6px}
+.alkalmazasok{font-family:'IBM Plex Sans',sans-serif;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 24px;padding:0;list-style:none}
+.alkalmazasok a{text-decoration:none;border-bottom:1px solid var(--halvany)}
+.hivatkozas{font-family:'IBM Plex Sans',sans-serif;background:var(--halvany);border-left:4px solid var(--kek);padding:14px 18px;font-size:.95rem}
+footer{border-top:1px solid #d8dee6;font-family:'IBM Plex Sans',sans-serif;font-size:.85rem;color:var(--szurke);padding:18px 24px}
+footer .belso{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.lablogo{display:flex;align-items:center;gap:14px}
+.lablogo img{height:34px;width:auto}
+@media (max-width:700px){ol.reszek{columns:1}.kartya{flex-direction:column}}
+</style>
+<style>
+/* Közös sorozatsáv – ugyanaz a felső navigáció, mint a kötetek webes változatában */
+.sorozatsav{background:#285780;color:#fff;font-family:'IBM Plex Sans',system-ui,sans-serif;border-bottom:4px solid transparent;border-image:linear-gradient(100deg,#1B3A57 0 70%,#E07B39 70% 72%,#1B3A57 72% 100%) 1}
+.sorozatsav .belso-sav{max-width:1180px;margin:0 auto;padding:.55rem 1.2rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.4rem}
+.sorozatsav a{color:#fff;text-decoration:none;font-size:.95rem;opacity:.9}
+.sorozatsav a:hover,.sorozatsav a:focus{opacity:1;text-decoration:underline;text-underline-offset:.3em}
+.sorozatsav .sav-cim{font-family:'Raleway','IBM Plex Sans',sans-serif;font-weight:800;font-size:1.15rem;opacity:1;margin-right:.4rem}
+.sorozatsav .sav-fo{margin-left:auto;border:1px solid rgba(255,255,255,.55);border-radius:3px;padding:.15rem .55rem}
+@media (max-width:640px){.sorozatsav .sav-fo{margin-left:0}}
+</style>
+</head>
+<body>
+<nav class="sorozatsav" aria-label="Sorozatnavigáció"><div class="belso-sav"><a class="sav-cim" href="./" aria-current="page">MI a kommunikációban</a><a href="kezikonyv/">Kézikönyv</a><a href="gyakorlat/">Gyakorlati útmutató</a><a href="oktatas/">Órai anyagok</a><a class="sav-fo" href="https://complexsystemsintelligence.github.io/#textbooks">Összes tankönyv</a></div></nav>
+<header>
+  <div class="belso">
+    <a class="logo" href="./" title="MI a kommunikációban – a kurzus főoldala"><img src="kezikonyv/assets/logo/pe-cimer-nevjel-fekvo-feher.svg" alt="Pannon Egyetem – University of Pannonia"></a>
+    <p class="sorozat">Nyílt hozzáférésű tankönyv</p>
+    <h1>MI a kommunikációban</h1>
+    <p class="alcim">Az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze</p>
+    <p class="kotetek">Kézikönyv <span aria-hidden="true">·</span> Gyakorlati útmutató</p>
+    <p class="szerzo">Abonyi János</p>
+  </div>
+</header>
+<main>
+  <p class="bevezeto">Egy hír ma ritkán jut el egyenesen az olvasóhoz. Nyelvi modell segít megírni, kereső foglalja össze három mondatban, ajánlórendszer dönti el, kinek mutatja meg, és chatbot válaszol rá a szervezet nevében. A könyv ezen az úton vezet végig. Előbb azt mutatja meg, mit tudunk a kortárs kutatásokból arról, hogyan alakítja át a gép a nyelvet, a bizalmat és a nyilvánosságot, és miért húz közben a saját hangunk is az átlag felé. Ezután a jó kérdésektől és a közönség megismerésétől a szöveg, a kép, a hang és a párbeszéd gépi segítséggel végzett alkotásán, a személyre szabáson és a bevonáson át eljut a felelős döntésekig: az ágensek felügyeletéig, az etikáig és az AI Actig. Végül megtanít mérni: szövegekből és számokból kideríteni, mi működött, és miért.</p>
+  <p class="bevezeto">A gyakorlati útmutató mindezt kézbe adja. Tizenhat gyakorlat böngészőben futó alkalmazással; adattudományi műhely, ahol ugyanaz az elemzés egyszer Colab-notebookban, egyszer egy jól megírt promptból készül el; útmutató a vibe codinghoz és egy teljes marketingkampányhoz; prompttár, huszonkilenc telepíthető skill, projektötletek és egy valódi egyetemi médiaszerkesztőség nyílt esettanulmánya. Programozni nem kell tudni hozzá.</p>
+  <p class="bevezeto">Három szereplő kísér végig a könyvön. A <strong>Pannon Egyetem</strong>, amelynek egyszerre kell megszólítania a tizenhét éves felvételizőt, a szülőt, az ipari partnert és a saját munkatársait – és amelynek híreit ma már gépek is továbbadják. A <strong>Fényudvar Fesztivál</strong>, egy dunántúli kisváros nyári fény- és zenei fesztiválja kis stábbal és sok önkéntessel, amelyet két nappal a nyitás előtt egy hamis videó próbál lemondatni. És a <strong>Kovászház</strong>, egy családi pékség, ahol egy hónapnyi gépi poszt után már senki sem ismeri fel a sütőmester hangját, miközben egy MI-asszisztens váratlanul új vásárlókat küld az üzletbe – senki sem tudja, miért. Az ő történeteikben válik kézzelfoghatóvá minden módszer.</p>
+
+  <div class="kartyak">
+    <section class="kartya">
+      <a class="borito" href="kezikonyv/"><img src="kezikonyv/abrak/gen/borito.png" alt="A kézikönyv borítója"></a>
+      <div class="tartalom">
+      <h2>Kézikönyv</h2>
+      <p>Tizenhét fejezet és négy függelék: elmélet és kutatási eredmények, esetek, módszer-összefoglalók, elgondolkodtató és kutatási kérdések, önellenőrzés megoldással, fogalomtár és AI Act-összefoglaló.</p>
+      <div class="gombok">
+        <a class="gomb fo" href="kezikonyv/">Olvasás a weben</a>
+        <a class="gomb" href="kezikonyv/mi-a-kommunikacioban.pdf" target="_blank" rel="noopener">PDF</a>
+        <a class="gomb" href="kezikonyv/mi-a-kommunikacioban.epub" target="_blank" rel="noopener">EPUB</a>
+      </div>
+      </div>
+    </section>
+    <section class="kartya gyak">
+      <a class="borito" href="gyakorlat/"><img src="gyakorlat/abrak/gen/borito.png" alt="A gyakorlati útmutató borítója"></a>
+      <div class="tartalom">
+      <h2>Gyakorlati útmutató</h2>
+      <p>Tizenhat gyakorlat böngészős alkalmazással, adattudományi műhely négy Colab-notebookkal, vibe coding- és marketingútmutató, prompttár, 29 skill, projektbank, ötlettár, nyílt esettanulmány és záróprojekt.</p>
+      <div class="gombok">
+        <a class="gomb fo" href="gyakorlat/">Olvasás a weben</a>
+        <a class="gomb" href="gyakorlat/mi-a-kommunikacioban-gyakorlat.pdf" target="_blank" rel="noopener">PDF</a>
+      </div>
+      </div>
+    </section>
+  </div>
+
+  <h3>Órai anyagok</h3>
+  <p>Minden fejezethez egy két 45 perces részből álló órára szánt, előadói jegyzetekkel ellátott PowerPoint-diasor (PDF-ben is) és egy Moodle-be is beilleszthető HTML-teszt tartozik. A teszt minden indításkor 20–30 kérdést sorsol a fejezet 35–36 kérdéses bankjából, és minden válasz után magyarázatot ad, a tankönyv megfelelő szakaszára mutató linkkel.</p>
+  <div class="gombok">
+    <a class="gomb fo" href="oktatas/">Diasorok és tesztek</a>
+  </div>
+
+  <h3>A kézikönyv részei</h3>
+  <ol class="reszek">
+    <li>Megérteni: MI-közvetített kommunikáció, egységesedő hang és egyediség, üzenetek a gépen át</li>
+    <li>Kérdezni: információigény és CRISP-DM, MI-érettség</li>
+    <li>Közönség: szintetikus perszónák és adatvezérelt közönségmodellezés</li>
+    <li>Alkotni: vizuális MI, szövegírás, generatív média és deepfake, chatbotok</li>
+    <li>Bevonni: személyre szabás és ajánlórendszerek, bevonás és érzelmi MI</li>
+    <li>Felelősen dönteni: ágensek, etika, AI Act, dezinformáció</li>
+    <li>Mérni: szöveg- és médiaelemzés, KPI, A/B-teszt, riport</li>
+  </ol>
+
+  <h3>Az alkalmazások közvetlenül</h3>
+  <ul class="alkalmazasok">
+    <li><a href="gyakorlat/alkalmazasok/kozvetitesi-lanc.html" target="_blank" rel="noopener">Közvetítési lánc elemző</a></li>
+    <li><a href="gyakorlat/alkalmazasok/hangosszevet.html" target="_blank" rel="noopener">Hangösszevető</a></li>
+    <li><a href="gyakorlat/alkalmazasok/geo-naplo.html" target="_blank" rel="noopener">Láthatósági napló</a></li>
+    <li><a href="gyakorlat/alkalmazasok/informacioigeny.html" target="_blank" rel="noopener">Információigény-térkép</a></li>
+    <li><a href="gyakorlat/alkalmazasok/mi-erettseg.html" target="_blank" rel="noopener">MI-érettségi önértékelő</a></li>
+    <li><a href="gyakorlat/alkalmazasok/perszona.html" target="_blank" rel="noopener">Perszóna-kártya és próba</a></li>
+    <li><a href="gyakorlat/alkalmazasok/vizualis-osszevet.html" target="_blank" rel="noopener">Vizuális összevető</a></li>
+    <li><a href="gyakorlat/alkalmazasok/promptepito.html" target="_blank" rel="noopener">Promptépítő</a></li>
+    <li><a href="gyakorlat/alkalmazasok/deepfake-naplo.html" target="_blank" rel="noopener">Deepfake-napló</a></li>
+    <li><a href="gyakorlat/alkalmazasok/parbeszedfolyam.html" target="_blank" rel="noopener">Párbeszédfolyam-tervező</a></li>
+    <li><a href="gyakorlat/alkalmazasok/ajanlo-szimulator.html" target="_blank" rel="noopener">Ajánlórendszer-szimulátor</a></li>
+    <li><a href="gyakorlat/alkalmazasok/bevonodasi-terv.html" target="_blank" rel="noopener">Bevonódásiterv-lap</a></li>
+    <li><a href="gyakorlat/alkalmazasok/atadasi-terkep.html" target="_blank" rel="noopener">Átadási térkép</a></li>
+    <li><a href="gyakorlat/alkalmazasok/aiact-audit.html" target="_blank" rel="noopener">AI Act-besoroló és audit</a></li>
+    <li><a href="gyakorlat/alkalmazasok/hangulat.html" target="_blank" rel="noopener">Hangulatelemző gyakorló</a></li>
+    <li><a href="gyakorlat/alkalmazasok/kpi-ab.html" target="_blank" rel="noopener">KPI és A/B-teszt</a></li>
+  </ul>
+
+  <h3>Hivatkozás</h3>
+  <p class="hivatkozas">Abonyi János (2026): <em>MI a kommunikációban – kézikönyv és gyakorlati útmutató. Az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze.</em> Pannon Egyetem, Veszprém.</p>
+
+  <p>A forrásszöveg, az ábrák, az alkalmazások, a notebookok és a skillek a <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" target="_blank" rel="noopener">GitHub-tárolóban</a> találhatók. Hibát vagy javaslatot ott, az „Issues” felületen lehet bejelenteni.</p>
+</main>
+<footer>
+  <div class="belso">
+    <span class="lablogo"><a href="./" title="A kurzus főoldala"><img src="kezikonyv/assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="Pannon Egyetem"></a><span>© 2026 Abonyi János</span></span>
+    <span><a href="./">A kurzus főoldala</a> · <a href="https://uni-pannon.hu/" target="_blank" rel="noopener">Pannon Egyetem</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks">Összes tankönyv</a> · <a href="https://complexsystemsintelligence.github.io/">ComplexSystemsIntelligence</a></span>
+    <span>Szöveg és ábrák: CC BY-NC-SA 4.0 · Kód: MIT</span>
+  </div>
+</footer>
+</body>
+</html>

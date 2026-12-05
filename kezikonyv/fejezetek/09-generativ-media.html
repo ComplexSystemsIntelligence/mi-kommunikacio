@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="hu" xml:lang="hu"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés.">
+
+<title>9&nbsp; Generatív média: szintetikus hang, videó és deepfake – MI a kommunikációban</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../fejezetek/10-chatbotok.html" rel="next">
+<link href="../fejezetek/08-szovegiras.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-66b0a9d53cb40089eafa8b3fdddaa483.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nincs találat",
+    "search-matching-documents-text": "találat",
+    "search-copy-link-title": "Keresési hivatkozás másolása",
+    "search-hide-matches-text": "További találatok elrejtése",
+    "search-more-match-text": "további találat ebben a fejezetben",
+    "search-more-matches-text": "további találat ebben a fejezetben",
+    "search-clear-button-title": "Törlés",
+    "search-text-placeholder": "Keresés a könyvben",
+    "search-detached-cancel-button-title": "Mégse",
+    "search-submit-button-title": "Keresés",
+    "search-label": "Keresés"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="9&nbsp; Generatív média: szintetikus hang, videó és deepfake – MI a kommunikációban">
+<meta property="og:description" content="Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/abrak/gen/terkep-09.svg">
+<meta property="og:site_name" content="MI a kommunikációban">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">
+    <span class="navbar-title">MI a kommunikációban</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navigáció ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Kézikönyv</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/"> 
+<span class="menu-text">Gyakorlati útmutató</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/"> 
+<span class="menu-text">Órai anyagok</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">Összes tankönyv</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/kezikonyv/" title="Forráskód" class="quarto-navigation-tool px-1" aria-label="Forráskód"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Letöltés" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Letöltés"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../mi-a-kommunikacioban.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Letöltés PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../mi-a-kommunikacioban.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Letöltés ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Keresés"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Oldalsáv ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../fejezetek/07-vizualis.html">IV. rész – Közös alkotás</a></li><li class="breadcrumb-item"><a href="../fejezetek/09-generativ-media.html"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Előszó</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">I. rész – Kommunikáció az MI korában</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/01-mi-kozvetitett-kommunikacio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1.</span>&nbsp; <span class="chapter-title">Az MI-közvetített kommunikáció</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/02-egyediseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2.</span>&nbsp; <span class="chapter-title">Egységesedő hang, megőrzött egyediség</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/03-uzenetek-gepen-at.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3.</span>&nbsp; <span class="chapter-title">Üzenetek a gépen át</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">II. rész – Információigény és szervezet</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/04-informacioigeny.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4.</span>&nbsp; <span class="chapter-title">A kommunikátor információigénye</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/05-mi-erettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5.</span>&nbsp; <span class="chapter-title">MI-érettség a kommunikációs szervezetben</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">III. rész – Közönség</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/06-perszonak.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Szintetikus perszónák és adatvezérelt közönségmodellezés</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">IV. rész – Közös alkotás</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/07-vizualis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7.</span>&nbsp; <span class="chapter-title">Vizuális kommunikáció és multimodális MI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/08-szovegiras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8.</span>&nbsp; <span class="chapter-title">Szövegírás nagy nyelvi modellekkel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/09-generativ-media.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/10-chatbotok.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">V. rész – Bevonás és meggyőzés</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/11-szemelyre-szabas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11.</span>&nbsp; <span class="chapter-title">Személyre szabás, ajánlórendszerek és meggyőzés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/12-bevonas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12.</span>&nbsp; <span class="chapter-title">Bevonás, élménytervezés és érzelmi MI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">VI. rész – Autonómia és felelősség</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/13-agensek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13.</span>&nbsp; <span class="chapter-title">Ágensek a kommunikációban</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/14-etika.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14.</span>&nbsp; <span class="chapter-title">Etika, szabályozás és dezinformáció</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">VII. rész – Adattudomány a kommunikátor kezében</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/15-szovegelemzes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15.</span>&nbsp; <span class="chapter-title">Szöveg- és diskurzuselemzés, médiafigyelés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/16-meres.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16.</span>&nbsp; <span class="chapter-title">Mérés, elemzés és optimalizálás</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Zárás</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/17-jovo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17.</span>&nbsp; <span class="chapter-title">A kommunikátor 2030-ban</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../irodalom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Irodalom</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Függelékek</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/a-esetek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A.</span>&nbsp; <span class="chapter-title">A három futó eset</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/b-fogalomtar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B.</span>&nbsp; <span class="chapter-title">Magyar–angol fogalomtár</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C.</span>&nbsp; <span class="chapter-title">Az AI Act kommunikációs vonatkozásai</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/d-mab-lefedettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D.</span>&nbsp; <span class="chapter-title">A tantárgyi tematika lefedettsége</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Ezen az oldalon</h2>
+   
+  <ul>
+  <li><a href="#sec-generativ-media-alkotas" id="toc-sec-generativ-media-alkotas" class="nav-link active" data-scroll-target="#sec-generativ-media-alkotas"><span class="header-section-number">9.1.</span> Szintetikus hang és videó a kommunikációban</a></li>
+  <li><a href="#sec-generativ-media-deepfake" id="toc-sec-generativ-media-deepfake" class="nav-link" data-scroll-target="#sec-generativ-media-deepfake"><span class="header-section-number">9.2.</span> Deepfake: fogalom és fenyegetés</a>
+  <ul class="collapse">
+  <li><a href="#sec-generativ-media-felismeres" id="toc-sec-generativ-media-felismeres" class="nav-link" data-scroll-target="#sec-generativ-media-felismeres"><span class="header-section-number">9.2.1.</span> Felismerik-e az emberek?</a></li>
+  <li><a href="#sec-generativ-media-beoltas" id="toc-sec-generativ-media-beoltas" class="nav-link" data-scroll-target="#sec-generativ-media-beoltas"><span class="header-section-number">9.2.2.</span> Előzetes védekezés: a pszichológiai beoltás</a></li>
+  </ul></li>
+  <li><a href="#sec-generativ-media-szabalyozas" id="toc-sec-generativ-media-szabalyozas" class="nav-link" data-scroll-target="#sec-generativ-media-szabalyozas"><span class="header-section-number">9.3.</span> Szabályozás: átláthatóság és jelölés</a></li>
+  <li><a href="#sec-generativ-media-valsag" id="toc-sec-generativ-media-valsag" class="nav-link" data-scroll-target="#sec-generativ-media-valsag"><span class="header-section-number">9.4.</span> Válságkommunikáció hamisított tartalom esetén</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/kezikonyv/fejezetek/09-generativ-media.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/kezikonyv/fejezetek/09-generativ-media.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../fejezetek/07-vizualis.html">IV. rész – Közös alkotás</a></li><li class="breadcrumb-item"><a href="../fejezetek/09-generativ-media.html"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-generativ-media" class="quarto-section-identifier"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-09.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">Egy videóhívás, tizenöt utalás</div><div class="doboz-tartalom">
+<p>2024 januárjában a brit Arup mérnöki tervezőcég hongkongi irodájának egyik pénzügyi munkatársa levelet kapott, amely a londoni pénzügyi igazgatótól érkezett, és egy „bizalmas tranzakcióról” szólt. A munkatárs gyanakodott: adathalászatra gondolt. A kétségeit egy videóértekezlet oszlatta el, amelyen ott volt a pénzügyi igazgató és több ismerős kolléga is. Látta az arcukat, hallotta a hangjukat, és az utasítás egyértelmű volt. Egy héten belül tizenöt utalással összesen kétszázmillió hongkongi dollárt, nagyjából huszonötmillió amerikai dollárt küldött öt helyi bankszámlára <span class="citation" data-cites="scmp2024arup">(<a href="../irodalom.html#ref-scmp2024arup" role="doc-biblioref">South China Morning Post 2024</a>)</span>.</p>
+<p>A csalás csak akkor derült ki, amikor a munkatárs a központtal egyeztetett. A hongkongi rendőrség később úgy foglalta össze: a többszereplős értekezleten mindenki, akit látott, hamis volt. A résztvevőket a csalók nyilvánosan elérhető felvételekből, előadásokból és interjúkból állították elő. A cég megerősítette, hogy hamisított hangokat és képeket használtak.</p>
+<p>A történet tanulsága kommunikációs is, nem csak informatikai biztonsági. A csalók a bizalom legerősebb jelét, a „saját szememmel láttam” élményét hamisították. A munkatárs gyanakvását éppen az a csatorna szerelte le, amelyet a legmegbízhatóbbnak tartunk. Ez a fejezet arról szól, hogyan használhatja egy szervezet felelősen a szintetikus hangot és videót, és hogyan védekezhet, amikor ugyanez az eszköz ellene fordul.</p>
+</div></div>
+<p>A szintetikus hang és videó néhány év alatt a kutatólaborokból a mindennapi eszközök közé került. Egy rövid hangminta elég ahhoz, hogy a gép bárki hangján beszéljen. Egy fénykép és egy szöveg elég ahhoz, hogy egy beszélő fej videója elkészüljön. Szöveges leírásból pedig valószerű, mozgó jelenetek születnek. A kommunikációs szakmának ez egyszerre lehetőség és fenyegetés. Lehetőség, mert olcsóbbá válik a narráció, a fordítás, az akadálymentes változat és a videógyártás. Fenyegetés, mert ugyanez az eszköz alkalmas arra, hogy egy vezető szájába soha el nem hangzott mondatokat adjon, vagy egy intézmény nevében hamis felhívást terjesszen. Ez a fejezet mindkét oldalt tárgyalja: a felelős alkotói használatot és a védekezést.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Tanulási eredmények</div><div class="doboz-tartalom">
+<p>A fejezet végére képes leszel</p>
+<ul>
+<li>áttekinteni a szintetikus hang- és videókészítés kommunikációs alkalmazásait és korlátait;</li>
+<li>meghatározni a deepfake fogalmát, és elkülöníteni a jóhiszemű szintetikus médiától;</li>
+<li>bemutatni, mit mondanak a kutatások az emberek felismerési képességeiről;</li>
+<li>alkalmazni az EU MI-rendeletének a szintetikus tartalmakra vonatkozó átláthatósági szabályait;</li>
+<li>válságkommunikációs tervet készíteni arra az esetre, ha egy szervezetet hamisított tartalom ér.</li>
+</ul>
+</div></div>
+<p>Először az alkotói oldalt nézzük meg: mire használható a szintetikus média felelősen. Utána a deepfake jelenségét és a felismerés nehézségeit tárgyaljuk, mert a védekezés ezek ismeretén alapul. Végül a szabályozásról és a válságkommunikációs válaszról lesz szó.</p>
+<section id="sec-generativ-media-alkotas" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="sec-generativ-media-alkotas"><span class="header-section-number">9.1.</span> Szintetikus hang és videó a kommunikációban</h2>
+<p>A <strong>szintetikus hang</strong> (szövegfelolvasás, hangklónozás) és a <strong>szintetikus videó</strong> (beszélő avatár, szövegből generált jelenet, arc- és hangcsere) kommunikációs felhasználásai sokfélék:</p>
+<ul>
+<li><strong>narráció és hangoskönyv:</strong> hírlevelek, cikkek, tananyagok felolvasott változata;</li>
+<li><strong>fordítás és szinkron:</strong> egy videó több nyelvű változata, akár a beszélő saját hangszínével;</li>
+<li><strong>akadálymentesség:</strong> felolvasott szövegek a látássérülteknek, egyszerűsített nyelvű változatok;</li>
+<li><strong>gyors videógyártás:</strong> magyarázó videók, belső képzési anyagok, rövid közösségi médiás tartalmak;</li>
+<li><strong>hangarculat:</strong> egy szervezet egységes, felismerhető hangja minden csatornán.</li>
+</ul>
+<p>A felhasználás feltétele minden esetben a <strong>hozzájárulás</strong> és az <strong>átláthatóság</strong>. Valós személy hangját vagy arcát csak az ő kifejezett, írásos hozzájárulásával szabad klónozni vagy felhasználni, a cél, a csatornák és az időtartam pontos megjelölésével. Ez nemcsak etikai, hanem jogi követelmény is (képmáshoz és hangfelvételhez fűződő jog, adatvédelem). A közönségnek pedig tudnia kell, ha szintetikus hangot vagy videót lát és hall.</p>
+<div class="doboz doboz-esetA"><div class="doboz-cim">A – Egy szakvideó két nyelven</div><div class="doboz-tartalom">
+<p>Az egyetem nemzetközi toborzásához angol nyelvű szakbemutató videók kellenek. A szerkesztőség a professzorokkal felvett magyar videókat gépi fordítással és a professzorok saját hangjából klónozott szintetikus hanggal készíti el angolul. Minden érintett professzor előzetesen írásban hozzájárul a hangja klónozásához, kizárólag erre a célra és erre a videósorozatra. A videók leírásában és elején feltüntetik, hogy az angol hang szintetikus. Az angol nyelvű szöveget anyanyelvi lektor ellenőrzi. A hangmintákat a projekt után törlik.</p>
+</div></div>
+</section>
+<section id="sec-generativ-media-deepfake" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="sec-generativ-media-deepfake"><span class="header-section-number">9.2.</span> Deepfake: fogalom és fenyegetés</h2>
+<div class="doboz doboz-fogalom"><div class="doboz-cim">Deepfake</div><div class="doboz-tartalom">
+<p>A <strong>deepfake</strong> mesterséges intelligenciával létrehozott vagy manipulált kép-, hang- vagy videótartalom, amely létező személyekre, tárgyakra, helyekre, szervezetekre vagy eseményekre hasonlít, és amely valódinak vagy igaznak tűnhet. Az EU MI-rendelete ugyanilyen értelemben határozza meg a fogalmat <span class="citation" data-cites="aiact2024">(<a href="../irodalom.html#ref-aiact2024" role="doc-biblioref">Európai Parlament és a Tanács 2024</a>)</span>. A <strong>szintetikus média</strong> tágabb fogalom: minden gépi úton előállított vagy átalakított médiatartalmat magában foglal, akkor is, ha senkit nem akar megtéveszteni.</p>
+</div></div>
+<p>Chesney és Citron korai, nagy hatású jogi elemzése a deepfake-ek kockázatait három szinten írta le: a magánszféra és a személyes jó hírnév, a demokratikus nyilvánosság, valamint a nemzetbiztonság szintjén <span class="citation" data-cites="chesney2019">(<a href="../irodalom.html#ref-chesney2019" role="doc-biblioref">Chesney és Citron 2019</a>)</span>. Rámutattak egy kevésbé nyilvánvaló veszélyre is, amelyet <strong>hazug osztaléknak</strong> (<em>liar’s dividend</em>) neveztek: ha a közönség tudja, hogy bármi hamisítható, a valódi, kínos felvételekre is rá lehet fogni, hogy hamisak. A deepfake tehát nemcsak hamis dolgokat tesz hihetővé, hanem a valódiakat is hiteltelenebbé.</p>
+<p>A kommunikációs szervezetek számára a leggyakoribb fenyegetések:</p>
+<ul>
+<li><strong>megszemélyesítés:</strong> hamis hang- vagy videóüzenet a vezető nevében (például hamis utasítás pénzátutalásra, hamis nyilatkozat);</li>
+<li><strong>hamis bejelentés:</strong> gépi videó vagy kép egy soha meg nem történt eseményről (balesetről, botrányról, programváltozásról);</li>
+<li><strong>hírnévrontás:</strong> egy munkatárs, oktató vagy szereplő meggyalázó hamis felvétele;</li>
+<li><strong>csalás a szervezet nevében:</strong> hamis hirdetés, hamis jegyértékesítés, hamis adománygyűjtés a szervezet arculatával.</li>
+</ul>
+<section id="sec-generativ-media-felismeres" class="level3" data-number="9.2.1">
+<h3 data-number="9.2.1" class="anchored" data-anchor-id="sec-generativ-media-felismeres"><span class="header-section-number">9.2.1.</span> Felismerik-e az emberek?</h3>
+<p>Köbis, Doležalová és Soraperra előre regisztrált kísérlete szerint az emberek nem tudják megbízhatóan felismerni a deepfake videókat, és sem a figyelemfelhívás, sem az anyagi ösztönzés nem javította a felismerés pontosságát <span class="citation" data-cites="kobis2021">(<a href="../irodalom.html#ref-kobis2021" role="doc-biblioref">Köbis és mtsai. 2021</a>)</span>. A résztvevők ráadásul inkább a hamisat vélték valódinak, mint fordítva, és túlbecsülték a saját felismerési képességüket. A szerzők szerint az emberek a „látni hinni” elvét követik, miközben túl magabiztosak, és ez a kombináció különösen kiszolgáltatottá teszi őket. A gépi arcok esetében Nightingale és Farid hasonló eredményre jutott: a felismerés a véletlen szintjén volt <span class="citation" data-cites="nightingale2022">(<a href="../irodalom.html#ref-nightingale2022" role="doc-biblioref">Nightingale és Farid 2022</a>)</span>.</p>
+<p>A kommunikációs gyakorlat következtetése egyértelmű: a „figyelj a jelekre” típusú tanácsok (furcsa pislogás, elmosódott fogak, rossz szájmozgás) egyre kevésbé működnek, ahogy a technológia fejlődik. A védekezés nem az emberi szemre, hanem <strong>ellenőrzési eljárásokra</strong> épüljön. Ezek a forrás ellenőrzése, a hivatalos csatornák egyeztetése, az eredetigazolás (C2PA <span class="citation" data-cites="c2pa2024">(<a href="../irodalom.html#ref-c2pa2024" role="doc-biblioref">Coalition for Content Provenance and Authenticity 2024</a>)</span>) és a gyors, hiteles reagálás.</p>
+</section>
+<section id="sec-generativ-media-beoltas" class="level3" data-number="9.2.2">
+<h3 data-number="9.2.2" class="anchored" data-anchor-id="sec-generativ-media-beoltas"><span class="header-section-number">9.2.2.</span> Előzetes védekezés: a pszichológiai beoltás</h3>
+<p>Ha az emberi szem nem megbízható, a szervezet a közönségét előre is felkészítheti. A <strong>beoltáselmélet</strong> (<em>inoculation theory</em>) McGuire és Papageorgis hatvan évvel ezelőtti kísérleteiből ered: a meggyőződéseinket úgy tehetjük ellenállóbbá a későbbi meggyőzési kísérletekkel szemben, ahogy a védőoltás a szervezetet, azaz a „kórokozó” gyengített adagjával és annak előzetes cáfolatával <span class="citation" data-cites="mcguire1961">(<a href="../irodalom.html#ref-mcguire1961" role="doc-biblioref">McGuire és Papageorgis 1961</a>)</span>. A beavatkozásnak két összetevője van: egy <strong>előzetes figyelmeztetés</strong>, hogy támadás várható, és egy <strong>gyengített minta</strong> a várható manipulációból, a cáfolattal együtt. Ezt nevezi ma a szakirodalom <em>prebunkingnak</em>, előzetes cáfolatnak, szemben a tény utáni cáfolattal (<em>debunking</em>).</p>
+<p>Roozenbeek és munkatársai a módszert tömeges léptékben is kipróbálták: másfél perces animációs videókat készítettek öt gyakori manipulációs technikáról (érzelmi manipuláció, összefüggéstelenség, hamis kettősség, bűnbakképzés, személyeskedés), és hat kontrollált kísérletben, majd egy valós YouTube-hirdetési környezetben vizsgálták a hatásukat <span class="citation" data-cites="roozenbeek2022">(<a href="../irodalom.html#ref-roozenbeek2022" role="doc-biblioref">Roozenbeek és mtsai. 2022</a>)</span>. A videók javították a manipulációs technikák felismerését és a megosztási döntések minőségét, politikai beállítódástól függetlenül.</p>
+<p>A szervezeti kommunikáció számára ebből gyakorlati teendők következnek (<a href="#fig-beoltas" class="quarto-xref"><span>9.1</span></a>. ábra). Egy egyetem vagy cég előre közölheti a munkatársaival és a közönségével, hogy</p>
+<ul>
+<li>melyek a hivatalos csatornái, és hol ellenőrizhető egy bejelentés;</li>
+<li>mit <em>nem</em> fog soha kérni (például pénzátutalást videóhívásban, jelszót, sürgős titkos intézkedést);</li>
+<li>milyen jelei vannak a megszemélyesítéses csalásnak (sürgetés, titoktartás kérése, szokatlan csatorna).</li>
+</ul>
+<p>Az ilyen előzetes tájékoztatás olcsó, és éppen azt a pillanatot erősíti meg, amikor egy hamis felvétel hihetőnek tűnik.</p>
+<div id="fig-beoltas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-beoltas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/beoltas.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-beoltas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">9.1. ábra.</span> A pszichológiai beoltás logikája a szervezeti kommunikációban. Az előzetes figyelmeztetés és a gyengített, előre cáfolt minta együtt építi fel a közönség ellenálló képességét, mielőtt a valódi hamisítvány megérkezik.
+</figcaption>
+</figure>
+</div>
+<div class="doboz doboz-hiba"><div class="doboz-cim">Szakértői szemmel felismerem</div><div class="doboz-tartalom">
+<p>A kommunikációs szakemberek gyakran túlbecsülik a saját felismerési képességüket. A kísérletek szerint éppen ez a túlzott magabiztosság teszi az embereket sebezhetővé <span class="citation" data-cites="kobis2021">(<a href="../irodalom.html#ref-kobis2021" role="doc-biblioref">Köbis és mtsai. 2021</a>)</span>. Egy gyanús felvételnél ne a saját ítéletedre hagyatkozz. Kövesd a szervezet ellenőrzési eljárását: kérdezd meg az érintettet hivatalos csatornán, keresd az eredeti forrást, és ellenőrizd az eredetigazolást.</p>
+</div></div>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">Egy kérdés, amelyre a gép nem tudta a választ</div><div class="doboz-tartalom">
+<p>2024 júliusában a Ferrari egyik felsővezetője WhatsApp-üzeneteket kapott a cég vezérigazgatójától: nagy felvásárlásról szóltak, és teljes diszkréciót kértek. A szám ismeretlen volt, a profilkép más. Ezután hívás következett, a vezérigazgató hangján, a jellegzetes dél-olasz akcentussal, egy sürgős, devizafedezeti ügyletről. A vezető gyanút fogott, és udvariasan közölte, hogy azonosítania kell a hívót. Megkérdezte, mi volt a címe annak a könyvnek, amelyet a vezérigazgató néhány nappal korábban ajánlott neki. A hívó nem tudta, és bontotta a vonalat <span class="citation" data-cites="bloomberg2024ferrari">(<a href="../irodalom.html#ref-bloomberg2024ferrari" role="doc-biblioref">Lepido 2024</a>)</span>.</p>
+<p>A történetből szervezeti eljárás készíthető. A Ferrari vezetője ösztönösen azt tette, amit a biztonsági szakma <strong>sávon kívüli ellenőrzésnek</strong> nevez: a kérés hitelességét nem azon a csatornán ellenőrizte, amelyen az érkezett (<a href="#fig-gyanus-keres" class="quarto-xref"><span>9.2</span></a>. ábra).</p>
+<div id="fig-gyanus-keres" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gyanus-keres-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/gyanus-keres.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gyanus-keres-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">9.2. ábra.</span> Gyanús kérés ellenőrzése. A sürgetés, a titoktartás és a pénzügyi vagy hírnévkockázat együttesen jelzi, hogy a kérést sávon kívül kell ellenőrizni: ismert számon visszahívva, csak a valódi személy által tudható kérdéssel, és kétszemélyes jóváhagyással.
+</figcaption>
+</figure>
+</div>
+<p><strong>Mit vehet át egy kommunikációs csapat?</strong></p>
+<ul>
+<li>Írásban rögzített szabály: videóhívásban vagy üzenetben érkező, pénzt, adatot vagy nyilvános nyilatkozatot kérő utasítást mindig ismert, független csatornán kell megerősíteni.</li>
+<li>Előre egyeztetett ellenőrzési mód a vezetők és a kommunikációs csapat között (visszahívás, közös tudáson alapuló kérdés).</li>
+<li>A sürgetés és a titoktartás kérése ne gyorsítsa, hanem lassítsa a döntést.</li>
+</ul>
+</div></div>
+</section>
+</section>
+<section id="sec-generativ-media-szabalyozas" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="sec-generativ-media-szabalyozas"><span class="header-section-number">9.3.</span> Szabályozás: átláthatóság és jelölés</h2>
+<p>Az EU MI-rendeletének 50. cikke négyféle átláthatósági kötelezettséget ír elő, amelyek 2026. augusztus 2. óta alkalmazandók <span class="citation" data-cites="aiact2024">(<a href="../irodalom.html#ref-aiact2024" role="doc-biblioref">Európai Parlament és a Tanács 2024</a>)</span>. Ezek a kommunikáció szempontjából a következők.</p>
+<ol type="1">
+<li><strong>Ember–gép interakció:</strong> a természetes személyekkel közvetlenül kapcsolatba lépő MI-rendszereket (például chatbotokat) úgy kell kialakítani, hogy az érintettek tudják: géppel beszélnek, hacsak ez a körülményekből nem nyilvánvaló.</li>
+<li><strong>Gépi jelölés:</strong> a szintetikus hang-, kép-, videó- vagy szöveges tartalmat előállító rendszerek szolgáltatóinak gondoskodniuk kell arról, hogy a kimenet géppel olvasható formában jelölve legyen, és felismerhető legyen mesterségesen előállított vagy manipulált tartalomként.</li>
+<li><strong>Érzelemfelismerés és biometrikus kategorizálás:</strong> az ilyen rendszereket alkalmazóknak tájékoztatniuk kell az érintetteket.</li>
+<li><strong>Deepfake és közérdekű szöveg:</strong> a deepfake-et létrehozó alkalmazóknak közölniük kell, hogy a tartalom mesterségesen jött létre vagy manipulált. A közérdekű ügyekről tájékoztató, gépi úton generált szövegnél is ez a helyzet, kivéve ha emberi felülvizsgálaton esett át, és valaki szerkesztői felelősséget vállal érte. Nyilvánvalóan művészi, kreatív, szatirikus vagy fikciós művek esetében a kötelezettség enyhébb: a jelölés a mű élvezetét nem akadályozó módon is történhet.</li>
+</ol>
+<p>A 2026-ban elfogadott módosító rendelet (<em>Digital Omnibus</em>) a gépi jelölés (50. cikk (2) bekezdés) kötelezettségét a 2026. augusztus előtt piacra került rendszerek esetében 2026. december 2-ig elhalasztotta. A többi átláthatósági kötelezettséget nem változtatta meg <span class="citation" data-cites="omnibus2026">(<a href="../irodalom.html#ref-omnibus2026" role="doc-biblioref">Európai Parlament és a Tanács 2026</a>)</span>. A szabályok részleteit és a kommunikációs szervezetek teendőit a C. függelék foglalja össze.</p>
+<div class="doboz doboz-kitekintes"><div class="doboz-cim">Jelölés a gyakorlatban</div><div class="doboz-tartalom">
+<p>A jogszabály nem ír elő egységes jelölési formát, de az Európai Bizottság 2026 júliusában iránymutatást adott ki az 50. cikk alkalmazásáról. Egy kommunikációs szervezetnek érdemes saját, egységes jelölési gyakorlatot kialakítania. Ennek része lehet egy rövid szöveges jelzés a tartalom mellett vagy alatt (például „A hang mesterségesen előállított.”), egy rövid felirat a videó elején, az eredetadatok megőrzése a fájlban (C2PA), és egy nyilvános oldal, amely leírja, hogyan használja a szervezet az MI-t.</p>
+</div></div>
+</section>
+<section id="sec-generativ-media-valsag" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="sec-generativ-media-valsag"><span class="header-section-number">9.4.</span> Válságkommunikáció hamisított tartalom esetén</h2>
+<p>Ha egy szervezetet vagy annak vezetőjét hamisított tartalom éri, a gyorsaság és a hitelesség döntő. A hamis tartalom órák alatt terjedhet, a cáfolat pedig lassabb. Vosoughi, Roy és Aral nagyszabású vizsgálata szerint a hamis hírek a közösségi médiában gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak <span class="citation" data-cites="vosoughi2018">(<a href="../irodalom.html#ref-vosoughi2018" role="doc-biblioref">Vosoughi és mtsai. 2018</a>)</span>. A válaszlépéseket ezért előre meg kell tervezni (<a href="#fig-deepfake-valasz" class="quarto-xref"><span>9.3</span></a>. ábra).</p>
+<div id="fig-deepfake-valasz" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-deepfake-valasz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/deepfake-valasz.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-deepfake-valasz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">9.3. ábra.</span> Válaszlépések hamisított tartalom esetén. Az észleléstől az ellenőrzésen és a döntésen át a válaszig és a tanulásig; a jogi és platformlépések párhuzamosan futnak a nyilvános kommunikációval.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><strong>Észlelés.</strong> A médiafigyelés, a közösségkezelés és a munkatársak jelzései. A közösségkezelési szabályok szerint a válságjelet azonnal továbbítani kell (<a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c3-marketing.html" target="_blank" rel="noopener">C3. útmutató</a> és a <code>kozossegkezeles</code> skill).</li>
+<li><strong>Ellenőrzés.</strong> Megkérdezni az érintettet hivatalos csatornán; megkeresni az eredeti forrást; rögzíteni a hamis tartalmat (képernyőkép, link, időpont) bizonyítékként.</li>
+<li><strong>Döntés.</strong> Mekkora az elérés és a kár? Kell-e nyilvános cáfolat, vagy elég a platformnál kérni az eltávolítást? (Egy kis elérésű hamisítvány nyilvános cáfolata akár fel is erősítheti a terjedését.)</li>
+<li><strong>Válasz.</strong> Gyors, rövid, tényszerű cáfolat a szervezet hivatalos csatornáin, lehetőleg ott, ahol a hamis tartalom terjed. A cáfolat a valóságot mondja el, ne ismételje meg feleslegesen a hamis állítást.</li>
+<li><strong>Jogi és platformlépések.</strong> Bejelentés a platformnak, szükség esetén jogi lépések, az érintett személy támogatása.</li>
+<li><strong>Tanulás.</strong> Utólagos értékelés: mi működött, mit kell változtatni az eljáráson.</li>
+</ol>
+<div class="doboz doboz-esetB"><div class="doboz-cim">B – Fényudvar: a hamis lemondás</div><div class="doboz-tartalom">
+<p>Két nappal a fesztivál előtt egy videó kezd terjedni a közösségi médiában, amelyben a fesztiváligazgató bejelenti, hogy a rendezvény „biztonsági okokból” elmarad. A videó szintetikus: az igazgató arca és hangja egy korábbi interjúból származik. A stáb az előre elkészített eljárás szerint jár el. Rögzítik a videót és a terjesztő fiókokat. Az igazgató egy órán belül élő videóban, a fesztivál hivatalos oldalán cáfolja a hírt. A honlap nyitóoldalára és minden csatornára kikerül egy rövid, tényszerű közlemény: „A fesztivált a meghirdetett időpontban megtartjuk. A terjedő videó hamisítvány.” A stáb a platformoknál bejelenti a hamis tartalmat, és értesíti a helyi médiát. Jegyet senki nem kér vissza. A fesztivál után a stáb a tanulságok alapján pontosítja az eljárást, és egy oldalt is létrehoz, amelyen a hivatalos csatornák listája szerepel.</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Összefoglalás</div><div class="doboz-tartalom">
+<p><strong>A generatív média felelős kezelése egy mondatban:</strong> alkotóként hozzájárulással és átláthatóan használd a szintetikus hangot és videót, védekezőként pedig ellenőrzési eljárásokra, ne az emberi szemre építs.</p>
+<ol type="1">
+<li><strong>Alkotói használat:</strong> hozzájárulás, célhoz kötöttség, jelölés, eredetadatok megőrzése.</li>
+<li><strong>Felismerés:</strong> az emberi szem megbízhatatlan; eljárások kellenek (forrás, hivatalos csatorna, eredetigazolás).</li>
+<li><strong>Szabályozás:</strong> az AI Act 50. cikkének négy kötelezettsége; a gépi jelölés átmeneti határideje.</li>
+<li><strong>Válságterv:</strong> észlelés, ellenőrzés, döntés, válasz, jogi és platformlépések, tanulás; előre elkészítve.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Elgondolkodtató kérdések</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Ha egy elhunyt közszereplő hangját egy kampányban szintetikusan „feltámasztják” a család hozzájárulásával, etikus-e ez? Változik-e a megítélés, ha a cél jótékony?</li>
+<li>A „hazug osztalék” jelensége miatt a valódi felvételek is gyanússá válnak. Hogyan őrizheti meg egy szervezet a hitelességét ilyen környezetben?</li>
+<li>Elég-e a jelölés, ha a közönség a jelölést nem veszi észre, vagy nem érti?</li>
+<li>Kinek kellene felelnie a hamisított tartalmak terjedéséért: a készítőnek, a platformnak vagy a megosztóknak?</li>
+<li>Az Arup munkatársa gyanakodott, mégis utalt. Mi a felelőssége ebben a szervezet eljárásainak, és mi az egyénnek?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Kutatási kérdések</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Mennyire ismerik fel a magyar egyetemi hallgatók a szintetikus hang- és videótartalmakat, és összefügg-e a felismerés a médiaműveltséggel és a magabiztossággal? <em>(A deepfake-felismerő gyakorlat adatainak elemzése, megfelelő etikai engedéllyel.)</em></li>
+<li>Milyen hatással van egy intézményi videó hitelességére és rokonszenvére a szintetikus hang jelölése? <em>(Kísérlet jelölt és jelöletlen változatokkal.)</em></li>
+<li>Mennyire felkészültek a magyar közintézmények és egyetemek a hamisított tartalmakkal szembeni válságkommunikációra? <em>(Dokumentumelemzés és interjúk.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Önellenőrzés</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Mi a különbség a deepfake és a szintetikus média között?</li>
+<li>Mit jelent a „hazug osztalék”?</li>
+<li>Mit mutatott ki Köbis, Doležalová és Soraperra kísérlete?</li>
+<li>Sorold fel az AI Act 50. cikkének négy átláthatósági kötelezettségét!</li>
+<li>Mi a beoltáselmélet két összetevője?</li>
+<li>Mit jelent a sávon kívüli ellenőrzés?</li>
+</ol>
+<details class="megoldas"><summary>Megoldás</summary>
+<ol type="1">
+<li>A szintetikus média minden gépi úton előállított vagy átalakított médiatartalom; a deepfake ennek az a része, amely létező személyekre, helyekre, eseményekre hasonlít, és valódinak tűnhet.</li>
+<li>Azt, hogy ha a közönség tudja, hogy bármi hamisítható, a valódi, kínos felvételekre is rá lehet fogni, hogy hamisak.</li>
+<li>Az emberek nem tudják megbízhatóan felismerni a deepfake videókat, a figyelemfelhívás és az anyagi ösztönzés sem javít ezen, inkább a hamisat vélik valódinak, és túlbecsülik a saját képességüket.</li>
+<li>A géppel való interakció jelzése; a szintetikus kimenet géppel olvasható jelölése; az érzelemfelismerés és a biometrikus kategorizálás közlése; a deepfake-ek és a közérdekű ügyekről szóló gépi szövegek jelölése.</li>
+<li>Az előzetes figyelmeztetés a várható támadásról, és a gyengített minta a manipulációból, előzetes cáfolattal együtt.</li>
+<li>A kérés hitelességét nem azon a csatornán ellenőrizzük, amelyen érkezett, hanem egy ismert, független csatornán (például ismert számon visszahívva).</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Továbbolvasás</div><div class="doboz-tartalom">
+<ul>
+<li>Chesney és Citron <span class="citation" data-cites="chesney2019">(<a href="../irodalom.html#ref-chesney2019" role="doc-biblioref">2019</a>)</span> a deepfake-ek társadalmi és jogi kockázatainak alapvető elemzése.</li>
+<li>Köbis, Doležalová és Soraperra <span class="citation" data-cites="kobis2021">(<a href="../irodalom.html#ref-kobis2021" role="doc-biblioref">2021</a>)</span> az emberi felismerési képesség korlátairól.</li>
+<li>McGuire és Papageorgis <span class="citation" data-cites="mcguire1961">(<a href="../irodalom.html#ref-mcguire1961" role="doc-biblioref">1961</a>)</span> a beoltáselmélet eredetéről; Roozenbeek és munkatársai <span class="citation" data-cites="roozenbeek2022">(<a href="../irodalom.html#ref-roozenbeek2022" role="doc-biblioref">2022</a>)</span> az előzetes cáfolat tömeges alkalmazásáról.</li>
+<li>Az MI-rendelet 50. cikke <span class="citation" data-cites="aiact2024">(<a href="../irodalom.html#ref-aiact2024" role="doc-biblioref">Európai Parlament és a Tanács 2024</a>)</span> és a módosító rendelet <span class="citation" data-cites="omnibus2026">(<a href="../irodalom.html#ref-omnibus2026" role="doc-biblioref">Európai Parlament és a Tanács 2026</a>)</span> a jelölési kötelezettségek forrása.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Gyakorlat</div><div class="doboz-tartalom">
+<p>A <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/09-deepfake.html" target="_blank" rel="noopener">Gyakorlati útmutató 9. gyakorlatában</a> a deepfake-felismerő gyakorlóval méred a saját felismerési arányodat, majd egy válságkommunikációs eljárást készítesz a <code>szintetikus-media-jeloles</code> skill segítségével.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Órai anyagok</div><div class="doboz-tartalom">
+<p>A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pptx" target="_blank" rel="noopener">diasor (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pdf" target="_blank" rel="noopener">diasor (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/09.html" target="_blank" rel="noopener">önellenőrző teszt</a> (minden indításkor 20–30 kérdés). Az összes órai anyag: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-chesney2019" class="csl-entry" role="listitem">
+Chesney, Robert, és Danielle Keats Citron. 2019. <span>„Deep Fakes: A Looming Challenge for Privacy, Democracy, and National Security”</span>. <em>California Law Review</em> 107: 1753–820.
+</div>
+<div id="ref-c2pa2024" class="csl-entry" role="listitem">
+Coalition for Content Provenance and Authenticity. 2024. <em><span>C2PA</span> Technical Specification</em>. C2PA. <a href="https://c2pa.org/specifications/">https://c2pa.org/specifications/</a>.
+</div>
+<div id="ref-aiact2024" class="csl-entry" role="listitem">
+Európai Parlament és a Tanács. 2024. <em>Az (EU) 2024/1689 rendelet a mesterséges intelligenciára vonatkozó harmonizált szabályok megállapításáról (a mesterséges intelligenciáról szóló jogszabály)</em>. Az Európai Unió Hivatalos Lapja, L sorozat, 2024. július 12. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a>.
+</div>
+<div id="ref-omnibus2026" class="csl-entry" role="listitem">
+Európai Parlament és a Tanács. 2026. <em>Az (EU) 2026/1744 rendelet (Digital Omnibus on AI) az (EU) 2024/1689 rendelet végrehajtásának egyszerűsítéséről</em>. Az Európai Unió Hivatalos Lapja, 2026. július.
+</div>
+<div id="ref-kobis2021" class="csl-entry" role="listitem">
+Köbis, Nils C., Barbora Doležalová, és Ivan Soraperra. 2021. <span>„Fooled twice: People cannot detect deepfakes but think they can”</span>. <em>iScience</em> 24 (11): 103364. <a href="https://doi.org/10.1016/j.isci.2021.103364">https://doi.org/10.1016/j.isci.2021.103364</a>.
+</div>
+<div id="ref-bloomberg2024ferrari" class="csl-entry" role="listitem">
+Lepido, Daniele. 2024. <em>Ferrari Narrowly Dodges Deepfake Scam Simulating Deal-Hungry <span>CEO</span></em>. Bloomberg, 2024. július 26.
+</div>
+<div id="ref-mcguire1961" class="csl-entry" role="listitem">
+McGuire, William J., és Demetrios Papageorgis. 1961. <span>„The relative efficacy of various types of prior belief-defense in producing immunity against persuasion”</span>. <em>Journal of Abnormal and Social Psychology</em> 62 (2): 327–37. <a href="https://doi.org/10.1037/h0042026">https://doi.org/10.1037/h0042026</a>.
+</div>
+<div id="ref-nightingale2022" class="csl-entry" role="listitem">
+Nightingale, Sophie J., és Hany Farid. 2022. <span>„<span>AI</span>-synthesized faces are indistinguishable from real faces and more trustworthy”</span>. <em>Proceedings of the National Academy of Sciences</em> 119 (8): e2120481119. <a href="https://doi.org/10.1073/pnas.2120481119">https://doi.org/10.1073/pnas.2120481119</a>.
+</div>
+<div id="ref-roozenbeek2022" class="csl-entry" role="listitem">
+Roozenbeek, Jon, Sander van der Linden, Beth Goldberg, Steve Rathje, és Stephan Lewandowsky. 2022. <span>„Psychological inoculation improves resilience against misinformation on social media”</span>. <em>Science Advances</em> 8 (34): eabo6254.
+</div>
+<div id="ref-scmp2024arup" class="csl-entry" role="listitem">
+South China Morning Post. 2024. <em><span>UK</span> multinational <span>Arup</span> confirmed as victim of <span>HK</span>$200 million deepfake scam that used digital version of <span>CFO</span> to dupe <span>Hong Kong</span> employee</em>. South China Morning Post, 2024. május 17.
+</div>
+<div id="ref-vosoughi2018" class="csl-entry" role="listitem">
+Vosoughi, Soroush, Deb Roy, és Sinan Aral. 2018. <span>„The spread of true and false news online”</span>. <em>Science</em> 359 (6380): 1146–51.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kimásolva!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kimásolva!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/kezikonyv\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../fejezetek/08-szovegiras.html" class="pagination-link" aria-label="Szövegírás nagy nyelvi modellekkel">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">8.</span>&nbsp; <span class="chapter-title">Szövegírás nagy nyelvi modellekkel</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../fejezetek/10-chatbotok.html" class="pagination-link" aria-label="Chatbotok és párbeszédes MI">
+        <span class="nav-page-text"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Abonyi János · Pannon Egyetem · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/kezikonyv/fejezetek/09-generativ-media.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/kezikonyv/fejezetek/09-generativ-media.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" target="_self">A kurzus főoldala</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/" target="_self">Gyakorlati útmutató</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_self">Órai anyagok</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">Összes tankönyv</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

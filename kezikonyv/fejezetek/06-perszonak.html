@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="hu" xml:lang="hu"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés.">
+
+<title>6&nbsp; Szintetikus perszónák és adatvezérelt közönségmodellezés – MI a kommunikációban</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../fejezetek/07-vizualis.html" rel="next">
+<link href="../fejezetek/05-mi-erettseg.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-66b0a9d53cb40089eafa8b3fdddaa483.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nincs találat",
+    "search-matching-documents-text": "találat",
+    "search-copy-link-title": "Keresési hivatkozás másolása",
+    "search-hide-matches-text": "További találatok elrejtése",
+    "search-more-match-text": "további találat ebben a fejezetben",
+    "search-more-matches-text": "további találat ebben a fejezetben",
+    "search-clear-button-title": "Törlés",
+    "search-text-placeholder": "Keresés a könyvben",
+    "search-detached-cancel-button-title": "Mégse",
+    "search-submit-button-title": "Keresés",
+    "search-label": "Keresés"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="6&nbsp; Szintetikus perszónák és adatvezérelt közönségmodellezés – MI a kommunikációban">
+<meta property="og:description" content="Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/abrak/gen/terkep-06.svg">
+<meta property="og:site_name" content="MI a kommunikációban">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">
+    <span class="navbar-title">MI a kommunikációban</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navigáció ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Kézikönyv</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/"> 
+<span class="menu-text">Gyakorlati útmutató</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/"> 
+<span class="menu-text">Órai anyagok</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">Összes tankönyv</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/kezikonyv/" title="Forráskód" class="quarto-navigation-tool px-1" aria-label="Forráskód"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Letöltés" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Letöltés"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../mi-a-kommunikacioban.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Letöltés PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../mi-a-kommunikacioban.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Letöltés ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Keresés"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Oldalsáv ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../fejezetek/06-perszonak.html">III. rész – Közönség</a></li><li class="breadcrumb-item"><a href="../fejezetek/06-perszonak.html"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Szintetikus perszónák és adatvezérelt közönségmodellezés</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Előszó</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">I. rész – Kommunikáció az MI korában</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/01-mi-kozvetitett-kommunikacio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1.</span>&nbsp; <span class="chapter-title">Az MI-közvetített kommunikáció</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/02-egyediseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2.</span>&nbsp; <span class="chapter-title">Egységesedő hang, megőrzött egyediség</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/03-uzenetek-gepen-at.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3.</span>&nbsp; <span class="chapter-title">Üzenetek a gépen át</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">II. rész – Információigény és szervezet</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/04-informacioigeny.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4.</span>&nbsp; <span class="chapter-title">A kommunikátor információigénye</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/05-mi-erettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5.</span>&nbsp; <span class="chapter-title">MI-érettség a kommunikációs szervezetben</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">III. rész – Közönség</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/06-perszonak.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Szintetikus perszónák és adatvezérelt közönségmodellezés</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">IV. rész – Közös alkotás</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/07-vizualis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7.</span>&nbsp; <span class="chapter-title">Vizuális kommunikáció és multimodális MI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/08-szovegiras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8.</span>&nbsp; <span class="chapter-title">Szövegírás nagy nyelvi modellekkel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/09-generativ-media.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/10-chatbotok.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">V. rész – Bevonás és meggyőzés</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/11-szemelyre-szabas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11.</span>&nbsp; <span class="chapter-title">Személyre szabás, ajánlórendszerek és meggyőzés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/12-bevonas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12.</span>&nbsp; <span class="chapter-title">Bevonás, élménytervezés és érzelmi MI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">VI. rész – Autonómia és felelősség</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/13-agensek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13.</span>&nbsp; <span class="chapter-title">Ágensek a kommunikációban</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/14-etika.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14.</span>&nbsp; <span class="chapter-title">Etika, szabályozás és dezinformáció</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">VII. rész – Adattudomány a kommunikátor kezében</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/15-szovegelemzes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15.</span>&nbsp; <span class="chapter-title">Szöveg- és diskurzuselemzés, médiafigyelés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/16-meres.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16.</span>&nbsp; <span class="chapter-title">Mérés, elemzés és optimalizálás</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Zárás</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/17-jovo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17.</span>&nbsp; <span class="chapter-title">A kommunikátor 2030-ban</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../irodalom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Irodalom</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Függelékek</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/a-esetek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A.</span>&nbsp; <span class="chapter-title">A három futó eset</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/b-fogalomtar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B.</span>&nbsp; <span class="chapter-title">Magyar–angol fogalomtár</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C.</span>&nbsp; <span class="chapter-title">Az AI Act kommunikációs vonatkozásai</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/d-mab-lefedettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D.</span>&nbsp; <span class="chapter-title">A tantárgyi tematika lefedettsége</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Ezen az oldalon</h2>
+   
+  <ul>
+  <li><a href="#sec-perszonak-fogalom" id="toc-sec-perszonak-fogalom" class="nav-link active" data-scroll-target="#sec-perszonak-fogalom"><span class="header-section-number">6.1.</span> A perszóna fogalma és típusai</a></li>
+  <li><a href="#sec-perszonak-vita" id="toc-sec-perszonak-vita" class="nav-link" data-scroll-target="#sec-perszonak-vita"><span class="header-section-number">6.2.</span> Helyettesítheti-e a gép a célcsoportot?</a>
+  <ul class="collapse">
+  <li><a href="#sec-perszonak-argyle" id="toc-sec-perszonak-argyle" class="nav-link" data-scroll-target="#sec-perszonak-argyle"><span class="header-section-number">6.2.1.</span> A lelkes oldal: szilíciumminták</a></li>
+  <li><a href="#sec-perszonak-wang" id="toc-sec-perszonak-wang" class="nav-link" data-scroll-target="#sec-perszonak-wang"><span class="header-section-number">6.2.2.</span> A kritikus oldal: félreábrázolás és ellaposítás</a></li>
+  <li><a href="#sec-perszonak-ujabb" id="toc-sec-perszonak-ujabb" class="nav-link" data-scroll-target="#sec-perszonak-ujabb"><span class="header-section-number">6.2.3.</span> A vita újabb eredményei</a></li>
+  </ul></li>
+  <li><a href="#sec-perszonak-kartya" id="toc-sec-perszonak-kartya" class="nav-link" data-scroll-target="#sec-perszonak-kartya"><span class="header-section-number">6.3.</span> A jó perszóna-kártya</a>
+  <ul class="collapse">
+  <li><a href="#sec-perszonak-adatbol" id="toc-sec-perszonak-adatbol" class="nav-link" data-scroll-target="#sec-perszonak-adatbol"><span class="header-section-number">6.3.1.</span> Adatból perszóna, géppel</a></li>
+  </ul></li>
+  <li><a href="#sec-perszonak-validalas" id="toc-sec-perszonak-validalas" class="nav-link" data-scroll-target="#sec-perszonak-validalas"><span class="header-section-number">6.4.</span> Validálás: mennyire bízhatunk a szintetikus perszónában?</a></li>
+  <li><a href="#sec-perszonak-proba" id="toc-sec-perszonak-proba" class="nav-link" data-scroll-target="#sec-perszonak-proba"><span class="header-section-number">6.5.</span> Perszóna-próba: előteszt, nem kutatás</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/kezikonyv/fejezetek/06-perszonak.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/kezikonyv/fejezetek/06-perszonak.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../fejezetek/06-perszonak.html">III. rész – Közönség</a></li><li class="breadcrumb-item"><a href="../fejezetek/06-perszonak.html"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Szintetikus perszónák és adatvezérelt közönségmodellezés</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-perszonak" class="quarto-section-identifier"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Szintetikus perszónák és adatvezérelt közönségmodellezés</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-06.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">Kétszázezer kóstoló, és amit nem mutattak meg</div><div class="doboz-tartalom">
+<p>1985 tavaszán a Coca-Cola kínos helyzetben volt: tizenöt éve lassan, de folyamatosan veszítette piaci előnyét fő versenytársával szemben. A vállalat alapos munkába kezdett. Csaknem kétszázezer fogyasztóval végeztek vakkóstolást, és az eredmény egyértelmű volt: az emberek többsége a kicsit édesebb új receptet választotta, mind a régi Coca-Colával, mind a versenytárssal szemben. 1985. április 23-án a vállalat bejelentette: kilencvenkilenc év után megváltoztatja az ital receptjét <span class="citation" data-cites="cocacola2012newcoke">(<a href="../irodalom.html#ref-cocacola2012newcoke" role="doc-biblioref">The Coca-Cola Company 2012</a>)</span>.</p>
+<p>Ami ezután következett, a marketingtörténet egyik leghíresebb esete lett. Naponta több ezer panaszos telefon érkezett, tiltakozó csoportok alakultak, volt, aki raktárra vásárolta a régi italt. Hetvenkilenc nap múlva, július 11-én a vállalat visszahozta az eredeti receptet Coca-Cola Classic néven. A cég saját utólagos összegzése szerint a kóstolások egy dolgot nem mutattak meg: azt a kötődést, amelyet a fogyasztók a márkájuk iránt éreztek, és amelyhez senkinek, maguknak a gyártóknak sem engedték, hogy hozzányúljanak.</p>
+<p>A tanulság negyven év után különös aktualitást kap. A kóstolás jól mérte, amit mérni akartak (az ízpreferenciát), de a közönség valódi viszonyát a termékhez nem. A szintetikus perszónák hasonló csapdát rejtenek: gyorsan, olcsón, nagy mennyiségben adnak választ arra, amit kérdezünk tőlük, és könnyű elfelejteni, hogy a válaszaik nem emberek tapasztalatából, hanem szövegek statisztikájából születnek.</p>
+</div></div>
+<p>A kommunikáció egyik legrégebbi szabálya: tudd, kihez beszélsz. A perszóna, vagyis egy célcsoportot megszemélyesítő, kitalált, de adatokra épülő alak évtizedek óta a kommunikációs és termékfejlesztési munka bevett eszköze. Az MI két irányból alakítja át. Egyrészt sokkal több adatból, gyorsabban lehet perszónát építeni. Másrészt a nagy nyelvi modellek lehetővé teszik, hogy a perszóna „megszólaljon”: kérdezni lehet tőle, véleményezhet egy üzenetet, szimulálhatja egy célcsoport reakcióit. Ez izgalmas lehetőség, de komoly módszertani és etikai kérdéseket is felvet. Ez a fejezet a perszónák klasszikus és adatvezérelt módszereit, a szintetikus perszónák tudományos vitáját, a validálás módszerét és a felelős használat szabályait mutatja be.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Tanulási eredmények</div><div class="doboz-tartalom">
+<p>A fejezet végére képes leszel</p>
+<ul>
+<li>elmagyarázni a perszóna szerepét és felépítését a kommunikációs munkában;</li>
+<li>megkülönböztetni az intuitív, az adatvezérelt és a szintetikus perszónát;</li>
+<li>bemutatni és kritikusan értékelni a szintetikus minták mellett és ellen szóló kutatási eredményeket;</li>
+<li>egy szintetikus perszóna vagy minta használhatóságát egyszerű validálási eljárással ellenőrizni;</li>
+<li>adatokra épülő, forrásolt perszóna-kártyát készíteni;</li>
+<li>egy szöveget vagy kampánytervet perszóna-próbával előtesztelni, és tudni, mit kell valódi célcsoporttal ellenőrizni.</li>
+</ul>
+</div></div>
+<p>Először a perszóna fogalmát és típusait tárgyaljuk, mert a szintetikus perszóna csak ebből a hagyományból érthető. Utána a tudományos vitát vesszük sorra: mennyire képesek a nyelvi modellek emberi csoportokat helyettesíteni. Végül a gyakorlati módszerekről lesz szó: hogyan épül egy jó perszóna-kártya, és hogyan használható a perszóna előtesztelésre anélkül, hogy kutatásnak tekintenénk.</p>
+<section id="sec-perszonak-fogalom" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="sec-perszonak-fogalom"><span class="header-section-number">6.1.</span> A perszóna fogalma és típusai</h2>
+<div class="doboz doboz-fogalom"><div class="doboz-cim">Perszóna</div><div class="doboz-tartalom">
+<p>A <strong>perszóna</strong> egy közönségszegmens kitalált, de valós adatokra épülő megszemélyesítése: névvel, élethelyzettel, célokkal, kérdésekkel, akadályokkal, információszerzési szokásokkal. Célja, hogy a csapat a tervezés és a kommunikáció során „egy valódi emberre” gondoljon, ne egy elvont statisztikai csoportra.</p>
+</div></div>
+<p>A perszóna módszerét Alan Cooper tette népszerűvé a szoftvertervezésben a kilencvenes évek végén <span class="citation" data-cites="cooper1999">(<a href="../irodalom.html#ref-cooper1999" role="doc-biblioref">Cooper 1999</a>)</span>, és azóta a marketing és a kommunikáció is széles körben átvette. Pruitt és Adlin könyve a perszóna teljes életciklusát írta le: a létrehozástól a használaton át a felülvizsgálatig és a nyugdíjazásig <span class="citation" data-cites="pruitt2006">(<a href="../irodalom.html#ref-pruitt2006" role="doc-biblioref">Pruitt és Adlin 2006</a>)</span>. Ez a szemlélet ma is fontos. Egy perszóna nem egyszer elkészülő dokumentum, hanem karbantartandó eszköz, amelyet az új adatok fényében rendszeresen felül kell vizsgálni.</p>
+<p>A perszónák a mögöttük álló adatok és a „megszólaltathatóság” szerint három típusba sorolhatók (<a href="#fig-perszona-tipusok" class="quarto-xref"><span>6.1</span></a>. ábra).</p>
+<div id="fig-perszona-tipusok" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-perszona-tipusok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/perszona-tipusok.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-perszona-tipusok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">6.1. ábra.</span> A perszónák három típusa. Az intuitív perszóna a csapat tapasztalatára, az adatvezérelt perszóna mért adatokra épül; a szintetikus perszóna nyelvi modell segítségével szimulálja egy szegmens válaszait. A megbízhatóság az adatalaptól, nem a megszólaltathatóságtól függ.
+</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>Intuitív perszóna.</strong> A csapat tapasztalatai és feltevései alapján készül, gyorsan és olcsón. Hasznos a gondolkodás elindítására, de könnyen tükrözi a csapat előítéleteit.</li>
+<li><strong>Adatvezérelt perszóna.</strong> Mért adatokra épül: kérdőívre, interjúkra, webanalitikára, platformadatokra, beiratkozási vagy vásárlási adatokra. Salminen és munkatársai 77 tanulmány alapján tekintették át az adatvezérelt perszónafejlesztés tizenöt évét <span class="citation" data-cites="salminen2021persona">(<a href="../irodalom.html#ref-salminen2021persona" role="doc-biblioref">Salminen és mtsai. 2021</a>)</span>. Arra jutottak, hogy a terület az online felhasználói adatok bőségével és az adattudományi módszerek fejlődésével vált igazán jelentőssé. Egyben arra is figyelmeztettek, hogy a szervezeteknek reálisan kell felmérniük, készen állnak-e az adatvezérelt perszónák használatára.</li>
+<li><strong>Szintetikus perszóna.</strong> Nyelvi modell „játssza” a perszónát: a modell a perszóna leírása (és esetleg mögötte álló adatok) alapján válaszol kérdésekre, véleményez üzeneteket, szimulál reakciókat. A szintetikus perszóna az adatvezérelt perszóna kiterjesztése lehet, de lehet puszta intuíció „gépi hangja” is. A két eset között óriási a különbség.</li>
+</ul>
+</section>
+<section id="sec-perszonak-vita" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="sec-perszonak-vita"><span class="header-section-number">6.2.</span> Helyettesítheti-e a gép a célcsoportot?</h2>
+<p>A szintetikus perszónák körüli vita valójában egy tágabb tudományos kérdés része: képesek-e a nagy nyelvi modellek emberi csoportok véleményét, döntéseit és viselkedését megbízhatóan szimulálni? Erre a kérdésre ma nincs egyszerű válasz, mert a kutatások egymásnak ellentmondó eredményeket hoznak.</p>
+<section id="sec-perszonak-argyle" class="level3" data-number="6.2.1">
+<h3 data-number="6.2.1" class="anchored" data-anchor-id="sec-perszonak-argyle"><span class="header-section-number">6.2.1.</span> A lelkes oldal: szilíciumminták</h3>
+<p>Argyle és munkatársai nagy hatású tanulmányukban azt javasolták, hogy a nyelvi modelleket bizonyos emberi alcsoportok helyettesítőiként lehet vizsgálni a társadalomtudományi kutatásban <span class="citation" data-cites="argyle2023">(<a href="../irodalom.html#ref-argyle2023" role="doc-biblioref">Argyle és mtsai. 2023</a>)</span>. A modellt valódi felmérések résztvevőinek demográfiai és politikai jellemzőivel „kondicionálták”, és az így létrehozott <strong>szilíciummintákat</strong> (<em>silicon samples</em>) vetették össze az emberi válaszokkal. Azt találták, hogy a GPT-3 a megfelelő kondicionálás mellett jól közelítette különböző alcsoportok válaszeloszlásait. A modell tudása ráadásul nem felszíni hasonlóság volt, hanem az eszmék, attitűdök és társadalmi összefüggések bonyolult mintázatait tükrözte. A szerzők ezt <strong>algoritmikus hűségnek</strong> (<em>algorithmic fidelity</em>) nevezték.</p>
+</section>
+<section id="sec-perszonak-wang" class="level3" data-number="6.2.2">
+<h3 data-number="6.2.2" class="anchored" data-anchor-id="sec-perszonak-wang"><span class="header-section-number">6.2.2.</span> A kritikus oldal: félreábrázolás és ellaposítás</h3>
+<p>Wang, Morgenstern és Dickerson ugyanakkor elméleti érveléssel és nagyszabású, több ezer résztvevős empirikus vizsgálattal mutatták ki, hogy a demográfiai identitást felvevő nyelvi modellek <strong>félreábrázolhatják</strong> és <strong>ellaposíthatják</strong> az identitáscsoportokat <span class="citation" data-cites="wang2024flatten">(<a href="../irodalom.html#ref-wang2024flatten" role="doc-biblioref">Wang és mtsai. 2024</a>)</span>. Félreábrázolás alatt azt értik, hogy a modell inkább úgy válaszol, ahogyan <em>mások gondolják</em>, hogy egy csoport tagja válaszolna, mint ahogyan a csoport tagjai valóban válaszolnak. Az ellaposítás pedig azt jelenti, hogy a modell egy csoporton belül sokkal kisebb változatosságot mutat, mint amekkora a valóságban van. A szerzők szerint ezek a korlátok a modellek tanításának jelenlegi módjából következnek, ezért az újabb modellek sem feltétlenül küszöbölik ki őket. A hátrányos helyzetű csoportokat érintő ártalmakra külön is felhívják a figyelmet.</p>
+<p>A két álláspont nem feltétlenül zárja ki egymást. A szintetikus minták egyes feladatokban (például nagy, jól dokumentált csoportok átlagos véleményének becslésében) használhatók lehetnek. Más feladatokban (például kisebb vagy kevésbé dokumentált csoportok, a csoporton belüli sokféleség vagy új helyzetek szimulálásában) megbízhatatlanok. A magyar kommunikátor számára külön kérdés, hogy a magyar nyelvű és magyar kulturális kontextusú csoportok mennyire szerepelnek a tanítóadatokban. A 2. fejezetben tárgyalt kulturális egységesedés <span class="citation" data-cites="agarwal2025">(<a href="../irodalom.html#ref-agarwal2025" role="doc-biblioref">Agarwal és mtsai. 2025</a>)</span> itt is fennáll.</p>
+</section>
+<section id="sec-perszonak-ujabb" class="level3" data-number="6.2.3">
+<h3 data-number="6.2.3" class="anchored" data-anchor-id="sec-perszonak-ujabb"><span class="header-section-number">6.2.3.</span> A vita újabb eredményei</h3>
+<p>Az Argyle-féle optimizmust több későbbi vizsgálat árnyalta. Santurkar és munkatársai egy amerikai közvélemény-kutatási panel csaknem ezerötszáz kérdésén vetették össze a nyelvi modellek „véleményét” hatvan demográfiai csoportéval <span class="citation" data-cites="santurkar2023">(<a href="../irodalom.html#ref-santurkar2023" role="doc-biblioref">Santurkar és mtsai. 2023</a>)</span>. Jelentős eltérést találtak: a modellek véleménye a teljes amerikai lakosságétól nagyjából annyira tért el, mint a két nagy párt szavazóié egymásétól az éghajlatváltozás kérdésében. Az eltérés akkor is megmaradt, amikor a modellt kifejezetten egy adott csoport tagjaként kérték válaszolni. Egyes csoportok (például a 65 év felettiek és az özvegyek) véleményét a modellek különösen rosszul tükrözték.</p>
+<p>Bisbee és munkatársai azt vizsgálták, használhatók-e a szintetikus válaszok a valódi felmérési adatok helyett <span class="citation" data-cites="bisbee2024">(<a href="../irodalom.html#ref-bisbee2024" role="doc-biblioref">Bisbee és mtsai. 2024</a>)</span>. Az átlagos értékek meglepően közel estek a valódi felméréshez, de a szintetikus válaszok szórása jóval kisebb volt, a változók közötti összefüggések gyakran eltértek a valódiaktól, az eredmények érzékenyek voltak a prompt apró változtatásaira, és ugyanaz a kérdés három hónap alatt más eredményt adott. A szerzők szerint ez komoly kétségeket vet fel a szintetikus felmérési adatok minőségével, megbízhatóságával és megismételhetőségével kapcsolatban.</p>
+<p>A két vizsgálat együtt egy fontos mintázatra mutat rá (<a href="#fig-szintetikus-eloszlas" class="quarto-xref"><span>6.2</span></a>. ábra). A szintetikus minta gyakran <strong>jól eltalálja az átlagot, de elveszíti a sokféleséget</strong>: a szélsőséges, a kisebbségi, a meglepő válaszokat. Egy kommunikációs kampányban viszont gyakran éppen ezek számítanak: a kritikus kisebbség, amelyből egy válság kiindulhat, vagy az a meglepő igény, amelyre senki nem gondolt.</p>
+<div id="fig-szintetikus-eloszlas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-szintetikus-eloszlas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/szintetikus-eloszlas.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-szintetikus-eloszlas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">6.2. ábra.</span> Valódi és szintetikus válaszok eloszlása egy ötfokú kérdésen. A szintetikus minta átlaga közel esik a valódihoz, de szórása kisebb, és a kisebbségi vélemények eltűnnek belőle. (Szemléltető ábra a szakirodalmi eredmények alapján.)
+</figcaption>
+</figure>
+</div>
+<div class="doboz doboz-hiba"><div class="doboz-cim">A szintetikus perszóna mint kutatás</div><div class="doboz-tartalom">
+<p>A legsúlyosabb hiba a szintetikus perszóna válaszait valódi közönségkutatásnak tekinteni. A perszóna „véleménye” a modell feltételezése arról, mit gondolhat egy ilyen ember, nem pedig mérés. A szintetikus perszóna <strong>előtesztre</strong> jó: segít kiszűrni a nyilvánvaló hibákat, felveti a kérdéseket, gyorsan próbára teszi a változatokat. Arra viszont nem alkalmas, hogy egy kampány hatását vagy egy célcsoport valódi véleményét előre jelezze. A fontos döntések előtt mindig valódi emberekkel kell ellenőrizni.</p>
+</div></div>
+<div class="doboz doboz-kitekintes"><div class="doboz-cim">A „95%-os egyezés” állításról</div><div class="doboz-tartalom">
+<p>A szakmai sajtóban és egyes szolgáltatók anyagaiban gyakran olvasni, hogy a szintetikus közönségek akár 90–95%-ban egyeznek a valódi felmérésekkel. Az ilyen számok mögött álló vizsgálatok feltételei (milyen kérdések, milyen csoportok, milyen mérőszám, kinek a felmérése) általában nem ismertek, vagy egy szolgáltató saját mérései. Mielőtt egy ilyen állítást elfogadsz, kérdezd meg: ki mérte, mit, kin, és melyik mutatóval? Egy átlagos egyezés például elrejtheti, hogy a csoporton belüli eltérések egyáltalán nem jelennek meg <span class="citation" data-cites="wang2024flatten">(<a href="../irodalom.html#ref-wang2024flatten" role="doc-biblioref">Wang és mtsai. 2024</a>)</span>.</p>
+</div></div>
+</section>
+</section>
+<section id="sec-perszonak-kartya" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="sec-perszonak-kartya"><span class="header-section-number">6.3.</span> A jó perszóna-kártya</h2>
+<p>A perszóna-kártya akkor hasznos, ha minden állítása mögött ott van a forrás, és ha világosan jelzi, mit nem tudunk. A gyakorlati útmutató perszóna-kártyája a következő mezőkből áll:</p>
+<ol type="1">
+<li><strong>Név és egy mondatos jellemzés</strong> (kitalált név, valós személy adatai nélkül).</li>
+<li><strong>Élethelyzet:</strong> életkor-tartomány, lakóhely típusa, élethelyzet, a döntést befolyásoló körülmények.</li>
+<li><strong>Célok és kérdések:</strong> mit akar elérni, és milyen kérdései vannak velünk kapcsolatban.</li>
+<li><strong>Akadályok:</strong> mi tartja vissza, mi tántoríthatja el.</li>
+<li><strong>Döntési szakasz:</strong> hol tart a döntésben (például felsőoktatási választásnál: a hajlandóság, a keresés vagy a választás szakaszában, Hossler és Gallagher klasszikus modellje szerint <span class="citation" data-cites="hossler1987">(<a href="../irodalom.html#ref-hossler1987" role="doc-biblioref">Hossler és Gallagher 1987</a>)</span>).</li>
+<li><strong>Csatornák:</strong> hol és hogyan tájékozódik.</li>
+<li><strong>Mérőszám:</strong> mi jelzi, hogy elértük és meggyőztük.</li>
+<li><strong>Források:</strong> minden sorhoz az adatforrás (kérdőív, interjú, riport, dátum).</li>
+<li><strong>Nyitott kérdések:</strong> amit az adat nem támaszt alá, és ellenőrizni kell.</li>
+</ol>
+<div class="doboz doboz-esetA"><div class="doboz-cim">A – „Bence” perszóna-kártyája</div><div class="doboz-tartalom">
+<p>Az egyetemi szerkesztőség egyik közös perszónája „Bence”, egy 17–18 éves, megyeszékhelyen élő középiskolás, aki a keresés szakaszában van: két-három egyetemet hasonlít össze. Legfontosabb kérdései: „Mit fogok ezzel a diplomával dolgozni?”, „Milyen a hallgatói élet?”, „Mennyibe kerül a kollégium?” A kártya minden sora mögött forrás áll: egy korábbi jelentkezői kérdőív, a nyílt napi kérdések gyűjteménye, a beiratkozási önbevallás. A „nyitott kérdések” közé került például az, hogy mennyire befolyásolják Bencét a szülei, mert erre a meglévő adatok nem adnak választ. A kártyát a szerkesztőség félévente frissíti a kétheti riportok és az új felmérések alapján.</p>
+</div></div>
+<section id="sec-perszonak-adatbol" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="sec-perszonak-adatbol"><span class="header-section-number">6.3.1.</span> Adatból perszóna, géppel</h3>
+<p>A nyelvi modell jól használható arra, hogy nagy mennyiségű strukturálatlan adatból (nyílt kérdőíves válaszokból, interjúátiratokból, kommentekből, gyakori kérdésekből) perszóna-javaslatokat készítsünk. A folyamat:</p>
+<ol type="1">
+<li>Az adatok összegyűjtése és anonimizálása (személyes adat nem kerülhet a gépbe, <a href="14-etika.html" class="quarto-xref"><span>14</span></a>. fejezet).</li>
+<li>A modell a mintázatok alapján szegmenseket és jellemzőket javasol, minden állításhoz a forrásra utalva.</li>
+<li>Ember ellenőrzi a javaslatot: valóban az adatból következik-e, vagy a modell „kitalálta”.</li>
+<li>Az adat által nem alátámasztott elemek a „nyitott kérdések” közé kerülnek.</li>
+</ol>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Mintaprompt: perszóna-kártya adatból</div><div class="doboz-tartalom">
+<p>A csatolt, anonimizált adatok ({{adat típusa}}) alapján készíts perszóna-kártya-javaslatot a csatolt mezőszerkezet szerint.</p>
+<ul>
+<li>Minden állításhoz jelöld, melyik adatrészletből következik (sorszám vagy idézet).</li>
+<li>Amit az adat nem támaszt alá, az kerüljön a „Nyitott kérdések” mezőbe; ne töltsd ki feltételezéssel.</li>
+<li>Ne használj valós nevet vagy azonosítható adatot.</li>
+<li>A végén sorold fel, milyen kiegészítő adat tenné megbízhatóbbá a kártyát.</li>
+</ul>
+</div></div>
+</section>
+</section>
+<section id="sec-perszonak-validalas" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="sec-perszonak-validalas"><span class="header-section-number">6.4.</span> Validálás: mennyire bízhatunk a szintetikus perszónában?</h2>
+<p>Ha egy szervezet szintetikus perszónát vagy mintát használ, nem az a kérdés, hogy „pontos-e” általában, hanem az, hogy <em>az adott célra</em> elég jó-e. Ezt egy egyszerű, négylépéses validálással lehet ellenőrizni (<a href="#fig-szintetikus-validalas" class="quarto-xref"><span>6.3</span></a>. ábra).</p>
+<div id="fig-szintetikus-validalas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-szintetikus-validalas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/szintetikus-validalas.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-szintetikus-validalas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">6.3. ábra.</span> A szintetikus perszóna validálásának négy lépése. Az átlag mellett a szórást, a prompt-érzékenységet és az időbeli stabilitást is ellenőrizni kell; ha bármelyik nem teljesül, a perszóna csak ötletadásra használható.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><strong>Összevetés valódi adattal.</strong> Legalább néhány kérdésre legyen valódi válasz (egy rövid kérdőív, korábbi felmérés, interjúk), és nézzük meg, hasonló-e a szintetikus válaszok átlaga <em>és</em> szórása.</li>
+<li><strong>Sokféleség-próba.</strong> Kérjünk sok szintetikus választ, és nézzük meg, megjelennek-e a kisebbségi vélemények. Ha minden válasz egyforma, a perszóna ellaposított.</li>
+<li><strong>Prompt-érzékenység.</strong> Fogalmazzuk át a kérdést két-háromféleképpen. Ha az eredmény lényegesen változik, a válasz inkább a prompt, mint a célcsoport tulajdonsága.</li>
+<li><strong>Időbeli stabilitás.</strong> Ismételjük meg néhány hét múlva. A modellek frissülnek; ami ma igaz, holnap nem feltétlenül.</li>
+</ol>
+<p>Ha a perszóna mind a négy próbán átmegy, előtesztelésre és ötletadásra jó eszköz. Ha bármelyiken elbukik, csak ötletgyűjtésre használható, döntés előtt valódi emberekkel kell beszélni.</p>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">Kiegészít, nem helyettesít (Nielsen Norman Group)</div><div class="doboz-tartalom">
+<p>A felhasználói élmény kutatásának egyik legismertebb nemzetközi szakmai műhelye, a Nielsen Norman Group több vizsgálatban vetette össze a szintetikus felhasználókat valódi kutatási résztvevőkkel <span class="citation" data-cites="nngroup2024synthetic">(<a href="../irodalom.html#ref-nngroup2024synthetic" role="doc-biblioref">Nielsen Norman Group 2024</a>)</span>. Ajánlásuk lényege két mondatban összefoglalható: a szintetikus felhasználók kiegészíthetik, de nem helyettesíthetik a valódi kutatást; asztali kutatásra és hipotézisek megfogalmazására használhatók, végső döntések megalapozására nem. Vizsgálataikban a szintetikus válaszok gyakran túl simák, túl pozitívak és túl általánosak voltak, és hiányzott belőlük az a fajta ellentmondásos, meglepő részlet, amely a valódi emberek beszámolóit értékessé teszi. A gyakorlatban ez azt jelenti, hogy a szintetikus perszóna a kutatás <em>előtt</em> hasznos (a kérdések élesítésére), és <em>helyette</em> soha.</p>
+</div></div>
+</section>
+<section id="sec-perszonak-proba" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="sec-perszonak-proba"><span class="header-section-number">6.5.</span> Perszóna-próba: előteszt, nem kutatás</h2>
+<p>A perszóna legfontosabb gyakorlati haszna, hogy próbára lehet tenni vele egy szöveget, posztot vagy kampánytervet, mielőtt a közönség elé kerül. A <strong>perszóna-próba</strong> öt kérdésből áll:</p>
+<ol type="1">
+<li><strong>Kinek szól?</strong> Egy elsődleges perszóna; ha kettő, akkor két változat kell.</li>
+<li><strong>Mit kérdez?</strong> A perszóna melyik kérdésére felel a szöveg? Ha egyikre sem, akkor nem neki szól.</li>
+<li><strong>Mi tartja vissza?</strong> Hossz, hangnem, hivatalosság, hiányzó adat.</li>
+<li><strong>Hol éri el?</strong> A perszóna csatornája.</li>
+<li><strong>Mit mérünk?</strong> A perszóna mérőszáma.</li>
+</ol>
+<p>A perszóna-próbát ember is el tudja végezni a kártya alapján, de a nyelvi modell gyorsabbá és következetesebbé teszi. Ilyenkor a modell a kártya alapján „Bence szemével” olvassa a szöveget. A jó gyakorlat az, hogy a modell csak a kártyán szereplő állításokra támaszkodik, és ha a kártya alapján valami nem dönthető el, ezt kimondja. A próba eredménye mindig javaslat, nem ítélet. A legfontosabb állításokat valódi célcsoporttal (néhány interjúval, egy gyors kérdőívvel, egy A/B-teszttel) kell ellenőrizni.</p>
+<div class="doboz doboz-esetB"><div class="doboz-cim">B – A fesztivál és a helyi családok</div><div class="doboz-tartalom">
+<p>A fesztivál stábja két perszónát használ: a „helyi családot” és a „fővárosi zenerajongót”. A kisgyermekes családoknak szóló plakátszöveg perszóna-próbája kimutatja, hogy a szöveg a zenei programot hangsúlyozza, holott a családi perszóna fő kérdése az, hogy „van-e árnyék, mosdó és gyerekprogram”. A stáb átírja a szöveget, de mielőtt kinyomtatja, a helyi óvoda szülői csoportjában is megkérdez öt szülőt. Két szülő jelzi, hogy a parkolás a legfontosabb kérdésük. Ez a perszóna-kártyán nem szerepelt, ezért felkerül a nyitott kérdések közé.</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Összefoglalás</div><div class="doboz-tartalom">
+<p><strong>A perszónamunka módszere egy mondatban:</strong> építs adatból, forrásolj minden állítást, jelöld, amit nem tudsz, használd előtesztre, és a fontos döntések előtt ellenőrizd valódi emberekkel.</p>
+<ol type="1">
+<li><strong>Adatgyűjtés és anonimizálás.</strong></li>
+<li><strong>Kártya:</strong> kilenc mező, minden sorhoz forrás, külön mező a nyitott kérdéseknek.</li>
+<li><strong>Gépi segítség:</strong> szegmens- és jellemzőjavaslat forrásmegjelöléssel, emberi ellenőrzéssel.</li>
+<li><strong>Validálás:</strong> átlag és szórás valódi adattal, sokféleség-próba, prompt-érzékenység, időbeli stabilitás.</li>
+<li><strong>Perszóna-próba:</strong> öt kérdés; eredménye javaslat.</li>
+<li><strong>Valódi ellenőrzés és karbantartás:</strong> interjú, kérdőív, A/B-teszt; rendszeres frissítés.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Elgondolkodtató kérdések</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Ha egy szintetikus perszóna gyorsan és olcsón „megkérdezhető”, nem csökken-e a szervezetek hajlandósága valódi emberekkel beszélni?</li>
+<li>A Coca-Cola kétszázezer valódi emberrel végzett kóstolása sem mutatta meg a márkához való kötődést. Mit mutathat meg ebből egy szintetikus perszóna, és mit nem?</li>
+<li>Etikus-e egy hátrányos helyzetű csoportot szintetikus perszónával modellezni, ha a modell bizonyítottan ellaposíthatja a csoportot?</li>
+<li>Kinek a hangja szól a szintetikus perszónában: a célcsoporté, a modell tanítóadataié vagy a promptot író kommunikátoré?</li>
+<li>Hasznosabb-e egy pontatlan, de használt perszóna, mint egy pontos, de fiókban porosodó felmérés?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Kutatási kérdések</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Mennyire adják vissza a szintetikus perszónák egy magyar célcsoport (például felvételizők) valódi válaszait, és hol térnek el tőlük a leginkább? <em>(Ugyanaz a kérdőív valódi és szintetikus mintán, az eloszlások és a csoporton belüli szórás összevetésével.)</em></li>
+<li>Javítja-e a perszóna-próba a kommunikációs szövegek valódi célcsoportnál mért teljesítményét? <em>(A/B-teszt előtesztelt és nem előtesztelt változatokkal.)</em></li>
+<li>Milyen torzításokat mutatnak a nyelvi modellek által generált perszónák nem, életkor, lakóhely és társadalmi helyzet szerint? <em>(Tartalomelemzés nagyszámú generált perszónán.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Önellenőrzés</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Mi a különbség az adatvezérelt és a szintetikus perszóna között?</li>
+<li>Mit értenek Argyle és munkatársai algoritmikus hűségen?</li>
+<li>Milyen két korlátot mutattak ki Wang, Morgenstern és Dickerson?</li>
+<li>Sorold fel a perszóna-próba öt kérdését!</li>
+<li>Mit találtak Bisbee és munkatársai a szintetikus felmérési válaszok átlagáról és szórásáról?</li>
+<li>Sorold fel a szintetikus perszóna validálásának négy lépését!</li>
+</ol>
+<details class="megoldas"><summary>Megoldás</summary>
+<ol type="1">
+<li>Az adatvezérelt perszóna mért adatokra épülő leírás; a szintetikus perszónát nyelvi modell „játssza”, és szimulálja a válaszait. A szintetikus perszóna lehet adatvezérelt perszóna kiterjesztése, de lehet adatalap nélküli is.</li>
+<li>Azt, hogy a megfelelően kondicionált modell finoman és demográfiailag összefüggő módon képes közelíteni különböző emberi alcsoportok válaszeloszlásait.</li>
+<li>A félreábrázolást (a modell inkább a csoportról alkotott külső elképzelést adja vissza) és az ellaposítást (a csoporton belüli változatosság eltűnését).</li>
+<li>Kinek szól? Mit kérdez? Mi tartja vissza? Hol éri el? Mit mérünk?</li>
+<li>Az átlagok meglepően közel estek a valódi felméréshez, de a szórás jóval kisebb volt, az összefüggések eltértek, az eredmények érzékenyek voltak a promptra, és idővel változtak.</li>
+<li>Összevetés valódi adattal (átlag és szórás), sokféleség-próba, prompt-érzékenység vizsgálata, időbeli stabilitás ellenőrzése.</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Továbbolvasás</div><div class="doboz-tartalom">
+<ul>
+<li>Salminen és munkatársai <span class="citation" data-cites="salminen2021persona">(<a href="../irodalom.html#ref-salminen2021persona" role="doc-biblioref">2021</a>)</span> az adatvezérelt perszónafejlesztés átfogó szakirodalmi áttekintése.</li>
+<li>Argyle és munkatársai <span class="citation" data-cites="argyle2023">(<a href="../irodalom.html#ref-argyle2023" role="doc-biblioref">2023</a>)</span>, valamint Wang, Morgenstern és Dickerson <span class="citation" data-cites="wang2024flatten">(<a href="../irodalom.html#ref-wang2024flatten" role="doc-biblioref">2024</a>)</span> a szintetikus minták vitájának két pólusa; érdemes együtt olvasni őket.</li>
+<li>Pruitt és Adlin <span class="citation" data-cites="pruitt2006">(<a href="../irodalom.html#ref-pruitt2006" role="doc-biblioref">2006</a>)</span> a perszónák életciklusáról.</li>
+<li>Santurkar és munkatársai <span class="citation" data-cites="santurkar2023">(<a href="../irodalom.html#ref-santurkar2023" role="doc-biblioref">2023</a>)</span>, valamint Bisbee és munkatársai <span class="citation" data-cites="bisbee2024">(<a href="../irodalom.html#ref-bisbee2024" role="doc-biblioref">2024</a>)</span> a szintetikus vélemények és felmérési adatok korlátairól; a Nielsen Norman Group ajánlása <span class="citation" data-cites="nngroup2024synthetic">(<a href="../irodalom.html#ref-nngroup2024synthetic" role="doc-biblioref">Nielsen Norman Group 2024</a>)</span> a gyakorlati használatról.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Gyakorlat</div><div class="doboz-tartalom">
+<p>A <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/06-perszonak.html" target="_blank" rel="noopener">Gyakorlati útmutató 6. gyakorlatában</a> adatból perszóna-kártyát készítesz, majd egy kampányüzenetet perszóna-próbával előtesztelsz a <code>perszona-karbantartas</code> és a <code>perszona-proba</code> skillek segítségével.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Órai anyagok</div><div class="doboz-tartalom">
+<p>A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pptx" target="_blank" rel="noopener">diasor (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pdf" target="_blank" rel="noopener">diasor (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/06.html" target="_blank" rel="noopener">önellenőrző teszt</a> (minden indításkor 20–30 kérdés). Az összes órai anyag: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-agarwal2025" class="csl-entry" role="listitem">
+Agarwal, Dhruv, Mor Naaman, és Aditya Vashistha. 2025. <span>„<span>AI</span> Suggestions Homogenize Writing Toward <span>W</span>estern Styles and Diminish Cultural Nuances”</span>. <em>Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems</em> (Yokohama). <a href="https://doi.org/10.1145/3706598.3713564">https://doi.org/10.1145/3706598.3713564</a>.
+</div>
+<div id="ref-argyle2023" class="csl-entry" role="listitem">
+Argyle, Lisa P., Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, és David Wingate. 2023. <span>„Out of One, Many: Using Language Models to Simulate Human Samples”</span>. <em>Political Analysis</em> 31 (3): 337–51. <a href="https://doi.org/10.1017/pan.2023.2">https://doi.org/10.1017/pan.2023.2</a>.
+</div>
+<div id="ref-bisbee2024" class="csl-entry" role="listitem">
+Bisbee, James, Joshua D. Clinton, Cassy Dorff, Brenton Kenkel, és Jennifer M. Larson. 2024. <span>„Synthetic Replacements for Human Survey Data? The Perils of Large Language Models”</span>. <em>Political Analysis</em> 32 (4): 401–16. <a href="https://doi.org/10.1017/pan.2024.5">https://doi.org/10.1017/pan.2024.5</a>.
+</div>
+<div id="ref-cooper1999" class="csl-entry" role="listitem">
+Cooper, Alan. 1999. <em>The Inmates Are Running the Asylum</em>. Sams.
+</div>
+<div id="ref-hossler1987" class="csl-entry" role="listitem">
+Hossler, Don, és Karen S. Gallagher. 1987. <span>„Studying Student College Choice: A Three-Phase Model and the Implications for Policymakers”</span>. <em>College and University</em> 62 (3): 207–21.
+</div>
+<div id="ref-nngroup2024synthetic" class="csl-entry" role="listitem">
+Nielsen Norman Group. 2024. <em>Synthetic Users: If, When, and How to Use <span>AI</span>-Generated <span>„Research”</span></em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/synthetic-users/">https://www.nngroup.com/articles/synthetic-users/</a>.
+</div>
+<div id="ref-pruitt2006" class="csl-entry" role="listitem">
+Pruitt, John, és Tamara Adlin. 2006. <em>The Persona Lifecycle: Keeping People in Mind Throughout Product Design</em>. Morgan Kaufmann.
+</div>
+<div id="ref-salminen2021persona" class="csl-entry" role="listitem">
+Salminen, Joni, Kathleen Guan, Soon-Gyo Jung, és Bernard J. Jansen. 2021. <span>„A Survey of 15 Years of Data-Driven Persona Development”</span>. <em>International Journal of Human–Computer Interaction</em> 37 (18): 1685–708. <a href="https://doi.org/10.1080/10447318.2021.1908670">https://doi.org/10.1080/10447318.2021.1908670</a>.
+</div>
+<div id="ref-santurkar2023" class="csl-entry" role="listitem">
+Santurkar, Shibani, Esin Durmus, Faisal Ladhak, Cinoo Lee, Percy Liang, és Tatsunori Hashimoto. 2023. <span>„Whose Opinions Do Language Models Reflect?”</span> <em>Proceedings of the 40th International Conference on Machine Learning</em>, PMLR, köt. 202: 29971–30004.
+</div>
+<div id="ref-cocacola2012newcoke" class="csl-entry" role="listitem">
+The Coca-Cola Company. 2012. <em>New Coke: The Most Memorable Marketing Blunder Ever?</em> A vállalat történeti oldala. <a href="https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever">https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever</a>.
+</div>
+<div id="ref-wang2024flatten" class="csl-entry" role="listitem">
+Wang, Angelina, Jamie Morgenstern, és John P. Dickerson. 2024. <em>Large language models that replace human participants can harmfully misportray and flatten identity groups</em>. <a href="https://doi.org/10.48550/arXiv.2402.01908">https://doi.org/10.48550/arXiv.2402.01908</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kimásolva!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kimásolva!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/kezikonyv\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../fejezetek/05-mi-erettseg.html" class="pagination-link" aria-label="MI-érettség a kommunikációs szervezetben">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5.</span>&nbsp; <span class="chapter-title">MI-érettség a kommunikációs szervezetben</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../fejezetek/07-vizualis.html" class="pagination-link" aria-label="Vizuális kommunikáció és multimodális MI">
+        <span class="nav-page-text"><span class="chapter-number">7.</span>&nbsp; <span class="chapter-title">Vizuális kommunikáció és multimodális MI</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Abonyi János · Pannon Egyetem · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/kezikonyv/fejezetek/06-perszonak.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/kezikonyv/fejezetek/06-perszonak.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" target="_self">A kurzus főoldala</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/" target="_self">Gyakorlati útmutató</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_self">Órai anyagok</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">Összes tankönyv</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

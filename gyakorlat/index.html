@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="hu" xml:lang="hu"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Abonyi János">
+<meta name="dcterms.date" content="2026-01-01">
+<meta name="description" content="Gyakorlati útmutató a MI a kommunikációban kézikönyvhöz: tizenhét gyakorlat böngészős alkalmazásokkal, adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutatók a vibe codinghoz és a marketinghez, projektbank, ötlettár, skill-könyvtár és esettanulmány.">
+
+<title>MI a kommunikációban – gyakorlati útmutató</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./szerkesztoseg.html" rel="next">
+<link href="./assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-4cde65a12aa68e219c8149f71a59cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nincs találat",
+    "search-matching-documents-text": "találat",
+    "search-copy-link-title": "Keresési hivatkozás másolása",
+    "search-hide-matches-text": "További találatok elrejtése",
+    "search-more-match-text": "további találat ebben a fejezetben",
+    "search-more-matches-text": "további találat ebben a fejezetben",
+    "search-clear-button-title": "Törlés",
+    "search-text-placeholder": "Keresés a könyvben",
+    "search-detached-cancel-button-title": "Mégse",
+    "search-submit-button-title": "Keresés",
+    "search-label": "Keresés"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="MI a kommunikációban – gyakorlati útmutató">
+<meta property="og:description" content="Gyakorlati útmutató a MI a kommunikációban kézikönyvhöz: tizenhét gyakorlat böngészős alkalmazásokkal, adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutatók a vibe codinghoz és a marketinghez, projektbank, ötlettár, skill-könyvtár és esettanulmány.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/abrak/gen/borito.png">
+<meta property="og:site_name" content="MI a kommunikációban – gyakorlati útmutató">
+<meta property="og:image:alt" content="A MI a kommunikációban gyakorlati útmutató borítója">
+<meta property="og:image:height" content="1871">
+<meta property="og:image:width" content="1323">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">
+    <span class="navbar-title">MI a kommunikációban</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navigáció ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/"> 
+<span class="menu-text">Kézikönyv</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Gyakorlati útmutató</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/"> 
+<span class="menu-text">Órai anyagok</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">Összes tankönyv</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/gyakorlat/" title="Forráskód" class="quarto-navigation-tool px-1" aria-label="Forráskód"><i class="bi bi-github"></i></a>
+    <a href="./mi-a-kommunikacioban-gyakorlat.pdf" title="Letöltés PDF" class="quarto-navigation-tool px-1" aria-label="Letöltés PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+            <div id="quarto-search" class="" title="Keresés"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Oldalsáv ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Bevezetés</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" class="sidebar-logo-link">
+      <img src="./assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Bevezetés</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./szerkesztoseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A gyakorló szerkesztőség</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Gyakorlatok</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/01-kozvetitesi-lanc.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1.</span>&nbsp; <span class="chapter-title">Egy üzenet útja: a közvetítési lánc feltérképezése</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/02-hangorzes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2.</span>&nbsp; <span class="chapter-title">A saját hang megőrzése: hangösszevetés és márkahang-útmutató</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/03-geo-lathatosag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3.</span>&nbsp; <span class="chapter-title">Láthatóság a generatív keresőkben: láthatósági napló</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/04-informacioigeny.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4.</span>&nbsp; <span class="chapter-title">Mit akarunk tudni? Információigény-térkép és CRISP-DM</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/05-mi-erettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5.</span>&nbsp; <span class="chapter-title">Hol tart a csapat? MI-érettségi önértékelés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/06-perszonak.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Perszóna adatból, és perszóna-próba</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/07-vizualis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7.</span>&nbsp; <span class="chapter-title">Három út egy képhez: vizuális MI kritikai értékelése</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/08-promptepites.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8.</span>&nbsp; <span class="chapter-title">Három változat egy szövegre: promptépítés és kritikai összevetés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/09-deepfake.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Hamisított tartalom: felismerési napló és válságeljárás</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/10-chatbot.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbot-forgatókönyv kényes esetekkel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/11-ajanlorendszer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11.</span>&nbsp; <span class="chapter-title">Ajánlórendszer és látókör: szimuláció és ajánlási napló</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/12-bevonas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12.</span>&nbsp; <span class="chapter-title">Bevonódási stratégia MI-vel támogatott részvétellel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/13-agensek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13.</span>&nbsp; <span class="chapter-title">Mit adjunk át a gépnek? Átadási térkép és felügyeleti feljegyzés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/14-etikai-audit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14.</span>&nbsp; <span class="chapter-title">AI Act-besorolás és etikai audit</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/15-sajtovisszhang.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15.</span>&nbsp; <span class="chapter-title">Sajtóvisszhang elemzése két módszerrel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./laborok/16-kpi-ab-teszt.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16.</span>&nbsp; <span class="chapter-title">Mérési rendszer egy kampányhoz: KPI-piramis és A/B-teszt</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Adattudományi műhely</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./muhely/01-ket-ut.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M1. Két út az adatelemzéshez: kód és prompt</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./muhely/02-szovegelemzes-colab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M2. Szövegelemzés két úton: kontrollált modell és promptolás</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./muhely/03-riport-dashboard.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M3. Kampányriport és dashboard platformexportokból</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./muhely/04-ab-teszt-elorejelzes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M4. A/B teszt és jegyeladás-előrejelzés</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./muhely/05-ajanlorendszer-colab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M5. Ajánlórendszerek és a visszacsatolási hurok</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Útmutatók</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./utmutatok/c1-munkakornyezet.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C1. Munkakörnyezet: eszközök, projektek, skillek, szabályok</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./utmutatok/c2-vibe-coding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C2. Vibe coding: kis alkalmazások programozási előismeret nélkül</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./utmutatok/c3-marketing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C3. Marketing és kommunikáció MI-vel: egy kampány végig</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./utmutatok/c4-prompttar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C4. Prompttár</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Projektek, skillek, esettanulmány</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./projektek/projektbank.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Projektbank</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./projektek/otlettar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ötlettár: mit mire használhatunk?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./projektek/skillkonyvtar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Skillkönyvtár</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./projektek/esettanulmany.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Nyílt esettanulmány: MI egy egyetemi médiaszerkesztőség munkájában</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./projektek/zaroprojekt.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Záróprojekt és vizsgakérdések</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./irodalom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Irodalom</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Ezen az oldalon</h2>
+   
+  <ul>
+  <li><a href="#bevezetés" id="toc-bevezetés" class="nav-link active" data-scroll-target="#bevezetés">Bevezetés</a>
+  <ul class="collapse">
+  <li><a href="#mit-kínál-az-útmutató" id="toc-mit-kínál-az-útmutató" class="nav-link" data-scroll-target="#mit-kínál-az-útmutató">Mit kínál az útmutató?</a></li>
+  <li><a href="#tanulási-eredmények" id="toc-tanulási-eredmények" class="nav-link" data-scroll-target="#tanulási-eredmények">Tanulási eredmények</a></li>
+  <li><a href="#hogyan-dolgozz-a-nagy-nyelvi-modellekkel" id="toc-hogyan-dolgozz-a-nagy-nyelvi-modellekkel" class="nav-link" data-scroll-target="#hogyan-dolgozz-a-nagy-nyelvi-modellekkel">Hogyan dolgozz a nagy nyelvi modellekkel?</a></li>
+  <li><a href="#az-adatokról" id="toc-az-adatokról" class="nav-link" data-scroll-target="#az-adatokról">Az adatokról</a></li>
+  <li><a href="#technikai-tudnivalók" id="toc-technikai-tudnivalók" class="nav-link" data-scroll-target="#technikai-tudnivalók">Technikai tudnivalók</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/gyakorlat/index.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/index.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">MI a kommunikációban – gyakorlati útmutató</h1>
+<p class="subtitle lead">Gyakorlatok, adattudományi műhely, vibe coding, marketing, skillek és projektek programozási előismeret nélkül</p>
+</div>
+
+<div>
+  <div class="description">
+    Gyakorlati útmutató a MI a kommunikációban kézikönyvhöz: tizenhét gyakorlat böngészős alkalmazásokkal, adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutatók a vibe codinghoz és a marketinghez, projektbank, ötlettár, skill-könyvtár és esettanulmány.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Szerző</div>
+    <div class="quarto-title-meta-contents">
+             <p>Abonyi János </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Megjelent</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+
+<section id="bevezetés" class="level1 unnumbered">
+<h1 class="unnumbered">Bevezetés</h1><p><img src="abrak/gen/borito.png" title="MI a kommunikációban – gyakorlati útmutató" class="quarto-cover-image nolightbox img-fluid" alt="A MI a kommunikációban gyakorlati útmutató borítója"></p>
+<p>Ez a gyakorlati útmutató az <em>MI a kommunikációban</em> kézikönyv <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/" target="_blank" rel="noopener">párja</a>. A kézikönyv azt mutatja meg, hogyan alakítja át a mesterséges intelligencia a kommunikációt, és milyen tudományos eredmények, elvek és szabályok szerint érdemes vele dolgozni. Az útmutató azt, hogy mindezt a saját kezeddel, valós léptékű feladatokon kipróbáld – programozási előismeret nélkül.</p>
+<p>A tizenhat gyakorlat a kézikönyv fejezeteit követi, és ugyanaz a három szereplő kísér végig rajtuk. A <strong>Pannon Egyetem</strong> (A eset, kizárólag nyilvános információk alapján) hírének útját követed egy generatív keresőig, átdolgozod a chatbotját, és bepillantasz a médiaszerkesztősége munkájába. A kitalált <strong>Fényudvar Fesztiválnak</strong> (B eset) plakátot és programajánlót tervezel, felkészíted egy hamis videóra, és kiszámolod, elég lesz-e a jegy. A kitalált <strong>Kovászházzal</strong> (C eset) visszaszerzed egy családi pékség elveszett hangját, kideríted, mit mond róla a gép, és végigviszel vele egy teljes kampányt. A gyakorlatokat egy képzelt <strong>gyakorló szerkesztőség</strong> megbízásaiként végzed, amely mindhárom szervezetnek dolgozik: szerepekkel, heti ritmussal és a szervezetek valódi csatornakészletével, és amelyben a skillkönyvtár mind a huszonkilenc skillje sorra kerül (<a href="./szerkesztoseg.html">a gyakorló szerkesztőség</a>). A gyakorlatok mellett adattudományi műhely, négy útmutató, skillkönyvtár, projektbank, ötlettár, nyílt esettanulmány és a záróprojekt leírása segíti a munkát (<a href="#fig-attekintes" class="quarto-xref"><span>1</span></a>. ábra).</p>
+<div id="fig-attekintes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-attekintes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="abrak/gen/labor-attekintes.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-attekintes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">1. ábra.</span> Az útmutató felépítése. A gyakorlatok a kézikönyv hét részét követik; az útmutatók és a skillek minden gyakorlathoz használhatók, a műhely a mérés és a személyre szabás gyakorlatait mélyíti el; minden út a projektekhez és a záróprojekthez vezet.
+</figcaption>
+</figure>
+</div>
+<section id="mit-kínál-az-útmutató" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="mit-kínál-az-útmutató">Mit kínál az útmutató?</h2>
+<p><strong>Böngészős alkalmazások.</strong> Mind a tizenhat gyakorlathoz önálló, telepítés nélkül futó alkalmazás tartozik: közvetítési lánc elemző, hangösszevető, láthatósági napló, információigény-térkép, érettségi önértékelő, perszóna-kártya, vizuális összevető, promptépítő, deepfake-napló, párbeszédfolyam-tervező, ajánlórendszer-szimulátor, bevonódásiterv-lap, átadási térkép, AI Act-besoroló, hangulatelemző és KPI-kalkulátor. Az alkalmazások az oldalakba ágyazva és külön lapon is megnyithatók, internetkapcsolat nélkül is működnek, adatot nem küldenek sehova, a munkádat pedig a böngésző helyi tárolójában megőrzik (ha a böngésző ezt engedi). Az eredmények CSV- vagy Markdown-fájlként letölthetők.</p>
+<p><strong>Adattudományi műhely.</strong> Négy Colab-notebook mutatja be ugyanazokat a feladatokat két úton: kontrollált, kódban futó modellel és nyelvi modellnek adott prompttal. A műhely azt is megmutatja, hogyan készíttethetsz promptból elemzést, dashboardot és riportot – és hogyan ellenőrizd a számokat.</p>
+<p><strong>Útmutatók.</strong> A munkakörnyezet beállítása (C1), kis alkalmazások készítése vibe codinggal (C2), egy marketingkampány végigvitele (C3) és a prompttár (C4).</p>
+<p><strong>Skillkönyvtár.</strong> Huszonkilenc telepíthető skill, közöttük a Pannon Egyetem Médiaszerkesztősége számára készült minták általánosított változatai.</p>
+<p><strong>Mintapromptok.</strong> Minden gyakorlat ad mintapromptokat. A promptok mindig kérik, hogy a modell forrásból dolgozzon, jelölje a bizonytalanságait, és ne találjon ki adatot vagy hivatkozást.</p>
+</section>
+<section id="tanulási-eredmények" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="tanulási-eredmények">Tanulási eredmények</h2>
+<p>Az útmutató feldolgozása után képes leszel</p>
+<ul>
+<li>egy üzenet útját feltérképezni, és megnevezni, hol és milyen szerepben alakítja a gép;</li>
+<li>a saját és a szervezeted hangját mérhetővé tenni és megőrizni a gépi egységesedéssel szemben;</li>
+<li>egy szervezet információigényét és MI-érettségét feltárni, és ebből megalapozott következő lépéseket levezetni;</li>
+<li>adatból forrásolt perszónákat építeni, és a gépi előtesztet a valódi közönségkutatástól elkülöníteni;</li>
+<li>szöveget, képet, chatbotot és részvételi elemet tervezni MI-vel, a tény, a hang, a jog és a hitelesség ellenőrzésével;</li>
+<li>a gépi lépések felügyeletét megtervezni, és egy MI-alkalmazást etikai és jogi szempontból auditálni;</li>
+<li>szövegeket elemezni, mérési rendszert és kísérletet tervezni, és promptból készült elemzéseket ellenőrizni;</li>
+<li>kis eszközöket készíteni programozási előismeret nélkül, és a csapat tudását skillekben és prompttárban megosztani.</li>
+</ul>
+<div id="tbl-gyakorlatok" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,10,22,24,22]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-gyakorlatok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">1. táblázat.</span> A gyakorlatok áttekintése
+</figcaption>
+<div aria-describedby="tbl-gyakorlatok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 10%">
+<col style="width: 22%">
+<col style="width: 24%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Gyakorlat</th>
+<th style="text-align: left;">Kézikönyv</th>
+<th style="text-align: left;">Alkalmazás</th>
+<th style="text-align: left;">Skill</th>
+<th style="text-align: left;">Fő kompetencia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/01-kozvetitesi-lanc.html">1. közvetítési lánc</a></td>
+<td style="text-align: left;">1., 3.</td>
+<td style="text-align: left;">közvetítési lánc elemző</td>
+<td style="text-align: left;"><code>mi-kozvetites-elemzes</code></td>
+<td style="text-align: left;">a gép szerepeinek felismerése</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/02-hangorzes.html">2. hangőrzés</a></td>
+<td style="text-align: left;">2.</td>
+<td style="text-align: left;">hangösszevető</td>
+<td style="text-align: left;"><code>hangorzo</code></td>
+<td style="text-align: left;">saját hang és márkahang</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/03-geo-lathatosag.html">3. GEO-láthatóság</a></td>
+<td style="text-align: left;">3.</td>
+<td style="text-align: left;">láthatósági napló</td>
+<td style="text-align: left;"><code>geo-lathatosag</code></td>
+<td style="text-align: left;">gépi olvashatóság</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/04-informacioigeny.html">4. információigény</a></td>
+<td style="text-align: left;">4.</td>
+<td style="text-align: left;">információigény-térkép</td>
+<td style="text-align: left;"><code>informacioigeny-terkep</code></td>
+<td style="text-align: left;">kérdésből induló adatmunka</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/05-mi-erettseg.html">5. MI-érettség</a></td>
+<td style="text-align: left;">5.</td>
+<td style="text-align: left;">érettségi önértékelő</td>
+<td style="text-align: left;"><code>mi-erettseg-diagnozis</code></td>
+<td style="text-align: left;">szervezeti diagnózis</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/06-perszonak.html">6. perszónák</a></td>
+<td style="text-align: left;">6.</td>
+<td style="text-align: left;">perszóna-kártya</td>
+<td style="text-align: left;"><code>perszona-karbantartas</code>, <code>perszona-proba</code></td>
+<td style="text-align: left;">közönségmodell adatból</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/07-vizualis.html">7. vizuális MI</a></td>
+<td style="text-align: left;">7.</td>
+<td style="text-align: left;">vizuális összevető</td>
+<td style="text-align: left;"><code>vizualis-kritika</code>, <code>arculat-ellenorzes</code></td>
+<td style="text-align: left;">gépi kép kritikai értékelése</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/08-promptepites.html">8. promptépítés</a></td>
+<td style="text-align: left;">3., 8.</td>
+<td style="text-align: left;">promptépítő</td>
+<td style="text-align: left;"><code>prompt-epito</code>, <code>csatornara-szabas</code></td>
+<td style="text-align: left;">ember–gép szövegírás</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/09-deepfake.html">9. deepfake</a></td>
+<td style="text-align: left;">9.</td>
+<td style="text-align: left;">deepfake-napló</td>
+<td style="text-align: left;"><code>szintetikus-media-jeloles</code></td>
+<td style="text-align: left;">ellenőrzés és válságkezelés</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/10-chatbot.html">10. chatbot</a></td>
+<td style="text-align: left;">10.</td>
+<td style="text-align: left;">párbeszédfolyam-tervező</td>
+<td style="text-align: left;"><code>chatbot-forgatokonyv</code>, <code>kozossegkezeles</code></td>
+<td style="text-align: left;">párbeszédtervezés</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/11-ajanlorendszer.html">11. ajánlórendszer</a></td>
+<td style="text-align: left;">11.</td>
+<td style="text-align: left;">ajánlószimulátor</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">személyre szabás és látókör</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/12-bevonas.html">12. bevonás</a></td>
+<td style="text-align: left;">12.</td>
+<td style="text-align: left;">bevonódásiterv-lap</td>
+<td style="text-align: left;"><code>bevonodasi-terv</code></td>
+<td style="text-align: left;">részvétel tervezése</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/13-agensek.html">13. ágensek</a></td>
+<td style="text-align: left;">13.</td>
+<td style="text-align: left;">átadási térkép</td>
+<td style="text-align: left;"><code>agens-atadasi-terv</code></td>
+<td style="text-align: left;">felügyelet és átadás</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/14-etikai-audit.html">14. etikai audit</a></td>
+<td style="text-align: left;">14.</td>
+<td style="text-align: left;">AI Act-besoroló</td>
+<td style="text-align: left;"><code>etikai-audit</code></td>
+<td style="text-align: left;">megfelelés és etika</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="./laborok/15-sajtovisszhang.html">15. sajtóvisszhang</a></td>
+<td style="text-align: left;">15.</td>
+<td style="text-align: left;">hangulatelemző</td>
+<td style="text-align: left;"><code>sajtovisszhang-elemzes</code></td>
+<td style="text-align: left;">szövegelemzés és validálás</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="./laborok/16-kpi-ab-teszt.html">16. KPI és A/B-teszt</a></td>
+<td style="text-align: left;">16.</td>
+<td style="text-align: left;">KPI-kalkulátor</td>
+<td style="text-align: left;"><code>kampanyriport</code>, <code>ketheti-riport</code></td>
+<td style="text-align: left;">mérés és kísérlet</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="hogyan-dolgozz-a-nagy-nyelvi-modellekkel" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="hogyan-dolgozz-a-nagy-nyelvi-modellekkel">Hogyan dolgozz a nagy nyelvi modellekkel?</h2>
+<p>A gyakorlatokban a nyelvi modellek gondolkodótársak, vázlatkészítők és ellenőrzők. Öt szabály segít abban, hogy a munka a tiéd maradjon.</p>
+<ol type="1">
+<li><strong>Előbb te gondolkodj.</strong> Rögzítsd a lényeget, a tényeket és a saját elképzelésedet, és csak utána kérd a gép segítségét. A kísérletek szerint a társíró modell a véleményünket is elmozdíthatja.</li>
+<li><strong>Adj anyagot és szabályt.</strong> Szerep, feladat, közönség, háttéranyag, minta, forma; és kérd, hogy a modell jelölje a bizonytalanságot, és ne találjon ki semmit.</li>
+<li><strong>Ellenőrizz mindent.</strong> Tényt a forrással, számot kódban vagy táblázatban, hangot az útmutatóval, jogi állítást szakemberrel.</li>
+<li><strong>Dokumentáld a gép szerepét.</strong> Melyik eszközt mire használtad, milyen prompttal, és mit ellenőriztél.</li>
+<li><strong>Vigyázz az adatokkal.</strong> Személyes és bizalmas adat csak jóváhagyott, intézményi környezetbe kerülhet.</li>
+</ol>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Általános keretprompt</div><div class="doboz-tartalom">
+<p>Kommunikációs feladatban segítesz. A szervezet: [leírás]. A feladat: [feladat]. A közönség: [kinek]. Az anyag: [tényanyag, minták]. Az eddigi munkám: [saját vázlat]. Kérlek, csak a megadott anyagból dolgozz; ami hiányzik, jelezd „HIÁNYZIK:” kezdettel; a bizonytalan állításokat jelöld (?)-lel; hivatkozást és számot ne találj ki. A végén sorold fel a tényállításokat és a forrásukat.</p>
+</div></div>
+</section>
+<section id="az-adatokról" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="az-adatokról">Az adatokról</h2>
+<p>A Pannon Egyetemre vonatkozó példák nyilvános információkra épülnek. A Fényudvar Fesztivál és a Kovászház kitalált szervezetek; a róluk szóló számok, hozzászólások és exportok oktatási célú szintetikus adatok, amelyeket rögzített véletlenmaggal állítunk elő, hogy az eredmények megismételhetők legyenek. A gyakorlatokban saját adattal is dolgozhatsz: ilyenkor a személyes adatokat előbb távolítsd el.</p>
+</section>
+<section id="technikai-tudnivalók" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="technikai-tudnivalók">Technikai tudnivalók</h2>
+<p>Az alkalmazások modern böngészőben (Chrome, Firefox, Edge, Safari) futnak, telefonon is. A notebookok megnyitásához Google-fiók kell; a Colab ingyenes változata minden számításhoz elegendő. A notebookok lefuttatott kimenettel szerepelnek a tárolóban, így futtatás nélkül is olvashatók. A gyakorlatok bármely általános célú MI-asszisztenssel elvégezhetők; a példák a Claude felületét is bemutatják, mert a skillek ehhez készültek. Az útmutató forrása, az alkalmazások, a notebookok és a skillek a <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" target="_blank" rel="noopener">GitHub-tárolóban</a> érhetők el; a szöveg CC BY-NC-SA 4.0, a kód MIT licenc alatt használható.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kimásolva!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kimásolva!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/gyakorlat\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./szerkesztoseg.html" class="pagination-link" aria-label="A gyakorló szerkesztőség">
+        <span class="nav-page-text">A gyakorló szerkesztőség</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Abonyi János · Pannon Egyetem · szöveg: CC BY-NC-SA 4.0 · kód: MIT</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/gyakorlat/index.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/index.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" target="_self">A kurzus főoldala</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/" target="_self">Kézikönyv</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_self">Órai anyagok</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">Összes tankönyv</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

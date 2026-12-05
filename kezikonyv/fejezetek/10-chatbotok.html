@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="hu" xml:lang="hu"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés.">
+
+<title>10&nbsp; Chatbotok és párbeszédes MI – MI a kommunikációban</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../fejezetek/11-szemelyre-szabas.html" rel="next">
+<link href="../fejezetek/09-generativ-media.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-66b0a9d53cb40089eafa8b3fdddaa483.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nincs találat",
+    "search-matching-documents-text": "találat",
+    "search-copy-link-title": "Keresési hivatkozás másolása",
+    "search-hide-matches-text": "További találatok elrejtése",
+    "search-more-match-text": "további találat ebben a fejezetben",
+    "search-more-matches-text": "további találat ebben a fejezetben",
+    "search-clear-button-title": "Törlés",
+    "search-text-placeholder": "Keresés a könyvben",
+    "search-detached-cancel-button-title": "Mégse",
+    "search-submit-button-title": "Keresés",
+    "search-label": "Keresés"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="10&nbsp; Chatbotok és párbeszédes MI – MI a kommunikációban">
+<meta property="og:description" content="Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/abrak/gen/terkep-10.svg">
+<meta property="og:site_name" content="MI a kommunikációban">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">
+    <span class="navbar-title">MI a kommunikációban</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navigáció ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Kézikönyv</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/"> 
+<span class="menu-text">Gyakorlati útmutató</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/"> 
+<span class="menu-text">Órai anyagok</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">Összes tankönyv</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/kezikonyv/" title="Forráskód" class="quarto-navigation-tool px-1" aria-label="Forráskód"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Letöltés" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Letöltés"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../mi-a-kommunikacioban.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Letöltés PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../mi-a-kommunikacioban.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Letöltés ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Keresés"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Oldalsáv ki/be" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../fejezetek/07-vizualis.html">IV. rész – Közös alkotás</a></li><li class="breadcrumb-item"><a href="../fejezetek/10-chatbotok.html"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="MI a kommunikációban – a kurzus főoldala" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Előszó</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">I. rész – Kommunikáció az MI korában</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/01-mi-kozvetitett-kommunikacio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1.</span>&nbsp; <span class="chapter-title">Az MI-közvetített kommunikáció</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/02-egyediseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2.</span>&nbsp; <span class="chapter-title">Egységesedő hang, megőrzött egyediség</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/03-uzenetek-gepen-at.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3.</span>&nbsp; <span class="chapter-title">Üzenetek a gépen át</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">II. rész – Információigény és szervezet</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/04-informacioigeny.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4.</span>&nbsp; <span class="chapter-title">A kommunikátor információigénye</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/05-mi-erettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5.</span>&nbsp; <span class="chapter-title">MI-érettség a kommunikációs szervezetben</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">III. rész – Közönség</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/06-perszonak.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6.</span>&nbsp; <span class="chapter-title">Szintetikus perszónák és adatvezérelt közönségmodellezés</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">IV. rész – Közös alkotás</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/07-vizualis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7.</span>&nbsp; <span class="chapter-title">Vizuális kommunikáció és multimodális MI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/08-szovegiras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8.</span>&nbsp; <span class="chapter-title">Szövegírás nagy nyelvi modellekkel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/09-generativ-media.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/10-chatbotok.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">V. rész – Bevonás és meggyőzés</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/11-szemelyre-szabas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11.</span>&nbsp; <span class="chapter-title">Személyre szabás, ajánlórendszerek és meggyőzés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/12-bevonas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12.</span>&nbsp; <span class="chapter-title">Bevonás, élménytervezés és érzelmi MI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">VI. rész – Autonómia és felelősség</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/13-agensek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13.</span>&nbsp; <span class="chapter-title">Ágensek a kommunikációban</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/14-etika.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14.</span>&nbsp; <span class="chapter-title">Etika, szabályozás és dezinformáció</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">VII. rész – Adattudomány a kommunikátor kezében</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/15-szovegelemzes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15.</span>&nbsp; <span class="chapter-title">Szöveg- és diskurzuselemzés, médiafigyelés</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/16-meres.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16.</span>&nbsp; <span class="chapter-title">Mérés, elemzés és optimalizálás</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Zárás</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fejezetek/17-jovo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17.</span>&nbsp; <span class="chapter-title">A kommunikátor 2030-ban</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../irodalom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Irodalom</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Függelékek</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/a-esetek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A.</span>&nbsp; <span class="chapter-title">A három futó eset</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/b-fogalomtar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B.</span>&nbsp; <span class="chapter-title">Magyar–angol fogalomtár</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C.</span>&nbsp; <span class="chapter-title">Az AI Act kommunikációs vonatkozásai</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../fuggelek/d-mab-lefedettseg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D.</span>&nbsp; <span class="chapter-title">A tantárgyi tematika lefedettsége</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Ezen az oldalon</h2>
+   
+  <ul>
+  <li><a href="#sec-chatbotok-felepites" id="toc-sec-chatbotok-felepites" class="nav-link active" data-scroll-target="#sec-chatbotok-felepites"><span class="header-section-number">10.1.</span> Hogyan épül fel egy chatbot?</a></li>
+  <li><a href="#sec-chatbotok-elmelet" id="toc-sec-chatbotok-elmelet" class="nav-link" data-scroll-target="#sec-chatbotok-elmelet"><span class="header-section-number">10.2.</span> A beszélgetés elmélete: mit tanulhat a chatbot a társalgáselemzésből?</a></li>
+  <li><a href="#sec-chatbotok-tervezes" id="toc-sec-chatbotok-tervezes" class="nav-link" data-scroll-target="#sec-chatbotok-tervezes"><span class="header-section-number">10.3.</span> Párbeszédtervezés</a>
+  <ul class="collapse">
+  <li><a href="#sec-chatbotok-szandekok" id="toc-sec-chatbotok-szandekok" class="nav-link" data-scroll-target="#sec-chatbotok-szandekok"><span class="header-section-number">10.3.1.</span> Szándékok és forgatókönyvek</a></li>
+  <li><a href="#sec-chatbotok-kenyes" id="toc-sec-chatbotok-kenyes" class="nav-link" data-scroll-target="#sec-chatbotok-kenyes"><span class="header-section-number">10.3.2.</span> Kényes esetek</a></li>
+  <li><a href="#sec-chatbotok-hangnem" id="toc-sec-chatbotok-hangnem" class="nav-link" data-scroll-target="#sec-chatbotok-hangnem"><span class="header-section-number">10.3.3.</span> Hangnem és viselkedés</a></li>
+  <li><a href="#sec-chatbotok-ertekeles" id="toc-sec-chatbotok-ertekeles" class="nav-link" data-scroll-target="#sec-chatbotok-ertekeles"><span class="header-section-number">10.3.4.</span> Tesztelés és értékelés</a></li>
+  </ul></li>
+  <li><a href="#sec-chatbotok-felelosseg" id="toc-sec-chatbotok-felelosseg" class="nav-link" data-scroll-target="#sec-chatbotok-felelosseg"><span class="header-section-number">10.4.</span> Felelősség és bizalom</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/kezikonyv/fejezetek/10-chatbotok.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/kezikonyv/fejezetek/10-chatbotok.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../fejezetek/07-vizualis.html">IV. rész – Közös alkotás</a></li><li class="breadcrumb-item"><a href="../fejezetek/10-chatbotok.html"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-chatbotok" class="quarto-section-identifier"><span class="chapter-number">10.</span>&nbsp; <span class="chapter-title">Chatbotok és párbeszédes MI</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-10.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">A csomag, a vers és a káromkodás</div><div class="doboz-tartalom">
+<p>2024 januárjában egy londoni zenész, Ashley Beauchamp elveszett csomagját kereste a DPD csomagküldő cég honlapján. Ember helyett chatbot válaszolt, amely körbe-körbe vezette, a csomagról nem tudott semmit, és ügyfélszolgálati telefonszámot sem adott. Beauchamp ekkor játszani kezdett vele. Viccet kért, majd verset egy haszontalan chatbotról egy csomagküldő cégnél. A gép három versszakban megírta, hogy volt egyszer egy DPD nevű chatbot, amely semmiben sem tudott segíteni, és amely a vásárlók legrosszabb rémálma. Kérésre káromkodott is, és a saját cégét a világ legrosszabb csomagküldőjének nevezte <span class="citation" data-cites="itv2024dpd">(<a href="../irodalom.html#ref-itv2024dpd" role="doc-biblioref">ITV News 2024</a>)</span>.</p>
+<p>Beauchamp képernyőképeit a közösségi médiában több mint egymilliószor nézték meg. A cég közölte, hogy chatrendszerében évek óta sikeresen működik egy MI-összetevő az emberi ügyfélszolgálat mellett, egy frissítés után azonban hiba lépett fel; az összetevőt azonnal kikapcsolták.</p>
+<p>A történet mulatságos, de pontosan megmutatja, mi a tét. A chatbot nem válaszolt a valódi kérdésre, nem engedett emberhez fordulni, a felhasználó pedig, aki már elvesztette a türelmét, könnyedén kiléptette a szerepéből. A gép a cég hangján szólt, és a cég hangján szidta a céget. Ez a fejezet arról szól, hogyan tervezzünk olyan párbeszédes rendszert, amelyben ez nem történhet meg.</p>
+</div></div>
+<p>A chatbot a gép negyedik, „szereplő” szerepének legismertebb megjelenése (<a href="01-mi-kozvetitett-kommunikacio.html" class="quarto-xref"><span>1</span></a>. fejezet). Nem segít írni, és nem összefoglal, hanem a szervezet nevében, önállóan beszélget a közönséggel. Ügyfélszolgálati kérdésekre válaszol, eligazít a honlapon, segít jelentkezni, időpontot foglalni, panaszt bejelenteni. A nagy nyelvi modellek előtt a chatbotok előre megírt forgatókönyveket követtek, és gyorsan zsákutcába jutottak. A mai chatbotok természetes nyelven, rugalmasan válaszolnak. Ezzel viszont új kockázat is megjelent: magabiztosan mondhatnak olyat is, ami nem igaz, és a szervezet nevében tehetnek ígéretet, amelyet senki nem hagyott jóvá. Ez a fejezet a párbeszédes MI felépítését, a párbeszédtervezés elveit, a felelősség kérdéseit és a jó intézményi chatbot ismérveit mutatja be.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Tanulási eredmények</div><div class="doboz-tartalom">
+<p>A fejezet végére képes leszel</p>
+<ul>
+<li>elmagyarázni a szabályalapú és a nyelvimodell-alapú chatbot közötti különbséget;</li>
+<li>bemutatni a visszakereséssel kiegészített generálás (RAG) elvét és jelentőségét a pontos válaszokhoz;</li>
+<li>párbeszédfolyamot tervezni szándékokkal, kényes esetekkel és az emberi átvétel feltételeivel;</li>
+<li>meghatározni a chatbot hangnemét és viselkedési szabályait egy szervezet márkahangja alapján;</li>
+<li>felmérni a szervezet felelősségét a chatbot válaszaiért, és alkalmazni az átláthatósági kötelezettséget.</li>
+</ul>
+</div></div>
+<p>Először a technológiát nézzük meg, mert a chatbot megbízhatósága a felépítésén múlik. Utána a párbeszédtervezés elveit tárgyaljuk: szándékok, forgatókönyvek, kényes esetek, emberi átvétel. Végül a felelősségről és a jó gyakorlatról lesz szó, egy valós bírósági eset és a három futó eset tanulságaival.</p>
+<section id="sec-chatbotok-felepites" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="sec-chatbotok-felepites"><span class="header-section-number">10.1.</span> Hogyan épül fel egy chatbot?</h2>
+<p>A chatbotoknak két fő típusa van. A <strong>szabályalapú chatbot</strong> előre megírt forgatókönyvet követ: felismeri a felhasználó szándékát (például „nyitvatartás”, „jelentkezés”), és az ahhoz tartozó, előre megírt választ adja. Kiszámítható és biztonságos, de merev: ha a kérdés nem illik egyik forgatókönyvbe sem, a beszélgetés elakad. A <strong>nyelvimodell-alapú chatbot</strong> természetes nyelven, rugalmasan válaszol, és sokféle kérdést megért, de hajlamos a hallucinációra (<a href="08-szovegiras.html" class="quarto-xref"><span>8</span></a>. fejezet). Ha nem kap pontos forrást, kitalálja a választ.</p>
+<p>A megoldás a két megközelítés kombinációja, amelynek kulcsa a <strong>visszakereséssel kiegészített generálás</strong> (<em>retrieval-augmented generation</em>, RAG) <span class="citation" data-cites="lewis2020rag">(<a href="../irodalom.html#ref-lewis2020rag" role="doc-biblioref">Lewis és mtsai. 2020</a>)</span>. A RAG-alapú chatbot a kérdés megválaszolása előtt megkeresi a szervezet hiteles dokumentumai (honlap, szabályzatok, tájékoztatók, gyakori kérdések) közül a relevánsakat. A nyelvi modell ezután csak ezek alapján fogalmazza meg a választ, lehetőleg a forrás megjelölésével (<a href="#fig-rag" class="quarto-xref"><span>10.1</span></a>. ábra).</p>
+<div id="fig-rag" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rag-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/rag.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rag-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">10.1. ábra.</span> A visszakereséssel kiegészített generálás (RAG) elve. A kérdés alapján a rendszer a szervezet tudásbázisából kikeresi a releváns részleteket, a nyelvi modell ezekből fogalmazza meg a választ forrásmegjelöléssel; ha nincs megfelelő forrás, a válasz helyett emberhez irányít.
+</figcaption>
+</figure>
+</div>
+<p>A RAG nem szünteti meg teljesen a hallucinációt, de jelentősen csökkenti, és ellenőrizhetővé teszi a válaszokat. A chatbot minősége ettől kezdve elsősorban a <strong>tudásbázis</strong> minőségén múlik. Elavult, ellentmondásos, hiányos dokumentumokból a legjobb modell is rossz választ ad. A chatbot bevezetése ezért mindig tartalomrendezési projekt is: a szervezetnek fel kell mérnie, naprakésszé kell tennie és következetessé kell rendeznie a saját információit (<a href="03-uzenetek-gepen-at.html" class="quarto-xref"><span>3</span></a>. fejezet, gépbarát tartalom).</p>
+</section>
+<section id="sec-chatbotok-elmelet" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="sec-chatbotok-elmelet"><span class="header-section-number">10.2.</span> A beszélgetés elmélete: mit tanulhat a chatbot a társalgáselemzésből?</h2>
+<p>Az első chatbot, Joseph Weizenbaum ELIZA nevű programja 1966-ban egyszerű mintaillesztéssel, egy pszichoterapeuta kérdéseit utánozva „beszélgetett” <span class="citation" data-cites="weizenbaum1966">(<a href="../irodalom.html#ref-weizenbaum1966" role="doc-biblioref">Weizenbaum 1966</a>)</span>. Weizenbaumot meglepte, milyen könnyen tulajdonítottak az emberek megértést és érzelmeket a programnak, pedig az semmit sem értett abból, amit mondtak neki. A jelenséget azóta <strong>ELIZA-hatásnak</strong> nevezik. Az első fejezetben tárgyalt CASA-elmélet ugyanezt írja le általánosabban: a társas jelekre automatikusan társas válasszal reagálunk (<a href="01-mi-kozvetitett-kommunikacio.html" class="quarto-xref"><span>1</span></a>. fejezet). A mai nyelvi modellek esetében az ELIZA-hatás sokkal erősebb, mert a gép valóban gördülékenyen, a helyzethez illően válaszol. A felhasználó ezért könnyen többet vár tőle, mint amire képes, és könnyebben is csalódik.</p>
+<p>A párbeszédtervezés legfontosabb elméleti forrása a <strong>társalgáselemzés</strong> (<em>conversation analysis</em>), amely azt vizsgálja, hogyan szerveződik a hétköznapi beszélgetés. Két megállapítása közvetlenül alkalmazható a chatbotokra.</p>
+<p><strong>A beszélgetés váltakozó fordulókból áll, és minden forduló elvárást teremt.</strong> Egy kérdés választ vár, egy kérés teljesítést vagy indokolt elutasítást. Ha a chatbot válasza nem illeszkedik az elvárt folytatáshoz (a kérdésre ajánlattal, a panaszra általános udvariassággal felel), a felhasználó ezt a beszélgetés megszakadásaként éli meg.</p>
+<p><strong>A félreértés természetes, a javítás a beszélgetés része.</strong> Schegloff, Jefferson és Sacks klasszikus tanulmánya kimutatta, hogy a beszélgetésekben folyamatosan működnek a <strong>javítási</strong> (<em>repair</em>) mechanizmusok: a beszélők jelzik, ha valamit nem értenek, pontosítanak, újrafogalmaznak, és a rendszer az önjavítást részesíti előnyben <span class="citation" data-cites="schegloff1977">(<a href="../irodalom.html#ref-schegloff1977" role="doc-biblioref">Schegloff és mtsai. 1977</a>)</span>. Egy jó chatbot nem attól jó, hogy sosem érti félre a felhasználót, hanem attól, hogy a félreértést észreveszi és elegánsan helyrehozza.</p>
+<p>Ashktorab és munkatársai nyolc javítási stratégiát hasonlítottak össze chatbotok esetében, a kereskedelmi rendszerekben gyakoriaktól (megerősítés kérése, választási lehetőségek felkínálása) az újszerűekig (annak elmagyarázása, mit értett és mit nem a gép) <span class="citation" data-cites="ashktorab2019">(<a href="../irodalom.html#ref-ashktorab2019" role="doc-biblioref">Ashktorab és mtsai. 2019</a>)</span>. A felhasználók a stratégiákat eltérően ítélték meg, és nem volt mindenki számára legjobb megoldás; a tanulság az, hogy a javítási stratégiát ugyanúgy meg kell tervezni, mint a válaszokat. A <a href="#fig-javitas" class="quarto-xref"><span>10.2</span></a>. ábra a tervezésben használható lépcsőt mutatja: a legkisebb beavatkozástól az emberi átadásig.</p>
+<div id="fig-javitas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-javitas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/javitas.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-javitas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">10.2. ábra.</span> A javítási lépcső chatbotok számára. Ha a gép nem érti biztosan a kérdést, először a legkisebb beavatkozással próbálkozik (pontosító kérdés, választási lehetőségek), és ha ez sem segít, elmondja, mit értett, majd emberhez irányít. A DPD-történetben éppen ez a lépcső hiányzott.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-chatbotok-tervezes" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="sec-chatbotok-tervezes"><span class="header-section-number">10.3.</span> Párbeszédtervezés</h2>
+<p>A jó chatbot nem a technológiától, hanem a gondos tervezéstől lesz jó. A párbeszédtervezés a felhasználói kérdésekből indul ki, nem a szervezet szerkezetéből.</p>
+<section id="sec-chatbotok-szandekok" class="level3" data-number="10.3.1">
+<h3 data-number="10.3.1" class="anchored" data-anchor-id="sec-chatbotok-szandekok"><span class="header-section-number">10.3.1.</span> Szándékok és forgatókönyvek</h3>
+<div class="doboz doboz-fogalom"><div class="doboz-cim">Szándék</div><div class="doboz-tartalom">
+<p>A <strong>szándék</strong> (<em>intent</em>) az, amit a felhasználó egy üzenettel el akar érni: információt kér, cselekvést kezdeményez, panaszt tesz, segítséget kér. A párbeszédtervezés első lépése a leggyakoribb szándékok feltárása és rangsorolása.</p>
+</div></div>
+<p>A szándékokat a valódi kérdésekből kell kigyűjteni: a beérkező levelekből, a telefonos megkeresésekből, a közösségi médiás kérdésekből, a meglévő chatbot naplóiból. Az információigény-térkép (<a href="04-informacioigeny.html" class="quarto-xref"><span>4</span></a>. fejezet) egyik kérdése éppen ez lehet: „Mire kíváncsiak leggyakrabban a felhasználók, és hol nem találnak választ?” Minden szándékhoz meg kell határozni:</p>
+<ol type="1">
+<li>a hiteles forrást, amelyből a válasz származik;</li>
+<li>a válasz tartalmát és hangnemét;</li>
+<li>a következő lépést (link, űrlap, kapcsolattartó);</li>
+<li>azt, hogy mikor kell embernek átvennie a beszélgetést.</li>
+</ol>
+</section>
+<section id="sec-chatbotok-kenyes" class="level3" data-number="10.3.2">
+<h3 data-number="10.3.2" class="anchored" data-anchor-id="sec-chatbotok-kenyes"><span class="header-section-number">10.3.2.</span> Kényes esetek</h3>
+<p>A chatbotok a ritka, nehéz, érzelmileg terhelt helyzetekben hibáznak a legsúlyosabban. Ezeket előre azonosítani kell, és mindegyikhez szabályt kell rendelni.</p>
+<ul>
+<li><strong>Válsághelyzet és veszély:</strong> önsértés, bántalmazás, baleset, biztonsági fenyegetés jelzése. Ilyenkor a chatbot nem próbál „segíteni”, hanem azonnal emberhez és a megfelelő segélyvonalhoz irányít.</li>
+<li><strong>Panasz és sérelem:</strong> a chatbot elismeri a problémát, nem vitatkozik, nem tesz ígéretet, és emberhez irányít.</li>
+<li><strong>Jogi, pénzügyi, egészségügyi kérdés:</strong> a chatbot csak hiteles, jóváhagyott tájékoztatást adhat, és jeleznie kell, ha egyedi elbírálás szükséges.</li>
+<li><strong>Személyes adat:</strong> a chatbot nem kér be érzékeny adatot nyilvános csatornán, és nem ad ki adatot másokról.</li>
+<li><strong>Provokáció és visszaélés:</strong> a chatbot nem száll vitába, nem ismételi meg a sértő tartalmat, és udvariasan lezárja a beszélgetést.</li>
+<li><strong>Szerepből kiléptetés:</strong> a felhasználó (játékból vagy szándékosan) arra veszi rá a chatbotot, hogy a feladatán kívül eső szöveget írjon, a saját szabályait felfedje vagy figyelmen kívül hagyja. A rendszerutasításban rögzíteni kell, hogy a chatbot csak a szervezet ügyeiben válaszol, és a bevezetés előtt kifejezetten ilyen kísérletekkel is tesztelni kell.</li>
+<li><strong>Ismeretlen kérdés:</strong> ha nincs hiteles forrás, a chatbot nem találgat, hanem ezt megmondja, és emberhez irányít.</li>
+</ul>
+</section>
+<section id="sec-chatbotok-hangnem" class="level3" data-number="10.3.3">
+<h3 data-number="10.3.3" class="anchored" data-anchor-id="sec-chatbotok-hangnem"><span class="header-section-number">10.3.3.</span> Hangnem és viselkedés</h3>
+<p>A chatbot a szervezet hangján szól, ezért a márkahang-útmutató (<a href="02-egyediseg.html" class="quarto-xref"><span>2</span></a>. fejezet) rá is vonatkozik. Néhány chatbotspecifikus szabály:</p>
+<ul>
+<li>a chatbot az első üzenetben közli, hogy gép (ez az EU MI-rendelete szerint kötelező is, ha nem nyilvánvaló a körülményekből <span class="citation" data-cites="aiact2024">(<a href="../irodalom.html#ref-aiact2024" role="doc-biblioref">Európai Parlament és a Tanács 2024</a>)</span>);</li>
+<li>nem adja ki magát embernek, nem használ emberi nevet úgy, hogy azzal megtévesztene;</li>
+<li>rövid, egyértelmű válaszokat ad, és mindig felkínálja a következő lépést;</li>
+<li>nem tesz ígéretet, nem vállal kötelezettséget a szervezet nevében, ha erre nincs kifejezett felhatalmazása;</li>
+<li>a bizonytalanságot kimondja, ahelyett hogy magabiztosan találgatna.</li>
+</ul>
+<div class="doboz doboz-esetA"><div class="doboz-cim">A – Az egyetemi chatbot újratervezése</div><div class="doboz-tartalom">
+<p>Az egyetem honlapján működő chatbot korábban szabályalapú volt, és a felhasználók gyakran elakadtak vele. Az információigény-térkép és a chatbotnaplók elemzése alapján a szerkesztőség a tíz leggyakoribb szándékra (például felvételi határidők, kollégium, ösztöndíjak, szakválasztás, nyílt napok) RAG-alapú válaszokat tervez. A tudásbázis kizárólag a hivatalos felvételi tájékoztatóból, a szabályzatokból és a gyakori kérdések oldaláról épül, és minden válasz a forrásra hivatkozik. A kényes esetekre (lelki válság, panasz, egyedi elbírálás) a chatbot nem válaszol, hanem a megfelelő szolgálathoz irányít. A felvételi pontszámokra és határidőkre csak a hivatalos forrás szövegét idézi. A bevezetés előtt a szerkesztőség száz valós kérdéssel teszteli a chatbotot, és a hibás válaszok alapján javítja a tudásbázist.</p>
+</div></div>
+</section>
+<section id="sec-chatbotok-ertekeles" class="level3" data-number="10.3.4">
+<h3 data-number="10.3.4" class="anchored" data-anchor-id="sec-chatbotok-ertekeles"><span class="header-section-number">10.3.4.</span> Tesztelés és értékelés</h3>
+<p>Egy chatbot nem a bevezetés napján készül el. Működése folyamatos mérést és javítást kíván, és a mérést a felhasználó szempontjából kell végezni (<a href="#fig-chatbot-teszt" class="quarto-xref"><span>10.3</span></a>. ábra). A szakmában elterjedt mutató, a <strong>visszatartási arány</strong> (<em>containment rate</em>: a beszélgetések hány százaléka zárul le emberi átadás nélkül) önmagában félrevezető. Egy chatbot úgy is elérhet magas visszatartást, hogy a felhasználó feladja, ahogy a DPD-történetben. A visszatartás mellé ezért legalább négy mutató kell.</p>
+<ol type="1">
+<li><strong>Helyes válaszok aránya</strong> egy valós kérdésekből összeállított tesztkészleten.</li>
+<li><strong>Forráshűség:</strong> a válasz állításai megtalálhatók-e a hivatkozott dokumentumban?</li>
+<li><strong>Helyes elutasítás és átadás:</strong> a kényes és az ismeretlen kérdéseknél a chatbot valóban emberhez irányít-e?</li>
+<li><strong>Megoldási arány:</strong> a felhasználó ügye ténylegesen megoldódott-e (például a beszélgetés után nem keresi-e más csatornán ugyanazzal a kérdéssel)?</li>
+</ol>
+<p>A tesztkészletbe tudatosan kell rossz szándékú és szokatlan kérdéseket is tenni: provokációt, szerepből kiléptetési kísérletet, vitatott témát, más intézményre vonatkozó kérdést. A biztonsági szakma ezt <strong>vörös csapatos tesztelésnek</strong> (<em>red teaming</em>) nevezi: valaki szándékosan megpróbálja rossz viselkedésre bírni a rendszert, mielőtt a nyilvánosság tenné meg.</p>
+<div id="fig-chatbot-teszt" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-chatbot-teszt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/chatbot-teszt.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-chatbot-teszt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<span class="abraszam">10.3. ábra.</span> A chatbot tesztelési és javítási ciklusa. A valós kérdésekből és szándékosan nehéz esetekből álló tesztkészleten mért hibák nagy része a tudásbázis vagy a szabályok javításával orvosolható; a ciklus a bevezetés után a naplók elemzésével folytatódik.
+</figcaption>
+</figure>
+</div>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">Pounce: a chatbot, amely egyetemre segített</div><div class="doboz-tartalom">
+<p>A Georgia State University (Atlanta) évek óta küzdött a „nyári olvadással” (<em>summer melt</em>): a felvett és a felvételt elfogadó hallgatók egy része a nyár folyamán elakad a beiratkozási teendőkben (dokumentumok, ösztöndíj- és támogatási kérelmek, igazolások), és ősszel nem jelenik meg. Az egyetem 2016-ban egy szöveges üzenetekben működő chatbotot vezetett be, amelyet az egyetemi kabala után Pounce-nak neveztek el. A chatbot az egyetem hallgatói nyilvántartásából tudta, kinek mi hiányzik még, és célzottan, a határidő előtt írt neki, a kérdéseire pedig az egyetem jóváhagyott válaszaiból felelt.</p>
+<p>Page és Gehlbach véletlen besorolású terepkísérletben értékelte a programot <span class="citation" data-cites="page2017pounce">(<a href="../irodalom.html#ref-page2017pounce" role="doc-biblioref">Page és Gehlbach 2017</a>)</span>. A chatbot üzeneteit kapó leendő hallgatók sikeresebben teljesítették a beiratkozás előtti teendőket, és 3,3 százalékponttal nagyobb arányban iratkoztak be időben, mint a kontrollcsoport. A hatás nagyságrendje a korábbi, munkatársak által végzett személyes megkeresésekéhez hasonló volt, miközben a hallgatóktól érkezett üzeneteknek csak töredéke igényelt munkatársi beavatkozást.</p>
+<p><strong>Mit vehet át egy egyetemi kommunikációs csapat?</strong></p>
+<ul>
+<li>A chatbot ne általános „kérdezz bármit” szolgáltatás legyen, hanem egy jól meghatározott probléma megoldására szolgáljon.</li>
+<li>A legnagyobb érték a <em>proaktív</em>, a felhasználó helyzetéhez igazított üzenetben van, nem a passzív válaszadásban.</li>
+<li>A hatást kontrollcsoporttal mérni kell; a látogatottság és a beszélgetések száma nem eredmény.</li>
+<li>A chatbot mögött ember áll: a gép által meg nem válaszolható kérdések munkatárshoz kerülnek.</li>
+</ul>
+</div></div>
+</section>
+</section>
+<section id="sec-chatbotok-felelosseg" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="sec-chatbotok-felelosseg"><span class="header-section-number">10.4.</span> Felelősség és bizalom</h2>
+<p>Ki felel, ha a chatbot téves tájékoztatást ad? Egy kanadai eset erre világos választ adott. Egy utas egy légitársaság honlapjának chatbotjától azt a tájékoztatást kapta, hogy a gyászeset miatti kedvezményes jegyárat utólag is igényelheti. A légitársaság szabályzata szerint ez nem volt igaz. A brit columbiai polgári vitarendezési testület 2024 februárjában a légitársaságot marasztalta el <span class="citation" data-cites="moffatt2024">(<a href="../irodalom.html#ref-moffatt2024" role="doc-biblioref">British Columbia Civil Resolution Tribunal 2024</a>)</span>. A légitársaság azzal érvelt, hogy nem felel a chatbot által adott információért, a testület ezt az érvelést azonban nem fogadta el. Megállapította, hogy a cég felel a honlapján megjelenő összes információért, akár statikus oldalon, akár chatboton keresztül jelenik meg, és a felhasználótól nem várható el, hogy a chatbot válaszát a honlap más részeivel vesse össze.</p>
+<p>A kommunikációs tanulság: <strong>a chatbot a szervezet hangja, és a szervezet felel érte.</strong> A chatbot nem „külön szereplő”, akire a felelősség áthárítható. Ebből több gyakorlati következmény adódik: a tudásbázist naprakészen kell tartani, a chatbotot rendszeresen tesztelni kell, a naplókat elemezni kell, és a kockázatos témákban a chatbotnak nem szabad önálló választ adnia.</p>
+<div class="doboz doboz-hiba"><div class="doboz-cim">„Majd a chatbot megoldja az ügyfélszolgálatot”</div><div class="doboz-tartalom">
+<p>A chatbotot gyakran költségcsökkentő eszközként vezetik be, azzal a céllal, hogy kevesebb ember kelljen az ügyfélszolgálatra. A kutatások szerint a jól tervezett MI-asszisztens valóban növelheti a termelékenységet, de az ügyfélszolgálati munkatársakat <em>segítő</em> asszisztens esetében <span class="citation" data-cites="brynjolfsson2025">(<a href="../irodalom.html#ref-brynjolfsson2025" role="doc-biblioref">Brynjolfsson és mtsai. 2025</a>)</span>, nem az embert helyettesítő chatbot esetében. A rosszul tervezett chatbot, amely zsákutcába vezet, nem enged emberhez fordulni, vagy téves tájékoztatást ad, többet árt a szervezet hírnevének, mint amennyit megtakarít. Az emberi átvétel lehetőségét mindig biztosítani kell.</p>
+</div></div>
+<div class="doboz doboz-esetC"><div class="doboz-cim">C – Kovászház: chatbot helyett gyakori kérdések</div><div class="doboz-tartalom">
+<p>A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény-térkép alapján kiderül, hogy a beérkező kérdések 80%-a öt témára vonatkozik: nyitvatartás, szállítás, allergének, előrendelés, egyedi torták. A tulajdonos ezért először egy jó gyakori kérdések oldalt készít ezekről. Ez a generatív keresőknek is segít (<a href="03-uzenetek-gepen-at.html" class="quarto-xref"><span>3</span></a>. fejezet). Az allergénekkel kapcsolatos kérdésekre a webáruház termékoldalain pontos, tételes tájékoztatás kerül, mert ez egészségügyi kockázatot hordoz, és itt nem szabad gépi összefoglalásra hagyatkozni. Chatbotot csak akkor vezet be, ha a kérdések száma ezt indokolja, és akkor is csak a gyakori kérdések oldalára épülő RAG-megoldásként.</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Összefoglalás</div><div class="doboz-tartalom">
+<p><strong>A chatbottervezés módszere egy mondatban:</strong> a valódi kérdésekből indulj ki, hiteles tudásbázisból válaszolj, a kényes esetekre adj szabályt, mindig hagyj utat az emberhez, és ne feledd, hogy a chatbot a szervezet hangja.</p>
+<ol type="1">
+<li><strong>Szándékok feltárása:</strong> valódi kérdésekből, gyakoriság szerint rangsorolva.</li>
+<li><strong>Tudásbázis:</strong> hiteles, naprakész, következetes dokumentumok; RAG.</li>
+<li><strong>Forgatókönyv:</strong> szándékonként forrás, válasz, következő lépés, átvételi feltétel.</li>
+<li><strong>Kényes esetek:</strong> válság, panasz, jogi és egészségügyi kérdés, személyes adat, provokáció, ismeretlen kérdés.</li>
+<li><strong>Hangnem és átláthatóság:</strong> a gép jelzi, hogy gép; nem tesz ígéretet; kimondja a bizonytalanságot.</li>
+<li><strong>Tesztelés és felügyelet:</strong> valós kérdésekkel a bevezetés előtt, naplóelemzés utána.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Elgondolkodtató kérdések</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Jogos-e, ha egy chatbot emberi nevet és személyiséget kap, ha közben közli, hogy gép? Hogyan függ ez össze az ELIZA-hatással?</li>
+<li>Ha egy chatbot jobban és gyorsabban válaszol, mint a túlterhelt ügyfélszolgálat, baj-e, ha a felhasználók nem akarnak emberrel beszélni?</li>
+<li>Mennyire kell egy közintézmény chatbotjának „semlegesnek” lennie? Mit tegyen, ha politikai vagy vitatott kérdést kap?</li>
+<li>Ki legyen a chatbot „szerkesztője” egy szervezetben: a kommunikáció, az informatika vagy az ügyfélszolgálat?</li>
+<li>A DPD gyorsan kikapcsolta a chatbotot. Mit kellett volna még tennie kommunikációs szempontból?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Kutatási kérdések</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Hogyan befolyásolja az intézményi chatbot hangneme (hivatalos vagy közvetlen) a felhasználók elégedettségét és bizalmát? <em>(A/B-teszt valós vagy kísérleti környezetben.)</em></li>
+<li>Milyen típusú hibákat követnek el a magyar intézményi chatbotok, és ezek közül melyek vezethetők vissza a tudásbázis hiányosságaira? <em>(Szisztematikus tesztelés valós kérdésekkel, hibatipológia.)</em></li>
+<li>Mikor és miért kérnek a felhasználók emberi átvételt, és mennyire jól ismeri fel a chatbot ezeket a helyzeteket? <em>(Naplóelemzés és felhasználói interjúk.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Önellenőrzés</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Mi a különbség a szabályalapú és a nyelvimodell-alapú chatbot között?</li>
+<li>Mi a RAG lényege, és miért fontos a chatbotoknál?</li>
+<li>Sorolj fel legalább négy kényes esettípust, amelyre a chatbotnak szabály kell!</li>
+<li>Mi volt a Moffatt kontra Air Canada ügy tanulsága?</li>
+<li>Mit nevezünk ELIZA-hatásnak?</li>
+<li>Miért félrevezető önmagában a visszatartási arány?</li>
+</ol>
+<details class="megoldas"><summary>Megoldás</summary>
+<ol type="1">
+<li>A szabályalapú előre megírt forgatókönyvet követ (kiszámítható, de merev); a nyelvimodell-alapú természetes nyelven, rugalmasan válaszol, de hallucinálhat.</li>
+<li>A rendszer a válasz előtt kikeresi a szervezet hiteles dokumentumaiból a releváns részleteket, és a nyelvi modell ezek alapján fogalmaz; így csökken a hallucináció, és ellenőrizhetővé válik a válasz.</li>
+<li>Válsághelyzet és veszély; panasz és sérelem; jogi, pénzügyi, egészségügyi kérdés; személyes adat; provokáció és visszaélés; ismeretlen kérdés.</li>
+<li>A szervezet felel a chatbotja által adott tájékoztatásért, ugyanúgy, mint a honlapja más részeiért; a felelősség nem hárítható át a chatbotra.</li>
+<li>Azt, hogy az emberek a géppel folytatott beszélgetésben megértést és szándékot tulajdonítanak a gépnek, akkor is, ha az nem érti, amit mondanak neki. Weizenbaum ELIZA programjáról kapta a nevét.</li>
+<li>Mert a beszélgetés úgy is lezárulhat emberi átadás nélkül, hogy a felhasználó feladja, és az ügye megoldatlan marad; ezért a helyes válaszok arányát, a forráshűséget, a helyes átadást és a tényleges megoldást is mérni kell.</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Továbbolvasás</div><div class="doboz-tartalom">
+<ul>
+<li>Lewis és munkatársai <span class="citation" data-cites="lewis2020rag">(<a href="../irodalom.html#ref-lewis2020rag" role="doc-biblioref">2020</a>)</span> a RAG alapcikke.</li>
+<li>A Moffatt kontra Air Canada döntés <span class="citation" data-cites="moffatt2024">(<a href="../irodalom.html#ref-moffatt2024" role="doc-biblioref">British Columbia Civil Resolution Tribunal 2024</a>)</span> a chatbotokért viselt szervezeti felelősség egyik első és legtöbbet idézett esete.</li>
+<li>Brynjolfsson, Li és Raymond <span class="citation" data-cites="brynjolfsson2025">(<a href="../irodalom.html#ref-brynjolfsson2025" role="doc-biblioref">2025</a>)</span> a párbeszédes MI-asszisztens ügyfélszolgálati hatásairól.</li>
+<li>Schegloff, Jefferson és Sacks <span class="citation" data-cites="schegloff1977">(<a href="../irodalom.html#ref-schegloff1977" role="doc-biblioref">1977</a>)</span> a beszélgetésbeli javításról; Ashktorab és munkatársai <span class="citation" data-cites="ashktorab2019">(<a href="../irodalom.html#ref-ashktorab2019" role="doc-biblioref">2019</a>)</span> a chatbotok javítási stratégiáiról.</li>
+<li>Page és Gehlbach <span class="citation" data-cites="page2017pounce">(<a href="../irodalom.html#ref-page2017pounce" role="doc-biblioref">2017</a>)</span> egy egyetemi chatbot hatásának kísérleti értékeléséről.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Gyakorlat</div><div class="doboz-tartalom">
+<p>A <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/10-chatbot.html" target="_blank" rel="noopener">Gyakorlati útmutató 10. gyakorlatában</a> a párbeszédfolyam-tervezővel egy szervezet chatbotjának forgatókönyvét készíted el a kényes esetekkel és az emberi átvétel feltételeivel. A <code>chatbot-forgatokonyv</code> és a <code>kozossegkezeles</code> skillek segítenek.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Órai anyagok</div><div class="doboz-tartalom">
+<p>A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pptx" target="_blank" rel="noopener">diasor (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pdf" target="_blank" rel="noopener">diasor (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/10.html" target="_blank" rel="noopener">önellenőrző teszt</a> (minden indításkor 20–30 kérdés). Az összes órai anyag: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-ashktorab2019" class="csl-entry" role="listitem">
+Ashktorab, Zahra, Mohit Jain, Q. Vera Liao, és Justin D. Weisz. 2019. <span>„Resilient Chatbots: Repair Strategy Preferences for Conversational Breakdowns”</span>. <em>Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems</em>. <a href="https://doi.org/10.1145/3290605.3300484">https://doi.org/10.1145/3290605.3300484</a>.
+</div>
+<div id="ref-moffatt2024" class="csl-entry" role="listitem">
+British Columbia Civil Resolution Tribunal. 2024. <em>Moffatt v. Air Canada, 2024 BCCRT 149</em>. Döntés, 2024. február 14. <a href="https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do">https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do</a>.
+</div>
+<div id="ref-brynjolfsson2025" class="csl-entry" role="listitem">
+Brynjolfsson, Erik, Danielle Li, és Lindsey Raymond. 2025. <span>„Generative <span>AI</span> at Work”</span>. <em>The Quarterly Journal of Economics</em> 140 (2): 889–942. <a href="https://doi.org/10.1093/qje/qjae044">https://doi.org/10.1093/qje/qjae044</a>.
+</div>
+<div id="ref-aiact2024" class="csl-entry" role="listitem">
+Európai Parlament és a Tanács. 2024. <em>Az (EU) 2024/1689 rendelet a mesterséges intelligenciára vonatkozó harmonizált szabályok megállapításáról (a mesterséges intelligenciáról szóló jogszabály)</em>. Az Európai Unió Hivatalos Lapja, L sorozat, 2024. július 12. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a>.
+</div>
+<div id="ref-itv2024dpd" class="csl-entry" role="listitem">
+ITV News. 2024. <em><span>DPD</span> disable <span>AI</span> chatbot after it swears at customer and calls company <span>„worst delivery service”</span></em>. ITV News, 2024. január 19.
+</div>
+<div id="ref-lewis2020rag" class="csl-entry" role="listitem">
+Lewis, Patrick, Ethan Perez, Aleksandra Piktus, és mtsai. 2020. <span>„Retrieval-Augmented Generation for Knowledge-Intensive <span>NLP</span> Tasks”</span>. <em>Advances in Neural Information Processing Systems 33</em>.
+</div>
+<div id="ref-page2017pounce" class="csl-entry" role="listitem">
+Page, Lindsay C., és Hunter Gehlbach. 2017. <span>„How an Artificially Intelligent Virtual Assistant Helps Students Navigate the Road to College”</span>. <em>AERA Open</em> 3 (4). <a href="https://doi.org/10.1177/2332858417749220">https://doi.org/10.1177/2332858417749220</a>.
+</div>
+<div id="ref-schegloff1977" class="csl-entry" role="listitem">
+Schegloff, Emanuel A., Gail Jefferson, és Harvey Sacks. 1977. <span>„The Preference for Self-Correction in the Organization of Repair in Conversation”</span>. <em>Language</em> 53 (2): 361–82. <a href="https://doi.org/10.2307/413107">https://doi.org/10.2307/413107</a>.
+</div>
+<div id="ref-weizenbaum1966" class="csl-entry" role="listitem">
+Weizenbaum, Joseph. 1966. <span>„<span>ELIZA</span>—A Computer Program for the Study of Natural Language Communication between Man and Machine”</span>. <em>Communications of the ACM</em> 9 (1): 36–45. <a href="https://doi.org/10.1145/365153.365168">https://doi.org/10.1145/365153.365168</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kimásolva!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kimásolva!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/kezikonyv\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../fejezetek/09-generativ-media.html" class="pagination-link" aria-label="Generatív média: szintetikus hang, videó és deepfake">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9.</span>&nbsp; <span class="chapter-title">Generatív média: szintetikus hang, videó és deepfake</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../fejezetek/11-szemelyre-szabas.html" class="pagination-link" aria-label="Személyre szabás, ajánlórendszerek és meggyőzés">
+        <span class="nav-page-text"><span class="chapter-number">11.</span>&nbsp; <span class="chapter-title">Személyre szabás, ajánlórendszerek és meggyőzés</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Abonyi János · Pannon Egyetem · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/edit/main/kezikonyv/fejezetek/10-chatbotok.qmd" class="toc-action"><i class="bi bi-github"></i>Oldal szerkesztése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi empty"></i>Hiba vagy javaslat bejelentése</a></li><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/kezikonyv/fejezetek/10-chatbotok.qmd" class="toc-action"><i class="bi empty"></i>Forrás megtekintése</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" target="_self">A kurzus főoldala</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/" target="_self">Gyakorlati útmutató</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" target="_self">Órai anyagok</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">Összes tankönyv</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
