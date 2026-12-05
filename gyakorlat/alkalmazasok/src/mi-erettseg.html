@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MI-érettségi önértékelő</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>MI-érettségi önértékelő</h1><p>MI a kommunikációban – 5. gyakorlat. Hét dimenzió, ötfokú skála, bizonyítékokkal; a profil és a kiegyensúlyozatlanság.</p></header>
+<main>
+<div class="kartya"><h2>Szervezet</h2><input type="text" id="szerv" placeholder="a vizsgált szervezet vagy csapat"></div>
+<div class="racs szeles"><div class="kartya"><h2>Értékelés</h2><div id="dim"></div><button class="masodlagos" onclick="pelda()">példa: egyetemi szerkesztőség</button> <button class="masodlagos" onclick="letolt('erettseg.md',md(),'text/markdown;charset=utf-8')">letöltés (Markdown)</button></div>
+<div class="kartya eredmeny"><h2>Profil</h2><div id="radar" class="diagram"></div><div id="ossz"></div></div></div>
+<div class="kartya"><h2>Szintek</h2><p class="megj">1 kezdeti (egyéni kísérletezés) · 2 kipróbáló (közös eszközök, informális szabályok) · 3 meghatározott (jóváhagyott eszközök, írott szabályok, közös tudásbázis) · 4 irányított (közös skillek, rendszeres mérés, felelősök) · 5 optimalizáló (az MI a munka természetes része, folyamatos tanulás).</p></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const D=['Stratégia és cél','Szervezet és felelősség','Emberek és tudás','Adatok és tudásbázis','Eszközök és technológia','Felelős használat','Mérés és tanulás'];
+let A=betolt('erettseg')||{szerv:'',e:D.map(()=>({v:2,b:''}))};
+function rajzol(){$('szerv').value=A.szerv;const c=$('dim');c.innerHTML='';D.forEach((d,i)=>{c.append(el('label',{},`${d}: `,el('b',{id:'v'+i},String(A.e[i].v))),el('input',{type:'range',min:1,max:5,step:0.5,value:A.e[i].v,oninput:e=>{A.e[i].v=+e.target.value;$('v'+i).textContent=e.target.value;frissit();}}),el('input',{type:'text',value:A.e[i].b,placeholder:'bizonyíték (dokumentum, gyakorlat, adat)',oninput:e=>{A.e[i].b=e.target.value;ment('erettseg',A);}}));});frissit();}
+$('szerv').oninput=e=>{A.szerv=e.target.value;ment('erettseg',A);};
+function frissit(){ment('erettseg',A);const W=440,cx=220,cy=200,R=140;let s=`<svg viewBox="0 0 ${W} 400" width="100%" style="max-width:480px">`;const P=(i,r)=>[cx+r*Math.sin(2*Math.PI*i/7),cy-r*Math.cos(2*Math.PI*i/7)];
+ for(let k=1;k<=5;k++)s+=`<polygon points="${D.map((_,i)=>P(i,R*k/5).join(',')).join(' ')}" fill="none" stroke="#d5dfeb"/>`;
+ D.forEach((d,i)=>{const[x,y]=P(i,R);s+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#d5dfeb"/>`;const[lx,ly]=P(i,R+30);s+=`<text x="${lx}" y="${ly}" font-size="11" text-anchor="middle" fill="#1B3A57">${d}</text>`;});
+ s+=`<polygon points="${A.e.map((e,i)=>P(i,R*e.v/5).join(',')).join(' ')}" fill="rgba(40,87,128,.18)" stroke="#285780" stroke-width="2"/></svg>`;$('radar').innerHTML=s;
+ const v=A.e.map(e=>e.v),mx=Math.max(...v),mn=Math.min(...v),atl=v.reduce((a,b)=>a+b,0)/7;const also=D.filter((_,i)=>v[i]===mn),felso=D.filter((_,i)=>v[i]===mx);
+ let t=`<p>Átlag: <b>${fmt(atl,2)}</b> · legmagasabb: ${felso.join(', ')} (${mx}) · legalacsonyabb: ${also.join(', ')} (${mn})</p>`;
+ if(mx-mn>=2)t+=`<p class="hiba">Erős kiegyensúlyozatlanság (${mx-mn} szint különbség): a(z) ${also.join(', ')} dimenzió akadályozhatja a többit.</p>`;
+ if(v[4]-v[5]>=1)t+='<p class="hiba">Az eszközhasználat megelőzi a felelős használat szabályait: ez kockázat.</p>';
+ const nb=A.e.filter(e=>!e.b).length;if(nb)t+=`<p class="megj">${nb} dimenzióhoz nincs bizonyíték: a pontszám így csak vélemény.</p>`;$('ossz').innerHTML=t;}
+function pelda(){A={szerv:'egyetemi médiaszerkesztőség',e:[{v:2,b:'szóbeli elképzelés, nincs írott cél'},{v:2,b:'nincs írott jóváhagyási rend'},{v:2.5,b:'egy belső képzés'},{v:3,b:'közös tárhely: perszónák, márkaalapok'},{v:3.5,b:'jóváhagyott közös MI-munkakörnyezet'},{v:1.5,b:'nincs jelölési szabály'},{v:1.5,b:'nincs mérési napló'}]};rajzol();}
+function md(){return `# MI-érettségi profil: ${A.szerv}\n\n| dimenzió | szint | bizonyíték |\n|---|---|---|\n`+D.map((d,i)=>`| ${d} | ${A.e[i].v} | ${A.e[i].b} |`).join('\n')+'\n';}
+rajzol();
+</script></body></html>

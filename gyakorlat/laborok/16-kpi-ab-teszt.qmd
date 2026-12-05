@@ -1,0 +1,59 @@
+# Mérési rendszer egy kampányhoz: KPI-piramis és A/B-teszt {#sec-l-kpi}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kampányhoz öt szintű mérési rendszert tervezni (input, output, átvétel, kimenet, hatás) kiinduló értékekkel és célokkal;
+- A/B-tesztet tervezni: hipotézis, fő mutató, mintanagyság, véletlen besorolás, rögzített időtartam;
+- egy lefutott A/B-tesztet kiértékelni konfidenciaintervallummal;
+- a mérési eredményekből ellenőrzött riportot készíteni, amelyben a számolást kód végzi.
+:::
+
+**Háttér:** a kézikönyv [16. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html) (mérés, hatás és kampányoptimalizálás). Kódszintű párja a [műhely 3.](../muhely/03-riport-dashboard.qmd) és [4. notebookja](../muhely/04-ab-teszt-elorejelzes.qmd).
+
+A Barcelonai Elvek 3.0 [@amec2020barcelona] szerint a mérés a célból indul, a kimenetekre és a hatásra irányul, nem csak az outputra, és a hirdetési egyenérték (AVE) nem a kommunikáció értékének mérőszáma. A gyakorlatban egy valódi vagy kitalált kampányhoz építesz mérési rendszert.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/kpi-ab.html" title="KPI-piramis és A/B-teszt kiértékelő" style="width:100%;height:1600px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/kpi-ab.html)
+
+## Feladatok
+
+1. **Cél.** Válassz kampányt: a Fényudvar Fesztivál jegyértékesítési kampánya (B eset), a Kovászház új termékének bevezetése (C eset), vagy a Pannon Egyetem (A eset) egy nyílt napja. Fogalmazd meg a kampány üzleti vagy intézményi célját egy mondatban.
+2. **KPI-rendszer.** Vegyél fel szintenként legalább egy mutatót a KPI-piramisba, kiinduló értékkel, céllal és adatforrással. Az alkalmazás jelzi, ha egy szint üres, vagy ha csak output-mutatóid vannak.
+3. **A/B-teszt terve.** Tervezz egy A/B-tesztet a kampány egy elemére (hírlevél-tárgysor, hirdetéskép, cselekvésre hívó szöveg). Írd le a hipotézist, a fő mutatót, és a mintanagyság-becslővel határozd meg, hány fő kell csoportonként.
+4. **Kiértékelés.** Értékeld ki a beépített példát (A: 2000-ből 440, B: 2000-ből 520 megnyitás), majd egy saját vagy kitalált eredményt. Fogalmazd meg két mondatban egy nem statisztikus vezetőnek.
+5. **Riport promptból.** A [műhely 3. oldala](../muhely/03-riport-dashboard.qmd) alapján készíttess riportot egy nyelvi modellel a kampány exportjaiból, és minden számát ellenőrizd. A `kampanyriport` és a `ketheti-riport` skill kódban számoltatja a mutatókat.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: KPI-rendszer vázlata"}
+Kampány: [leírás]. Cél: [cél]. Javasolj öt szintű mérési rendszert (input, output, átvétel, kimenet, hatás), szintenként egy-két mutatóval. Mutatónként add meg a definíciót, az adatforrást és azt, milyen döntést támogat. Ne javasolj hirdetési egyenértéket (AVE). Ha egy szinten a mutató nehezen mérhető, írd le, milyen közelítés lehetséges.
+:::
+
+::: {.prompt title="Mintaprompt: A/B-teszt kiértékelése magyarázattal"}
+A/B-teszt: A változat [n_A]-ból [x_A], B változat [n_B]-ből [x_B] konverzió. Számold ki a különbséget, a 95%-os konfidenciaintervallumot és a p-értéket, mutasd meg a képleteket, és futtasd le kódban. Ezután két mondatban írd le az eredményt egy vezetőnek úgy, hogy a bizonytalanság is érthető legyen.
+:::
+
+## Ellenőrző szempontok
+
+- Minden szinten van mutató, kiinduló értékkel, céllal és adatforrással?
+- Az A/B-teszt terve rögzíti a hipotézist, a fő mutatót és a mintanagyságot a teszt előtt?
+- A kiértékelés konfidenciaintervallummal közli az eredményt?
+- A promptból készült riport minden száma ellenőrzött?
+
+::: {.onell}
+1. Mi a különbség az output és a kimenet (outcome) szintű mutató között?
+2. Miért nem ajánlott a hirdetési egyenérték (AVE)?
+3. Miért kell a teszt időtartamát előre rögzíteni?
+
+::: {.megoldas}
+1. Az output azt méri, mit tett közzé vagy juttatott el a szervezet (bejegyzések, elérés, megjelenések); a kimenet a közönségnél bekövetkező változást (tudás, attitűd, szándék, viselkedés, például jelentkezés vagy jegyvásárlás).
+2. Mert a megjelenés hirdetési árát méri, nem a kommunikáció hatását; nem veszi figyelembe a tartalmat, a hangvételt és a közönséget, és a Barcelonai Elvek kifejezetten elutasítják.
+3. Mert ha folyamatosan nézzük az eredményt, és az első szignifikáns pillanatban leállunk, a téves riasztások aránya sokszorosára nő (a műhely 4. notebookjának szimulációja szerint az 5%-os szint helyett közel 20%-ra).
+:::
+:::

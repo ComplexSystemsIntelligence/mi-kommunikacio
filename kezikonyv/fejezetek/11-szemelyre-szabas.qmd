@@ -1,0 +1,126 @@
+# Személyre szabás, ajánlórendszerek és meggyőzés {#sec-szemelyre-szabas}
+
+![](../abrak/gen/terkep-11.svg){width=100%}
+
+A tömegkommunikáció egy üzenetet küldött sokaknak. A digitális kommunikáció ígérete az volt, hogy mindenkinek a neki szóló üzenetet küldheti, a neki megfelelő időben és csatornán. Az ajánlórendszerek ma eldöntik, milyen bejegyzést, videót, hírt vagy terméket látunk. A nagy nyelvi modellek pedig lehetővé teszik, hogy az üzenet szövege is személyre szabott legyen, akár egyetlen emberre írva. A kommunikátor számára ez erős eszköz: relevánsabb üzenet, kevesebb pazarlás, jobb eredmény. Ugyanakkor itt húzódnak a kommunikációs etika legkényesebb határai is: hol ér véget a releváns tájékoztatás, és hol kezdődik a manipuláció? Ez a fejezet az ajánlórendszerek működését, a szűrőbuborék vitáját és a gépi meggyőzésről szóló legújabb kísérleti eredményeket mutatja be.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- elmagyarázni az ajánlórendszerek fő típusait (tartalomalapú, együttműködésen alapuló, hibrid) és a működésükből fakadó torzításokat;
+- kritikusan értékelni a szűrőbuborék és a visszhangkamra jelenségét a kutatási bizonyítékok alapján;
+- bemutatni a személyre szabott gépi meggyőzésről szóló legújabb kísérleti eredményeket, azok ellentmondásait is;
+- megkülönböztetni a releváns személyre szabást a manipulatív célzástól;
+- személyre szabott kampányt tervezni az adatvédelmi és etikai korlátok figyelembevételével.
+:::
+
+Először az ajánlórendszerek működését tárgyaljuk, mert a közönség figyelme ma nagyrészt ezeken keresztül oszlik el. Utána a szűrőbuborék vitáját vesszük sorra. Ezt követik a gépi meggyőzés kísérletei, végül az etikai és gyakorlati következtetések.
+
+## Hogyan működnek az ajánlórendszerek? {#sec-szemelyre-szabas-ajanlo}
+
+Az ajánlórendszer olyan algoritmus, amely a felhasználó korábbi viselkedése, jellemzői és mások viselkedése alapján megbecsüli, milyen tartalom vagy termék érdekelheti, és ezeket rangsorolva kínálja fel [@ricci2022]. Három alaptípust különböztetünk meg ([-@fig-ajanlorendszer]. ábra).
+
+![Az ajánlórendszerek három alaptípusa. A tartalomalapú rendszer a tartalom jellemzőit veti össze a felhasználó korábbi érdeklődésével; az együttműködésen alapuló rendszer a hasonló felhasználók viselkedéséből következtet; a hibrid rendszer a kettőt kombinálja.](../abrak/gen/ajanlorendszer.svg){#fig-ajanlorendszer width=100%}
+
+- **Tartalomalapú ajánlás:** a rendszer a tartalmak jellemzőit (téma, műfaj, kulcsszavak, stílus) veti össze azzal, amit a felhasználó korábban kedvelt. „Mivel jazzkoncerteket néztél, itt egy másik jazzkoncert.”
+- **Együttműködésen alapuló szűrés** (*collaborative filtering*): a rendszer a hasonló viselkedésű felhasználók választásaiból következtet. „Akik ezt a koncertet nézték, azt is megnézték.”
+- **Hibrid rendszer:** a kettő kombinációja, amelyet ma a legtöbb nagy platform használ, kiegészítve a környezeti adatokkal (idő, hely, eszköz) és a tartalom aktualitásával.
+
+A rendszerek céljukat tekintve általában egy mérhető mutatót optimalizálnak: a kattintást, a megtekintési időt, a reakciót, a vásárlást. Ebből több, a kommunikáció szempontjából fontos torzítás következik.
+
+- **Népszerűségi torzítás:** a már népszerű tartalom még több megjelenést kap, a kis szereplők nehezebben jutnak láthatósághoz.
+- **Bevonódás-optimalizálás:** az érzelmileg erős, megosztó tartalom gyakran jobban teljesít a bevonódási mutatókon, és ezért előrébb kerül.
+- **Hidegindítás:** az új tartalom vagy az új felhasználó kevés adattal rendelkezik, ezért a rendszer nehezen ajánlja vagy nehezen szolgálja ki.
+- **Visszacsatolási hurok:** a rendszer azt mutatja, amit a felhasználó kedvel, a felhasználó azt kedveli, amit lát, és ez szűkítheti a látókört.
+
+## Szűrőbuborék: mit tudunk valójában? {#sec-szemelyre-szabas-buborek}
+
+Eli Pariser 2011-es könyve tette népszerűvé a **szűrőbuborék** (*filter bubble*) fogalmát: az algoritmusok személyre szabása miatt mindenki a saját, láthatatlan információs buborékában él, és egyre ritkábban találkozik a saját nézeteitől eltérő tartalommal [@pariser2011]. A gondolat nagy hatású volt, a kutatási bizonyítékok azonban árnyaltabbak. Bakshy, Messing és Adamic nagyszabású vizsgálata egy közösségimédia-platform felhasználóinak hírfogyasztásáról azt mutatta, hogy az ideológiailag eltérő tartalmakkal való találkozást a felhasználók saját választásai és ismerősi hálózata jobban korlátozta, mint maga az algoritmikus rangsorolás [@bakshy2015]. A tanulmány ugyanakkor egyetlen platform adatain és a platform kutatóinak részvételével készült, ezért eredményeit mások kritikával fogadták.
+
+A mai szakirodalmi kép szerint a személyre szabás *hozzájárulhat* a látókör szűküléséhez, de a hatás erőssége vitatott, platformonként és felhasználói csoportonként eltér, és a felhasználók saját választásai legalább annyira számítanak. A kommunikátor számára ebből két következtetés adódik. Az egyik, hogy nem szabad a szűrőbuborékot minden kommunikációs kudarc magyarázatának tekinteni. A másik, hogy a saját közönségünk elérésekor számolni kell vele: a szervezet tartalmai elsősorban azokhoz jutnak el, akik már eddig is kapcsolatban voltak vele.
+
+::: {.eset eset="B" title="B – Fényudvar: programajánló a látogatóknak"}
+A fesztivál honlapján egy egyszerű programajánló működik. A látogató megjelöli, milyen műfajok érdeklik, és a rendszer ennek alapján összeállítja a személyes programját. A stáb észreveszi, hogy a rendszer szinte csak a népszerű főszínpados programokat ajánlja, a kisebb színpadok kísérletezőbb produkciói alig kapnak figyelmet. Ez népszerűségi torzítás. A stáb ezért beépít egy „felfedező” ajánlást: minden személyes programban szerepel egy olyan produkció is, amely eltér a látogató megjelölt érdeklődésétől, rövid indoklással („Ha szereted a jazzt, a szombat délutáni improvizációs színház is tetszhet.”). Így az ajánló a fesztivál küldetését (új művészeti élmények) is szolgálja, nem csak a kattintásokat.
+:::
+
+## A gépi meggyőzés kísérletei {#sec-szemelyre-szabas-meggyozes}
+
+A nagy nyelvi modellek új kérdést vetettek fel: mennyire meggyőzőek a gép által írt, személyre szabott üzenetek és párbeszédek? A kutatások eredményei részben ellentmondanak egymásnak, és éppen ez teszi őket érdekessé.
+
+**A pszichológiai célzás előzménye.** Matz és munkatársai még a nyelvi modellek előtt kimutatták, hogy a személyiségjegyekhez igazított hirdetések, amelyeknek alapja a közösségimédia-viselkedésből becsült személyiség volt, nagy mintán mérve több kattintást és vásárlást hoztak, mint a nem illeszkedő hirdetések [@matz2017]. A tanulmány a pszichológiai célzás hatékonyságát és egyben veszélyeit is megmutatta.
+
+**Párbeszédes meggyőzés.** Salvi és munkatársai előre regisztrált kísérletében a résztvevők rövid, több körből álló vitákat folytattak társadalmi kérdésekről, vagy egy másik emberrel, vagy egy nyelvi modellel [@salvi2025]. Ha a modell hozzáfért a résztvevő néhány szociodemográfiai adatához, és ehhez igazíthatta az érveit, akkor azokban a vitapárokban, ahol a két fél nem volt egyformán meggyőző, az esetek 64,4%-ában bizonyult meggyőzőbbnek az embernél. Személyre szabás nélkül a modell előnye kisebb és statisztikailag nem szignifikáns volt.
+
+**Üzenetalapú célzás.** Hackenburg és Margetts egy nagyszabású, előre regisztrált kísérletben (több mint nyolcezer résztvevővel) azt vizsgálták, növeli-e a meggyőző hatást, ha a nyelvi modell a résztvevő demográfiai és politikai adataihoz igazítja a politikai üzenetet [@hackenburg2024]. Azt találták, hogy a gépi üzenetek általában meggyőzőek voltak, de a személyre szabott üzenetek összességében nem voltak statisztikailag meggyőzőbbek a nem személyre szabottaknál.
+
+**Jó célú meggyőzés.** Costello, Pennycook és Rand kísérletében több mint kétezer összeesküvés-elméletben hívő résztvevő folytatott személyre szabott, bizonyítékokon alapuló párbeszédet egy nyelvi modellel, amely a résztvevő saját érveire reagált [@costello2024]. A beszélgetés átlagosan mintegy 20%-kal csökkentette a választott összeesküvés-elméletben való hitet, és a hatás két hónap múlva is fennállt.
+
+A három eredmény együtt azt sugallja, hogy a gépi meggyőzés ereje elsősorban a **párbeszédből** és az egyéni érvekre való **reagálásból** fakad, kevésbé a demográfiai adatokra épülő üzenetcélzásból. Ezek a kutatások azonban kontrollált környezetben, adott kérdéseken és adott modellekkel készültek, és a terület gyorsan változik. A kommunikációs szakmának ezért mindkét irányban óvatosnak kell lennie: sem a „mindenható gépi manipuláció”, sem a „hatástalan személyre szabás” leegyszerűsítése nem indokolt.
+
+::: {.hiba title="A relevancia és a manipuláció összemosása"}
+A személyre szabás nem eleve manipuláció. Ha egy egyetem a mérnöki szakokról szóló információt annak mutatja, aki mérnöki szakok iránt érdeklődött, az releváns tájékoztatás. Manipulációvá akkor válik, ha a személyre szabás a címzett *sebezhetőségét* használja ki (szorongását, magányát, pénzügyi nehézségét), ha rejtett (a címzett nem tudja, miért éppen ezt látja), vagy ha a címzett érdekei ellen dolgozik. A határ meghúzásához három kérdés segít: Tudja-e a címzett, hogy személyre szabott üzenetet kap? Vállalnánk-e nyilvánosan, milyen adat alapján szabtuk személyre? A címzett érdekét is szolgálja-e?
+:::
+
+## Etika, adatvédelem és szabályozás {#sec-szemelyre-szabas-etika}
+
+A személyre szabás adatokon alapul, ezért az adatvédelem szabályai alapvetően meghatározzák a kereteit. Az EU általános adatvédelmi rendelete (GDPR) szerint a személyes adatok kezeléséhez jogalap kell (például hozzájárulás vagy jogos érdek), a profilalkotásról az érintetteket tájékoztatni kell, és bizonyos automatizált döntésekkel szemben az érintettnek joga van emberi beavatkozást kérni. Az EU MI-rendelete a tiltott gyakorlatok közé sorolja azokat az MI-rendszereket, amelyek az emberek tudatán kívül ható technikákat, illetve szándékosan manipulatív vagy megtévesztő technikákat alkalmaznak, vagy egyes csoportok sebezhetőségét (például életkorukat, fogyatékosságukat, társadalmi-gazdasági helyzetüket) használják ki, és ezzel jelentős kárt okoznak vagy okozhatnak [@aiact2024]. Zuboff a „felügyeleti kapitalizmus” fogalmával arra hívta fel a figyelmet, hogy a viselkedési adatok gyűjtése és a viselkedés előrejelzése önálló gazdasági logikává vált, amely a személyes autonómiát is veszélyezteti [@zuboff2019].
+
+Egy kommunikációs szervezet felelős személyre szabási gyakorlatának elvei:
+
+1. **Adattakarékosság:** csak annyi adatot gyűjts, amennyi a cél eléréséhez szükséges.
+2. **Átláthatóság:** a címzett tudja, hogy személyre szabott üzenetet kap, és milyen adat alapján.
+3. **Választhatóság:** a személyre szabás kikapcsolható legyen.
+4. **Sebezhetőség tilalma:** soha ne célozz sebezhetőségre (szorongásra, függőségre, kiszolgáltatottságra).
+5. **Közérdek és küldetés:** a személyre szabás a közönség érdekét és a szervezet küldetését is szolgálja, ne csak a rövid távú mutatókat.
+
+::: {.eset eset="A" title="A – Személyre szabott beiskolázási levelek"}
+Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet küld. A személyre szabás alapja kizárólag az, amit a jelentkező a regisztrációkor maga adott meg: az érdeklődési területe és a lakóhelye (a kollégiumi információhoz). A levél elején egy mondat jelzi: „A nyílt napi regisztrációd alapján küldjük ezeket az információkat.” A levelet nyelvi modell segítségével, a perszónák és a hiteles tájékoztató alapján írják ([-@sec-perszonak]. fejezet), és a leiratkozás minden levélben egy kattintással elérhető. A szerkesztőség kifejezetten kizárja, hogy a levelek nyomásgyakorló üzeneteket („csak most”, „ne maradj le”) tartalmazzanak, mert ez a döntés előtt álló középiskolások szorongására építene.
+:::
+
+::: {.osszefoglalo}
+**A felelős személyre szabás módszere egy mondatban:** szabd személyre azt, ami a címzettnek releváns, a címzett tudtával, a lehető legkevesebb adattal, és soha ne a sebezhetőségére építs.
+
+1. **Cél:** milyen információ releváns kinek?
+2. **Adat:** mi a minimálisan szükséges, és van-e rá jogalap?
+3. **Mechanizmus:** milyen ajánlás vagy szövegváltozat, milyen torzítással?
+4. **Átláthatóság és választhatóság:** jelzés és kikapcsolási lehetőség.
+5. **Etikai próba:** tudja-e a címzett, vállalnánk-e nyilvánosan, szolgálja-e a címzett érdekét?
+6. **Mérés:** a rövid távú mutatók mellett a bizalom és a küldetés szempontjai is.
+:::
+
+::: {.vita}
+1. Ha a gép egy párbeszédben meggyőzőbb az embernél, etikus-e egy közintézménynek ezt például egészségügyi felvilágosításra használni? És egy politikai kampánynak?
+2. Felelős-e egy kommunikációs szervezet azért, hogy a tartalmai a platformok ajánlórendszerein keresztül kinek jutnak el?
+3. A szűrőbuborék-elmélet népszerűbb, mint amennyire a bizonyítékok alátámasztják. Miért lehet ilyen vonzó ez a magyarázat?
+4. Hol a határ a „releváns” és a „manipulatív” személyre szabás között, ha mindkettő ugyanazt az adatot használja?
+:::
+
+::: {.kutatas}
+1. Növeli-e a gépi úton személyre szabott beiskolázási üzenet a jelentkezési szándékot a nem személyre szabotthoz képest, és hogyan hat a személyre szabás jelzése? *(Előre regisztrált A/B-kísérlet.)*
+2. Mennyire tudatosak a magyar fiatalok az ajánlórendszerek működésével kapcsolatban, és összefügg-e ez a tudatosság a hírfogyasztásuk sokféleségével? *(Kérdőív és adatnapló-vizsgálat.)*
+3. Megismételhetők-e a párbeszédes gépi meggyőzés eredményei magyar nyelven és magyar társadalmi kérdéseken? *(A nemzetközi kísérleti protokollok adaptációja, etikai engedéllyel.)*
+:::
+
+::: {.onell}
+1. Mi a különbség a tartalomalapú és az együttműködésen alapuló ajánlás között?
+2. Mit mutatott Bakshy és munkatársai vizsgálata a szűrőbuborékról?
+3. Miben tértek el Salvi és munkatársai, illetve Hackenburg és Margetts eredményei?
+4. Milyen három kérdés segít elválasztani a releváns személyre szabást a manipulációtól?
+
+::: {.megoldas}
+1. A tartalomalapú a tartalom jellemzőit veti össze a felhasználó korábbi érdeklődésével; az együttműködésen alapuló a hasonló felhasználók viselkedéséből következtet.
+2. Azt, hogy az ideológiailag eltérő tartalmakkal való találkozást a felhasználók saját választásai és ismerősi hálózata jobban korlátozta, mint az algoritmikus rangsorolás.
+3. Salviék párbeszédes vitában azt találták, hogy a személyre szabott modell jelentősen meggyőzőbb lehet az embernél; Hackenburg és Margetts üzenetalapú politikai célzásnál azt, hogy a személyre szabott üzenetek összességében nem meggyőzőbbek a nem személyre szabottaknál.
+4. Tudja-e a címzett, hogy személyre szabott üzenetet kap? Vállalnánk-e nyilvánosan, milyen adat alapján szabtuk személyre? Szolgálja-e a címzett érdekét is?
+:::
+:::
+
+::: {.forras}
+- Ricci, Rokach és Shapira [-@ricci2022] az ajánlórendszerek kézikönyve.
+- Salvi és munkatársai [-@salvi2025], Hackenburg és Margetts [-@hackenburg2024], valamint Costello, Pennycook és Rand [-@costello2024] a gépi meggyőzés három kulcskísérlete; érdemes együtt olvasni őket.
+- Pariser [-@pariser2011] és Zuboff [-@zuboff2019] a személyre szabás társadalmi kritikájának két alapműve.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 11. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/11-ajanlorendszer.html) az ajánlórendszer-szimulátorral kipróbálod, hogyan szűkíti a látókört a visszacsatolási hurok, és egyhetes ajánlási naplót vezetsz egy választott platformon. Az [adattudományi műhely](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/05-ajanlorendszer-colab.html) Colab-notebookja az ajánlás működését is bemutatja.
+:::

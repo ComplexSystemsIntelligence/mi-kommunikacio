@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\t/\d/\w in {0/Figyelem/{lát és elolvas}/12.6, 1/Interakció/{reagál, kérdez, kvízt tölt ki}/10.6, 2/Részvétel/{saját tartalmat oszt meg, szavaz}/8.6, 3/{Közös alkotás}/{a szervezettel együtt alkot}/6.6, 4/Közösség/{tartósan kötődik, képvisel}/4.6} {
+  \ifnum\i>2 \def\tc{white}\else\def\tc{peSotet}\fi
+  \pgfmathsetmacro{\c}{20+\i*18}
+  \node[draw=peKek, fill=peKek!\c, minimum width=\w cm, minimum height=9.5mm, rounded corners=1.5pt, text=\tc, font=\footnotesize] at (0,\i*1.1) {\textbf{\t} \enspace – \enspace \d};}
+\draw[nyil] (7.2,-0.4) -- node[right, font=\footnotesize, align=left] {nő a közönség\\szerepe és\\befektetése} (7.2,4.8);
+\draw[nyil] (-7.2,4.8) -- node[left, font=\footnotesize, align=right] {csökken az\\érintettek\\száma} (-7.2,-0.4);
+\end{tikzpicture}
+\end{document}

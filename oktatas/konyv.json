@@ -1,0 +1,41 @@
+{
+  "rovid": "mi-kommunikacio",
+  "konyvcim": "MI a kommunikációban",
+  "szerzo": "Abonyi János",
+  "konyv_mappa": "kezikonyv",
+  "bib": "_shared/references.bib",
+  "web": "https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/",
+  "gyakorlat_web": "https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/",
+  "gyakorlat_cim": "Gyakorlati útmutató",
+  "oktatas_web": "https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/",
+  "zaro_dobozok": [
+    "osszefoglalo",
+    "onell",
+    "megoldas",
+    "forras",
+    "labor",
+    "projekt",
+    "vita",
+    "kutatas"
+  ],
+  "zaro_szakaszok": {},
+  "gyakorlat_oldalak": {
+    "01": "laborok/01-kozvetitesi-lanc.html",
+    "02": "laborok/02-hangorzes.html",
+    "03": "laborok/03-geo-lathatosag.html",
+    "04": "laborok/04-informacioigeny.html",
+    "05": "laborok/05-mi-erettseg.html",
+    "06": "laborok/06-perszonak.html",
+    "07": "laborok/07-vizualis.html",
+    "08": "laborok/08-promptepites.html",
+    "09": "laborok/09-deepfake.html",
+    "10": "laborok/10-chatbot.html",
+    "11": "laborok/11-ajanlorendszer.html",
+    "12": "laborok/12-bevonas.html",
+    "13": "laborok/13-agensek.html",
+    "14": "laborok/14-etikai-audit.html",
+    "15": "laborok/15-sajtovisszhang.html",
+    "16": "laborok/16-kpi-ab-teszt.html",
+    "17": "projektek/zaroprojekt.html"
+  }
+}

@@ -1,0 +1,161 @@
+# Szöveg- és diskurzuselemzés, médiafigyelés {#sec-szovegelemzes}
+
+![](../abrak/gen/terkep-15.svg){width=100%}
+
+A kommunikációs szakember szövegekkel dolgozik, és szövegekből tájékozódik: sajtócikkekből, kommentekből, értékelésekből, nyílt kérdőíves válaszokból, levelekből, interjúátiratokból. Ezek mennyisége gyakran meghaladja azt, amit ember el tud olvasni. A szövegelemzés módszerei lehetővé teszik, hogy ezekből a nagy szöveggyűjteményekből rendszerezett tudás legyen: milyen hangnemben írnak rólunk, milyen témák foglalkoztatják a közönséget, hogyan változik egy diskurzus. Ez a fejezet a VII. rész, az adattudomány kommunikációs eszköztárának első fejezete. Bemutatja a szövegelemzés fő módszereit a klasszikus eljárásoktól a nagy nyelvi modellekig, és központi kérdésként azt vizsgálja, mikor megbízható a kontrollált modell, és mikor a promptolt elemzés.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- elmagyarázni a „szöveg mint adat” megközelítés alapelveit és korlátait;
+- összehasonlítani a lexikonalapú, a gépi tanulásos és a nyelvimodell-alapú hangulatelemzést;
+- bemutatni a témafeltárás módszereit (LDA, BERTopic) és értelmezésük nehézségeit;
+- egy szövegelemzés eredményét kézzel kódolt mintán validálni;
+- eldönteni, mikor használj kontrollált modellt, és mikor promptolt nyelvi modellt egy kommunikációs elemzésben.
+:::
+
+A fejezet a módszertani alapelvekkel kezd, mert a szövegelemzés leggyakoribb hibái nem technikaiak, hanem módszertaniak. Ezután a hangulatelemzést és a témafeltárást tárgyaljuk, majd a fejezet központi kérdését: a kontrollált és a promptolt elemzés összevetését. Végül a médiafigyelés gyakorlatáról lesz szó. A módszerek a Gyakorlati útmutató adattudományi műhelyében, Colab-notebookokkal és promptokkal kipróbálhatók.
+
+## A szöveg mint adat {#sec-szovegelemzes-alapelvek}
+
+Grimmer és Stewart nagy hatású tanulmányukban négy alapelvet fogalmaztak meg az automatikus szövegelemzésről [@grimmer2013]. Ezek ma, a nyelvi modellek korában is érvényesek, sőt különösen fontosak.
+
+1. **Minden nyelvi modell hibás, de némelyik hasznos.** A nyelv túl összetett ahhoz, hogy bármely modell tökéletesen leírja. A kérdés nem az, hogy a modell „igaz-e”, hanem az, hogy hasznos-e az adott célra.
+2. **A gép kiegészíti az embert, nem helyettesíti.** Az automatikus módszerek felerősítik az emberi olvasást és értelmezést, de nem pótolják.
+3. **Nincs mindenre jó módszer.** A módszert a kérdéshez és az adathoz kell választani.
+4. **Validálj, validálj, validálj.** Minden automatikus elemzés eredményét ellenőrizni kell, jellemzően kézzel kódolt mintán.
+
+::: {.fogalom title="Validálás"}
+A szövegelemzés **validálása** azt jelenti, hogy az automatikus elemzés eredményét összevetjük egy független, megbízható mércével, jellemzően egy véletlenszerűen kiválasztott, kézzel (lehetőleg két független kódoló által) címkézett mintával. A kézi kódolás megbízhatóságát a kódolók közötti egyezés méri (például a Krippendorff-féle alfa [@krippendorff2018]), az automatikus elemzés pontosságát pedig az egyezés a kézi mintával (pontosság, felidézés, F1-érték).
+:::
+
+## Hangulatelemzés {#sec-szovegelemzes-hangulat}
+
+A **hangulatelemzés** (*sentiment analysis*) egy szöveg értékelő hangnemét osztályozza: pozitív, semleges, negatív, vagy egy folytonos skálán. A kommunikációban a legelterjedtebb szövegelemzési feladat: médiafigyelés, márkamegítélés, kommentek, értékelések. Három fő megközelítése van.
+
+**Lexikonalapú elemzés.** Előre összeállított szótár rendel értéket a szavakhoz (például „kiváló” +3, „csalódás” −2), és a szöveg hangulata a szavak értékéből számítható, egyszerű szabályokkal kiegészítve (tagadás, fokozás). Ilyen például a közösségi médiás szövegekre készült VADER-módszer [@hutto2014vader]. Előnye, hogy átlátható, gyors, ingyenes és megismételhető. Hátránya, hogy nem érti a szövegkörnyezetet, az iróniát és a szakszavakat, és a szótár nyelvfüggő: magyar szövegen csak magyar szótárral működik.
+
+**Gépi tanulásos elemzés.** Egy modellt kézzel címkézett példákon tanítanak, és a modell a mintázatok alapján osztályozza az új szövegeket. A mai legjobb ilyen modellek előtanított nyelvi modellekre (például BERT-típusú modellekre) épülnek, és egy kisebb címkézett mintán finomhangolják őket. Magyar nyelvre az egyik legismertebb kiindulópont a huBERT, egy nagy magyar webes korpuszon tanított BERT-modell [@nemeskey2021hubert]. Előnye a pontosság és a megismételhetőség, hátránya, hogy címkézett tanítóadat és némi technikai jártasság kell hozzá.
+
+**Nyelvimodell-alapú (promptolt) elemzés.** Egy nagy nyelvi modellt utasítással kérünk meg a szövegek osztályozására, néhány példával vagy példa nélkül. Gilardi, Alizadeh és Kubli több feladaton (relevancia, álláspont, téma, keretezés) azt mutatták ki, hogy egy nyelvi modell példa nélküli (*zero-shot*) osztályozása az esetek többségében pontosabb volt a crowdsourcing-munkásokénál, és a modell kódolásai egymással is jobban egyeztek, mindezt a költség töredékéért [@gilardi2023]. Előnye a rugalmasság (bármilyen kategóriarendszer megadható szavakkal) és a gyorsaság. Hátránya, hogy a modell változhat (ugyanaz a prompt később más eredményt adhat), a kimenet nem teljesen determinisztikus, az adatvédelmi kérdések pedig külön figyelmet igényelnek.
+
+| Szempont | Lexikonalapú | Gépi tanulásos (pl. huBERT) | Promptolt nyelvi modell |
+|:--|:--|:--|:--|
+| Átláthatóság | Magas | Közepes | Alacsony |
+| Megismételhetőség | Teljes | Teljes (rögzített modell) | Korlátozott (modellváltozás) |
+| Szövegkörnyezet, irónia | Gyenge | Jó | Jó |
+| Címkézett adat igénye | Nincs (szótár kell) | Van | Kevés vagy nincs |
+| Rugalmasság (új kategóriák) | Alacsony | Alacsony (újratanítás) | Magas |
+| Költség, technikai igény | Alacsony | Közepes | Alacsony–közepes |
+| Adatvédelem | Helyben futtatható | Helyben futtatható | A szolgáltatótól függ |
+
+: A hangulatelemzés három megközelítésének összevetése {#tbl-hangulat-modszerek}
+
+## Témafeltárás {#sec-szovegelemzes-tema}
+
+A **témafeltárás** (*topic modeling*) azt vizsgálja, milyen témák fordulnak elő egy nagy szöveggyűjteményben, előre megadott kategóriák nélkül. A klasszikus módszer a látens Dirichlet-allokáció (LDA), amely a dokumentumokat témák keverékeként, a témákat pedig szavak eloszlásaként modellezi [@blei2003lda]. Az újabb, BERTopic típusú módszerek a szövegek jelentését kifejező vektoros ábrázolásokra (szövegbeágyazásokra) épülnek: a hasonló jelentésű szövegeket csoportosítják, és a csoportokat a jellemző szavaikkal írják le [@grootendorst2022]. A nagy nyelvi modellek pedig közvetlenül is felkérhetők arra, hogy egy szöveggyűjteményből témákat azonosítsanak és nevezzenek el.
+
+A témafeltárás legnagyobb nehézsége az **értelmezés**. A módszer szócsoportokat ad, a témák jelentését és elnevezését viszont az embernek kell megadnia, és ez szubjektív. Ugyanaz a szócsoport többféleképpen értelmezhető, és a témák száma is az elemző döntésén múlik. A témafeltárás ezért feltáró eszköz: kérdéseket vet fel és mintázatokat mutat meg, de az eredményt mindig a szövegek elolvasásával kell ellenőrizni.
+
+## Kontrollált modell vagy promptolt elemzés? {#sec-szovegelemzes-ket-ut}
+
+A kommunikációs szakember előtt ma két út áll a szövegelemzésben ([-@fig-ket-ut]. ábra). Az egyik a **kontrollált modell**: egy rögzített, ismert, megismételhetően futtatható módszer (lexikon, finomhangolt huBERT, LDA), amelyet egy notebookban futtatunk. A másik a **promptolt elemzés**: egy nagy nyelvi modellnek szóban megadjuk a feladatot, a kategóriákat és néhány példát.
+
+![A szövegelemzés két útja. A kontrollált modell és a promptolt nyelvi modell ugyanarra a kérdésre felelhet; mindkét út eredményét ugyanazon a kézzel kódolt mintán kell validálni, és az összevetésük mutatja meg, melyikre lehet építeni.](../abrak/gen/ket-ut.svg){#fig-ket-ut width=100%}
+
+**A kontrollált modell előnyei:**
+
+- **megismételhetőség:** ugyanaz a modell ugyanazon az adaton mindig ugyanazt az eredményt adja, ami a riportok időbeli összevethetőségéhez és a kutatáshoz elengedhetetlen;
+- **auditálhatóság:** pontosan dokumentálható, mi történt, és ez a módszertani átláthatósághoz és a felelősséghez is kell;
+- **méretezhetőség és költség:** nagy adatmennyiségen olcsón és gyorsan futtatható;
+- **adatvédelem:** helyben, a szervezet saját környezetében is futtatható, így az adat nem kerül külső szolgáltatóhoz.
+
+**A promptolt elemzés előnyei:**
+
+- **rugalmasság:** bármilyen, szavakkal leírható kategóriarendszer azonnal alkalmazható, újratanítás nélkül;
+- **gyorsaság és alacsony belépési küszöb:** nem kell hozzá programozás és címkézett tanítóadat;
+- **minőség:** a jól megírt prompt, különösen ha mintákat is tartalmaz, sok feladatban a kontrollált modellekkel összemérhető vagy jobb eredményt ad [@gilardi2023];
+- **magyarázat:** a modell meg is indokolhatja a besorolást, ami az értelmezést segíti.
+
+A két út nem versenytársa, hanem kiegészítője egymásnak. A gyakorlatban jól működő megoldás gyakran ez: a kategóriarendszer kialakításához és a feltáró elemzéshez promptolt modellt használunk, a rendszeres, nagy mennyiségű, időben összevetendő elemzéshez pedig kontrollált modellt. A kontrollált modell tanítóadatát akár a nyelvi modell által címkézett, ember által ellenőrzött minta is adhatja. A döntő lépés mindkét úton ugyanaz: **a validálás egy kézzel kódolt mintán.**
+
+::: {.hiba title="A promptolt elemzés számainak vakon elfogadása"}
+Ha egy nyelvi modellnek beadunk száz kommentet, és megkérdezzük, hány százalékuk negatív, a modell válaszolni fog, de a válasz lehet pontatlan: a modell nem feltétlenül számolja meg a kommenteket, hanem becsül. A helyes eljárás az, hogy a modell minden szöveget egyenként sorol be (például egy táblázatban), a százalékokat pedig kód vagy táblázatkezelő számolja ki a besorolásokból. A besorolás pontosságát pedig egy kézzel kódolt mintán ellenőrizni kell ([Adattudományi műhely](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/01-ket-ut.html)).
+:::
+
+::: {.prompt title="Mintaprompt: kommentek besorolása mintákkal"}
+Sorold be az alábbi kommenteket egyenként a következő kategóriákba: POZITÍV, SEMLEGES, NEGATÍV; és témánként: SZOLGÁLTATÁS, ÁR, MINŐSÉG, EGYÉB.
+
+Példák a besorolásra:
+- „Nagyon finom volt a kovászos, holnap is jövök!” → POZITÍV; MINŐSÉG
+- „Szombaton délben már nem volt kenyér.” → NEGATÍV; SZOLGÁLTATÁS
+- „Hánykor nyitnak vasárnap?” → SEMLEGES; EGYÉB
+
+Kimenet: táblázat (sorszám | komment eleje | hangulat | téma | indoklás egy mondatban). Ha egy komment nem sorolható be egyértelműen, a hangulathoz írd: BIZONYTALAN. Ne összegezz, ne számolj százalékot; csak a besorolást add meg.
+
+Kommentek: {{csatolva, sorszámozva, személyes adatok nélkül}}
+:::
+
+::: {.eset eset="A" title="A – A sajtóvisszhang két úton"}
+Az egyetem fél évnyi regionális sajtómegjelenését két úton elemzik ([-@sec-informacioigeny]. fejezet, CRISP-DM példa). A szerkesztőség két munkatársa 100 véletlenszerűen kiválasztott cikket kézzel kódol; az egyezésük Krippendorff-alfával mérve elfogadható. Ezután a teljes anyagot egy finomhangolt magyar modellel és egy promptolt nyelvi modellel is besorolják. A kézi mintán mindkét módszer jól teljesít. A promptolt modell az ironikus és a vegyes hangnemű cikkeknél pontosabb, a kontrollált modell viszont minden hónapban ugyanúgy működik, ezért a havi riporthoz ezt választják. A promptolt modellt arra használják, hogy a negatív cikkekből témákat és rövid indoklásokat gyűjtsenek a szerkesztőségi ülésre.
+:::
+
+## Médiafigyelés {#sec-szovegelemzes-mediafigyeles}
+
+A médiafigyelés a szövegelemzés legelterjedtebb kommunikációs alkalmazása: a szervezet sajtó- és online megjelenéseinek folyamatos gyűjtése, osztályozása és értékelése. A kereskedelmi médiafigyelő szolgáltatások gyűjtik az adatokat, és gyakran beépített hangulat- és témaelemzést is kínálnak. Ezek módszertana azonban ritkán átlátható, és magyar nyelven a pontosságuk eltérhet az angol nyelvűtől. Érdemes ezért a beépített elemzést is validálni egy kézi mintán, mielőtt döntéseket alapozunk rá.
+
+A jó médiafigyelési riport nemcsak számokat ad (hány megjelenés, milyen arányban pozitív), hanem értelmezést is: mely témák és források vitték a megjelenéseket, mi változott, mi a teendő. A nyelvi modellek ebben az értelmezésben és a riport megírásában segíthetnek ([-@sec-meres]. fejezet), a számokat azonban mindig kódban kell számolni.
+
+::: {.eset eset="C" title="C – Kovászház: kétszáz értékelés"}
+A pékség kétszáz online értékelését a tulajdonos promptolt elemzéssel sorolja be, a fenti mintaprompt szerint. Húsz véletlenszerűen kiválasztott értékelést maga is besorol, és összeveti a gép besorolásával: tizennyolc egyezik. A két eltérés ironikus megjegyzés volt („Persze, a nyolcórás nyitás tényleg korán van…”). A százalékokat táblázatkezelőben számolja ki. Az eredmény: a negatív értékelések kétharmada a szombati délutáni kifogyásról szól. A megoldás nem kommunikációs, hanem szervezési: szombaton több kenyér sül, és előrendelési lehetőség indul. Ezt aztán a kommunikáció is megmutatja.
+:::
+
+::: {.osszefoglalo}
+**A szövegelemzés módszere egy mondatban:** a kérdéshez válassz módszert, a kontrollált és a promptolt utat a céljuk szerint használd, a számokat kódban számold, és minden eredményt validálj kézzel kódolt mintán.
+
+1. **Kérdés és adat:** mit akarunk tudni, milyen szövegekből? Személyes adatok anonimizálása.
+2. **Kézi minta:** véletlenszerű minta, két független kódoló, egyezés mérése.
+3. **Módszer:** lexikon, gépi tanulásos modell (huBERT), témafeltárás (LDA, BERTopic) vagy promptolt nyelvi modell.
+4. **Futtatás:** egyenkénti besorolás; a számolás kódban.
+5. **Validálás:** egyezés a kézi mintával; a hibák elemzése.
+6. **Értelmezés és riport:** témák, változások, teendők; a módszer és a korlátok dokumentálása.
+:::
+
+::: {.vita}
+1. Ha egy promptolt nyelvi modell pontosabb a crowdsourcing-munkásoknál, szükség van-e még kézi kódolásra a kommunikációs kutatásban?
+2. A kontrollált modell megismételhető, a promptolt elemzés rugalmas. Melyik fontosabb egy szervezet havi riportjában? És egy tudományos cikkben?
+3. Szabad-e egy szervezet közönségének kommentjeit gépi elemzésnek alávetni a közönség tudta nélkül?
+4. Mennyire mérhető a „hangulat”? Nem egyszerűsíti-e le túlságosan a közönség véleményét a pozitív–semleges–negatív skála?
+:::
+
+::: {.kutatas}
+1. Mennyire pontosak a promptolt nyelvi modellek a magyar nyelvű sajtószövegek és kommentek hangulatelemzésében a finomhangolt magyar modellekhez és a kézi kódoláshoz képest? *(Összehasonlító validálási vizsgálat.)*
+2. Mennyire stabilak a promptolt elemzés eredményei időben és modellváltozatok között? *(Ugyanazon adat ismételt elemzése különböző időpontokban és modellekkel.)*
+3. Milyen témák és keretek jellemzik a magyar felsőoktatás regionális sajtóképét, és hogyan változtak az elmúlt években? *(Témafeltárás és keretelemzés.)*
+4. Mennyire pontosak a kereskedelmi médiafigyelő szolgáltatások beépített hangulatelemzései magyar nyelven? *(Validálás kézi mintán.)*
+:::
+
+::: {.onell}
+1. Sorold fel Grimmer és Stewart négy alapelvét!
+2. Milyen előnyei vannak a lexikonalapú hangulatelemzésnek, és mi a fő hátránya?
+3. Mit mutattak ki Gilardi és munkatársai?
+4. Miért kell a százalékokat kódban számolni, és nem a nyelvi modelltől kérdezni?
+
+::: {.megoldas}
+1. Minden nyelvi modell hibás, de némelyik hasznos; a gép kiegészíti az embert, nem helyettesíti; nincs mindenre jó módszer; validálj, validálj, validálj.
+2. Átlátható, gyors, ingyenes és megismételhető; fő hátránya, hogy nem érti a szövegkörnyezetet és az iróniát, és nyelvfüggő.
+3. Hogy egy nyelvi modell példa nélküli szövegosztályozása több feladatban pontosabb volt a crowdsourcing-munkásokénál, a kódolásai jobban egyeztek, és sokkal olcsóbb volt.
+4. Mert a nyelvi modell nem feltétlenül számol, hanem becsülhet, és a becslés pontatlan lehet; a helyes eljárás az egyenkénti besorolás, majd a számolás kódban.
+:::
+:::
+
+::: {.forras}
+- Grimmer és Stewart [-@grimmer2013] a „szöveg mint adat” megközelítés alapcikke.
+- Gilardi, Alizadeh és Kubli [-@gilardi2023] a nyelvi modellek szövegannotációs képességéről.
+- Nemeskey [-@nemeskey2021hubert] a huBERT magyar nyelvi modellről; Grootendorst [-@grootendorst2022] a BERTopic módszerről.
+- Krippendorff [-@krippendorff2018] a tartalomelemzés és a kódolói megbízhatóság klasszikus kézikönyve.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 15. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/15-sajtovisszhang.html) a hangulatelemző gyakorlóval egy sajtóvisszhangot elemzel két módszerrel. Az [adattudományi műhely Colab-notebookja](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/02-szovegelemzes-colab.html) a lexikonalapú, a huBERT-alapú és a promptolt elemzést egymás mellett mutatja be. A `sajtovisszhang-elemzes` skill segít.
+:::

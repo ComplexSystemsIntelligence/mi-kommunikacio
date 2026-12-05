@@ -1,0 +1,49 @@
+# M3. Kampányriport és dashboard platformexportokból {#sec-m-riport .unnumbered}
+
+::: {.cel}
+A műhely végére képes leszel
+
+- több platform exportját közös táblába rendezni, és helyesen képezni az arányszámokat;
+- robusztus szabállyal kiszűrni a szokatlan heteket, és tartalmilag értelmezni őket;
+- önállóan megnyitható HTML-dashboardot készíteni kódból és promptból;
+- a promptból készült riport minden számát visszaellenőrizni.
+:::
+
+**Háttér:** a kézikönyv [16. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html). **Notebook:** [Megnyitás a Google Colabban](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/03_riport_dashboard.ipynb) · [megtekintés a tárolóban](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/03_riport_dashboard.ipynb)
+
+## Mit csinál a notebook?
+
+1. **Exportok.** A Fényudvar Fesztivál (B eset) húszhetes kampányának négy csatornájára (Facebook, Instagram, TikTok, hírlevél) szintetikus heti exportot készít: elérés, megjelenés, interakció, kattintás, költés. A 9. héten fizetett kampány indul, a 14. héten egy vitát kiváltó Instagram-bejegyzés kiugró interakciót hoz.
+2. **Mutatók.** Interakciós arány (ER), átkattintási arány (CTR), kattintásonkénti költség (CPC) – az összegek hányadosaként. A futtatott változatban az ER: TikTok 7,76%, Instagram 6,28%, Facebook 3,68%, hírlevél 2,07%. A heti arányok egyszerű átlaga ettől eltér (az Instagramon 5,99%, a TikTokon 8,06%), ami a gyakori hibát szemlélteti.
+3. **Kiugró hetek.** Mediánra és mediános abszolút eltérésre épülő robusztus z-értékkel; a szűrő egyedül a 14. heti Instagram-hetet jelzi.
+4. **Dashboard.** Mutatókártyák, beágyazott ábra, csatornatábla és értelmezés egyetlen HTML-fájlban.
+5. **Promptolt út.** Kiírja a CSV-t és egy kipróbált promptot, amellyel egy nyelvi modell ugyanezt elkészíti.
+
+![A notebook ábrája: heti elérés csatornánként és az interakciós arány a teljes kampányra.](../abrak/gen/nb-03.png){width=100%}
+
+## Feladatok
+
+1. Futtasd a notebookot, és töltsd le a `fenyudvar_dashboard.html` fájlt. Nyisd meg telefonon is: olvasható?
+2. Add a `fenyudvar_export.csv`-t és a notebook promptját egy nyelvi modellnek. Hasonlítsd össze a kapott dashboard minden számát a notebook táblájával.
+3. A 14. heti kiugrásról írj háromsoros értelmezést a dashboardra úgy, hogy a vezető ne sikerként olvassa.
+4. Alakítsd át a promptot a saját (vagy egy kitalált) szervezeted csatornáira. A `kampanyriport` skill ugyanezt a szerkezetet használja.
+
+::: {.prompt title="Mintaprompt: ellenőrző tábla kérése"}
+Az előbb készített dashboard minden számát sorold fel egy táblában: mutató, érték, a számítás képlete, a felhasznált oszlopok. Futtasd le újra a számítást kódban, és jelöld, ha valamelyik érték eltér a dashboardon szereplőtől.
+:::
+
+## Ellenőrző szempontok
+
+- Az arányokat az összegek hányadosaként képezted?
+- A kiugró érték mellé tartalmi magyarázat került?
+- A promptolt dashboard számai egyeznek a kódban számoltakkal?
+
+::: {.onell}
+1. Miért torzít a heti arányok egyszerű átlaga?
+2. Miért robusztusabb a medián és a MAD az átlagnál és a szórásnál?
+
+::: {.megoldas}
+1. Mert minden hetet azonos súllyal vesz figyelembe, a kis elérésű heteket is; a teljes kampány aránya az összes interakció és az összes elérés hányadosa.
+2. Mert egy-egy kiugró érték alig mozdítja el őket, így a kiugrás nem „rejti el önmagát” azzal, hogy felnagyítja a szórást.
+:::
+:::

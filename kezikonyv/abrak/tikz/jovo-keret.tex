@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[doboz=36mm, font=\footnotesize, minimum height=18mm] (m) at (0,0) {\textbf{megérteni}\\a gép négy szerepe,\\egységesedés,\\gépi olvasó (1–3.)};
+\node[doboz=36mm, font=\footnotesize, minimum height=18mm] (k) at (4.6,0) {\textbf{kérdezni}\\információigény,\\érettség, közönség\\(4–6.)};
+\node[kiemeltdoboz=36mm, font=\footnotesize, minimum height=18mm] (a) at (9.2,0) {\textbf{alkotni és bevonni}\\kép, szöveg, hang,\\párbeszéd, részvétel\\(7–12.)};
+\node[zolddoboz=82mm, font=\footnotesize, minimum height=11mm] (f) at (6.9,-2.6) {\textbf{felelősen dönteni} – felügyelet, etika, szabályozás (13–14.)};
+\node[liladoboz=36mm, font=\footnotesize, minimum height=18mm] (me) at (13.8,0) {\textbf{mérni és tanulni}\\szövegelemzés,\\KPI, kísérlet\\(15–16.)};
+\draw[nyil] (m)--(k); \draw[nyil] (k)--(a); \draw[nyil] (a)--(me);
+\draw[nyilv] (f.north -| a) -- (a.south); \draw[nyilv] (f.north -| k) -- (k.south); \draw[nyilv] (f.east) -| (me.south);
+\draw[nyilv, szaggatott] (me.north) -- ++(0,0.7) -| node[pos=0.25, above, font=\scriptsize, text=peSzurke] {új kérdések} (k.north);
+\node[sotetdoboz=60mm] at (6.9,-4.2) {emberi, hiteles, hatékony kommunikáció};
+\end{tikzpicture}
+\end{document}

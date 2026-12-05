@@ -1,0 +1,216 @@
+# 6. fejezet – Szintetikus perszónák és adatvezérelt közönségmodellezés
+@ sec-perszonak-fogalom
+E: Mi a perszóna?
++ Egy közönségszegmens kitalált, de valós adatokra épülő megszemélyesítése névvel, élethelyzettel, célokkal, kérdésekkel, akadályokkal.
+- Egy valódi ügyfél részletes adatlapja.
+- A célcsoport statisztikai átlaga egyetlen számban.
+- A szervezet szóvivőjének szerepe.
+= Célja, hogy a csapat egy „valódi emberre” gondoljon, ne elvont csoportra.
+
+E: Ki tette népszerűvé a perszóna módszerét a szoftvertervezésben?
++ Alan Cooper, a kilencvenes évek végén
+- Claude Shannon, az 1940-es években
+- Paul Grice, az 1970-es években
+- Eli Pariser, 2011-ben
+= A marketing és a kommunikáció később átvette a módszert.
+
+P: Párosítsd a perszóna típusát az alapjával!
+~ intuitív perszóna :: a csapat tapasztalatai és feltevései
+~ adatvezérelt perszóna :: kérdőív, interjú, webanalitika, platformadatok
+~ szintetikus perszóna :: nyelvi modell szimulálja a szegmens válaszait
+= A három típus a mögöttük álló adatok és a „megszólaltathatóság” szerint különbözik.
+
+E: Mire hasznos az intuitív perszóna a kézikönyv szerint?
++ A gondolkodás gyors és olcsó elindítására, de adatokkal ellenőrizni kell.
+- Hivatalos közönségkutatási eredményként való közlésre.
+- A szintetikus perszóna teljes helyettesítésére.
+- Jogi dokumentációra.
+= Feltevésekre épül, ezért könnyen tükrözi a csapat előítéleteit.
+
+I+: Pruitt és Adlin könyve a perszóna teljes életciklusát írta le a létrehozástól a használaton át a karbantartásig.
+= A perszóna élő dokumentum, nem egyszeri termék.
+
+I-: A szintetikus perszóna mért adatokra épül, és ezért megbízhatóbb az adatvezérelt perszónánál.
+= A szintetikus perszónánál nyelvi modell „játssza” a perszónát; a válasz a modell feltételezése, nem mérés.
+
+@ sec-perszonak-vita
+E: Mit javasoltak Argyle és munkatársai a „szilíciumminták” koncepciójával?
++ Hogy a nyelvi modelleket bizonyos emberi alcsoportok helyettesítőiként lehet vizsgálni a társadalomtudományi kutatásban.
+- Hogy a nyelvi modelleket be kell tiltani a közvélemény-kutatásban.
+- Hogy a szilíciumalapú chipek gyorsabbá teszik a kérdőívek feldolgozását.
+- Hogy a perszónákat kizárólag gépek készíthetik.
+= A modellt valódi felmérések résztvevőinek demográfiai profiljával kondicionálták.
+
+E: Mit mutattak ki Wang, Morgenstern és Dickerson?
++ A demográfiai identitást felvevő nyelvi modellek félreábrázolhatják és ellaposíthatják az identitáscsoportokat.
+- A nyelvi modellek tökéletesen visszaadják minden csoport véleményét.
+- A szintetikus perszónák jobban teljesítenek a valódi interjúknál.
+- A nyelvi modellek nem képesek perszónát felvenni.
+= A csoporton belüli sokféleség eltűnik, és sztereotípiák erősödhetnek.
+
+I+: A kézikönyv szerint Argyle és Wang álláspontja nem feltétlenül zárja ki egymást: a szintetikus minták egyes feladatokban használhatók, másokban félrevezetők.
+= Nagy, jól dokumentált csoportok átlagos véleményének becslésében jobban, kisebb csoportoknál rosszabbul működhetnek.
+
+E: Mi a kézikönyv szerint a szintetikus perszónával kapcsolatos legsúlyosabb hiba?
++ A szintetikus perszóna válaszait valódi közönségkutatásnak tekinteni.
+- A szintetikus perszónát előtesztre használni.
+- A szintetikus perszóna válaszait dokumentálni.
+- A szintetikus perszónát valódi emberekkel ellenőrizni.
+= A perszóna „véleménye” a modell feltételezése, nem mérés.
+
+T: Mire jó a szintetikus perszóna a kézikönyv szerint?
++ előtesztre, a nyilvánvaló hibák kiszűrésére
++ kérdések felvetésére, amelyeket valódi kutatással ellenőrizni kell
+- a valódi célcsoport megkérdezésének kiváltására
+- kutatási eredményként való idézésre
+= A fontos döntések előtt valódi emberekkel kell ellenőrizni.
+
+E: Miért különösen kockázatos a szintetikus perszóna kisebb, alulreprezentált csoportoknál?
++ Mert ezek a csoportok kevéssé szerepelnek a tanítóadatokban, így a modell sztereotip, ellaposított képet adhat róluk.
+- Mert a kisebb csoportokról nem szabad perszónát készíteni.
+- Mert a modellek nem tudnak magyarul.
+- Mert a kisebb csoportok nem használnak közösségi médiát.
+= Éppen azok maradhatnak ki, akiknek a helyzete eltér az átlagtól.
+
+I-: A kézikönyv szerint a szintetikus perszónák kérdése mára tudományosan egyértelműen eldőlt.
+= A kutatások egymásnak részben ellentmondó eredményeket hoznak; nincs egyszerű válasz.
+
+@ sec-perszonak-kartya
+T: Melyek a perszóna-kártya mezői közül valók?
++ név és egy mondatos jellemzés
++ célok és kérdések
++ akadályok
++ források
++ nyitott kérdések
+- a valódi személy telefonszáma
+= A kilenc mező: név, élethelyzet, célok és kérdések, akadályok, döntési szakasz, csatornák, mérőszám, források, nyitott kérdések.
+
+E: Mi a „nyitott kérdések” mező szerepe a perszóna-kártyán?
++ Elkülöníti az adattal alátámasztott állításokat a feltételezésektől, és kijelöli, mit kell ellenőrizni.
+- A perszóna kedvenc kérdéseit gyűjti.
+- A kártya hiányzó formázását jelzi.
+- A vezetés kérdéseit rögzíti.
+= Ami nincs alátámasztva, nem kerülhet állításként a kártyára.
+
+E: Milyen név kerülhet a perszóna-kártyára?
++ kitalált név, valós személy adatai nélkül
+- a legjellemzőbb ügyfél valódi neve
+- egy ismert közszereplő neve
+- a kártya készítőjének neve
+= Személyes adat nem kerülhet a kártyára.
+
+E: Melyik modellt említi a kézikönyv a felsőoktatási döntési szakaszok leírására?
++ Hossler és Gallagher hajlandóság–keresés–választás modelljét
+- Shannon és Weaver kommunikációs modelljét
+- a CRISP-DM-et
+- a Barcelonai Elveket
+= A döntési szakasz mező azt mutatja, hol tart a perszóna a döntésben.
+
+E: Melyik szakaszban van az egyetemi „Bence” perszóna?
++ a keresés szakaszában: két-három egyetemet hasonlít össze
+- a hajlandóság szakaszában: még nem gondolt továbbtanulásra
+- a választás szakaszában: már beiratkozott
+- már végzett hallgató
+= Legfontosabb kérdései a diploma értéke és a hallgatói élet.
+
+T: Milyen lépésekből áll a perszónakészítés gépi segítséggel?
++ az adatok összegyűjtése és anonimizálása
++ a modell szegmenseket és jellemzőket javasol forrásmegjelöléssel
++ ember ellenőrzi, hogy a javaslat az adatból következik-e
++ a nem alátámasztott elemek a nyitott kérdések közé kerülnek
+- a modell valódi személyeket keres a közösségi médiában
+= Személyes adat nem kerülhet a gépbe.
+
+I+: A kézikönyv szerint a nyelvi modell jól használható arra, hogy nagy mennyiségű strukturálatlan adatból (nyílt válaszokból, interjúátiratokból) perszónajavaslatot készítsünk.
+= A javaslatot emberi ellenőrzésnek kell követnie.
+
+I-: Ha a modell egy jellemzőt „logikusnak” talál, azt forrás nélkül is fel lehet venni a kártyára.
+= Minden állításhoz forrás kell; a forrás nélküli elem nyitott kérdés.
+
+E: Mi teszi a perszóna-kártyát az MI számára is hasznossá?
++ Ha döntési helyzetet, kérdéseket és akadályokat ír le, nem csak demográfiai átlagot.
+- Ha minél több demográfiai adatot tartalmaz.
+- Ha a perszóna fényképe is szerepel rajta.
+- Ha a kártya hosszú, összefüggő szöveg.
+= Az általános kártya általános válaszokat ad; a konkrét kártya konkrét visszajelzést.
+
+@ sec-perszonak-proba
+T: Melyek a perszóna-próba öt kérdése közül valók?
++ Kinek szól?
++ Mit kérdez?
++ Mi tartja vissza?
++ Hol éri el?
++ Mit mérünk?
+- Mennyibe kerül?
+= A próba a szöveget a perszóna szemével vizsgálja.
+
+E: Mit jelent, ha egy szöveg a perszóna egyik kérdésére sem felel?
++ Hogy a szöveg nem neki szól.
+- Hogy a perszóna-kártya hibás, és törölni kell.
+- Hogy a szöveg biztosan sikeres lesz.
+- Hogy a szöveget hosszabbítani kell.
+= A „Mit kérdez?” lépés a relevancia próbája.
+
+E: Mit kell tenni, ha egy szöveg két elsődleges perszónának is szól?
++ Két változatot kell készíteni.
+- A két perszónát össze kell vonni.
+- Az egyik perszónát törölni kell.
+- A szöveget általánosabbá kell tenni.
+= Egy szöveg, egy elsődleges perszóna.
+
+E: Mit mutatott ki a Fényudvar plakátszövegének perszóna-próbája a „helyi család” perszónára?
++ A szöveg a zenei programot hangsúlyozta, holott a családi perszóna gyakorlati kérdésekre (például árnyék, mosdó, gyerekprogram) keresett választ.
+- A szöveg tökéletesen illeszkedett a családi perszónához.
+- A családi perszóna nem használja a fesztivál csatornáit.
+- A szöveg túl rövid volt.
+= A próba megmutatta, hogy a szöveg más perszónának szólt.
+
+I+: A kézikönyv szerint a perszóna-próbát ember is el tudja végezni a kártya alapján, a nyelvi modell gyorsabbá és következetesebbé teszi.
+= A modell a kártya alapján „a perszóna szemével” olvassa a szöveget.
+
+I-: A perszóna-próba eredménye kutatási bizonyíték, amelyre a fontos döntés közvetlenül építhet.
+= Az eredmény javaslat; a fontos döntések előtt valódi emberekkel kell ellenőrizni.
+
+E: Mi a kézikönyv szerint a perszónamunka módszere egy mondatban?
++ Építs adatból, forrásolj minden állítást, jelöld, amit nem tudsz, használd előtesztre, és a fontos döntések előtt ellenőrizd valódi emberekkel.
+- Bízd a perszónák elkészítését teljesen a nyelvi modellre.
+- Készíts minél több perszónát, minél több demográfiai adattal.
+- A perszónát egyszer elkészítve soha ne változtasd.
+= A perszónák élő dokumentumok, rendszeres karbantartással.
+
+E: Hogyan tartható naprakészen egy perszóna-kártya?
++ Rendszeres frissítéssel mért adatból; a gép javasolhat, a kártya gazdája dönt.
+- Évente egyszer a nyelvi modell újraírja.
+- Soha nem kell frissíteni.
+- A közösségi oldal kommentjei alapján automatikusan.
+= A változtatásokat forrással és indoklással kell javasolni.
+
+E: Melyik mezőből derül ki a perszóna-próba „Mit mérünk?” kérdésére a válasz?
++ a mérőszám mezőből
+- a név mezőből
+- az élethelyzet mezőből
+- a nyitott kérdések mezőből
+= A mérőszám mutatja, miből látjuk, hogy elértük és meggyőztük a perszónát.
+
+I+: A perszóna-próbánál a modell ne beszéljen a perszóna nevében egyes szám első személyben, hanem a kártya alapján elemezzen.
+= Így elkerülhető, hogy a gépi szerepjáték valódi véleménynek hasson.
+
+@ sec-perszonak-fogalom
+E: Mi a perszóna fő célja a tervezésben?
++ Hogy a csapat egy konkrét, valós adatokra épülő „emberre” gondoljon, ne elvont statisztikai csoportra.
+- Hogy a csapat kitalált történetekkel szórakoztassa a közönséget.
+- Hogy a valódi ügyfelek adatait egy helyen tárolják.
+- Hogy a hirdetések célzását automatizálják.
+= A perszóna a közönségről való közös gondolkodás eszköze.
+
+@ sec-perszonak-vita
+E: Hogyan érdemes bemutatni egy vezetőnek a szintetikus perszónák „véleményét”?
++ Hipotézisként, amelyet valódi kutatással kell ellenőrizni.
+- Reprezentatív felmérés eredményeként.
+- A célcsoport hivatalos álláspontjaként.
+- Egyáltalán nem szabad bemutatni.
+= A gépi válasz feltevés, nem mérés.
+
+@ sec-perszonak-kartya
+I+: A perszóna-kártya akkor hasznos, ha minden állítása mögött ott van a forrás, és világosan jelzi, mit nem tudunk.
+= A forrás és a nyitott kérdések teszik ellenőrizhetővé a kártyát.

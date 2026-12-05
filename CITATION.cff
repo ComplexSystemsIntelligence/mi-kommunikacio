@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Ha a művet felhasználod, kérlek, így hivatkozz rá. / If you use this work, please cite it as below."
+title: "MI a kommunikációban – kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint kommunikációs technika"
+abstract: >-
+  Nyílt hozzáférésű magyar nyelvű kézikönyv és gyakorlati útmutató kommunikációs szakembereknek és
+  mesterszakos hallgatóknak arról, hogyan alakítja át a mesterséges intelligencia a kommunikációt:
+  MI-közvetített kommunikáció, a hang egységesedése és az egyediség megőrzése, generatív
+  keresőoptimalizálás, információigény és MI-érettség, perszónák, vizuális és szöveges alkotás,
+  szintetikus média, chatbotok, személyre szabás, bevonás, ágensek, etika és AI Act, szövegelemzés
+  és mérés. Tizenhat böngészős alkalmazással, négy Colab-notebookkal, huszonhét skillel,
+  projektbankkal, órai diasorokkal és tesztekkel.
+authors:
+  - family-names: Abonyi
+    given-names: János
+    email: "janos@abonyilab.com"
+    affiliation: "Pannon Egyetem / University of Pannonia"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/ComplexSystemsIntelligence/mi-kommunikacio"
+url: "https://complexsystemsintelligence.github.io/mi-kommunikacio/"
+keywords:
+  - AI-mediated communication
+  - generative AI
+  - strategic communication
+  - data science
+  - prompting
+  - AI Act
+  - textbook
+preferred-citation:
+  type: book
+  title: "MI a kommunikációban – kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint kommunikációs technika"
+  authors:
+    - family-names: Abonyi
+      given-names: János
+      affiliation: "Pannon Egyetem / University of Pannonia"
+  year: 2026
+  publisher:
+    name: "Pannon Egyetem"
+    city: "Veszprém"
+  languages:
+    - hu
+  url: "https://complexsystemsintelligence.github.io/mi-kommunikacio/"
+  license: CC-BY-NC-SA-4.0

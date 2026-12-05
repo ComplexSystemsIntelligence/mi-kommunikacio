@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KPI-piramis és A/B-teszt kiértékelő</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>KPI-piramis és A/B-teszt kiértékelő</h1><p>MI a kommunikációban – 16. gyakorlat. Mutatók a hatáslánc szintjein, valamint egy A/B-teszt kiértékelése és mintanagyság-becslése.</p></header>
+<main>
+<div class="kartya"><h2>1. KPI-rendszer</h2><div id="lap"></div></div>
+<div class="kartya eredmeny"><h2>Lefedettség és előrehaladás</h2><div id="kpi"></div></div>
+<div class="racs szeles"><div class="kartya"><h2>2. A/B-teszt kiértékelése</h2><div class="racs"><div><label>A: címzettek / látogatók</label><input type="number" id="na" value="2000"><label>A: konverziók (megnyitás, kattintás…)</label><input type="number" id="ka" value="440"></div><div><label>B: címzettek / látogatók</label><input type="number" id="nb" value="2000"><label>B: konverziók</label><input type="number" id="kb" value="520"></div></div><div id="ab"></div></div>
+<div class="kartya"><h2>3. Mintanagyság-becslés</h2><label>kiinduló arány (%)</label><input type="number" id="p0" value="22"><label>kimutatni kívánt különbség (százalékpont)</label><input type="number" id="mde" value="3"><p class="megj">95%-os szignifikancia, 80%-os statisztikai erő, kétoldali próba.</p><div id="mn"></div></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const SZ=['input','output','átvétel','kimenet','hatás'];
+munkalap({id:'lap',kulcs:'kpi',oszlopok:[{n:'szint',cim:'szint',tipus:'select',opciok:SZ},{n:'mut',cim:'mutató'},{n:'kiindulo',cim:'kiinduló érték',tipus:'num'},{n:'cel',cim:'cél',tipus:'num'},{n:'akt',cim:'aktuális',tipus:'num'},{n:'forras',cim:'adatforrás'}],
+ peldak:{'beiskolázási kampány':[{szint:'input',mut:'szakbemutató videók száma',kiindulo:0,cel:20,akt:14,forras:'belső nyilvántartás'},{szint:'output',mut:'videóelérés a 17–19 évesek körében',kiindulo:40000,cel:90000,akt:71000,forras:'platformanalitika'},{szint:'átvétel',mut:'átlagos olvasási idő a szakoldalakon (mp)',kiindulo:48,cel:70,akt:61,forras:'webanalitika'},{szint:'kimenet',mut:'nyílt napi regisztrációk',kiindulo:850,cel:1100,akt:960,forras:'regisztrációs rendszer'},{szint:'hatás',mut:'első helyes jelentkezők',kiindulo:2100,cel:2300,akt:'',forras:'felvételi statisztika'}]},valtozas:kpi});
+function kpi(s){const fed=SZ.map(z=>[z,s.filter(r=>r.szint===z).length]);let t='<p>'+fed.map(([z,n])=>`${z}: ${n?'<span class="ok">'+n+'</span>':'<span class="hiba">0</span>'}`).join(' · ')+'</p>';
+ const sor=s.filter(r=>isFinite(szam(r.kiindulo))&&isFinite(szam(r.cel))&&isFinite(szam(r.akt))&&szam(r.cel)!==szam(r.kiindulo));
+ if(sor.length)oszlopdiagram($('kpi'),sor.map(r=>({nev:r.mut.slice(0,34),ertek:Math.max(0.1,100*(szam(r.akt)-szam(r.kiindulo))/(szam(r.cel)-szam(r.kiindulo))),felirat:Math.round(100*(szam(r.akt)-szam(r.kiindulo))/(szam(r.cel)-szam(r.kiindulo)))+'%'})),{balmargo:240,vonal:100,vonalcimke:'cél'});else $('kpi').innerHTML='';
+ $('kpi').insertAdjacentHTML('afterbegin',t+(fed[3][1]+fed[4][1]===0?'<p class="hiba">Nincs kimeneti vagy hatásmutató: a rendszer a hiúsági mutatóknál ragadhat.</p>':''));}
+function Phi(z){const t=1/(1+0.2316419*Math.abs(z)),d=0.3989423*Math.exp(-z*z/2);const p=d*t*(0.3193815+t*(-0.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p;}
+function ab(){const na=szam($('na').value),ka=szam($('ka').value),nb=szam($('nb').value),kb=szam($('kb').value);if(!(na>0&&nb>0&&ka>=0&&kb>=0&&ka<=na&&kb<=nb)){$('ab').innerHTML='<p class="hiba">Ellenőrizd a számokat.</p>';return;}
+ const pa=ka/na,pb=kb/nb,d=pb-pa,se=Math.sqrt(pa*(1-pa)/na+pb*(1-pb)/nb),p=(ka+kb)/(na+nb),se0=Math.sqrt(p*(1-p)*(1/na+1/nb)),z=d/se0,pv=2*(1-Phi(Math.abs(z)));
+ $('ab').innerHTML=`<table><tr><td>A arány</td><td class="szam">${fmt(100*pa,3)}%</td></tr><tr><td>B arány</td><td class="szam">${fmt(100*pb,3)}%</td></tr><tr><td>különbség (B − A)</td><td class="szam"><b>${fmt(100*d,3)} százalékpont</b></td></tr><tr><td>95%-os konfidenciaintervallum</td><td class="szam">${fmt(100*(d-1.96*se),3)} … ${fmt(100*(d+1.96*se),3)} százalékpont</td></tr><tr><td>z-érték / p-érték (kétoldali)</td><td class="szam">${fmt(z,3)} / ${pv<0.001?'< 0,001':fmt(pv,2)}</td></tr></table>`+(pv<0.05?'<p class="ok">A különbség 5%-os szinten statisztikailag szignifikáns. Gyakorlatilag is jelentős?</p>':'<p class="hiba">A különbség nem szignifikáns: nem dönthető el, hogy valódi-e.</p>')+'<p class="megj">Feltétel: véletlen besorolás, egyidejű futás, előre rögzített időtartam és egyetlen fő mutató.</p>';}
+function mn(){const p0=szam($('p0').value)/100,m=szam($('mde').value)/100,p1=p0+m;if(!(p0>0&&p0<1&&m>0&&p1<1)){$('mn').innerHTML='';return;}const za=1.959964,zb=0.841621,pb=(p0+p1)/2;const n=Math.ceil(Math.pow(za*Math.sqrt(2*pb*(1-pb))+zb*Math.sqrt(p0*(1-p0)+p1*(1-p1)),2)/(m*m));$('mn').innerHTML=`<p>Csoportonként szükséges minta: <span class="nagyszam">${n.toLocaleString('hu-HU')}</span></p><p class="megj">Összesen ${(2*n).toLocaleString('hu-HU')} fő. Kisebb különbség kimutatásához sokkal nagyobb minta kell.</p>`;}
+['na','ka','nb','kb'].forEach(i=>$(i).oninput=ab);['p0','mde'].forEach(i=>$(i).oninput=mn);ab();mn();
+</script></body></html>

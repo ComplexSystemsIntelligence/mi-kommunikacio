@@ -1,0 +1,52 @@
+# Magyar–angol fogalomtár {#sec-fogalomtar}
+
+A fogalomtár a könyvben használt szakkifejezések magyar alakját, angol megfelelőjét és rövid magyarázatát adja. Ahol a magyar szaknyelv még nem állapodott meg, a leginkább elterjedt alakot választottuk.
+
+| Magyar | Angol | Rövid magyarázat |
+|:--|:--|:--|
+| A/B-teszt | A/B test, online controlled experiment | Véletlenszerűen kiosztott változatok összevetése egy mutatón ([-@sec-meres]. fejezet). |
+| ágens (MI-ágens) | AI agent | Célt kapó, eszközöket használó, önállóan lépéseket végrehajtó rendszer ([-@sec-agensek]. fejezet). |
+| ajánlórendszer | recommender system | Tartalmakat vagy termékeket rangsoroló, ajánló algoritmus ([-@sec-szemelyre-szabas]. fejezet). |
+| algoritmikus hűség | algorithmic fidelity | Annak mértéke, hogy egy modell mennyire adja vissza egy emberi csoport válaszmintázatait ([-@sec-perszonak]. fejezet). |
+| algoritmikus torzítás | algorithmic bias | Csoportok szerint szisztematikusan méltánytalan eredmény ([-@sec-etika]. fejezet). |
+| alt szöveg | alternative text, alt text | A kép szöveges leírása a képernyőolvasók számára ([-@sec-vizualis]. fejezet). |
+| átadási térkép | delegation map | Feladatok besorolása kockázat és szabályozottság szerint az ágensre bízhatóság eldöntéséhez ([-@sec-agensek]. fejezet). |
+| átvétel (mérési szint) | outtake | Amit a közönség befogadott az üzenetből ([-@sec-meres]. fejezet). |
+| bevonódás | engagement | A közönség aktív kapcsolata a tartalommal vagy a szervezettel ([-@sec-bevonas]. fejezet). |
+| chatbot | chatbot, conversational agent | Párbeszédet folytató program ([-@sec-chatbotok]. fejezet). |
+| CRISP-DM | Cross-Industry Standard Process for Data Mining | Hatszakaszos adatelemzési folyamatmodell ([-@sec-informacioigeny]. fejezet). |
+| deepfake | deepfake | Valódinak tűnő, MI-vel létrehozott vagy manipulált kép-, hang- vagy videótartalom ([-@sec-generativ-media]. fejezet). |
+| diffúziós modell | diffusion model | Zajból lépésenként képet előállító generatív modell ([-@sec-vizualis]. fejezet). |
+| egységesedés | homogenization | A gépi segítséggel készült tartalmak sokféleségének csökkenése ([-@sec-egyediseg]. fejezet). |
+| érettségi modell | maturity model | Képességek fejlettségét szintekben és dimenziókban leíró keret ([-@sec-erettseg]. fejezet). |
+| érzelmi MI, affektív számítástechnika | affective computing | Érzelmek felismerésével, szimulálásával foglalkozó terület ([-@sec-bevonas]. fejezet). |
+| figyelmi mechanizmus | attention | A transzformer kulcseleme, amely a szövegkörnyezet fontos részeit súlyozza ([-@sec-szovegiras]. fejezet). |
+| generatív keresőoptimalizálás | generative engine optimization (GEO) | A láthatóság javítása a generatív keresők válaszaiban ([-@sec-gepen-at]. fejezet). |
+| hallucináció | hallucination | A nyelvi modell magabiztos, de valótlan állítása ([-@sec-szovegiras]. fejezet). |
+| hangulatelemzés | sentiment analysis | A szöveg értékelő hangnemének osztályozása ([-@sec-szovegelemzes]. fejezet). |
+| hangkorpusz | voice corpus | A szervezet jellemző, ember által írt szövegeinek mintagyűjteménye ([-@sec-egyediseg]. fejezet). |
+| hazug osztalék | liar's dividend | A valódi felvételek hamisnak minősítésének lehetősége a deepfake-ek korában ([-@sec-generativ-media]. fejezet). |
+| információigény | information need | A döntésekhez szükséges kérdések összessége ([-@sec-informacioigeny]. fejezet). |
+| játékosítás | gamification | Játékelemek alkalmazása nem játékos környezetben ([-@sec-bevonas]. fejezet). |
+| kimenet (mérési szint) | outcome | A közönségben bekövetkezett változás ([-@sec-meres]. fejezet). |
+| kontextusablak | context window | A modell által egyszerre feldolgozható szöveg mérete ([-@sec-szovegiras]. fejezet). |
+| KPI | key performance indicator | Kulcs teljesítménymutató ([-@sec-meres]. fejezet). |
+| márkahang | brand voice | A szervezet állandó kommunikációs személyisége ([-@sec-egyediseg]. fejezet). |
+| MI-közvetített kommunikáció | AI-mediated communication (AI-MC) | Emberek közötti kommunikáció, amelyben gép módosítja, kiegészíti vagy létrehozza az üzenetet ([-@sec-aimc]. fejezet). |
+| MI-jártasság | AI literacy | Az MI-rendszerek megértéséhez és felelős használatához szükséges tudás ([-@sec-etika]. fejezet). |
+| modellösszeomlás | model collapse | A saját kimeneteken tanított modellek minőségromlása ([-@sec-egyediseg]. fejezet). |
+| nagy nyelvi modell | large language model (LLM) | Hatalmas szövegmennyiségen tanított, szöveget generáló neurális hálózat ([-@sec-szovegiras]. fejezet). |
+| perszóna | persona | Közönségszegmens adatokra épülő megszemélyesítése ([-@sec-perszonak]. fejezet). |
+| prompt | prompt | A generatív modellnek adott utasítás és szövegkörnyezet ([-@sec-gepen-at]. fejezet). |
+| promptinjekció | prompt injection | A feldolgozott tartalomba rejtett, a modellt eltérítő utasítás ([-@sec-agensek]. fejezet). |
+| részvételi kultúra | participatory culture | A közönség aktív alkotói és terjesztői szerepe ([-@sec-bevonas]. fejezet). |
+| szándék | intent | Amit a felhasználó egy üzenettel el akar érni ([-@sec-chatbotok]. fejezet). |
+| szilíciumminta | silicon sample | Nyelvi modellel szimulált válaszadói minta ([-@sec-perszonak]. fejezet). |
+| szintetikus média | synthetic media | Gépi úton előállított vagy átalakított médiatartalom ([-@sec-generativ-media]. fejezet). |
+| szűrőbuborék | filter bubble | A személyre szabás miatti látókörszűkülés ([-@sec-szemelyre-szabas]. fejezet). |
+| témafeltárás | topic modeling | Témák feltárása szöveggyűjteményben előre megadott kategóriák nélkül ([-@sec-szovegelemzes]. fejezet). |
+| token | token | Szó vagy szórészlet, a nyelvi modell alapegysége ([-@sec-szovegiras]. fejezet). |
+| validálás | validation | Az automatikus elemzés összevetése kézzel kódolt mintával ([-@sec-szovegelemzes]. fejezet). |
+| visszakereséssel kiegészített generálás | retrieval-augmented generation (RAG) | A válasz hiteles dokumentumokból kikeresett részletekre épül ([-@sec-chatbotok]. fejezet). |
+
+: Magyar–angol fogalomtár {#tbl-fogalomtar}

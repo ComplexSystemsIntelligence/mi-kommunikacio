@@ -1,0 +1,217 @@
+# 16. fejezet – Mérés, elemzés és optimalizálás
+@ sec-meres-alapelvek
+E: Melyik szervezet gondozza a Barcelonai Elveket?
++ az AMEC, a kommunikációs mérés nemzetközi szakmai szervezete
+- az Európai Bizottság
+- az UNESCO
+- a Google
+= A 3.0-s változat 2020-ban jelent meg, hét elvvel.
+
+T: Melyek a Barcelonai Elvek 3.0 közül valók?
++ a mérés kiindulópontja a célok kitűzése
++ a kimeneteket és a hatásokat kell mérni, nem csak az outputokat
++ kvalitatív és kvantitatív elemek egyaránt kellenek
++ a hirdetésiérték-egyenérték (AVE) nem a kommunikáció értéke
+- a követők száma a legfontosabb mutató
+= A hét elv a tisztességes, átlátható, megbízható mérés keretét adja.
+
+E: Mit számol ki a hirdetésiérték-egyenérték (AVE)?
++ Mennyibe került volna egy sajtómegjelenés, ha hirdetési díjat fizettünk volna érte.
+- A kommunikáció valódi hatását a közönségre.
+- A hirdetések átkattintási arányát.
+- A szervezet hirdetési költségvetését.
+= A szakma ma egyöntetűen elutasítja, mert a hatást nem méri.
+
+I+: A Barcelonai Elvek szerint a mérésnek minden releváns csatornát át kell fognia, és tisztességesnek, átláthatónak, megbízhatónak kell lennie.
+= Ez a hatodik és a hetedik elv.
+
+I-: A Barcelonai Elvek szerint a hirdetési egyenérték (AVE) jó mérőszáma a sajtókapcsolatok értékének.
+= Az ötödik elv kifejezetten kimondja, hogy az AVE nem a kommunikáció értéke.
+
+E: Miért kell a mérésbe az érintetteket, a társadalmat és a szervezetet is bevonni a Barcelonai Elvek szerint?
++ Mert a kommunikáció hatása nemcsak a szervezetnél, hanem az érintetteknél és a társadalomban is jelentkezik.
+- Mert így olcsóbb a mérés.
+- Mert a szabályozás előírja.
+- Mert így több adat gyűlik össze.
+= Ez a harmadik elv.
+
+@ sec-meres-kpi
+E: Mi a jó KPI a kézikönyv szerint?
++ Konkrét célhoz kapcsolódik, mérhető, összehasonlítható egy kiinduló értékkel, és változása döntést vagy cselekvést indít el.
+- Bármely mérőszám, amely egy riportban jól mutat.
+- A legkönnyebben mérhető szám.
+- Mindig a követők száma.
+= Key performance indicator: kulcs teljesítménymutató.
+
+P: Párosítsd a KPI-szintet a kérdésével!
+~ input :: mit tettünk bele?
+~ output :: mit hoztunk létre, kihez jutott el?
+~ átvétel (outtake) :: mit fogadott be a közönség?
+~ kimenet (outcome) :: mi változott a közönség tudásában, attitűdjében, viselkedésében?
+~ hatás (impact) :: mi változott a szervezet céljai szempontjából?
+= A felsőbb szintek közelebb állnak a célhoz, de nehezebben mérhetők.
+
+E: Mi történik a KPI-szinteken felfelé haladva?
++ Egyre közelebb kerülnek a valódi célhoz, de egyre nehezebben mérhetők, és egyre nehezebb a változást a kommunikációnak tulajdonítani.
+- Egyre könnyebben mérhetők.
+- Egyre távolabb kerülnek a céltól.
+- Minden szint egyformán mérhető.
+= Ezért kell minden szinten mérni.
+
+E: Melyik KPI-szinthez tartozik a „megjelenések száma, elérés, megtekintés”?
++ output
+- input
+- kimenet
+- hatás
+= Az output azt méri, mit hoztunk létre, és kihez jutott el.
+
+E: Melyik KPI-szinthez tartozik a „jelentkezések száma egy szakra” egy beiskolázási kampányban?
++ kimenet vagy hatás
+- input
+- output
+- átvétel
+= A közönség viselkedésének változása, amely a szervezet céljához közel áll.
+
+E: Mik a „hiúsági mutatók” (vanity metrics)?
++ Könnyen mérhető, jól mutató számok (követők, megjelenések, lájkok), amelyek önmagukban nem mutatják, elérte-e a kommunikáció a célját.
+- A vezetők személyes népszerűségi mutatói.
+- A hamisított statisztikák.
+- A hirdetési költségek.
+= A követőszám nőhet úgy, hogy a cél felé semmi nem mozdul.
+
+I+: A kézikönyv szerint egy jó KPI-rendszer minden szinten tartalmaz mutatót, kiinduló értékkel és céllal.
+= Az egyetemi beiskolázási kampány példája inputtól a hatásig mér.
+
+I-: A követők száma önmagában jó KPI egy beiskolázási kampányhoz.
+= Hiúsági mutató; a jelentkezések vagy a szakoldalak látogatottsága közelebb áll a célhoz.
+
+@ sec-meres-ab
+E: Miért a kommunikáció egyik legerősebb mérési eszköze az A/B-teszt?
++ Mert a véletlen besorolás miatt oksági következtetést tesz lehetővé.
+- Mert mindig nagy különbséget mutat ki.
+- Mert nem kell hozzá adat.
+- Mert a nyelvi modell végzi el.
+= A két csoport csak a tesztelt elemben különbözik.
+
+T: Melyek a jó A/B-teszt lépései?
++ hipotézis és egyetlen fő mutató
++ mintanagyság előzetes meghatározása
++ véletlen besorolás és egyidejűség
++ rögzített időtartam és kiértékelés
+- az eredmény naponkénti ellenőrzése és leállítás az első szignifikáns napon
+= A folyamatos „belekukucskálás” növeli a téves riasztások arányát.
+
+E: A Kovászház tárgysortesztjében az A változat 2000-ből 440, a B változat 2000-ből 520 megnyitást ért el. Mekkora a különbség?
++ 4 százalékpont
+- 80 százalékpont
+- 18 százalékpont
+- 0,4 százalékpont
+= 22,0% és 26,0% különbsége 4 százalékpont; relatív javulásként mintegy 18%.
+
+S: A Kovászház tárgysortesztjében mekkora a B változat megnyitási aránya százalékban?
+> 26 ± 0,1 %
+= 520 / 2000 = 0,26.
+
+S: A Kovászház tárgysortesztjében mekkora a különbség 95%-os konfidenciaintervallumának alsó határa százalékpontban?
+> 1,4 ± 0,1 százalékpont
+= A különbség standard hibája kb. 1,35 százalékpont, így az intervallum kb. 1,4–6,6 százalékpont.
+
+E: Mit jelent, hogy a különbség 95%-os konfidenciaintervalluma nem tartalmazza a nullát?
++ Hogy 5%-os szinten elvethető az a feltevés, hogy a két változat egyforma.
+- Hogy a B változat biztosan 4 százalékponttal jobb.
+- Hogy a teszt hibás.
+- Hogy több mintára van szükség.
+= Az intervallum a hatás valószínű nagyságát is mutatja.
+
+E: Mi a „több teszt, több hamis találat” hiba lényege?
++ Ha egyszerre sok változatot vagy mutatót tesztelünk, a véletlen miatt nagy valószínűséggel lesz köztük „szignifikáns” eredmény akkor is, ha nincs valódi különbség.
+- Ha több tesztet futtatunk, mindegyik pontosabb lesz.
+- Ha több tesztet futtatunk, a közönség megzavarodik.
+- A több teszt mindig drágább.
+= Húsz független tesztből átlagosan egy 5%-os szinten véletlenül „szignifikáns”.
+
+I+: Egy reális, kis különbség kimutatásához meglepően nagy minta kell.
+= 22%-ról 24%-ra javulás kimutatásához csoportonként nagyjából hétezer címzett kellene.
+
+I-: Az A/B-teszt eredményét úgy kell értékelni, hogy naponta megnézzük, és az első szignifikáns napon leállítjuk.
+= Ez a téves riasztások arányát sokszorosára növeli; a teszt időtartamát előre rögzíteni kell.
+
+E: Melyik egyetlen fő mutatót érdemes választani egy hírlevél-tárgysor tesztjéhez?
++ a megnyitási arányt
+- a hírlevél hosszát
+- a feladó nevét
+- a hírlevél költségét
+= A tárgysor elsősorban a megnyitásra hat.
+
+@ sec-meres-elorejelzes
+E: Mire felel az előrejelző elemzés a kommunikációban?
++ Főként tervezési kérdésekre: hány látogató, jegy, jelentkező várható, és mikor kell beavatkozni.
+- Arra, mi történt a múltban.
+- Arra, miért történt valami.
+- Arra, ki a felelős egy hibáért.
+= Az elemzés négy szintje közül az előrejelző.
+
+E: Hogyan kell közölni egy előrejelzést a kézikönyv szerint?
++ Tartományként, a bizonytalanság megjelölésével, például „90%-os valószínűséggel 9500 és 12 000 között”.
+- Egyetlen pontos számként.
+- Csak szövegesen, számok nélkül.
+- Egyáltalán nem kell közölni.
+= Az egyetlen szám hamis biztonságérzetet kelt.
+
+I+: A kézikönyv szerint a nyelvi modellek önmagukban nem megbízható előrejelzők; az előrejelzést kódban, adatból kell készíteni.
+= A modell megírhatja a kódot, de a számítást a kód végzi.
+
+E: Mit mutatott a Fényudvar előrejelzése hat héttel a fesztivál előtt?
++ Az eladások a tavalyi szint 80%-án álltak, és a végső jegyszám valószínűleg a kapacitás 85–95%-a lesz, ezért célzott kampánykört indítottak.
+- A jegyek már mind elfogytak.
+- Az előrejelzés szerint a fesztivált le kell mondani.
+- Az előrejelzés semmilyen döntést nem támogatott.
+= Két héttel később az előrejelzés frissült, és követték a kampány hatását.
+
+E: Miért kell az előrejelzést rendszeresen frissíteni?
++ Mert új adatok érkeznek, és a beavatkozások (például egy kampány) hatása így követhető.
+- Mert a régi előrejelzés jogilag érvénytelen.
+- Mert a szoftver lejár.
+- Mert a közönség elfelejti.
+= Az előrejelzés döntéstámogató eszköz, nem egyszeri jóslat.
+
+@ sec-meres-riport
+T: Milyen szabályokat kell követni, ha nyelvi modellel készíttetünk riportot vagy dashboardot?
++ a számolás kódban történjen
++ hiányzó adat: jelzés, nem becslés
++ az időszak és az oszlopok ellenőrzése
++ személyes adat nem kerülhet a riportba
+- a modell becsülje meg a hiányzó számokat
+= A számolást kódra, az értelmezést emberre kell bízni.
+
+E: Mit tegyen a riport, ha egy export hiányzik, vagy egy mutató nem számolható?
++ Jelezze („n. a.”), ne becsülje.
+- Becsülje meg a korábbi időszak alapján, jelölés nélkül.
+- Hagyja ki a mutatót szó nélkül.
+- Írjon be egy kerek számot.
+= A becsült szám hamis képet ad a döntéshozónak.
+
+E: Milyen a jó kommunikációs riport a kézikönyv szerint?
++ Rövid, a célokhoz igazodik, összeveti a mutatókat a kiinduló és a célértékkel, és értelmezést és javaslatot is ad.
+- Minél hosszabb, minél több ábrával.
+- Csak számokat tartalmaz, értelmezés nélkül.
+- A nyelvi modell által írt, ellenőrizetlen szöveg.
+= A riport a döntést szolgálja.
+
+I+: A mai MI-asszisztensek többsége képes kódot írni és futtatni, ezért a riport számait kódban lehet számoltatni.
+= Ez a megbízható riport alapja.
+
+E: Mi a kommunikációs mérés módszere egy mondatban?
++ A célból indulj ki, minden szinten mérj, oksági kérdésre A/B-tesztet használj, az előrejelzés bizonytalanságát mutasd meg, és a riportban a számolást bízd kódra, az értelmezést emberre.
+- Mérd a követők számát, és ez elég.
+- Bízd a mérést teljesen a nyelvi modellre.
+- Használj hirdetési egyenértéket a sajtómegjelenések értékelésére.
+= A módszer öt eleme: célok, KPI-rendszer, A/B-teszt, előrejelzés, riport.
+
+@ sec-meres-kpi
+E: Melyik KPI-szinthez tartozik a „szakoldalak látogatottsága és a letöltött tájékoztatók száma” egy beiskolázási kampányban?
++ átvétel (outtake)
+- input
+- output
+- hatás
+= Az átvétel azt méri, mit fogadott be a közönség.

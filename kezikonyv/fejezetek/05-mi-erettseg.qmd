@@ -1,0 +1,153 @@
+# MI-érettség a kommunikációs szervezetben {#sec-erettseg}
+
+![](../abrak/gen/terkep-05.svg){width=100%}
+
+Az MI nem kapcsoló, amelyet egy szervezet egyszer felkapcsol, és onnantól minden másképp működik. Fejlődési út, amelyen a szervezetek különböző pontokon állnak. Az egyik kommunikációs csapatban néhány munkatárs a saját fiókjával, szabályok nélkül kísérletezik. A másikban közös eszközök, közös tudásbázis és rögzített jóváhagyási rend van. A harmadikban az MI már a mérés, a tervezés és a gyártás minden lépésébe beépült. Ugyanaz a projekt az egyik helyen sikeres, a másikon kudarcot vall, mert a szervezet nem volt rá felkészülve. Ez a fejezet az érettségi modelleket mutatja be, amelyekkel felmérhető, hol tart egy szervezet, és merre érdemes lépnie.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- elmagyarázni, mire valók az érettségi modellek, és mik a korlátaik;
+- összehasonlítani három elterjedt MI-érettségi keretet (Gartner, MITRE, OWASP AIMA);
+- egy kommunikációs szervezet MI-érettségét felmérni a stratégia, a szervezet, az emberek, az adatok, a technológia, a felelős használat és az eredmények dimenzióiban;
+- a felmérés eredményéből a következő lépéseket meghatározni;
+- felismerni, miért nem a technológia a leggyakoribb szűk keresztmetszet.
+:::
+
+Először azt tisztázzuk, mit mér egy érettségi modell, és mit nem, mert a modellek könnyen önigazoló pontszámgyártássá válhatnak. Ezután három elterjedt keretet hasonlítunk össze. Végül egy kommunikációs szervezetekre szabott felmérési szempontrendszert mutatunk be, amely a gyakorlati útmutató önértékelő alkalmazásának alapja.
+
+## Mit mér egy érettségi modell? {#sec-erettseg-mit}
+
+::: {.fogalom title="Érettségi modell"}
+Az **érettségi modell** (*maturity model*) egy szervezet képességeinek fejlettségét írja le egymásra épülő szintekben és tartalmi dimenziókban. Célja, hogy a szervezet felmérje jelenlegi helyzetét, kijelölje a kívánt célállapotot, és a kettő közötti hiányokból fejlesztési sorrendet alakítson ki.
+:::
+
+Az érettségi modellek a szoftverfejlesztésből (a CMM, majd a CMMI modellcsaládból) terjedtek el, és ma szinte minden szervezeti képességre létezik ilyen. Közös bennük, hogy **szinteket** (a kezdetlegestől az optimalizáltig) és **dimenziókat** (stratégia, szervezet, adat, technológia stb.) különböztetnek meg. Közös gyengeségük is van: könnyen válnak öncélúvá. Egy szervezet a magasabb pontszám kedvéért dokumentumokat gyárt, ahelyett hogy valódi képességet építene. Az érettségi felmérés ezért akkor hasznos, ha **beszélgetést indít** a szervezetben: mit tudunk, mit nem, mi akadályoz. Egy évente egyszer kitöltött kérdőív ezt nem pótolja.
+
+::: {.hiba title="Az érettség mint verseny"}
+Az érettségi szint nem verseny, és nem kell minden dimenzióban a legmagasabb szintre törekedni. Egy háromfős kommunikációs csapatnak nincs szüksége ugyanarra az MI-irányítási rendszerre, mint egy nagyvállalatnak. A MITRE modell készítői maguk is hangsúlyozzák, hogy nem minden szervezetnek kell minden területen a legfelső szintet elérnie [@mitre2023aimm]. A cél az, hogy a szervezet a saját feladataihoz illő szinten legyen, és a dimenziók ne legyenek nagyon kiegyensúlyozatlanok. Kockázatos például, ha a technológia fejlett, a felelős használat szabályai viszont hiányoznak.
+:::
+
+## Három keret összevetése {#sec-erettseg-keretek}
+
+### A Gartner-modell {#sec-erettseg-gartner}
+
+A Gartner elemzőcég MI-érettségi modellje ötszintű skálát használ, amely a tudatosság szintjétől (*awareness*) az aktív kísérletezésen, a működésbe épülésen és a rendszerszintű alkalmazáson át az átalakító (*transformational*) szintig terjed, és az értékelést hét területen végzi [@gartner2025aimm]. A modell vezetői szemléletű: azt kérdezi, mennyire épül be az MI a szervezet stratégiájába és értékteremtésébe. Előnye a könnyen kommunikálható szintskála, korlátja, hogy a részletes értékelési eszköz csak előfizetőknek érhető el.
+
+### A MITRE-modell {#sec-erettseg-mitre}
+
+A MITRE kutatószervezet MI-érettségi modellje és a hozzá tartozó szervezeti értékelő eszköz nyilvános és részletesen dokumentált [@mitre2023aimm]. A modell hat pillérre épül: az etikus, méltányos és felelős használatra; a stratégiára és az erőforrásokra; a szervezetre; a technológiai feltételekre; az adatokra; valamint a teljesítményre és az alkalmazásra. A pillérek összesen húsz dimenzióra bomlanak, a szinteket pedig a kezdetitől (*initial*) az optimalizáltig (*optimized*) terjedő ötfokú skála írja le. Erőssége, hogy a felelős használatot önálló pillérként, a többivel egyenrangúan kezeli, és a felmérést csapatmunkaként, több szerepkör bevonásával javasolja elvégezni.
+
+### Az OWASP AIMA {#sec-erettseg-owasp}
+
+Az OWASP nyílt biztonsági közösség MI-érettségi felmérése (*AI Maturity Assessment*, AIMA) 2025 augusztusában jelent meg 1.0-s változatban [@owasp2025aima]. Az OWASP korábbi, szoftverbiztonsági érettségi modelljére épül, és az MI teljes életciklusát nyolc értékelési területre bontja. Ezek között szerepel a felelős MI, az irányítás, az adatkezelés és az adatvédelem, valamint a tervezés, a megvalósítás, az ellenőrzés és az üzemeltetés életciklus-területei. A modell a biztonság, a megbízhatóság és a megfelelőség szemszögéből közelít, ezért elsősorban az MI-rendszereket fejlesztő vagy üzemeltető szervezeteknek készült. Egy kommunikációs csapat számára a felelős MI, az irányítás és az adatvédelem területei közvetlenül hasznosak.
+
+::: {.kitekintes title="Egy pontosítás a tantárgyi tematikához"}
+A tantárgy tervezési anyagai az OWASP AIMA öt területéről szólnak. Az 1.0-s változat azonban nyolc értékelési területet határoz meg [@owasp2025aima]. A gyorsan változó keretrendszereknél mindig az aktuális, hivatalos változatot kell alapul venni.
+:::
+
+| Szempont | Gartner | MITRE | OWASP AIMA |
+|:--|:--|:--|:--|
+| Szemlélet | Vezetői, értékteremtési | Szervezeti, átfogó | Biztonsági, megfelelőségi |
+| Szerkezet | 5 szint, 7 terület | 5 szint, 6 pillér, 20 dimenzió | 8 terület, szintekkel |
+| Felelős használat | Egy terület a többi között | Önálló pillér | Önálló terület (felelős MI) |
+| Elérhetőség | Részben előfizetéses | Nyilvános | Nyílt |
+| Kommunikációs csapatnak | Vezetői párbeszédhez | Átfogó önértékeléshez | A felelős használat és az adatvédelem részleteihez |
+
+: Három MI-érettségi keret összevetése {#tbl-erettseg-keretek}
+
+## Felmérés egy kommunikációs szervezetben {#sec-erettseg-felmeres}
+
+A három keret egyike sem kommunikációs szervezetekre készült. A gyakorlati útmutató önértékelő alkalmazása ezért egy egyszerűsített, a MITRE-modell pilléreire épülő, de a kommunikációs munka sajátosságaihoz igazított szempontrendszert használ ([-@fig-erettseg]. ábra). Hét dimenziót vizsgál, mindegyiket ötfokú skálán.
+
+![MI-érettségi profil hét dimenzióban egy kitalált kommunikációs csapat példáján. A profil kiegyensúlyozatlansága többet mond az átlagos szintnél: itt az eszközhasználat előrébb tart, mint a felelős használat szabályai és a mérés.](../abrak/gen/erettseg-profil.svg){#fig-erettseg width=82%}
+
+1. **Stratégia és cél:** van-e megfogalmazott elképzelés arról, mire használja a csapat az MI-t, és ez kapcsolódik-e a kommunikációs stratégiához?
+2. **Szervezet és felelősség:** ki dönt az eszközökről, ki felel az MI-vel készült tartalomért, van-e jóváhagyási rend?
+3. **Emberek és tudás:** a munkatársak mennyire értik az eszközöket és a korlátaikat, van-e képzés és tudásmegosztás?
+4. **Adatok és tudásbázis:** rendelkezésre állnak-e a közös háttéranyagok (márkahang, perszónák, tényanyag) gépileg is használható formában?
+5. **Eszközök és technológia:** vannak-e közös, a szervezet által jóváhagyott eszközök, vagy mindenki a saját fiókját használja?
+6. **Felelős használat:** vannak-e szabályok az adatvédelemre, a jelölésre, a szerzői jogokra és az ellenőrzésre?
+7. **Mérés és tanulás:** mérik-e, mit hoz az MI-használat (időt, minőséget, eredményt), és tanulnak-e belőle?
+
+| Szint | Megnevezés | Jellemző egy kommunikációs csapatban |
+|:--:|:--|:--|
+| 1 | Kezdeti | Egyéni, alkalmi kísérletezés, saját fiókokkal, szabályok nélkül. |
+| 2 | Kipróbáló | Néhány közösen használt eszköz, első megosztott promptok, informális szabályok. |
+| 3 | Meghatározott | Jóváhagyott eszközök, írott szabályok, közös tudásbázis, rögzített jóváhagyási rend. |
+| 4 | Irányított | Közös skillek és munkafolyamatok, rendszeres mérés, felelősök, képzési terv. |
+| 5 | Optimalizáló | Az MI a tervezés, gyártás és mérés természetes része; folyamatos tanulás és megújulás. |
+
+: Az érettségi szintek kommunikációs csapatra szabott leírása {#tbl-erettseg-szintek}
+
+::: {.eset eset="A" title="A – Az egyetemi szerkesztőség profilja"}
+Az egyetemi szerkesztőség a felmérést közösen, egy szerkesztőségi ülésen végzi el. A legmagasabb pontot az eszközök kapják (3): a munkatársak közös, jóváhagyott MI-munkakörnyezetet használnak. Az adatok és a tudásbázis (3) is jól állnak: a perszónák, a márkaalapok és a szerkesztési elvek közös tárhelyen vannak, és az MI-eszközök elérik őket. A mérés (2) és a felelős használat (2) viszont elmarad: a jelölésre és az ellenőrzésre még nincs írott szabály, és senki nem méri, mennyi időt takarít meg a csapat. A következő lépés tehát nem újabb eszköz, hanem egy rövid szabályzat (jelölés, ellenőrzés, adatvédelem) és egy egyszerű mérési napló. A szerkesztőség munkarendjét a Gyakorlati útmutató esettanulmánya mutatja be.
+:::
+
+::: {.eset eset="C" title="C – A pékség és az érettség"}
+A Kovászház egyetlen ember, a tulajdonos kommunikációs munkájára épül. Az érettségi modell nagy része itt értelmetlen: nincs szükség jóváhagyási rendre vagy képzési tervre. Két dimenzió azonban egy kis vállalkozásnál is fontos. Az egyik az adatok és a tudásbázis (a márkahang-útmutató és a hangkorpusz, [-@sec-egyediseg]. fejezet), a másik a felelős használat (a vásárlók adatainak védelme, a gépi képek jelölése). A tulajdonos e kettőben a 2. szintről a 3. szintre lép, a többivel nem foglalkozik.
+:::
+
+### A felmérésből a következő lépésig {#sec-erettseg-lepesek}
+
+A felmérés eredménye egy profil, nem egy szám. A következő lépéseket a profilból három kérdés segít kijelölni:
+
+1. **Hol a legnagyobb a kiegyensúlyozatlanság?** Ha az eszközhasználat jóval előrébb tart, mint a felelős használat vagy a tudás, ott kockázat keletkezik.
+2. **Melyik dimenzió akadályozza leginkább a kommunikációs céljainkat?** Ezt az információigény-térkép legfontosabb kérdései alapján érdemes eldönteni ([-@sec-informacioigeny]. fejezet).
+3. **Mi a legkisebb lépés, amely érezhető változást hoz?** Egy közös promptgyűjtemény, egy egyoldalas szabályzat, egy havi tudásmegosztó alkalom gyakran többet ér egy nagy projektnél.
+
+A szakirodalom és a gyakorlat tapasztalata egybecseng abban, hogy az MI bevezetésének szűk keresztmetszete ritkán a technológia. Sokkal gyakrabban a szervezeti kultúra, a tudás, az adatok rendezetlensége és a felelősség tisztázatlansága akadályoz [@davenport2022allin; @mitre2023aimm]. Egy kommunikációs vezető számára ebből az következik, hogy az MI-bevezetés elsősorban változásmenedzsment és kommunikációs feladat, nem informatikai projekt.
+
+::: {.prompt title="Mintaprompt: érettségi beszélgetés előkészítése"}
+Egy {{létszám}} fős kommunikációs csapat MI-érettségi felmérését készítem elő a csatolt hét dimenzió és ötfokú skála szerint.
+
+1. Dimenziónként fogalmazz meg két-két nyitott kérdést, amelyet a csapatmegbeszélésen feltehetünk, hogy a pontszám mögötti valóság kiderüljön.
+2. Dimenziónként adj egy-egy példát arra, milyen bizonyíték (dokumentum, gyakorlat, adat) támasztaná alá a 3-as szintet.
+3. Ne javasolj eszközöket vagy termékeket; a felmérés célja a helyzet megértése.
+:::
+
+::: {.osszefoglalo}
+**Az érettségi felmérés módszere egy mondatban:** közösen, bizonyítékok alapján vedd fel a csapat profilját a hét dimenzióban, keresd a kiegyensúlyozatlanságot, és válaszd a legkisebb érezhető lépést.
+
+1. **Keret választása:** a céltól függően (vezetői párbeszéd, átfogó önértékelés, felelős használat részletei).
+2. **Közös felmérés:** több szerepkör bevonásával, bizonyítékokra építve, nem egyéni pontozással.
+3. **Profil:** hét dimenzió, ötfokú skála; a kiegyensúlyozatlanság a lényeg.
+4. **Következő lépés:** a kommunikációs célokhoz kötve, a legkisebb érezhető változtatással.
+5. **Ismétlés:** néhány havonta, a változás nyomon követésére.
+:::
+
+::: {.vita}
+1. Mérhető-e egyáltalán egy kommunikációs csapat MI-érettsége, vagy a felmérés óhatatlanul a látható, dokumentálható dolgokat jutalmazza?
+2. Lehet-e egy szervezet „túl érett”, vagyis túlságosan ráhagyatkozni az MI-re a kommunikációban?
+3. Ha a munkatársak saját fiókkal, szabályok nélkül használják az MI-t, és jó eredményt érnek el, miért kellene ezt szabályozni?
+:::
+
+::: {.kutatas}
+1. Milyen MI-érettségi profillal rendelkeznek a magyar egyetemi és közintézményi kommunikációs csapatok, és mely dimenziók járnak együtt a sikeres bevezetéssel? *(Kérdőíves felmérés és interjúk a hét dimenzió szerint.)*
+2. Mennyire egyeznek a csapattagok egyéni érettségi értékelései egymással, és mi magyarázza az eltéréseket? *(Értékelői egyezés vizsgálata.)*
+3. Mennyiben alkalmazhatók a nagyvállalati MI-érettségi modellek kis szervezetekre és mikrovállalkozásokra? *(Összehasonlító esettanulmányok.)*
+:::
+
+::: {.onell}
+1. Mire jó és mire nem jó egy érettségi modell?
+2. Nevezd meg a MITRE MI-érettségi modell hat pillérét!
+3. Hány értékelési területet határoz meg az OWASP AIMA 1.0, és milyen szemszögből közelít?
+4. Miért mond többet a profil kiegyensúlyozatlansága, mint az átlagos szint?
+
+::: {.megoldas}
+1. Jó arra, hogy a szervezet felmérje a helyzetét, beszélgetést indítson és fejlesztési sorrendet alakítson ki; nem jó öncélú pontszámgyűjtésre vagy szervezetek közötti versenyre.
+2. Etikus, méltányos és felelős használat; stratégia és erőforrások; szervezet; technológiai feltételek; adatok; teljesítmény és alkalmazás.
+3. Nyolcat; a biztonság, a megbízhatóság és a megfelelőség szemszögéből.
+4. Mert a kockázat ott keletkezik, ahol egyes dimenziók (például az eszközök) jóval előrébb tartanak másoknál (például a felelős használatnál vagy a tudásnál).
+:::
+:::
+
+::: {.forras}
+- A MITRE modell és értékelő eszköz [@mitre2023aimm] nyilvános, és a kommunikációs csapatok önértékeléséhez is jó kiindulópont.
+- Az OWASP AIMA [@owasp2025aima] a felelős és biztonságos MI-használat részleteihez ad szempontokat.
+- A NIST MI-kockázatkezelési keretrendszere [@nist2023airmf] a kockázatkezelés átfogó, nemzetközileg elfogadott kerete.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 5. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/05-mi-erettseg.html) az érettségi önértékelő alkalmazással felveszed egy szervezet profilját, és a `mi-erettseg-diagnozis` skill segítségével megfogalmazod a következő lépéseket.
+:::

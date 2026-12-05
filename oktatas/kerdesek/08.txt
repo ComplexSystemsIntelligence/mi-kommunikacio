@@ -1,0 +1,220 @@
+# 8. fejezet – Szövegírás nagy nyelvi modellekkel
+@ sec-szovegiras-mukodes
+E: Mire tanítják a nagy nyelvi modellt az előtanítás során?
++ Arra, hogy egy szövegkörnyezet alapján megjósolja a következő tokent.
+- Arra, hogy tényeket keressen ki egy ellenőrzött adatbázisból.
+- Arra, hogy nyelvtani szabályokat alkalmazzon.
+- Arra, hogy emberi érzelmeket éljen át.
+= A token szó vagy szórészlet; a modell ennek valószínűségi eloszlását számítja ki.
+
+E: Melyik architektúrán alapulnak a mai nagy nyelvi modellek?
++ a transzformer architektúrán
+- a döntési fán
+- a lineáris regresszión
+- a szabályalapú szakértői rendszeren
+= A transzformer kulcseleme a figyelmi mechanizmus (Vaswani és mtsai, 2017).
+
+I+: A puszta előtanítás után a modelleket utasításkövetésre, párbeszédre és emberi visszajelzések alapján a segítőkész, biztonságos válaszokra finomhangolják.
+= Ettől lesz a modell „asszisztens”.
+
+P: Párosítsd a nyelvi modell korlátját a leírásával!
+~ hallucináció :: magabiztosan állít valótlant, például kitalált forrást
+~ frissesség :: a tudása a tanítóadatok lezárásáig terjed
+~ kontextus :: egyszerre csak korlátozott mennyiségű szöveget tart szem előtt
+= A három fő korlát a kommunikációs munka minden lépésében számít.
+
+E: Miért fordul elő hallucináció?
++ Mert a modell valószínű szöveget állít elő, nem tényeket keres ki, és egy hihetően hangzó, de hamis állítás is lehet valószínű.
+- Mert a modell szándékosan félre akarja vezetni a felhasználót.
+- Mert a modell túl kevés áramot kap.
+- Mert a felhasználó magyarul kérdez.
+= A magabiztos hangnem nem jelzi a tartalom igazságát.
+
+E: Mi a kontextusablak?
++ Az a szövegmennyiség, amelyet a modell egyszerre szem előtt tud tartani.
+- A böngészőablak, amelyben a modell fut.
+- Az az időszak, amíg a modell elérhető.
+- A modell válaszának maximális hossza karakterben.
+= Hosszú dokumentumoknál a modell elveszítheti a részleteket.
+
+E: Mit kell tenni egy nyelvi modell által adott, valószerű hivatkozással?
++ Ellenőrizni kell, hogy létezik-e és azt mondja-e, mielőtt bármilyen anyagba kerül.
+- El lehet fogadni, ha ismert folyóiratot és szerzőt említ.
+- Mindig törölni kell, mert biztosan kitalált.
+- Elég a cím helyesírását ellenőrizni.
+= A hivatkozások lehetnek teljesen valószerűek és mégis kitaláltak.
+
+I-: Ha egy nyelvi modell magabiztos hangnemben válaszol, az a válasz helyességét jelzi.
+= A hallucináció éppen magabiztos valótlanság.
+
+E: Mi az, amit a frissesség korlátja miatt különösen ellenőrizni kell?
++ friss eseményeket, aktuális adatokat, határidőket, személyi változásokat
+- a helyesírást
+- a mondathosszt
+- a szöveg hangnemét
+= A modell tudása a tanítóadatok lezárásáig terjed, hacsak nem keres a weben.
+
+@ sec-szovegiras-promptolas
+T: Melyek a kézikönyvben összefoglalt promptolási technikák közül valók?
++ szerep és kontextus
++ minták (few-shot)
++ lépésekre bontás
++ korlátozások és hiányjelzés
++ önellenőrzés
+- a kérdés szándékos homályban hagyása
+= Ezek a technikák a szakirodalomban is vizsgáltak.
+
+E: Mi a few-shot promptolás?
++ Amikor a promptban néhány példát adunk a kívánt kimenetre, és a modell ezekből érti meg a feladatot.
+- Amikor a modellnek nagyon rövid, néhány szavas utasítást adunk.
+- Amikor a modellt kevés adaton finomhangoljuk.
+- Amikor a modellnek csak egyszer lehet kérdést feltenni.
+= Brown és munkatársai (2020) mutatták ki ezt a képességet a nagy modellekben.
+
+E: Mit érdemes kérni összetett feladatnál a lépésekre bontás technikájával?
++ Hogy a modell lépésenként haladjon, és a lépések eredményét mutassa meg, mielőtt a végeredményt adja.
+- Hogy a modell minél gyorsabban, közvetlenül a végeredményt adja.
+- Hogy a modell ne indokoljon.
+- Hogy a modell több nyelven válaszoljon.
+= A lépésenkénti gondolatmenet (Wei és mtsai, 2022) összetett feladatokban javítja az eredményt.
+
+E: Mire való a hiányjelzés a promptban?
++ Arra, hogy a modell ne találja ki a hiányzó információt, hanem jelezze.
+- Arra, hogy a modell rövidebb választ adjon.
+- Arra, hogy a modell helyesírási hibákat jelezzen.
+- Arra, hogy a modell kérdéseket tegyen fel a közönségnek.
+= Így a hiány emberi döntéssé válik.
+
+E: Mi az iteráció lényege a promptolásban?
++ Konkrét visszajelzéssel új változatot kérni, nem újrakezdeni a nulláról.
+- Ugyanazt a promptot változtatás nélkül többször lefuttatni.
+- A modellt lecserélni minden kérésnél.
+- Minden változatot változtatás nélkül elfogadni.
+= A célzott visszajelzés („a második bekezdés túl hosszú”) hatékonyabb az általános kérésnél.
+
+I+: Az önellenőrzés technikája például azt kéri, hogy a modell a szöveg után sorolja fel a tényállításokat és a forrásukat.
+= Ez megkönnyíti az emberi tényellenőrzést.
+
+I-: A „javítsd” típusú általános kérés ugyanolyan jó eredményt ad, mint a konkrét, célzott visszajelzés.
+= Általános kérésnél a modell a saját átlagos ízlése szerint javít, és olyat is átír, amit meg akartunk tartani.
+
+@ sec-szovegiras-szintek
+P: Párosítsd az együttműködési szintet a leírásával!
+~ 1. ember ír, gép javít :: a gép helyesírást, érthetőséget javít, rövidít
+~ 2. ember vázol, gép kifejt :: az ember rögzíti a lényeget és a tényeket, a gép szöveget ír
+~ 3. gép vázol, ember átír :: a gép tényanyagból vázlatot ír, az ember jelentősen átdolgozza
+~ 4. gép ír, ember jóváhagy :: a gép kész szöveget ír, az ember ellenőrzi és jóváhagyja
+= Minden szinten ember felel a tartalomért és a közzétételért.
+
+E: Melyik szint javasolt egy válsághelyzeti nyilatkozathoz vagy részvétnyilvánításhoz?
++ az 1. vagy a 2. szint
+- a 4. szint
+- bármelyik, a műfaj nem számít
+- a gép önállóan közzéteheti
+= Itt a közönség valódi emberi felelősséget és gondolatot vár, és magas a kockázat.
+
+E: Mely műfajokban javasolt a 4. szint (gép ír, ember jóváhagy)?
++ jól körülhatárolt, ismétlődő, alacsony kockázatú műfajokban, például csatornaváltozatok, metaadatok, rutinértesítések
+- vezetői beszédekben
+- véleménycikkekben
+- jogi nyilatkozatokban
+= A szint megválasztása a műfajtól, a kockázattól és a személyességtől függ.
+
+I+: A kézikönyv szerint az együttműködés minden szintjén ember felel a tartalomért, a tényekért és a közzétételért.
+= A gép szerepe nőhet, a felelősség nem kerül át rá.
+
+E: Mi volt a Kovászház panaszválasz-esetének tanulsága?
++ A gép udvarias, de általános választ írt; a jó válaszhoz a tulajdonos saját tényei és hangja kellett.
+- A gépi válasz tökéletes volt, változtatás nélkül elküldték.
+- A panaszra nem kell válaszolni.
+- A panaszt törölni kellett volna.
+= A konkrét tények (mi történt, mit tesznek) teszik hitelessé a választ.
+
+T: Melyek a gépi segítséggel írt szöveg ellenőrzésének rétegei?
++ tényellenőrzés
++ hangellenőrzés
++ célellenőrzés
++ kockázatellenőrzés
+- betűtípus-ellenőrzés
+= Az ellenőrzés nem egyszerű korrektúra.
+
+E: Mit vizsgál a célellenőrzés?
++ Hogy a szöveg a perszóna kérdésére felel-e, és a csatornához illik-e.
+- Hogy a szöveg helyesírása hibátlan-e.
+- Hogy a szöveg elég hosszú-e.
+- Hogy a szöveget gép írta-e.
+= A célellenőrzés a 6. fejezet perszónáira épül.
+
+E: Mit vizsgál a kockázatellenőrzés?
++ Hogy a szöveg sérthet-e valakit, félrevezethet-e, vagy jogi problémát okozhat-e.
+- Hogy a szöveg tartalmaz-e elég kulcsszót.
+- Hogy a szöveg mennyibe került.
+- Hogy a szöveg tetszik-e a szerzőnek.
+= A kockázat a műfajtól és a kontextustól függ.
+
+I+: A kutatások szerint a gépi segítség a kevésbé tapasztalt szerzők munkáját javítja a leginkább.
+= Noy és Zhang (2023), valamint Brynjolfsson és munkatársai (2025) eredményei ezt mutatják.
+
+E: Milyen veszélyt lát a kézikönyv abban, hogy a kezdők a gép segítségével gyorsan elfogadható minőséget érnek el?
++ Hogy kimarad a szakmai tanulás, és a kezdő nem fejleszti a saját ítélőképességét és hangját.
+- Hogy a kezdők túl jó szövegeket írnak.
+- Hogy a gép túl drága lesz.
+- Hogy a tapasztaltak munkanélkülivé válnak.
+= A lehetőség mellett a szakmai fejlődés megőrzése is feladat.
+
+@ sec-szovegiras-jeloles
+T: Milyen kérdések segítenek eldönteni, kell-e jelölni a gépi közreműködést?
++ Számít-e a közönségnek, hogy ember írta?
++ Mennyi a gép szerepe?
++ Mit ír elő a szabályozás és a szervezeti szabályzat?
+- Mennyibe került a modell használata?
+= A válasz a műfajtól, a kontextustól és a beavatkozás mértékétől függ.
+
+E: Melyik esetben nem szükséges a jelölés a kézikönyv szerint?
++ ha a gép csak helyesírást javított
+- ha a gép teljes vezetői levelet írt, amelyet csak jóváhagytak
+- ha egy véleménycikket nagyrészt gép írt
+- ha egy személyes köszönőlevelet gép fogalmazott
+= A helyesírás-javítás nem változtat a szerzőségen.
+
+E: Melyik műfajnál számít leginkább a közönségnek, hogy ember írta?
++ személyes levél, véleménycikk, vezetői üzenet
+- rendezvényértesítő
+- nyitvatartási tájékoztató
+- YouTube-metaadat
+= A személyes műfajokban a közönség emberi szerzőt és felelősséget vár.
+
+I-: Hohenstein és munkatársai eredménye, hogy a közönség negatívabban ítéli meg a feltételezett MI-használatot, érv a gépi közreműködés eltitkolása mellett.
+= A kézikönyv szerint ez nem érv a titkolózás mellett; a rejtett és később kiderülő gépi közreműködés még jobban rombolja a bizalmat.
+
+E: Mi a gépi szövegírás módszere egy mondatban?
++ A lényeget, a tényeket és a felelősséget tartsd ember kezében, a gépnek adj szerepet, anyagot, mintát és szabályokat, és a kész szöveget négy rétegben ellenőrizd.
+- Hagyd, hogy a gép írja meg a teljes szöveget, és csak a helyesírást ellenőrizd.
+- Soha ne használj gépet szövegíráshoz.
+- Mindig a 4. együttműködési szintet válaszd.
+= A módszer: szint, prompt, iteráció, ellenőrzés, jelölés.
+
+E: Mi a figyelmi mechanizmus szerepe a transzformerben?
++ Megmutatja, hogy a szövegkörnyezet mely részei mennyire fontosak a következő token előrejelzéséhez.
+- A felhasználó figyelmét méri a képernyő előtt.
+- A modell energiafogyasztását szabályozza.
+- A helyesírási hibákat emeli ki.
+= Ez teszi lehetővé a hosszabb összefüggések kezelését.
+
+I+: A token választása a valószínűségi eloszlásból véletlenszerű elemet is tartalmazhat, ezért ugyanarra a promptra eltérő válaszok születhetnek.
+= Ezért a promptolt eredményeket dokumentálni és ellenőrizni kell.
+
+E: Mit érdemes a promptban rögzíteni a formai előírásnál?
++ a terjedelmet, a szerkezetet és a kimenet formátumát
+- a modell nevét
+- a felhasználó életkorát
+- a szöveg megjelenésének pontos percét
+= A formai előírás a mód elvét (Grice) szolgálja.
+
+@ sec-szovegiras-szintek
+E: Melyik szinten rögzíti az ember a lényeget, a szerkezetet és a tényeket, a gép pedig ebből szöveget ír?
++ a 2. szinten (ember vázol, gép kifejt)
+- az 1. szinten (ember ír, gép javít)
+- a 3. szinten (gép vázol, ember átír)
+- a 4. szinten (gép ír, ember jóváhagy)
+= A gondolatmenet itt ember kezében marad.

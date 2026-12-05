@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Promptépítő</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Promptépítő</h1><p>MI a kommunikációban – 8. gyakorlat. Tagolt prompt összeállítása szerep, feladat, közönség, anyag, minta, forma és korlátozások szerint, a Grice-elvek ellenőrzésével.</p></header>
+<main>
+<div class="racs szeles"><div class="kartya"><h2>Összetevők</h2><div id="mezok"></div>
+<label><input type="checkbox" id="c1" checked> kitalált adat tilalma, hiányjelzés ([HIÁNYZIK: …])</label>
+<label><input type="checkbox" id="c2" checked> bizonytalanság jelölése ([ELLENŐRIZENDŐ])</label>
+<label><input type="checkbox" id="c3" checked> a végén: a nevek, számok, dátumok listája ellenőrzéshez</label>
+<label><input type="checkbox" id="c4"> lépésenkénti munka (vázlat → kifejtés → rövidítés → ellenőrzés)</label>
+<button class="masodlagos" onclick="pelda()">példa: sajtóközlemény</button></div>
+<div class="kartya eredmeny"><h2>A prompt</h2><textarea id="ki" style="min-height:22rem" readonly></textarea><button onclick="masol($('ki').value)">másolás</button> <button class="masodlagos" onclick="letolt('prompt.txt',$('ki').value)">letöltés</button><div id="grice"></div></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const F=[['szerep','Szerep (kinek a nevében ír a modell?)'],['feladat','Feladat (egy prompt, egy feladat)'],['kozonseg','Közönség (perszóna)'],['csatorna','Csatorna és formátum'],['hangnem','Hangnem, márkahang-szabályok, tiltólista'],['hossz','Hossz, szerkezet'],['anyag','Háttéranyag, tények (csatolva vagy beillesztve)'],['minta','Minták (2–3 jó példa)'],['korlat','Egyéb korlátozások']];
+let V=betolt('prompt')||{};
+function rajz(){const m=$('mezok');m.innerHTML='';F.forEach(([n,c])=>{const t=el('textarea',{style:'min-height:2.4rem;font-family:inherit;font-size:.86rem',oninput:e=>{V[n]=e.target.value;epit();}});t.value=V[n]||'';m.append(el('label',{},c),t);});['c1','c2','c3','c4'].forEach(c=>$(c).onchange=epit);epit();}
+function epit(){ment('prompt',V);const L=[];if(V.szerep)L.push('Szerep: '+V.szerep);if(V.feladat)L.push('Feladat: '+V.feladat);if(V.kozonseg)L.push('Közönség: '+V.kozonseg);if(V.csatorna)L.push('Csatorna és formátum: '+V.csatorna);if(V.hangnem)L.push('Hangnem és szabályok: '+V.hangnem);if(V.hossz)L.push('Hossz és szerkezet: '+V.hossz);if(V.korlat)L.push('Korlátozások: '+V.korlat);
+ const sz=[];if($('c1').checked)sz.push('Csak a megadott tényeket használd; ahol adat hiányzik, írd: [HIÁNYZIK: …]. Ne találj ki adatot, nevet, idézetet vagy forrást.');if($('c2').checked)sz.push('Ahol bizonytalan vagy, jelöld: [ELLENŐRIZENDŐ].');if($('c4').checked)sz.push('Dolgozz lépésenként: előbb vázlat, majd kifejtés, rövidítés, végül ellenőrzés a tényanyaggal.');if($('c3').checked)sz.push('A szöveg után külön listában sorold fel az összes nevet, számot és dátumot, hogy ellenőrizni lehessen.');
+ if(sz.length)L.push('Szabályok:\n- '+sz.join('\n- '));if(V.minta)L.push('Minták a kívánt kimenetre:\n'+V.minta);if(V.anyag)L.push('Háttéranyag:\n'+V.anyag);$('ki').value=L.join('\n\n');
+ const g=[['Mennyiség',V.feladat&&V.kozonseg&&V.anyag,'feladat, közönség és háttéranyag megadva'],['Minőség',$('c1').checked,'kitalált adat tiltva, hiány jelölve'],['Relevancia',V.feladat&&!/;|\bés\b.*\bés\b/.test(V.feladat),'egy feladatra összpontosít'],['Mód',V.csatorna&&V.hossz,'forma és szerkezet megadva']];
+ $('grice').innerHTML='<h2 style="font-family:Raleway;font-size:1rem;margin-top:.8rem">Grice-ellenőrzés</h2><ul>'+g.map(([n,ok,m])=>`<li>${n}: ${ok?'<span class="ok">megfelel</span>':'<span class="hiba">nem felel meg</span>'} <span class="megj">(${m})</span></li>`).join('')+'</ul>'+(V.minta?'':'<p class="megj">Tipp: 2–3 minta (few-shot) sokat javít az eredményen.</p>');}
+function pelda(){V={szerep:'a Pannon Egyetem sajtókommunikációs munkatársa vagy',feladat:'írj legfeljebb 300 szavas sajtóközleményt a csatolt tényanyagból',kozonseg:'regionális és országos újságírók',csatorna:'sajtóközlemény: cím, lead, két kifejtő bekezdés, egy idézet, zárás a kapcsolattartóval',hangnem:'tárgyszerű, közérthető; a cím legfeljebb 12 szó, benne az egyetem neve; kerüld a tiltólistát',hossz:'legfeljebb 300 szó',anyag:'{{tényanyag}}\n{{idézetek szó szerint}}',minta:'',korlat:'idézetet ne fogalmazz át és ne találj ki'};rajz();}
+rajz();
+</script></body></html>

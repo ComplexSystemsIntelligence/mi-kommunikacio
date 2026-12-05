@@ -1,0 +1,59 @@
+# Mit adjunk át a gépnek? Átadási térkép és felügyeleti feljegyzés {#sec-l-agensek}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kommunikációs folyamatot lépésekre bontani, és azonosítani az automatizálható, ismétlődő feladatokat;
+- a feladatokat kockázat és szabályozottság szerint elhelyezni az átadási térképen;
+- minden feladathoz felügyeleti szintet rendelni (ember a hurokban, ember a hurok felett, emberi munka);
+- felügyeleti feljegyzést írni egy MI-ágens bevezetéséhez: cél, eszközök, jogosultságok, kockázatok, naplózás, leállítás.
+:::
+
+**Háttér:** a kézikönyv [13. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html) (MI-ágensek a kommunikációban).
+
+Az ágens nemcsak szöveget ír, hanem cselekszik: keres, fájlt ment, e-mailt fogalmaz, bejegyzést ütemez. Minél több eszközhöz fér hozzá, annál nagyobb a haszna – és a kockázata. Az alapszabály: az ágens előkészít, javasol és ellenőriz, de a nyilvánosság felé irányuló, vissza nem vonható lépést ember hagyja jóvá.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/atadasi-terkep.html" title="Átadási térkép" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/atadasi-terkep.html)
+
+## Feladatok
+
+1. **Folyamat.** Válassz egy ismétlődő kommunikációs folyamatot, például a heti médiafigyelést, a havi hírlevél összeállítását, a rendezvény utáni beszámolót vagy a közösségi kommentek kezelését. Bontsd legalább nyolc lépésre.
+2. **Térkép.** Minden lépést értékelj kockázat (mi történik, ha hibázik a gép) és szabályozottság (mennyire egyértelmű, mit kell tenni) szerint, és helyezd el a térképen. Az alkalmazás javaslatot tesz a felügyeleti szintre.
+3. **Felülbírálás.** Hol nem értesz egyet a javaslattal? Indokold. Különösen figyelj azokra a lépésekre, amelyek a nyilvánosság felé irányulnak vagy személyes adatot érintenek.
+4. **Jogosultságok.** Írd le, milyen eszközökhöz és adatokhoz fér hozzá az ágens, és miért éppen ezekhez (a legkisebb szükséges jogosultság elve). Mit tilos megtennie?
+5. **Felügyeleti feljegyzés.** Az alkalmazás vázlatából készíts egyoldalas feljegyzést: cél, eszközök és jogosultságok, felügyeleti szintek, kockázatok, naplózás, leállítás és felülvizsgálat. Az `agens-atadasi-terv` skill ugyanezt a szerkezetet követi. A PE Médiaszerkesztőség [nyílt esettanulmánya](../projektek/esettanulmany.qmd) mutat egy működő példát ütemezett, emberi jóváhagyással záruló feladatokra.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: folyamatbontás"}
+Bontsd lépésekre a következő kommunikációs folyamatot: [folyamat]. Lépésenként add meg: bemenet, kimenet, eszköz, és hogy a hiba visszafordítható-e. Jelöld azokat a lépéseket, amelyek a nyilvánosság felé irányulnak vagy személyes adatot érintenek. Ne javasolj még automatizálást.
+:::
+
+::: {.prompt title="Mintaprompt: felügyeleti feljegyzés ellenőrzése"}
+Olvasd el az alábbi felügyeleti feljegyzést egy kommunikációs MI-ágens bevezetéséről. Keress benne hiányosságot: van-e olyan lépés, ahol az ágens jóváhagyás nélkül nyilvános vagy vissza nem vonható műveletet végezhet; túl széles-e valamelyik jogosultság; meg van-e határozva a leállítás és a naplók átnézése? Pontokba szedve válaszolj.
+:::
+
+## Ellenőrző szempontok
+
+- A folyamat lépései konkrétak, bemenettel és kimenettel?
+- A nyilvánosság felé irányuló és a vissza nem vonható lépéseknél emberi jóváhagyás van?
+- A jogosultságok a legkisebb szükséges szinten maradnak?
+- A feljegyzés tartalmazza a naplózást, a leállítást és a felülvizsgálatot?
+
+::: {.onell}
+1. Mi a különbség az „ember a hurokban” és az „ember a hurok felett” felügyelet között?
+2. Miért veszélyes, ha egy ágens e-mailt olvas és küld is?
+3. Mit jelent a legkisebb szükséges jogosultság elve?
+
+::: {.megoldas}
+1. A hurokban az ember minden lépést (vagy minden kritikus lépést) jóváhagy, mielőtt végrehajtódik; a hurok felett az ágens önállóan dolgozik, az ember felügyeli, mintavételesen ellenőriz, és bármikor leállíthatja.
+2. Mert a beérkező levelekben rejtett utasítás (prompt-injektálás) lehet, amely ráveheti az ágenst arra, hogy adatot küldjön ki vagy nevünkben üzenjen; az olvasási és küldési jog együtt teszi ezt lehetővé.
+3. Az ágens csak azokhoz az eszközökhöz és adatokhoz férjen hozzá, amelyek a feladatához feltétlenül szükségesek, és csak a szükséges ideig.
+:::
+:::

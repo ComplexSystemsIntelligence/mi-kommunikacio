@@ -1,0 +1,161 @@
+# Mérés, elemzés és optimalizálás {#sec-meres}
+
+![](../abrak/gen/terkep-16.svg){width=100%}
+
+A kommunikáció eredményességét régóta nehéz mérni, és még nehezebb bizonyítani. Könnyű megszámolni a megjelenéseket, a kattintásokat és a lájkokat, de ezek ritkán mutatják meg, hogy a kommunikáció elérte-e a célját: megváltozott-e a közönség tudása, véleménye, viselkedése, és ennek lett-e haszna a szervezet számára. A mérési pillér szándékosan a könyv végén áll. Értelmes mutatót csak az tud felállítani és értelmezni, aki érti a mögöttes folyamatokat: az információigényt, a közönséget, az alkotást, a bevonást. Ez a fejezet a kommunikációs mérés nemzetközi kereteit, a KPI-rendszer felépítését, az A/B-tesztet, az egyszerű előrejelzést és a dashboardot mutatja be. Emellett azt is megmutatja, hogyan lehet promptokkal riportot és elemzést készíttetni úgy, hogy a számok megbízhatók maradjanak.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- ismertetni a kommunikációs mérés nemzetközi alapelveit (Barcelonai Elvek 3.0);
+- KPI-rendszert felépíteni az input, output, kimenet és hatás szintjein;
+- egy egyszerű A/B-tesztet megtervezni, kiértékelni és helyesen értelmezni;
+- felismerni az egyszerű előrejelzések lehetőségeit és korlátait;
+- promptokkal riportot és dashboardot készíttetni úgy, hogy a számolás kódban történjen, és az eredmény ellenőrizhető legyen.
+:::
+
+A fejezet a mérés alapelveivel kezd, mert a legtöbb mérési hiba abból fakad, hogy rossz dolgot mérünk. Utána a KPI-rendszert építjük fel, majd az A/B-tesztet és az előrejelzést tárgyaljuk. Végül a riportról és a dashboardról lesz szó, és arról, hogyan segíthet ebben a nyelvi modell.
+
+## A mérés alapelvei {#sec-meres-alapelvek}
+
+A kommunikációs mérés nemzetközi szakmai szervezete, az AMEC (*International Association for the Measurement and Evaluation of Communication*) által gondozott **Barcelonai Elvek** a terület legszélesebb körben elfogadott alapelvei. A 2020-as, 3.0-s változat hét elvet fogalmaz meg [@amec2020barcelona]. Ezek szerint:
+
+1. a mérés kiindulópontja a célok kitűzése;
+2. a mérésnek a kimeneteket és a hatásokat kell vizsgálnia, nem csak az outputokat;
+3. a kimenetek és hatások mérésébe az érintetteket, a társadalmat és a szervezetet is be kell vonni;
+4. a mérésnek kvalitatív és kvantitatív elemeket is tartalmaznia kell;
+5. a hirdetésiérték-egyenérték (AVE) nem a kommunikáció értéke;
+6. a mérésnek minden releváns csatornát át kell fognia;
+7. a mérésnek tisztességesnek, átláthatónak és megbízhatónak kell lennie.
+
+Az ötödik elv külön figyelmet érdemel. A **hirdetésiérték-egyenérték** (*advertising value equivalent*, AVE) azt számolja ki, mennyibe került volna, ha egy sajtómegjelenésért hirdetési díjat fizettünk volna. Ez a mutató sokáig elterjedt volt, de a szakma ma egyöntetűen elutasítja, mert nem mond semmit arról, hogy a megjelenés elérte-e a kommunikációs célt. Macnamara a nyilvános kommunikáció értékelésének kézikönyvében részletesen bemutatja, miért félrevezetőek az ilyen egyszerűsítő mutatók, és milyen modellek lépnek a helyükbe [@macnamara2018].
+
+## A KPI-rendszer {#sec-meres-kpi}
+
+::: {.fogalom title="KPI"}
+A **kulcs teljesítménymutató** (*key performance indicator*, KPI) olyan mérőszám, amely egy kitűzött cél elérését jelzi. Jó KPI az, amely egy konkrét célhoz kapcsolódik, mérhető, összehasonlítható egy kiinduló értékkel, és amelynek változása döntést vagy cselekvést indít el.
+:::
+
+A kommunikációs KPI-ket a hatáslánc szintjei szerint érdemes rendezni ([-@fig-kpi-szintek]. ábra). A szintek felfelé haladva egyre közelebb kerülnek a valódi célhoz, de egyre nehezebben mérhetők, és egyre nehezebb a változásukat a kommunikációnak tulajdonítani.
+
+![A kommunikációs mérés szintjei. Az inputtól és az outputtól a kimeneten át a hatásig; a felsőbb szintek közelebb állnak a szervezet céljához, de nehezebben mérhetők és nehezebben tulajdoníthatók a kommunikációnak.](../abrak/gen/kpi-szintek.svg){#fig-kpi-szintek width=92%}
+
+| Szint | Mit mér? | Kommunikációs példa | Jellemző adatforrás |
+|:--|:--|:--|:--|
+| Input | Mit tettünk bele? | Elkészült tartalmak száma, ráfordított idő, költség | Belső nyilvántartás |
+| Output | Mit hoztunk létre, kihez jutott el? | Megjelenések, elérés, megtekintés | Médiafigyelés, platformanalitika |
+| Átvétel (*outtake*) | Mit fogadott be a közönség? | Kattintás, olvasási idő, emlékezés, megértés | Webanalitika, gyors kérdőív |
+| Kimenet (*outcome*) | Mi változott a közönségben? | Tudás, attitűd, szándék, viselkedés (jelentkezés, vásárlás, részvétel) | Kérdőív, konverziós adat, regisztráció |
+| Hatás (*impact*) | Mi változott a szervezetben, társadalomban? | Beiratkozott hallgatók, hírnév, bevétel, közösségi változás | Szervezeti adatok, hosszú távú felmérés |
+
+: A kommunikációs KPI-k szintjei példákkal {#tbl-kpi-szintek}
+
+::: {.hiba title="A hiúsági mutatók"}
+A követők száma, a megjelenések száma és a lájkok száma önmagában ritkán jó KPI. Ezek „hiúsági mutatók” (*vanity metrics*): könnyű őket mérni, jól mutatnak egy riportban, de nem mutatják meg, elérte-e a kommunikáció a célját. A követőszám nőhet úgy, hogy egyetlen jelentkezővel sem lesz több. Az output szintű mutatók akkor hasznosak, ha egy felsőbb szintű célhoz kötjük őket („a felvételizőknek szóló tartalmak elérése a 17–19 éves korosztályban”), és mellettük legalább egy kimeneti mutatót is mérünk.
+:::
+
+::: {.eset eset="A" title="A – A beiskolázási kampány mutatói"}
+Az egyetem beiskolázási kampányának KPI-rendszere minden szinten tartalmaz mutatót. Input: a szakbemutató videók száma és a kampány költsége. Output: a videók elérése a 17–19 éves korosztályban, csatornánként. Átvétel: a szakoldalak látogatottsága és az átlagos olvasási idő. Kimenet: a nyílt napi regisztrációk száma és a jelentkezési szándék a nyílt nap utáni rövid kérdőívben. Hatás: a jelentkezők és a beiratkozottak száma, valamint a beiratkozási önbevallásban az a kérdés, hogy honnan értesültek az egyetemről. A szerkesztőség kétheti riportjában a mutatókat a kiinduló értékkel és a kitűzött céllal veti össze, és a fizetett és organikus elérést külön kezeli.
+:::
+
+## A/B-teszt {#sec-meres-ab}
+
+Az **A/B-teszt** (kontrollált online kísérlet) a kommunikáció egyik legerősebb mérési eszköze, mert oksági következtetést tesz lehetővé. A közönséget véletlenszerűen két (vagy több) csoportra osztjuk. Az egyik az A változatot látja (például egy hírlevél egyik tárgysorát), a másik a B változatot, és összevetjük, melyik változat ér el jobb eredményt egy előre meghatározott mutatón (például a megnyitási arányon). Mivel a csoportok véletlenszerűen alakultak, a különbség a változatoknak tulajdonítható. Kohavi, Tang és Xu kézikönyve az online kontrollált kísérletek tervezésének és értelmezésének alapműve [@kohavi2020].
+
+A jó A/B-teszt lépései:
+
+1. **Hipotézis és mutató:** mit várunk, melyik egyetlen fő mutatón mérjük? (Például: „A kérdés formájú tárgysor növeli a megnyitási arányt.”)
+2. **Mintanagyság:** elég nagy-e a közönség ahhoz, hogy egy reális különbség kimutatható legyen? A kis különbségek kimutatásához nagy minta kell.
+3. **Véletlen besorolás és egyidejűség:** a két változat ugyanabban az időben, véletlenszerűen besorolt csoportoknak fusson.
+4. **Előre rögzített időtartam:** a tesztet ne állítsuk le idő előtt, amint „szignifikánsnak” látszik. A folyamatos kukucskálás (*peeking*) hamis eredményekhez vezet.
+5. **Kiértékelés:** a különbség nagysága és a bizonytalansága (konfidenciaintervallum, szignifikanciapróba).
+6. **Értelmezés és döntés:** gyakorlatilag is jelentős-e a különbség? Mit tanultunk belőle?
+
+::: {.pelda title="Egy tárgysorteszt kiértékelése"}
+A Kovászház hírlevelének két tárgysorát teszteli, 2000–2000 véletlenszerűen kiválasztott feliratkozón. Az A változat („Heti újdonságaink a Kovászházból”) 2000 címzettből 440-nél nyílt meg (22,0%), a B változat („Miért volt lusta ma a kovász?”) 2000-ből 520-nál (26,0%). A különbség 4 százalékpont. Két arány összehasonlításával (kétmintás arányteszttel) a különbség 95%-os konfidenciaintervalluma nagyjából 1,4 és 6,6 százalékpont között van, a p-érték pedig 0,01 alatti. A különbség tehát nemcsak statisztikailag, hanem gyakorlatilag is jelentős. A tanulság a márkahanggal is összhangban áll: a sütőmester személyes, kíváncsiságot keltő hangja jobban működik, mint az általános megfogalmazás ([-@sec-egyediseg]. fejezet). A számítás az [adattudományi műhely notebookjában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/04-ab-teszt-elorejelzes.html) lépésenként végigkövethető.
+:::
+
+::: {.hiba title="Több teszt, több hamis találat"}
+Ha egyszerre sok változatot vagy sok mutatót tesztelünk, a véletlen miatt nagy valószínűséggel lesz köztük „szignifikáns” eredmény, még akkor is, ha valójában nincs különbség. Húsz független tesztből átlagosan egy 5%-os szinten „szignifikáns” lesz pusztán a véletlen miatt. Ezért kell előre rögzíteni a fő mutatót, és óvatosan kezelni a sok összehasonlításból kiemelt eredményeket.
+:::
+
+## Előrejelzés {#sec-meres-elorejelzes}
+
+Az előrejelző elemzés ([-@sec-informacioigeny]. fejezet, az elemzés négy szintje) a kommunikációban főként tervezési kérdésekre felel: hány látogató, jegy, jelentkező várható; mikor kell beavatkozni. A legegyszerűbb előrejelzések a korábbi évek mintázatára épülnek: ha tudjuk, hogy a korábbi években a fesztivál előtti hat hétben hogyan alakult a jegyeladás, az idei eladásokból becsülhető a végeredmény. A bonyolultabb modellek több tényezőt (időjárás, fellépők, kampányok) is figyelembe vesznek.
+
+Az előrejelzésnek mindig vannak bizonytalanságai, és ezeket meg kell mutatni: egyetlen szám helyett egy tartományt, például „90%-os valószínűséggel 9500 és 12 000 között”. A nyelvi modellek önmagukban nem megbízható előrejelzők. Segíthetnek viszont az előrejelző modell felépítésében, a kód megírásában és az eredmény értelmezésében, ha a számítás kódban, valódi adatokon történik.
+
+::: {.eset eset="B" title="B – Fényudvar: elég lesz-e a jegy?"}
+A fesztivál stábja a korábbi három év jegyeladási görbéjéből egyszerű előrejelzést készít. A nyelvi modell megírja hozzá a kódot, amely a Colab-notebookban fut. Hat héttel a fesztivál előtt az eladások a tavalyi szint 80%-án állnak. Az előrejelzés szerint a végső jegyszám valószínűleg a kapacitás 85–95%-a lesz. A stáb ezért egy célzott kampánykört indít a helyi családoknak, amelyet a perszóna-próba alapján terveztek ([-@sec-perszonak]. fejezet). Két héttel később az előrejelzés frissül, és a kampány hatását a stáb az eladások alakulásán követi.
+:::
+
+## Riport és dashboard promptból {#sec-meres-riport}
+
+A kommunikációs riport és a dashboard a mérés eredményeit teszi döntésre alkalmassá. A jó riport rövid, a célokhoz igazodik, összeveti a mutatókat a kiinduló értékkel és a célértékkel, és nem csak számokat ad, hanem értelmezést és javaslatot is. A dashboard ugyanezt interaktív, vizuális formában teszi, programozás nélkül is elkészíthető eszközökkel (például Datawrapper, Flourish vagy Looker Studio).
+
+A nyelvi modellek jelentősen gyorsíthatják a riport- és dashboardkészítést: beolvassák a platformexportokat, kiszámítják a mutatókat, ábrákat és interaktív dashboardot készítenek, és megírják az értelmező szöveget. Ehhez azonban szigorú szabályokat kell követni:
+
+1. **A számolás kódban történjen.** A modell ne „fejben” számoljon, hanem kódot írjon és futtasson (a mai MI-asszisztensek többsége erre képes), így a számítás ellenőrizhető és megismételhető.
+2. **Hiányzó adat: jelzés, nem becslés.** Ha egy export hiányzik, vagy egy mutató nem számolható, a riport ezt jelezze („n. a.”), és ne találjon ki számot.
+3. **Az időszak és az oszlopok ellenőrzése.** A modell az elemzés előtt ellenőrizze, hogy a beolvasott adatok a megfelelő időszakra vonatkoznak-e, és a várt oszlopokat tartalmazzák-e.
+4. **Személyes adat nem kerül a riportba.** Kommentelők neve és más azonosító adat nem jelenhet meg.
+5. **Ember ellenőrzi az értelmezést.** A modell által írt értelmezés hipotézis. A „miért” kérdésekre adott válaszait ellenőrizni kell ([-@sec-informacioigeny]. fejezet).
+
+::: {.prompt title="Mintaprompt: kétheti riport platformexportokból"}
+A csatolt platformexportokból ({{felsorolás}}) készíts kétheti kommunikációs riportot a csatolt mutatólista és riportsablon szerint.
+
+1. Először ellenőrizd az exportok időszakát és oszlopait; ha valami hiányzik vagy nem egyezik, jelezd, és ne becsülj.
+2. Minden mutatót kódban számolj ki (medián, arányok; a fizetett és az organikus elérést külön).
+3. Vesd össze a mutatókat a csatolt kiinduló értékekkel és célokkal.
+4. Készíts két ábrát: a fő mutatók alakulása időben és csatornánként.
+5. Írj legfeljebb ötpontos értelmezést és három javaslatot a heti ülésre; az értelmezésben jelöld, mi tény és mi feltevés.
+6. A riportban nem szerepelhet személyes adat (például kommentelők neve). Amit nem lehet kiszámolni: „n. a.”.
+:::
+
+::: {.osszefoglalo}
+**A kommunikációs mérés módszere egy mondatban:** a célból indulj ki, minden szinten mérj (outputtól a hatásig), oksági kérdésre A/B-tesztet használj, az előrejelzés bizonytalanságát mutasd meg, és a riportban a számolást bízd kódra, az értelmezést emberre.
+
+1. **Célok és elvek:** Barcelonai Elvek 3.0; nem AVE.
+2. **KPI-rendszer:** input, output, átvétel, kimenet, hatás; kiinduló érték és cél.
+3. **A/B-teszt:** hipotézis, egy fő mutató, mintanagyság, véletlen besorolás, rögzített időtartam, kiértékelés.
+4. **Előrejelzés:** korábbi mintázatok, tartomány egyetlen szám helyett, rendszeres frissítés.
+5. **Riport és dashboard:** kódban számolt mutatók, hiányjelzés, adatvédelem, ellenőrzött értelmezés.
+:::
+
+::: {.vita}
+1. Ha a kommunikáció hatása nehezen mérhető, vajon a mérhető mutatók túlhangsúlyozása nem tereli-e a kommunikációt a rövid távú, könnyen számolható célok felé?
+2. Etikus-e A/B-tesztet végezni a közönségen a tudta nélkül? Hol a határ?
+3. Mennyire lehet megbízni egy nyelvi modell által írt riportértelmezésben? Ki a felelős, ha félrevezető?
+4. Mennyit ér egy szervezetnek a hírnév? Mérhető-e egyáltalán?
+:::
+
+::: {.kutatas}
+1. Milyen mérési gyakorlatot követnek a magyar felsőoktatási intézmények kommunikációs csapatai, és mennyiben felel meg ez a Barcelonai Elveknek? *(Kérdőív és dokumentumelemzés.)*
+2. Milyen kapcsolat van a közösségi médiás output-mutatók és a beiskolázási kimenetek között egy egyetem esetében? *(Idősoros elemzés, adatvédelmi szempontok figyelembevételével.)*
+3. Mennyire pontosak és megbízhatók a nyelvi modellek által promptból készített kommunikációs riportok az emberi elemzéshez képest? *(Összehasonlító vizsgálat beépített adathibákkal.)*
+4. Hogyan hatnak a különböző hangnemű tárgysorok a magyar intézményi hírlevelek megnyitására? *(Sorozatos A/B-kísérletek.)*
+:::
+
+::: {.onell}
+1. Miért nem jó mutató a hirdetésiérték-egyenérték (AVE)?
+2. Sorold fel a kommunikációs mérés szintjeit!
+3. Miért ad oksági következtetést az A/B-teszt?
+4. Miért nem szabad egy A/B-tesztet idő előtt leállítani, amint „szignifikánsnak” látszik?
+
+::: {.megoldas}
+1. Mert csak azt mutatja meg, mennyibe került volna a megjelenés hirdetésként, de semmit nem mond arról, hogy a kommunikáció elérte-e a célját.
+2. Input, output, átvétel (outtake), kimenet (outcome), hatás (impact).
+3. Mert a közönséget véletlenszerűen osztjuk csoportokra, így a csoportok között más szisztematikus különbség nincs, és az eredmény eltérése a változatoknak tulajdonítható.
+4. Mert a folyamatos kukucskálás és a korai leállítás megnöveli a hamis pozitív eredmények valószínűségét.
+:::
+:::
+
+::: {.forras}
+- A Barcelonai Elvek 3.0 [@amec2020barcelona] a kommunikációs mérés nemzetközi szakmai alapelvei.
+- Macnamara [-@macnamara2018] a nyilvános kommunikáció értékelésének átfogó kézikönyve.
+- Kohavi, Tang és Xu [-@kohavi2020] az online kontrollált kísérletek alapműve.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 16. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/16-kpi-ab-teszt.html) a KPI-piramis és az A/B-teszt kiértékelő alkalmazással mérési rendszert tervezel egy kampányhoz. Az adattudományi műhely [riportot és dashboardot](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/03-riport-dashboard.html) készíttet promptból, és megmutatja, hogyan ellenőrizd a számokat. A `kampanyriport` és a `ketheti-riport` skillek segítenek.
+:::

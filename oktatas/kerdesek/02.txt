@@ -1,0 +1,220 @@
+# 2. fejezet – Egységesedő hang, megőrzött egyediség
+@ sec-egyediseg-miert
+E: Mit tanul meg lényegében egy nagy nyelvi modell?
++ Hogy egy adott szövegkörnyezetben milyen szó vagy szórészlet következik a legnagyobb valószínűséggel.
+- A világ tényeinek ellenőrzött adatbázisát.
+- Az egyes szerzők személyes stílusát.
+- A nyelvtan szabályait explicit szabálylistaként.
+= A generálás ebből a valószínűségi eloszlásból választ, és ebből adódik az átlag felé húzás.
+
+T: Melyek a nyelvi modell egységesítő hatásának a kézikönyvben leírt mechanizmusai?
++ az átlag felé húzás
++ a domináns minta erősödése
++ az önmagát erősítő kör
+- a véletlenszerű szóválasztás tilalma
+= A három mechanizmus együtt szűkíti a nyelvi, kulturális és stilisztikai sokféleséget.
+
+E: Mit neveztek el Shumailov és munkatársai modellösszeomlásnak?
++ Ha a modelleket válogatás nélkül a saját korábbi kimeneteiken tanítják, az eredeti eloszlás ritka elemei fokozatosan eltűnnek.
+- Ha egy modell túl sok felhasználót szolgál ki, és leáll a szolgáltatás.
+- Ha a modell hirtelen elfelejti a tanítóadatait.
+- Ha két modell egymással beszélgetve értelmetlen nyelvet hoz létre.
+= A gépi szövegek visszakerülnek az internetre, és a következő modellek tanítóadatába – ez az önmagát erősítő kör.
+
+E: Mit jelent a domináns minta erősödése?
++ A tanítóadatokban túlsúlyban lévő nyelvek, kultúrák és stílusok a kimenetben is felülreprezentáltak lesznek.
+- A legnépszerűbb modell kiszorítja a többit a piacról.
+- A leggyakoribb kérdésekre a modell gyorsabban válaszol.
+- A modell mindig a felhasználó anyanyelvén válaszol.
+= Elsősorban az angol nyelvű, nyugati minták kerülnek túlsúlyba.
+
+P: Párosítsd az egységesedés szintjét a jellemzőjével!
+~ egyéni szint :: egy szerző szövegei egyformábbak lesznek
+~ kollektív szint :: sok szerző szövegei közelednek egymáshoz
+~ kulturális szint :: a jellegzetes helyi részletek halványulnak el
+= A kézikönyv az egységesedést több szinten értelmezi.
+
+I+: Az egységesedés a kézikönyv szerint nemcsak a stílust, hanem a témák, a szerkezetek és a vélemények sokféleségét is érintheti.
+= A fogalom a stilisztikai, tematikus és véleménybeli sokféleség csökkenését egyaránt magában foglalja.
+
+I-: A modellösszeomlás azt jelenti, hogy a modell a gyakori elemeket felejti el, a ritkákat pedig felerősíti.
+= Éppen fordítva: az eloszlás ritka, szokatlan elemei, a „farkai” tűnnek el.
+
+@ sec-egyediseg-bizonyitekok
+E: Mit talált Doshi és Hauser kísérlete a gépi ötletekkel írt történetekről?
++ Az értékelők kreatívabbnak és jobban megírtnak ítélték őket, de egymáshoz is jobban hasonlítottak, mint a csak emberek által írtak.
+- Az értékelők rosszabbnak ítélték őket minden szempontból.
+- Nem volt különbség a gépi segítséggel és anélkül írt történetek között.
+- A gépi ötletek csak a legkreatívabb írók munkáját javították.
+= A hatás a kevésbé kreatív íróknál volt különösen erős.
+
+E: Miért nevezik Doshi és Hauser az eredményt társas dilemmának?
++ Mert az egyes írók jobban járnak a géppel, a közösség egésze viszont szűkebb körű újdonságot hoz létre.
+- Mert az írók nem tudtak megegyezni a közös történetben.
+- Mert a gép használata etikai vitát váltott ki a résztvevők között.
+- Mert a közösségi média algoritmusai büntették a gépi szövegeket.
+= Az egyéni racionális döntések összessége kollektíven kedvezőtlen eredményhez vezet.
+
+E: Mit mutatott Agarwal, Naaman és Vashistha kultúrák közötti kísérlete?
++ A nyugati adatokon tanított íróasszisztens mindkét csoport szövegeit közelítette, elsősorban az indiai írásmód rovására.
+- Az indiai résztvevők nagyobb hatékonyságnövekedést értek el, mint az amerikaiak.
+- Az asszisztens a kulturálisan jellegzetes részleteket felerősítette.
+- A két csoport szövegei a gép hatására jobban eltávolodtak egymástól.
+= Az indiai résztvevők kisebb hatékonyságnövekedést értek el, mert gyakrabban kellett javítaniuk a nem illeszkedő javaslatokat.
+
+I+: Agarwal és munkatársai kísérletében az időmegtakarítás is egyenlőtlen volt: az indiai résztvevők kevesebbet nyertek, mert gyakrabban kellett javítaniuk a javaslatokat.
+= A kulturálisan nem illeszkedő javaslatok javítása időbe került.
+
+E: Milyen tanulságot hordoz Agarwal és munkatársai kutatása egy magyar szervezet számára?
++ A magyar nyelv és kultúra kis arányban szerepel a tanítóadatokban, ezért a gépi szöveg könnyen tükörfordítás-ízű és jellegtelen lesz.
+- A magyar szövegekre a nyelvi modellek egyáltalán nem használhatók.
+- A magyar nyelvű gépi szövegek mindig jobbak az angolnál.
+- A kulturális egységesedés csak az ázsiai nyelveket érinti.
+= Az angol mondatszerkezetek és idegen frázisok a magyar olvasó számára idegenül hatnak.
+
+E: Mit mutatott ki Kobak és munkatársai vizsgálata több mint tizenöt millió orvosbiológiai összefoglalón?
++ A nyelvi modellek elterjedése után bizonyos stílusszavak (például delve, showcasing, underscore) gyakorisága hirtelen, minden korábbi hatásnál erősebben megnőtt.
+- A tudományos összefoglalók hossza a felére csökkent.
+- A nyelvi modellek használata csökkentette a szakszavak számát.
+- A világjárvány nagyobb szóhasználati változást okozott, mint a nyelvi modellek.
+= A szóhasználat ilyen erős eltolódását korábban még a világjárvány sem okozta.
+
+S: Kobak és munkatársai becslése szerint a 2024-es orvosbiológiai összefoglalók legalább hány százaléka készült nyelvi modell közreműködésével?
+> 13,5 ± 0,5 %
+= A becslés a túlzottan gyakorivá vált stílusszavak alapján készült.
+
+T: Melyek a magyar nyelvű gépi szövegek jellegzetes nyomai közül valók a kézikönyv szerint?
++ túlzó, ünnepélyes nyitások és zárások
++ állandó hármas felsorolások
++ angol tükörfordítások
++ jelentés nélküli töltelékszavak, például „kulcsfontosságú”, „holisztikus”
+- helyesírási hibák és elütések
+= A nyomok nem bizonyítékok, de ha sűrűsödnek, a szöveg gépiesnek hat.
+
+I-: A gépi szöveg jellegzetes nyomai bizonyítják, hogy egy szöveget gép írt.
+= Ember is írhat így; a nyomok csak jelzések, nem bizonyítékok.
+
+E: Miért nem szabad szervezeti döntést „MI-detektorra” alapozni?
++ Mert az ilyen eszközök megbízhatatlanok: gyakran gépinek jelölik az emberi szöveget, különösen a nem anyanyelvi szerzőkét, és könnyen kijátszhatók.
+- Mert a detektorok használata minden országban tilos.
+- Mert a detektorok csak angol szövegeken működnek, magyaron tökéletesek.
+- Mert a detektorok túl drágák.
+= Egy munkatárs vagy hallgató megítélését soha nem szabad detektorra alapozni.
+
+E: Mi volt a Kovászház „kézműves szenvedély” esetének tanulsága?
++ A hibátlan gépi posztok jellegtelenné váltak: a sütőmester saját szavai és a helyi részletek eltűntek belőlük.
+- A gépi posztok jelentősen növelték a lájkok számát.
+- A törzsvásárlók nem vették észre a változást.
+- A pékségnek fel kellett hagynia a közösségi média használatával.
+= Egy törzsvásárló szerint a posztok olyanok lettek, „mint bármelyik pékségé”.
+
+I+: A véleményes társíró modell a kézikönyv szerint a szerzők álláspontját is elmozdíthatja, ezért az egységesedés nemcsak stilisztikai kérdés.
+= Jakesch és munkatársai kísérlete ezt mutatta meg.
+
+@ sec-egyediseg-megorzes
+E: Mi a márkahang?
++ A szervezet kommunikációjának állandó, felismerhető személyisége: szóhasználata, mondathossza, közvetlensége, humora, megszólítása.
+- A szervezet logója és színei.
+- A szervezet hivatalos szlogenje.
+- A vezető hangfelvételeinek gyűjteménye.
+= A hangnem ennek helyzethez igazított változata.
+
+E: Mi a különbség a márkahang és a hangnem között?
++ A márkahang állandó, a hangnem ennek a helyzethez igazított változata.
+- A márkahang írott, a hangnem csak szóbeli.
+- A hangnem a szervezeté, a márkahang a vezetőé.
+- Nincs különbség, a két fogalom szinonima.
+= Ugyanaz a hang egy ünnepi bejelentésben és egy válsághelyzetben más hangnemben szól.
+
+E: Milyen a jó márkahang-útmutató a kézikönyv szerint?
++ Konkrét, ellenőrizhető szabályok gyűjteménye példákkal, nem jelzők listája.
+- Egy hosszú lista pozitív jelzőkkel („barátságos, innovatív, megbízható”).
+- A vezető személyes stílusának leírása.
+- Egy oldalnyi szlogenváltozat.
+= Hangvonások azzal, amit nem jelentenek; szókincs és tiltólista; mondatszabályok; példapárok; hangnemskála.
+
+T: Mi tartozik egy jó márkahang-útmutatóba?
++ három–öt hangvonás azzal együtt, amit nem jelentenek
++ a szervezet saját szavai és a kerülendő kifejezések
++ mondat- és bekezdésszabályok, például a megszólítás
++ jó és rossz példák párban
+- a versenytársak teljes szövegkorpusza
+= Ezekből a gép is konkrét útmutatást kap.
+
+E: Mi a hangkorpusz?
++ A szervezet legjobb, legjellemzőbb, ember által írt szövegeinek válogatott gyűjteménye, csatornánként és műfajonként.
+- A szervezetről megjelent összes sajtócikk.
+- A nyelvi modell által a szervezetről írt szövegek.
+- A közösségi oldal kommentjeinek archívuma.
+= Az útmutató szabályokat ad, a korpusz mintákat; tíz–harminc rövid szöveg csatornánként.
+
+E: Miért nem szabad gépi szövegeket tenni a hangkorpuszba?
++ Mert a szervezet a saját gépi szövegein tanítaná a gépet, és a hang fokozatosan a gépi átlag felé tolódna.
+- Mert a gépi szövegek szerzői jogilag védettek.
+- Mert a gépi szövegek túl hosszúak.
+- Mert a korpusz csak nyomtatott szövegeket tartalmazhat.
+= Ez a modellösszeomláshoz hasonló, önmagát erősítő kör.
+
+E: Mi a hangőrző munkafolyamat első lépése?
++ A szerző a gép bevonása előtt rögzíti a lényeget és összegyűjti a saját anyagot (tényeket, idézeteket, helyi részleteket).
+- A gép elkészíti a teljes szöveget, amelyet a szerző jóváhagy.
+- A szöveget lefordítják angolra, majd vissza.
+- A szerkesztő kiválasztja a legolcsóbb modellt.
+= Előbb az ember, utána a gép, végül szerkesztés a hangra.
+
+E: Mire való a hangnapló?
++ A szerkesztő feljegyzi a visszatérő eltéréseket, és ezek bekerülnek a márkahang-útmutatóba.
+- A szervezet vezetőjének beszédeit rögzíti.
+- A közösségi média elérési adatait gyűjti.
+- A gép által használt szavak listáját törli.
+= A visszacsatolás teszi tanulóvá a folyamatot.
+
+I+: A kézikönyv a hangőrzés eszközei között a tudatos eltérést is említi: időnként olyan formát választunk, amelyet a gép magától nem választana.
+= Így a kommunikáció nem olvad bele a gépi átlagba.
+
+E: Hogyan kezeli a kézikönyv szerint egy egyetem azt, hogy különböző közönségeknek másként kell szólnia?
++ Közös alapvonásokat rögzít, és célcsoportonként, csatornánként hangnemskálát ad.
+- Minden karnak teljesen önálló, közös elemek nélküli hangot enged.
+- Egyetlen, minden csatornán azonos hangnemet ír elő.
+- A hangot a nyelvi modellre bízza.
+= Egy intézménynek nem egy hangja van, de a közös alap felismerhetővé teszi.
+
+I-: A Kovászház márkahang-útmutatójában a „kézműves szenvedéllyel” kifejezés a kötelezően használandó szavak közé került.
+= Éppen a tiltólista élére került, mert jellegtelen, gépies fordulat.
+
+E: Mi a hangőrzés módszere egy mondatban a kézikönyv szerint?
++ Előbb rögzítsd, mi a tiéd (lényeg, tények, hang), aztán adj mintát a gépnek, végül ellenőrizd a hangot, és tanulj az eltérésekből.
+- Mindig írj gép nélkül.
+- Mindig a legújabb modellt használd.
+- A gépi szöveget csak helyesírásra ellenőrizd.
+= A módszer öt eleme: útmutató, korpusz, ember–gép–ember munkafolyamat, hangnapló, tudatos eltérés.
+
+@ sec-egyediseg-miert
+E: Miért erősíti a finomhangolás is az egységesedést a kézikönyv szerint?
++ Mert a segítőkész, kerek, udvarias válaszokat jutalmazza, és ez a stílus minden kimenetben visszaköszön.
+- Mert a finomhangolás során a modell elfelejti az angol nyelvet.
+- Mert a finomhangolás minden felhasználónak egyedi modellt készít.
+- Mert a finomhangolás véletlenszerűvé teszi a válaszokat.
+= A valószínűségi előny és a jutalmazott stílus együtt húz az átlag felé.
+
+@ sec-egyediseg-bizonyitekok
+I+: Doshi és Hauser kísérletében a gépi ötletek hatása különösen a kevésbé kreatív írók esetében volt erős.
+= Ez az egyéni oldalon kiegyenlítő hatás, a közösségi oldalon viszont szűkül a sokféleség.
+
+E: Mit érdemes tennie egy kommunikációs szervezetnek a társas dilemma ismeretében?
++ Rövid távon élhet a gép előnyeivel, de tudatosan óvnia kell a saját hangját és a szokatlan megoldásokat.
+- Teljesen le kell mondania a nyelvi modellek használatáról.
+- Minden szövegét ugyanazzal a modellel kell írnia az egységesség kedvéért.
+- A versenytársak szövegeit kell másolnia.
+= Ha mindenki ugyanazzal a géppel ír, a szervezetek kommunikációja összemosódik.
+
+@ sec-egyediseg-megorzes
+I+: A kézikönyv szerint a márkahangot írásban kell rögzíteni, mert ami csak a munkatársak fejében él, azt a gép nem ismeri.
+= Az útmutató és a korpusz teszi a hangot a gép számára is használhatóvá.
+
+E: Melyik a Kovászház márkahang-útmutatójának egyik hangvonása?
++ „a sütőmester beszél, nem a marketing”
+- „mindig ünnepélyes és hivatalos”
+- „minden posztban legalább öt felkiáltójel”
+- „az angol kifejezések előnyben részesítése”
+= A négy hangvonás: a sütőmester beszél; konkrét, nem jelzős; helyi, nem általános; néha önironikus, soha nem fölényes.

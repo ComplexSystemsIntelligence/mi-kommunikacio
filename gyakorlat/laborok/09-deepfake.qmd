@@ -1,0 +1,61 @@
+# Hamisított tartalom: felismerési napló és válságeljárás {#sec-l-deepfake}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- felmérni a saját felismerési arányodat szintetikus és valódi képeknél, hangoknál, videóknál, és értelmezni a korlátait;
+- ellenőrzési eljárásokat alkalmazni (forrás, hivatalos csatorna, eredetadatok, keresés) az emberi szem helyett;
+- egy szervezet számára válságkommunikációs eljárást készíteni hamisított tartalom esetére;
+- ismertetni az AI Act szintetikus tartalomra vonatkozó átláthatósági kötelezettségeit.
+:::
+
+**Háttér:** a kézikönyv [9. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html) (generatív média, deepfake, válságkommunikáció).
+
+A kísérletek szerint az emberek a gépi arcokat a véletlen szintjén különböztetik meg a valódiaktól, és a saját felismerési képességüket túlbecsülik. A védekezés ezért nem a „jó szemre”, hanem az eljárásokra épül.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/deepfake-naplo.html" title="Deepfake-felismerési napló" style="width:100%;height:1300px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/deepfake-naplo.html)
+
+A napló nem tartalmaz képeket: a mintákat egy nyilvános, oktatási célú forrásból vagy az oktatótól kapod, és a döntéseidet rögzíted. Az alkalmazás kiszámolja a találati arányt, és összeveti a magabiztosságoddal.
+
+## Feladatok
+
+1. **Felismerés.** Az oktató által kiadott (vagy nyilvános oktatási gyűjteményből választott) legalább húsz mintáról döntsd el, valódi vagy szintetikus, és add meg, mennyire vagy biztos benne (1–5). Az alkalmazás az összes válasz után mutatja az eredményt.
+2. **Önismeret.** Mennyivel tértél el a véletlen szinttől (50%)? Összefügg-e a magabiztosságod a helyes válaszokkal?
+3. **Ellenőrzés.** Válassz két mintát, amelyekben bizonytalan voltál, és próbáld ki rajtuk az ellenőrzési eljárásokat: fordított képkeresés, forrás és első megjelenés, eredetadatok (C2PA-adatok, ha vannak), hivatalos csatorna. Melyik vezetett eredményre?
+4. **Válságeljárás.** Készíts egyoldalas eljárást a Fényudvar Fesztivál (B eset) számára arra az esetre, ha hamis videó terjed az igazgató nevében. Kövesd a kézikönyv hat lépését: észlelés, ellenőrzés, döntés, válasz, jogi és platformlépések, tanulás. Minden lépéshez rendelj felelőst, időkeretet és előre megírt szövegsablont.
+5. **Saját használat.** Írd le, milyen feltételekkel használná a fesztivál *maga* a szintetikus hangot (például többnyelvű programbemondás): hozzájárulás, célhoz kötöttség, jelölés. A `szintetikus-media-jeloles` skill segít a jelölési döntésben.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: válságeljárás vázlata"}
+Egy [szervezet] nevében hamis videó terjedhet, amelyben a vezető [hamis állítás]. Készíts egyoldalas eljárásvázlatot hat lépésben (észlelés, ellenőrzés, döntés, válasz, jogi és platformlépések, tanulás). Lépésenként: ki a felelős, mennyi idő áll rendelkezésre, mi a teendő. Adj egy legfeljebb 50 szavas cáfoló üzenetsablont, amely a valóságot mondja el, és nem ismétli meg a hamis állítást. Ne hivatkozz konkrét jogszabályhelyre, ha nem vagy benne biztos.
+:::
+
+::: {.prompt title="Mintaprompt: jelölési döntés"}
+Szintetikus hangot szeretnénk használni [cél] céljára, [kinek a] hangjának mintájával, [csatorna] csatornán. Sorold fel, milyen kérdéseket kell tisztázni (hozzájárulás, célhoz kötöttség, jelölés módja, eredetadatok), és milyen átláthatósági kötelezettség merülhet fel az AI Act 50. cikke alapján. Ahol a szabály alkalmazása értelmezést igényel, jelezd, hogy jogi ellenőrzés szükséges.
+:::
+
+## Ellenőrző szempontok
+
+- A felismerési eredményt a magabiztossággal együtt értelmezted?
+- Az ellenőrzési eljárások kipróbálása dokumentált (mit, hogyan, milyen eredménnyel)?
+- A válságeljárás minden lépéséhez van felelős, időkeret és szövegsablon?
+- A cáfoló üzenet nem ismétli meg feleslegesen a hamis állítást?
+
+::: {.onell}
+1. Miért nem építhet egy szervezet a munkatársai „jó szemére”?
+2. Mi a C2PA, és mit tud, mit nem tud?
+3. Miért lehet hiba egy kis elérésű hamisítványt nyilvánosan cáfolni?
+
+::: {.megoldas}
+1. Mert a kísérletek szerint az emberi felismerés a véletlen szintje körül mozog, a magabiztosság pedig nem jár együtt a pontossággal; a modellek ráadásul folyamatosan javulnak.
+2. Nyílt szabvány, amellyel a fájl ellenőrizhető módon hordozhatja keletkezésének és módosításainak adatait. Igazolni tudja az eredetet, ha az adatok megvannak; de hiányuk nem bizonyítja a hamisítást, és az adatok eltávolíthatók.
+3. Mert a cáfolat új közönséghez juttathatja el a hamis tartalmat, és felerősítheti a terjedését; ilyenkor gyakran elég a platformnál kérni az eltávolítást, és felkészülni arra, ha mégis terjedni kezd.
+:::
+:::

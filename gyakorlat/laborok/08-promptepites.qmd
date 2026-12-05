@@ -1,0 +1,70 @@
+# Három változat egy szövegre: promptépítés és kritikai összevetés {#sec-l-prompt}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kommunikációs szöveghez strukturált promptot építeni (szerep, feladat, közönség, háttéranyag, minta, forma, korlátozások, önellenőrzés);
+- a promptot a Grice-féle társalgási elvek (mennyiség, minőség, relevancia, mód) szerint ellenőrizni;
+- ugyanarról a témáról önálló, gépi segítséggel szerkesztett és promptmérnöki változatot készíteni, és kritikailag összevetni őket;
+- a kész szöveget négy rétegben ellenőrizni: tény, hang, cél, kockázat.
+:::
+
+**Háttér:** a kézikönyv [3. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html#sec-gepen-at-prompt) (a prompt mint kommunikációs aktus) és [8. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html) (szövegírás nagy nyelvi modellekkel).
+
+A prompt üzenet egy olyan címzettnek, aki mindent tud és semmit sem tud: ismeri a nyelvet és a műfajokat, de nem ismeri a szervezetet, a helyzetet és a szándékot. A jó prompt ezért ugyanazokat az elveket követi, mint bármely jó kommunikáció.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/promptepito.html" title="Promptépítő" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/promptepito.html)
+
+A promptépítő az összetevőkből összeállítja a promptot, a Grice-ellenőrzés pedig jelzi a hiányzó vagy túlzó elemeket. Az elkészült prompt másolható, és szövegfájlként menthető a [prompttárba](../utmutatok/c4-prompttar.qmd).
+
+## Feladatok
+
+1. **Téma.** Válassz egy valós kommunikációs feladatot: például a Pannon Egyetem (A eset) egy kutatási eredményéről szóló hír, a Kovászház (C eset) válasza egy panaszra, vagy a Fényudvar (B eset) programváltozásának bejelentése. Gyűjtsd össze a tényanyagot.
+2. **Első változat: önálló.** Írd meg a szöveget gép nélkül, legfeljebb 30 perc alatt.
+3. **Második változat: gépi szerkesztés.** Add át a saját szövegedet egy nyelvi modellnek egyszerű kéréssel („javítsd”, „tedd gördülékenyebbé”), és fogadd el a javaslatait.
+4. **Harmadik változat: promptmérnöki.** Építs a promptépítővel teljes promptot (szerep, feladat, közönség, háttéranyag, minta, forma, korlátozások, hiányjelzés, önellenőrzés), és készíts vele új változatot, legalább egy iterációval.
+5. **Összevetés.** Hasonlítsd össze a három változatot a négy ellenőrzési réteg szerint (tény, hang, cél, kockázat). Melyik szövegben van tévedés vagy kitalált részlet? Melyik őrizte meg leginkább a hangodat (használd a [hangösszevetőt](02-hangorzes.qmd))? Mennyi idő ment el összesen, az ellenőrzéssel együtt?
+6. **Csatornára szabás.** A legjobb változatot alakítsd át két másik csatornára (például Instagram-felirat és hírlevélblokk). A `csatornara-szabas` skill csatornaszabályok szerint dolgozik.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: teljes szerkezet"}
+Szerep: a(z) [szervezet] kommunikációs munkatársa vagy.
+Feladat: [műfaj] írása [téma] témában.
+Közönség: [kinek], aki [mit tud, mit akar tudni].
+Háttéranyag: csak a csatolt tényanyagot használd; ami nincs benne, azt ne állítsd.
+Minta: a hangnemet az alábbi két szöveghez igazítsd: [minták].
+Forma: [terjedelem, szerkezet].
+Korlátozások: [tiltólista, kötelező elemek].
+Hiányjelzés: ha a tényanyagból hiányzik valami, ami a szöveghez kell, írd a szöveg végére „HIÁNYZIK:” kezdettel, ne találd ki.
+Önellenőrzés: a szöveg után sorold fel az összes tényállítást, és mindegyik mellé írd oda, a tényanyag melyik részéből származik.
+:::
+
+::: {.prompt title="Mintaprompt: célzott visszajelzés iterációhoz"}
+A második bekezdés túl hosszú és túl hivatalos. Rövidítsd két mondatra, tegeződő hangnemben, és a „kiemelkedő” szót cseréld konkrét adatra a tényanyagból. A többi részen ne változtass.
+:::
+
+## Ellenőrző szempontok
+
+- A három változat ugyanarról a tényanyagról készült?
+- A promptmérnöki változat promptja tartalmazza a hiányjelzést és az önellenőrzést?
+- Az összevetés mind a négy rétegre kiterjed, konkrét példákkal?
+- Az időmérés az ellenőrzést is tartalmazza?
+
+::: {.onell}
+1. Hogyan sérülhet a minőség elve (Grice) egy promptban?
+2. Mire való a hiányjelzés?
+3. Miért nem elég annyit kérni, hogy „javítsd”?
+
+::: {.megoldas}
+1. Ha a prompt pontatlan vagy ellenőrizetlen tényt ad át, vagy olyat kér, amihez nincs háttéranyag; a modell ilyenkor hihetően hangzó, de hamis állítással „pótolja”.
+2. Arra, hogy a modell ne találja ki a hiányzó információt, hanem jelezze; így a hiány emberi döntéssé válik.
+3. Mert a modell nem tudja, mit tartasz hibának, ezért a saját „átlagos” ízlése szerint javít: egységesíti a hangot, és olyan részeket is átír, amelyeket meg akartál tartani.
+:::
+:::

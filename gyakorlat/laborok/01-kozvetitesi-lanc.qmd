@@ -1,0 +1,64 @@
+# Egy üzenet útja: a közvetítési lánc feltérképezése {#sec-l-lanc}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kommunikációs üzenet teljes útját lépésekre bontani a keletkezéstől a befogadásig;
+- minden lépésnél megnevezni, hogy ember, gép vagy a kettő együtt dolgozik-e, és milyen szerepben (szerkesztő, társszerző, szűrő és összefoglaló, szereplő);
+- felismerni azokat a pontokat, ahol a gépi közreműködés a jelentést, a hangot vagy a felelősséget módosíthatja;
+- érvelni amellett, hol kell emberi ellenőrzést beiktatni.
+:::
+
+**Háttér:** a kézikönyv [1. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/01-mi-kozvetitett-kommunikacio.html) (MI-közvetített kommunikáció, a gép négy szerepe: szerkesztő, társszerző, szűrő és összefoglaló, szereplő) és [3. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html) (üzenetek gépen át).
+
+Egy mai üzenet ritkán jut el közvetlenül a feladótól a címzettig. A Pannon Egyetem (A eset) egy kutatási eredményről szóló híre például így haladhat: a kutató jegyzetéből nyelvi modell segítségével vázlat készül, a szerkesztő átírja, egy fordítóprogram angol változatot készít, a közösségi platform algoritmusa eldönti, kinek mutatja meg, a címzett telefonja összefoglalót kér róla egy asszisztenstől – és végül talán egy generatív kereső idézi fel egy felvételiző kérdésére. Minden láncszem formálja az üzenetet. A gyakorlatban ezt a láncot teszed láthatóvá.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/kozvetitesi-lanc.html" title="Közvetítési lánc elemző" style="width:100%;height:1350px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/kozvetitesi-lanc.html)
+
+Az alkalmazás a munkádat a böngésző helyi tárolójában megőrzi; az eredményt Markdown- vagy CSV-fájlként töltheted le.
+
+## Feladatok
+
+1. **Mintalánc.** Töltsd be a beépített példát (a Pannon Egyetem kutatási híre), és nézd meg a lánc képét. Hány lépésben van jelen gép? Hol szerkeszt, hol ír társszerzőként, hol szűr vagy foglal össze, és hol lép fel önálló szereplőként?
+2. **Saját lánc.** Válassz egy üzenetet, amellyel az elmúlt héten találkoztál, vagy amelyet te küldtél (hírlevél, poszt, egy hivatal e-mailje, egy chatbot válasza). Rögzítsd az alkalmazásban legalább hat lépését. Minden lépésnél add meg: ki vagy mi végzi, milyen szerepben, mi változik az üzeneten.
+3. **Kockázati pontok.** Jelöld meg azt a két lépést, ahol a gépi közreműködés a legnagyobb eséllyel torzíthatja az üzenetet (tartalom, hangnem, címzettkör). Az alkalmazás összegzése figyelmeztet a lánc tipikus gyenge pontjaira; vesd össze a saját ítéleteddel.
+4. **Beavatkozás.** Fogalmazz meg minden kockázati pontra egy konkrét beavatkozást (emberi ellenőrzés, jelölés, forrásmegjelölés, más eszköz), és írd le, mibe kerül.
+5. **Láthatatlan lépések.** Melyik lépésről nem tudhatja a címzett, hogy gép közreműködött benne? Mit jelent ez a bizalomra nézve? (A kézikönyv 1. fejezete szerint már a gépi közreműködés *gyanúja* is ronthatja a feladó megítélését.)
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: a lánc feltárása"}
+Az alábbi üzenetet [üzenet szövege] [csatorna] útján kaptam [feladó] feladótól. Segíts feltárni, milyen lépéseken mehetett át a keletkezésétől hozzám érkezéséig. Minden lépésnél nevezd meg, hogy ember vagy gép végezhette, és milyen szerepben (szerkesztő, társszerző, szűrő és összefoglaló, szereplő). Különítsd el, mit **tudunk** az üzenetből, és mit csak **feltételezünk**; a feltételezéseket jelöld (?)-lel. Ne találj ki konkrét eszközneveket, ha nincs rájuk utalás.
+:::
+
+::: {.prompt title="Mintaprompt: kritikus olvasótárs"}
+Elkészítettem egy kommunikációs üzenet közvetítési láncát (lent). Olvasd el kritikusan: hol hagytam ki valószínű gépi lépést, hol túloztam a gép szerepét, és melyik két ponton javasolnál emberi ellenőrzést? Válaszolj legfeljebb tíz pontban, és minden pontnál indokolj egy mondattal.
+
+[a letöltött Markdown-összegzés]
+:::
+
+## Ellenőrző szempontok
+
+- A lánc a keletkezéstől a befogadásig tart, legalább hat lépésben?
+- Minden lépésnél egyértelmű a végrehajtó és a szerep?
+- A kockázati pontok indoklása konkrét (mi változhat meg, kinek árt)?
+- A beavatkozások megvalósíthatók, és számolnak a költségükkel?
+- Elkülönül a tudott és a feltételezett?
+
+::: {.onell}
+1. Mi a különbség a gép szerkesztő és szűrő szerepe között?
+2. Miért nehéz a címzettnek megítélnie, hogy egy üzenet keletkezésében részt vett-e gép?
+3. Mondj egy példát arra, amikor a lánc utolsó láncszeme is gép!
+
+::: {.megoldas}
+1. Szerkesztőként a gép a feladó oldalán a már megírt üzenetet módosítja (javít, rövidít, fordít, hangnemet igazít); szűrőként és összefoglalóként a csatornában vagy a címzett oldalán áll, és arról dönt, hogy az üzenet eljut-e valakihez, milyen sorrendben és milyen sűrítve (hírfolyam-rangsor, keresőtalálat, összefoglaló).
+2. Mert a gépi közreműködés többnyire nyomtalan: a szöveg nem viseli magán, a jelölés nem kötelező minden esetben, és a gépi segítséggel írt szöveg gyakran nem különböztethető meg megbízhatóan az emberitől.
+3. Ha a címzett asszisztenssel foglaltatja össze a beérkezett leveleit, vagy egy generatív kereső válaszában találkozik az üzenet tartalmával – ilyenkor az eredeti szöveget talán el sem olvassa.
+:::
+:::

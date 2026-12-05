@@ -1,0 +1,215 @@
+# 3. fejezet – Üzenetek a gépen át
+@ sec-gepen-at-prompt
+E: Mi a prompt a kézikönyv meghatározása szerint?
++ Az a természetes nyelvű utasítás, kérdés vagy szövegkörnyezet, amelyet egy generatív modellnek adunk, és amelynek alapján a modell a választ létrehozza.
+- A modell programkódja.
+- A modell tanítóadatainak összessége.
+- A modell válaszának első mondata.
+= Részei lehetnek a szerep, a feladat, a kontextus, a minták, a formai követelmények és a korlátozások.
+
+I+: A kézikönyv szerint a promptírás lényegében kommunikációs feladat, nem csupán technikai készség.
+= Valakinek, aki semmit nem tud a helyzetünkről, el kell magyarázni, mit, miért, kinek és milyen formában szeretnénk.
+
+P: Párosítsd Grice társalgási elveit a promptírási megfelelőjükkel!
+~ mennyiség :: add meg a célt, a közönséget és a szükséges hátteret, de ne terheld feleslegesen
+~ minőség :: csak ellenőrzött tényeket adj át
+~ relevancia :: egy prompt, egy feladat
+~ mód :: tagold a promptot, fogalmazz egyértelműen
+= A jó prompt ugyanazokat az elveket követi, mint bármely jó kommunikáció.
+
+E: Melyik Grice-elv sérül, ha a prompt ellenőrizetlen tényt ad át a modellnek?
++ a minőség elve
+- a mennyiség elve
+- a relevancia elve
+- a mód elve
+= A minőség elve szerint ne állítsunk olyat, amit hamisnak gondolunk, vagy amire nincs bizonyítékunk.
+
+E: Mi a Grice-párhuzam fontos korlátja a kézikönyv szerint?
++ A Grice-elvek közös szándékot és közös tudást feltételeznek, a modell viszont nem ismeri a helyzetünket, és nem kérdez vissza magától.
+- A Grice-elvek csak angol nyelvre érvényesek.
+- A modellek nem képesek a tagolt promptot feldolgozni.
+- A Grice-elvek csak írott kommunikációra vonatkoznak.
+= Ezért mindent ki kell mondani, amit egy emberi kollégával hallgatólagosan közösnek tekintenénk.
+
+T: Mitől jobb a kézikönyv „jobb promptja” a „Írj posztot a fesztiválról” kérésnél?
++ Szerepet ad (a fesztivál kommunikációs munkatársa).
++ Meghatározza a terjedelmet, a csatornát és a célközönséget.
++ Megadja a hangnemet.
++ A tényeket a csatolt programhoz köti.
+- Kéri, hogy a modell találjon ki vonzó részleteket.
+= A jó prompt korlátokat és forrást ad, nem kitalálásra biztat.
+
+I-: A kézikönyv szerint egy promptban minél több feladatot érdemes egyszerre kérni, mert így a modell jobban érti az összefüggéseket.
+= A relevancia elve: egy prompt, egy feladat.
+
+@ sec-gepen-at-tovabbitas
+E: Mi történik, amikor a gép szűrő és összefoglaló szerepben továbbítja az üzenetet?
++ A feladó eredeti üzenete nem változik, a címzett mégis más üzenetet kap, mert csak a gép által rövidített vagy átírt változatot látja.
+- A gép az eredeti üzenetet törli a feladó honlapjáról.
+- A gép kizárólag fordítást végez.
+- A címzett mindig az eredeti szöveget olvassa el.
+= Ezért a pontos eredeti szöveg szükséges, de nem elégséges.
+
+E: Mi történt 2024 végén egy széles körben használt okostelefonos rendszer MI-alapú értesítésösszefoglalóival?
++ Több hírszolgáltató, köztük a BBC értesítéseiből valótlan „szalagcímeket” állítottak elő.
+- Minden értesítést helyesen foglaltak össze.
+- A rendszer törölte a hírszolgáltatók értesítéseit.
+- Az összefoglalók csak hirdetéseket tartalmaztak.
+= A gyártó 2025 januárjában felfüggesztette a funkciót a hír- és szórakoztató alkalmazásokban.
+
+I+: Az értesítésösszefoglaló-ügy egyik tanulsága, hogy az összefoglaló a hírszolgáltató neve alatt jelent meg, így a közönség a szolgáltató hibájának láthatta.
+= A gépi közvetítő hibája a feladó hírnevét is rontja.
+
+E: Mekkora arányban találtak legalább egy jelentős problémát az EBU és a BBC 2025-ös vizsgálatában a hírekkel kapcsolatos MI-válaszokban?
++ a válaszok 45%-ában
+- a válaszok 5%-ában
+- a válaszok 15%-ában
+- a válaszok 90%-ában
+= Emellett 31%-ban komoly forrásmegjelölési hiba, 20%-ban súlyos pontatlanság volt.
+
+S: Az EBU–BBC vizsgálatban a válaszok hány százalékában volt súlyos pontatlanság?
+> 20 ± 1 %
+= A hibák nyelvtől, országtól és platformtól függetlenül jelentkeztek.
+
+I+: Az EBU–BBC vizsgálat szerint az MI-asszisztensek hibái nyelvtől, országtól és platformtól függetlenül jelentkeztek.
+= A probléma nem egyedi és nem egy nyelvre korlátozódik.
+
+E: Melyik a kézikönyvben leírt hiba a gépi továbbítással kapcsolatban?
++ Abból indulni ki, hogy ha a honlapon pontos információ áll, a keresők és asszisztensek pontosan adják tovább.
+- Rendszeresen ellenőrizni, mit mondanak a gépek a szervezetről.
+- Évszámmal ellátni a dátumokat.
+- Egy oldalon egy állítást közölni.
+= A gép összevonhat híreket, elavult oldalt vehet alapul, felcserélheti a dátumokat.
+
+E: Mi volt a Fényudvar „rossz időpont” esetének oka és tanulsága?
++ A honlapon fennmaradt a tavalyi program, és az asszisztens abból adott választ; a régi oldalakat jelölni vagy archiválni kell, a dátumokat évszámmal közölni.
+- Az asszisztens szándékosan félrevezette a látogatót.
+- A fesztivál honlapja nem volt elérhető.
+- A látogató rosszul tette fel a kérdést.
+= Az asszisztens magabiztosan a tavalyi időpontot mondta, és a fesztivál honlapjára hivatkozott.
+
+I-: A gépi olvasó ugyanazt veszi észre egy szövegben, mint az emberi olvasó, ezért külön szempontokra nincs szükség.
+= A kézikönyv szerint a kommunikátornak két olvasóra kell írnia, mert a gép mást vesz észre a szövegben.
+
+@ sec-gepen-at-geo
+E: Mi a generatív keresőoptimalizálás (GEO)?
++ Azoknak az eljárásoknak az összessége, amelyekkel egy tartalom láthatósága és pontos megjelenítése javítható a generatív keresők és asszisztensek válaszaiban.
+- A hagyományos találati lista élére kerülés technikája.
+- Fizetett hirdetések elhelyezése a keresőkben.
+- A keresők programozása.
+= A fogalmat Aggarwal és munkatársai vezették be 2024-ben.
+
+E: Miben különbözik a GEO célja a hagyományos keresőoptimalizálásétól (SEO)?
++ A SEO a találati listán elért helyezést javítja, a GEO azt, hogy a tartalom megjelenjen és pontosan jelenjen meg a generatív válaszokban.
+- A SEO a közösségi médiára, a GEO a nyomtatott sajtóra vonatkozik.
+- A GEO a kulcsszavak halmozására épül.
+- Nincs különbség, a két fogalom ugyanaz.
+= A generatív keresők nem listát adnak, hanem több forrásból összeállított választ.
+
+S: Aggarwal és munkatársai szerint a megfelelő tartalmi módosítások legfeljebb hány százalékkal növelhették egy forrás láthatóságát a generatív válaszokban?
+> 40 ± 2 %
+= A hatás a kérdések területétől függően eltért.
+
+T: Mely stratégiák növelték Aggarwal és munkatársai vizsgálatában a láthatóságot?
++ releváns források idézése
++ pontos idézetek beillesztése
++ statisztikai adatok beillesztése
+- kulcsszóhalmozás
+= A klasszikus SEO kulcsszóhalmozása nem segített.
+
+I+: A kézikönyv szerint a generatív keresőkben ugyanaz a tartalom teljesít jól, amely az emberi olvasónak is hasznos: pontos, ellenőrizhető, forrásolt, világosan tagolt.
+= Ez a GEO-kutatás gyakorlati üzenete.
+
+T: Melyek a gépbarát tartalom elvei közül valók?
++ egy oldal, egy téma, egy egyértelmű állítás
++ ellenőrizhető tények forrásmegjelöléssel
++ évszámmal ellátott időpontok
++ következetes elnevezések és strukturált adatok
+- minél több kulcsszó minden bekezdésben
+= A géppel olvasható szerkezet az emberi olvasót is segíti.
+
+E: Mire való a láthatósági napló?
++ Arra, hogy rendszeresen rögzítsük, mit mondanak a generatív asszisztensek a szervezetről: kérdés, asszisztens, dátum, válasz, forrás, értékelés.
+- A honlap látogatottsági statisztikáinak gyűjtésére.
+- A munkatársak munkaidejének nyilvántartására.
+- A sajtómegjelenések archiválására.
+= A szervezetnek érdemes például negyedévente ellenőriznie a gépi tükörképét.
+
+E: Miért kell a láthatósági naplóban minden kérdést többször is feltenni?
++ Mert a generatív válaszok véletlenszerű mintavétellel készülnek, és függhetnek a felhasználótól, a helytől és a nyelvtől.
+- Mert az asszisztensek az első kérdésre mindig hibásan válaszolnak.
+- Mert a többszöri kérdezés javítja a szervezet helyezését.
+- Mert a szabályozás előírja.
+= Egyetlen válasz nem tekinthető megbízható mérésnek.
+
+E: Mit derített ki a Kovászház tulajdonosa, amikor tíz kérdést tett fel három asszisztensnek?
++ Két asszisztens régi nyitvatartást adott meg, egy pedig egy másik pékség termékét tulajdonította neki.
+- Mindhárom asszisztens hibátlanul válaszolt.
+- Egyik asszisztens sem ismerte a pékséget.
+- Az asszisztensek csak a pékség Instagram-oldalát idézték.
+= A válaszok táblázatba gyűjtése a láthatósági napló alapja.
+
+I-: A láthatósági napló alapján a szervezet közvetlenül átírhatja, mit mondanak róla a generatív keresők.
+= A szervezet a saját tartalmait javíthatja; a gépi válaszokat közvetlenül nem írja át, ezért a hatást ismételt felvétellel kell ellenőrizni.
+
+E: Mi a kézikönyv szerint a kommunikáció a géppel és a gépen át egy mondatban?
++ A gépnek is úgy írj, mint egy tájékozatlan, de figyelmes olvasónak, és rendszeresen ellenőrizd, mit ad tovább az üzenetedből.
+- Írj minél rövidebben, mert a gép úgyis kiegészíti.
+- Bízz a gépi összefoglalóban, mert pontosabb az eredetinél.
+- Kerüld a forrásmegjelölést, mert a gép nem olvassa.
+= A módszer négy eleme: prompt, gépi továbbítás, gépbarát tartalom, láthatósági napló.
+
+@ sec-gepen-at-prompt
+E: Melyik prompt követi jobban a mennyiség elvét?
++ Amelyik megadja a célt, a közönséget, a terjedelmet és a szükséges háttéranyagot, de nem tartalmaz a feladathoz nem tartozó információt.
+- Amelyik egyetlen szóból áll.
+- Amelyik a szervezet teljes történetét tartalmazza a feladattól függetlenül.
+- Amelyik három különböző feladatot kér egyszerre.
+= Annyi információt kell adni, amennyi szükséges, de nem többet.
+
+I+: A gyenge prompt hiányait a modell a saját „átlagos” elképzeléseivel tölti ki.
+= Ezért kell mindent kimondani, amit egy kollégával hallgatólagosan közösnek tekintenénk.
+
+E: Mit érdemes a promptban kérni ahhoz, hogy a modell ne találjon ki hiányzó tényeket?
++ Hogy csak a megadott anyagból dolgozzon, és jelezze, ha valami hiányzik.
+- Hogy a válasz minél hosszabb legyen.
+- Hogy a modell használja a saját tudását a hiányok pótlására.
+- Hogy a modell angolul válaszoljon.
+= A forráshoz kötés és a hiányjelzés a minőség elvét szolgálja.
+
+@ sec-gepen-at-tovabbitas
+E: Mit tett a gyártó 2025 januárjában az értesítésösszefoglalók hibái után?
++ Felfüggesztette a funkciót a hír- és szórakoztató alkalmazásokban, a többi összefoglalót pedig dőlt betűvel jelölte.
+- Teljesen megszüntette az okostelefonok értesítéseit.
+- Kártérítést fizetett minden felhasználónak.
+- Semmilyen lépést nem tett.
+= A jelölés célja, hogy az összefoglaló megkülönböztethető legyen az eredeti értesítéstől.
+
+S: Az EBU–BBC vizsgálatban a válaszok hány százalékában volt komoly forrásmegjelölési hiba?
+> 31 ± 1 %
+= A forrásmegjelölési hiba azt jelenti, hogy a válasz rossz forrásra hivatkozik, vagy hiányzik a forrás.
+
+T: Milyen hibákat követhet el a gép, amikor egy szervezet tartalmát továbbadja?
++ összevonhat két különböző hírt
++ elavult oldalt vehet alapul
++ felcserélheti a dátumokat
++ rosszul jelölheti meg a forrást
+= A mérések szerint ezek nem ritka hibák.
+
+@ sec-gepen-at-geo
+E: Miért segíti az évszámmal ellátott dátum a gépi olvasót?
++ Mert az évszám nélküli dátumot a gép más évre vonatkoztathatja, és elavult információt adhat tovább aktuálisként.
+- Mert a keresők csak évszámos oldalakat indexelnek.
+- Mert az évszám növeli a kulcsszavak számát.
+- Mert a szabályozás előírja.
+= A Fényudvar esete éppen ezt mutatta meg.
+
+I+: A strukturált adatok (például schema.org jelölés) a kézikönyv szerint a gépbarát tartalom eszközei közé tartoznak.
+= A géppel olvasható szerkezet segíti a pontos átvételt.
+
+E: Milyen gyakran javasolja a kézikönyv a láthatósági napló felvételét?
++ rendszeresen, például negyedévente
+- csak egyszer, a honlap indulásakor
+- óránként
+- csak válsághelyzetben
+= Az időbeli összevetés mutatja meg a változást és a beavatkozások hatását.

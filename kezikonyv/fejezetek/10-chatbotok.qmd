@@ -1,0 +1,131 @@
+# Chatbotok és párbeszédes MI {#sec-chatbotok}
+
+![](../abrak/gen/terkep-10.svg){width=100%}
+
+A chatbot a gép negyedik, „szereplő” szerepének legismertebb megjelenése ([-@sec-aimc]. fejezet). Nem segít írni, és nem összefoglal, hanem a szervezet nevében, önállóan beszélget a közönséggel. Ügyfélszolgálati kérdésekre válaszol, eligazít a honlapon, segít jelentkezni, időpontot foglalni, panaszt bejelenteni. A nagy nyelvi modellek előtt a chatbotok előre megírt forgatókönyveket követtek, és gyorsan zsákutcába jutottak. A mai chatbotok természetes nyelven, rugalmasan válaszolnak. Ezzel viszont új kockázat is megjelent: magabiztosan mondhatnak olyat is, ami nem igaz, és a szervezet nevében tehetnek ígéretet, amelyet senki nem hagyott jóvá. Ez a fejezet a párbeszédes MI felépítését, a párbeszédtervezés elveit, a felelősség kérdéseit és a jó intézményi chatbot ismérveit mutatja be.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- elmagyarázni a szabályalapú és a nyelvimodell-alapú chatbot közötti különbséget;
+- bemutatni a visszakereséssel kiegészített generálás (RAG) elvét és jelentőségét a pontos válaszokhoz;
+- párbeszédfolyamot tervezni szándékokkal, kényes esetekkel és az emberi átvétel feltételeivel;
+- meghatározni a chatbot hangnemét és viselkedési szabályait egy szervezet márkahangja alapján;
+- felmérni a szervezet felelősségét a chatbot válaszaiért, és alkalmazni az átláthatósági kötelezettséget.
+:::
+
+Először a technológiát nézzük meg, mert a chatbot megbízhatósága a felépítésén múlik. Utána a párbeszédtervezés elveit tárgyaljuk: szándékok, forgatókönyvek, kényes esetek, emberi átvétel. Végül a felelősségről és a jó gyakorlatról lesz szó, egy valós bírósági eset és a három futó eset tanulságaival.
+
+## Hogyan épül fel egy chatbot? {#sec-chatbotok-felepites}
+
+A chatbotoknak két fő típusa van. A **szabályalapú chatbot** előre megírt forgatókönyvet követ: felismeri a felhasználó szándékát (például „nyitvatartás”, „jelentkezés”), és az ahhoz tartozó, előre megírt választ adja. Kiszámítható és biztonságos, de merev: ha a kérdés nem illik egyik forgatókönyvbe sem, a beszélgetés elakad. A **nyelvimodell-alapú chatbot** természetes nyelven, rugalmasan válaszol, és sokféle kérdést megért, de hajlamos a hallucinációra ([-@sec-szovegiras]. fejezet). Ha nem kap pontos forrást, kitalálja a választ.
+
+A megoldás a két megközelítés kombinációja, amelynek kulcsa a **visszakereséssel kiegészített generálás** (*retrieval-augmented generation*, RAG) [@lewis2020rag]. A RAG-alapú chatbot a kérdés megválaszolása előtt megkeresi a szervezet hiteles dokumentumai (honlap, szabályzatok, tájékoztatók, gyakori kérdések) közül a relevánsakat. A nyelvi modell ezután csak ezek alapján fogalmazza meg a választ, lehetőleg a forrás megjelölésével ([-@fig-rag]. ábra).
+
+![A visszakereséssel kiegészített generálás (RAG) elve. A kérdés alapján a rendszer a szervezet tudásbázisából kikeresi a releváns részleteket, a nyelvi modell ezekből fogalmazza meg a választ forrásmegjelöléssel; ha nincs megfelelő forrás, a válasz helyett emberhez irányít.](../abrak/gen/rag.svg){#fig-rag width=100%}
+
+A RAG nem szünteti meg teljesen a hallucinációt, de jelentősen csökkenti, és ellenőrizhetővé teszi a válaszokat. A chatbot minősége ettől kezdve elsősorban a **tudásbázis** minőségén múlik. Elavult, ellentmondásos, hiányos dokumentumokból a legjobb modell is rossz választ ad. A chatbot bevezetése ezért mindig tartalomrendezési projekt is: a szervezetnek fel kell mérnie, naprakésszé kell tennie és következetessé kell rendeznie a saját információit ([-@sec-gepen-at]. fejezet, gépbarát tartalom).
+
+## Párbeszédtervezés {#sec-chatbotok-tervezes}
+
+A jó chatbot nem a technológiától, hanem a gondos tervezéstől lesz jó. A párbeszédtervezés a felhasználói kérdésekből indul ki, nem a szervezet szerkezetéből.
+
+### Szándékok és forgatókönyvek {#sec-chatbotok-szandekok}
+
+::: {.fogalom title="Szándék"}
+A **szándék** (*intent*) az, amit a felhasználó egy üzenettel el akar érni: információt kér, cselekvést kezdeményez, panaszt tesz, segítséget kér. A párbeszédtervezés első lépése a leggyakoribb szándékok feltárása és rangsorolása.
+:::
+
+A szándékokat a valódi kérdésekből kell kigyűjteni: a beérkező levelekből, a telefonos megkeresésekből, a közösségi médiás kérdésekből, a meglévő chatbot naplóiból. Az információigény-térkép ([-@sec-informacioigeny]. fejezet) egyik kérdése éppen ez lehet: „Mire kíváncsiak leggyakrabban a felhasználók, és hol nem találnak választ?” Minden szándékhoz meg kell határozni:
+
+1. a hiteles forrást, amelyből a válasz származik;
+2. a válasz tartalmát és hangnemét;
+3. a következő lépést (link, űrlap, kapcsolattartó);
+4. azt, hogy mikor kell embernek átvennie a beszélgetést.
+
+### Kényes esetek {#sec-chatbotok-kenyes}
+
+A chatbotok a ritka, nehéz, érzelmileg terhelt helyzetekben hibáznak a legsúlyosabban. Ezeket előre azonosítani kell, és mindegyikhez szabályt kell rendelni.
+
+- **Válsághelyzet és veszély:** önsértés, bántalmazás, baleset, biztonsági fenyegetés jelzése. Ilyenkor a chatbot nem próbál „segíteni”, hanem azonnal emberhez és a megfelelő segélyvonalhoz irányít.
+- **Panasz és sérelem:** a chatbot elismeri a problémát, nem vitatkozik, nem tesz ígéretet, és emberhez irányít.
+- **Jogi, pénzügyi, egészségügyi kérdés:** a chatbot csak hiteles, jóváhagyott tájékoztatást adhat, és jeleznie kell, ha egyedi elbírálás szükséges.
+- **Személyes adat:** a chatbot nem kér be érzékeny adatot nyilvános csatornán, és nem ad ki adatot másokról.
+- **Provokáció és visszaélés:** a chatbot nem száll vitába, nem ismételi meg a sértő tartalmat, és udvariasan lezárja a beszélgetést.
+- **Ismeretlen kérdés:** ha nincs hiteles forrás, a chatbot nem találgat, hanem ezt megmondja, és emberhez irányít.
+
+### Hangnem és viselkedés {#sec-chatbotok-hangnem}
+
+A chatbot a szervezet hangján szól, ezért a márkahang-útmutató ([-@sec-egyediseg]. fejezet) rá is vonatkozik. Néhány chatbotspecifikus szabály:
+
+- a chatbot az első üzenetben közli, hogy gép (ez az EU MI-rendelete szerint kötelező is, ha nem nyilvánvaló a körülményekből [@aiact2024]);
+- nem adja ki magát embernek, nem használ emberi nevet úgy, hogy azzal megtévesztene;
+- rövid, egyértelmű válaszokat ad, és mindig felkínálja a következő lépést;
+- nem tesz ígéretet, nem vállal kötelezettséget a szervezet nevében, ha erre nincs kifejezett felhatalmazása;
+- a bizonytalanságot kimondja, ahelyett hogy magabiztosan találgatna.
+
+::: {.eset eset="A" title="A – Az egyetemi chatbot újratervezése"}
+Az egyetem honlapján működő chatbot korábban szabályalapú volt, és a felhasználók gyakran elakadtak vele. Az információigény-térkép és a chatbotnaplók elemzése alapján a szerkesztőség a tíz leggyakoribb szándékra (például felvételi határidők, kollégium, ösztöndíjak, szakválasztás, nyílt napok) RAG-alapú válaszokat tervez. A tudásbázis kizárólag a hivatalos felvételi tájékoztatóból, a szabályzatokból és a gyakori kérdések oldaláról épül, és minden válasz a forrásra hivatkozik. A kényes esetekre (lelki válság, panasz, egyedi elbírálás) a chatbot nem válaszol, hanem a megfelelő szolgálathoz irányít. A felvételi pontszámokra és határidőkre csak a hivatalos forrás szövegét idézi. A bevezetés előtt a szerkesztőség száz valós kérdéssel teszteli a chatbotot, és a hibás válaszok alapján javítja a tudásbázist.
+:::
+
+## Felelősség és bizalom {#sec-chatbotok-felelosseg}
+
+Ki felel, ha a chatbot téves tájékoztatást ad? Egy kanadai eset erre világos választ adott. Egy utas egy légitársaság honlapjának chatbotjától azt a tájékoztatást kapta, hogy a gyászeset miatti kedvezményes jegyárat utólag is igényelheti. A légitársaság szabályzata szerint ez nem volt igaz. A brit columbiai polgári vitarendezési testület 2024 februárjában a légitársaságot marasztalta el [@moffatt2024]. A légitársaság azzal érvelt, hogy nem felel a chatbot által adott információért, a testület ezt az érvelést azonban nem fogadta el. Megállapította, hogy a cég felel a honlapján megjelenő összes információért, akár statikus oldalon, akár chatboton keresztül jelenik meg, és a felhasználótól nem várható el, hogy a chatbot válaszát a honlap más részeivel vesse össze.
+
+A kommunikációs tanulság: **a chatbot a szervezet hangja, és a szervezet felel érte.** A chatbot nem „külön szereplő”, akire a felelősség áthárítható. Ebből több gyakorlati következmény adódik: a tudásbázist naprakészen kell tartani, a chatbotot rendszeresen tesztelni kell, a naplókat elemezni kell, és a kockázatos témákban a chatbotnak nem szabad önálló választ adnia.
+
+::: {.hiba title="„Majd a chatbot megoldja az ügyfélszolgálatot”"}
+A chatbotot gyakran költségcsökkentő eszközként vezetik be, azzal a céllal, hogy kevesebb ember kelljen az ügyfélszolgálatra. A kutatások szerint a jól tervezett MI-asszisztens valóban növelheti a termelékenységet, de az ügyfélszolgálati munkatársakat *segítő* asszisztens esetében [@brynjolfsson2025], nem az embert helyettesítő chatbot esetében. A rosszul tervezett chatbot, amely zsákutcába vezet, nem enged emberhez fordulni, vagy téves tájékoztatást ad, többet árt a szervezet hírnevének, mint amennyit megtakarít. Az emberi átvétel lehetőségét mindig biztosítani kell.
+:::
+
+::: {.eset eset="C" title="C – Kovászház: chatbot helyett gyakori kérdések"}
+A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény-térkép alapján kiderül, hogy a beérkező kérdések 80%-a öt témára vonatkozik: nyitvatartás, szállítás, allergének, előrendelés, egyedi torták. A tulajdonos ezért először egy jó gyakori kérdések oldalt készít ezekről. Ez a generatív keresőknek is segít ([-@sec-gepen-at]. fejezet). Az allergénekkel kapcsolatos kérdésekre a webáruház termékoldalain pontos, tételes tájékoztatás kerül, mert ez egészségügyi kockázatot hordoz, és itt nem szabad gépi összefoglalásra hagyatkozni. Chatbotot csak akkor vezet be, ha a kérdések száma ezt indokolja, és akkor is csak a gyakori kérdések oldalára épülő RAG-megoldásként.
+:::
+
+::: {.osszefoglalo}
+**A chatbottervezés módszere egy mondatban:** a valódi kérdésekből indulj ki, hiteles tudásbázisból válaszolj, a kényes esetekre adj szabályt, mindig hagyj utat az emberhez, és ne feledd, hogy a chatbot a szervezet hangja.
+
+1. **Szándékok feltárása:** valódi kérdésekből, gyakoriság szerint rangsorolva.
+2. **Tudásbázis:** hiteles, naprakész, következetes dokumentumok; RAG.
+3. **Forgatókönyv:** szándékonként forrás, válasz, következő lépés, átvételi feltétel.
+4. **Kényes esetek:** válság, panasz, jogi és egészségügyi kérdés, személyes adat, provokáció, ismeretlen kérdés.
+5. **Hangnem és átláthatóság:** a gép jelzi, hogy gép; nem tesz ígéretet; kimondja a bizonytalanságot.
+6. **Tesztelés és felügyelet:** valós kérdésekkel a bevezetés előtt, naplóelemzés utána.
+:::
+
+::: {.vita}
+1. Jogos-e, ha egy chatbot emberi nevet és személyiséget kap, ha közben közli, hogy gép?
+2. Ha egy chatbot jobban és gyorsabban válaszol, mint a túlterhelt ügyfélszolgálat, baj-e, ha a felhasználók nem akarnak emberrel beszélni?
+3. Mennyire kell egy közintézmény chatbotjának „semlegesnek” lennie? Mit tegyen, ha politikai vagy vitatott kérdést kap?
+4. Ki legyen a chatbot „szerkesztője” egy szervezetben: a kommunikáció, az informatika vagy az ügyfélszolgálat?
+:::
+
+::: {.kutatas}
+1. Hogyan befolyásolja az intézményi chatbot hangneme (hivatalos vagy közvetlen) a felhasználók elégedettségét és bizalmát? *(A/B-teszt valós vagy kísérleti környezetben.)*
+2. Milyen típusú hibákat követnek el a magyar intézményi chatbotok, és ezek közül melyek vezethetők vissza a tudásbázis hiányosságaira? *(Szisztematikus tesztelés valós kérdésekkel, hibatipológia.)*
+3. Mikor és miért kérnek a felhasználók emberi átvételt, és mennyire jól ismeri fel a chatbot ezeket a helyzeteket? *(Naplóelemzés és felhasználói interjúk.)*
+:::
+
+::: {.onell}
+1. Mi a különbség a szabályalapú és a nyelvimodell-alapú chatbot között?
+2. Mi a RAG lényege, és miért fontos a chatbotoknál?
+3. Sorolj fel legalább négy kényes esettípust, amelyre a chatbotnak szabály kell!
+4. Mi volt a Moffatt kontra Air Canada ügy tanulsága?
+
+::: {.megoldas}
+1. A szabályalapú előre megírt forgatókönyvet követ (kiszámítható, de merev); a nyelvimodell-alapú természetes nyelven, rugalmasan válaszol, de hallucinálhat.
+2. A rendszer a válasz előtt kikeresi a szervezet hiteles dokumentumaiból a releváns részleteket, és a nyelvi modell ezek alapján fogalmaz; így csökken a hallucináció, és ellenőrizhetővé válik a válasz.
+3. Válsághelyzet és veszély; panasz és sérelem; jogi, pénzügyi, egészségügyi kérdés; személyes adat; provokáció és visszaélés; ismeretlen kérdés.
+4. A szervezet felel a chatbotja által adott tájékoztatásért, ugyanúgy, mint a honlapja más részeiért; a felelősség nem hárítható át a chatbotra.
+:::
+:::
+
+::: {.forras}
+- Lewis és munkatársai [-@lewis2020rag] a RAG alapcikke.
+- A Moffatt kontra Air Canada döntés [@moffatt2024] a chatbotokért viselt szervezeti felelősség egyik első és legtöbbet idézett esete.
+- Brynjolfsson, Li és Raymond [-@brynjolfsson2025] a párbeszédes MI-asszisztens ügyfélszolgálati hatásairól.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 10. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/10-chatbot.html) a párbeszédfolyam-tervezővel egy szervezet chatbotjának forgatókönyvét készíted el a kényes esetekkel és az emberi átvétel feltételeivel. A `chatbot-forgatokonyv` és a `kozossegkezeles` skillek segítenek.
+:::

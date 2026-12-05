@@ -1,0 +1,65 @@
+# Perszóna adatból, és perszóna-próba {#sec-l-perszona}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- anonimizált adatokból forrásolt perszóna-kártyát készíteni a kilenc mező szerint;
+- elkülöníteni az adatból következő állításokat a nyitott kérdésektől;
+- egy kampányüzenetet perszóna-próbával előtesztelni, és az eredményt javaslatként kezelni;
+- érvelni amellett, miért nem helyettesíti a gépi perszóna a valódi közönségkutatást.
+:::
+
+**Háttér:** a kézikönyv [6. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html) (perszónák, szintetikus válaszadók, perszóna-próba).
+
+A nagy nyelvi modellek meggyőzően tudnak „perszónaként” beszélni. A kutatások szerint bizonyos aggregált mintázatokat jól visszaadnak, ugyanakkor ellaposítják a csoportokon belüli sokféleséget, és sztereotípiákat erősíthetnek. A gyakorlatban ezért kétféleképpen használjuk a gépet: adatból építünk vele perszónát, és előtesztre használjuk – a döntést azonban valódi emberekkel ellenőrizzük.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/perszona.html" title="Perszóna-kártya és perszóna-próba" style="width:100%;height:1550px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/perszona.html)
+
+## Feladatok
+
+1. **Adatok.** Gyűjts adatot egy célcsoportról: nyilvános statisztika, kérdőív, a szervezet saját adatai, három-négy rövid interjú. Ha nincs saját adatod, használd a Pannon Egyetem (A eset) nyilvános felvételi adatait és egy rövid, csoporttársakkal felvett kérdőívet a továbbtanulási döntésről. Személyes adat nem kerülhet a gépbe.
+2. **Gépi javaslat.** Add át az anonimizált adatokat egy nyelvi modellnek, és kérj szegmens- és jellemzőjavaslatot, minden állításhoz forrásmegjelöléssel (lásd az első mintapromptot).
+3. **Kártya.** Töltsd ki a perszóna-kártyát az alkalmazásban. Minden mezőhöz adj forrást; amit az adat nem támaszt alá, az a „nyitott kérdések” közé kerül. Az alkalmazás figyelmeztet a forrás nélküli sorokra.
+4. **Perszóna-próba.** Válassz egy valódi kampányüzenetet (poszt, plakát, hírlevél). Vidd végig az öt kérdésen: kinek szól, mit kérdez, mi tartja vissza, hol éri el, mit mérünk. A `perszona-proba` skill ugyanezt a sorrendet követi.
+5. **Valódi ellenőrzés.** Mutasd meg az üzenetet két valódi emberi célcsoporttagnak. Miben egyezett és miben tért el a véleményük a perszóna-próba eredményétől?
+
+::: {.hiba title="A szintetikus válaszadó mint bizonyíték"}
+A perszónaként „megkérdezett” nyelvi modell válasza hipotézis, nem adat. Nem idézhető kutatási eredményként, és nem helyettesíti a valódi célcsoport megkérdezését – különösen kisebb, a tanítóadatokban alulreprezentált csoportoknál.
+:::
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: perszónajavaslat forrásolva"}
+Az alábbi anonimizált adatok egy [célcsoport] felméréséből származnak: [adatok]. Javasolj legfeljebb három szegmenst. Mindegyikhez adj egy mondatos jellemzést, célokat, akadályokat és csatornákat, és **minden állítás után zárójelben jelöld, melyik adatból következik**. Amit az adat nem támaszt alá, ne írd bele; sorold fel külön, „nyitott kérdések” címmel.
+:::
+
+::: {.prompt title="Mintaprompt: perszóna-próba"}
+Az alábbi perszóna-kártya szemével vizsgáld meg ezt a kampányüzenetet. Haladj sorban: (1) kinek szól; (2) a perszóna melyik kérdésére felel; (3) mi tarthatja vissza (hossz, hangnem, hiányzó adat); (4) eléri-e a perszónát ezen a csatornán; (5) mivel mérnénk a hatást. A végén legfeljebb három konkrét javítási javaslatot adj. Ne beszélj a perszóna nevében egyes szám első személyben.
+
+[kártya] — [üzenet]
+:::
+
+## Ellenőrző szempontok
+
+- A kártya minden állítása forrásolt, és van nyitott kérdések mező?
+- A perszóna valós személy adatait nem tartalmazza?
+- A perszóna-próba mind az öt lépést végigvitte, és az eredményt javaslatként kezelte?
+- A gépi és a valódi visszajelzés összevetése megtörtént, és a tanulság le van írva?
+
+::: {.onell}
+1. Mi a perszóna-kártya „nyitott kérdések” mezőjének szerepe?
+2. Miért veszélyes, ha a gépi perszónák ellaposítják a csoporton belüli különbségeket?
+3. Mire való, és mire nem való a perszóna-próba?
+
+::: {.megoldas}
+1. Elkülöníti az adattal alátámasztott állításokat a feltételezésektől, és kijelöli, mit kell valódi kutatással ellenőrizni.
+2. Mert a kommunikáció a csoport „átlagos” tagjára szabódik, és éppen azok maradnak ki, akiknek a helyzete eltér (kisebbségek, sajátos élethelyzetek); ez torzított döntésekhez és kirekesztő üzenetekhez vezet.
+3. Gyors, olcsó előtesztre, a szöveg nyilvánvaló hibáinak kiszűrésére való; nem helyettesíti a valódi közönség megkérdezését, és az eredménye nem kutatási bizonyíték.
+:::
+:::

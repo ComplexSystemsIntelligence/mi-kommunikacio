@@ -1,0 +1,126 @@
+# C4. Prompttár {#sec-c4 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- a bevált promptokat egységes formában, gazdával és verzióval nyilvántartani;
+- a prompttár mintáit a saját szervezetedre szabni;
+- egy promptot a Grice-elvek és a négy ellenőrzési réteg szerint javítani.
+:::
+
+A prompttár a csapat közös tudása: a jól működő promptok egy helyen, egységes formában, hogy ne mindenki a nulláról kezdje. A tárban lévő promptok sablonok: a szögletes zárójeles részeket mindig a saját anyagoddal töltsd ki. A gyakorlatok saját mintapromptjai az adott gyakorlatnál találhatók; itt a gyakorlatoktól független, mindennapi munkához valók következnek.
+
+## A promptkártya
+
+Minden prompt egy kártya a következő mezőkkel. A prompttár vezethető táblázatban, közös dokumentumban vagy a [promptépítő alkalmazás](../laborok/08-promptepites.qmd) mentett fájljaiban.
+
+| Mező | Tartalom |
+|:--|:--|
+| Név és cél | mire való, egy mondatban |
+| Prompt | a teljes szöveg, kitöltendő mezőkkel |
+| Bemenet | milyen anyag kell hozzá (tényanyag, export, perszóna) |
+| Ellenőrzés | mit kell a kimeneten ellenőrizni |
+| Gazda és verzió | ki felel érte, mikor frissült |
+| Tapasztalat | mikor működött jól, mikor nem |
+
+: A promptkártya mezői {#tbl-promptkartya}
+
+## Öt szabály, amely minden promptra érvényes
+
+1. **Szerep, feladat, közönség, anyag.** A modell nem ismeri a szervezetet; amit nem mondasz el, azt átlagból pótolja.
+2. **Forráshoz kötés és hiányjelzés.** „Csak a csatolt anyagból dolgozz; ami hiányzik, azt jelezd.”
+3. **Forma.** Terjedelem, szerkezet, kimeneti formátum.
+4. **Bizonytalanság jelölése.** „Ahol bizonytalan vagy, jelöld (?)-lel; hivatkozást ne találj ki.”
+5. **Önellenőrzés.** „A végén sorold fel a tényállításokat és a forrásukat.”
+
+## Kutatás és tervezés
+
+::: {.prompt title="Háttérkutatás forrásokkal"}
+Foglald össze, mit tudunk [téma] kapcsán a [közönség] szempontjából. Csak olyan forrásra hivatkozz, amelyet ténylegesen megtaláltál (linkkel); különítsd el a tényeket, a vitatott állításokat és a saját következtetéseidet. A végén sorold fel, mit nem sikerült megtalálni.
+:::
+
+::: {.prompt title="Kommunikációs terv vázlata"}
+Szervezet: [leírás]. Időszak: [időszak]. Célok: [célok]. Közönségek: [perszónák]. Készíts egyoldalas kommunikációs tervvázlatot: fő üzenetek közönségenként, csatornák és szerepük, kiemelt alkalmak, mérőszámok. Ahol döntés kell (költség, felelős), ott ne dönts helyettünk, hanem jelöld.
+:::
+
+::: {.prompt title="Versenytárs- és környezetelemzés"}
+Az alábbi nyilvános anyagok [szervezetek] kommunikációjáról szólnak: [anyagok vagy linkek]. Hasonlítsd össze őket fő üzenet, hangnem, csatornák és vizuális világ szerint. Írd le, milyen rést látsz a mi szervezetünk ([leírás]) számára. Ne állíts semmit, ami nincs az anyagokban.
+:::
+
+## Szövegírás
+
+::: {.prompt title="Sajtóközlemény"}
+A csatolt tényanyagból írj legfeljebb 300 szavas sajtóközleményt fordított piramis szerkezetben: cím (legfeljebb 12 szó, benne a szervezet neve), lead a hat kérdésre, két kifejtő bekezdés, egy idézet szó szerint a csatoltak közül, zárás a kapcsolattartóval. Idézetet ne írj át és ne találj ki.
+:::
+
+::: {.prompt title="Közérthető átirat"}
+Írd át az alábbi szakmai szöveget [közönség] számára, legfeljebb [szám] szóban. A szakszavakat magyarázd el vagy cseréld közérthetőre, de a tartalmi pontosságból ne engedj. A végén sorold fel, mit hagytál ki az eredetiből.
+:::
+
+::: {.prompt title="Angol nyelvű változat"}
+Készíts angol nyelvű változatot az alábbi szövegből nemzetközi közönségnek. Ne szó szerint fordíts: magyarázd el, ami egy külföldi olvasónak nem egyértelmű (intézménynevek, helyszínek, rendszerek). A végén sorold fel, hol tértél el az eredetitől, és miért.
+:::
+
+::: {.prompt title="Beszéd vagy köszöntő vázlata"}
+[Alkalom], [közönség], [időtartam]. A beszélő három gondolata: [gondolatok]. Készíts beszédvázlatot pontokba szedve (nem kész szöveget), a beszélő saját hangjára hagyva a megfogalmazást. Jelöld, hol érdemes személyes történetet mondani.
+:::
+
+## Ellenőrzés és szerkesztés
+
+::: {.prompt title="Tényellenőrzés a forrással szemben"}
+Vesd össze az alábbi szöveg minden tényállítását a csatolt forrásanyaggal. Táblázatban: állítás, forrásbeli megfelelője (idézet), egyezik / eltér / nincs a forrásban. Ne javítsd a szöveget, csak ellenőrizd.
+:::
+
+::: {.prompt title="Kritikus olvasótárs"}
+Olvasd el ezt a szöveget [közönség] szemével. Legfeljebb öt pontban írd le, hol nem érthető, hol nem hiteles, hol hiányzik bizonyíték, és mi tarthatja vissza az olvasót. Ne írd át a szöveget.
+:::
+
+::: {.prompt title="Akadálymentességi ellenőrzés"}
+Nézd át az alábbi szöveget és képleírást akadálymentesség szempontjából: mondathossz, szakszavak, rövidítések, linkszövegek („kattints ide” kerülendő), képek alternatív szövege, videó felirata. Pontokba szedve javasolj javítást.
+:::
+
+## Vizuális munka
+
+::: {.prompt title="Képprompt-változatok"}
+Ugyanarra a témára ([téma]) írj három eltérő képpromptot: egy fotószerű, egy illusztratív és egy grafikus megközelítést. Mindegyikben szerepeljen: kompozíció, színek, formátum, kizárások (felismerhető személy, logó, szöveg), sokszínűség.
+:::
+
+::: {.prompt title="Diasor szerkezete"}
+[Téma] előadáshoz [időtartam], [közönség]. Javasolj legfeljebb tíz diából álló szerkezetet: diánként egy állítás címként, a mellé illő ábra vagy kép ötlete, és egy mondat az előadói jegyzethez. Felsorolásjeleket csak ott, ahol elkerülhetetlen.
+:::
+
+## Közösség és kapcsolatok
+
+::: {.prompt title="Visszatérő kérdések összegyűjtése"}
+Az alábbi, a héten érkezett kommentek és üzenetek (anonimizálva) alapján gyűjtsd össze a visszatérő kérdéseket gyakoriság szerint, és mindegyikhez jelöld, van-e rá válasz a csatolt GYIK-ban. A hiányzókat külön sorold fel.
+:::
+
+::: {.prompt title="Szakértő felkészítése interjúra"}
+Egy szakértőnk [téma] témában interjút ad [médium] számára. Készíts egyoldalas felkészítőt: a három fő üzenet, öt várható kérdés (köztük két kényes), és mindegyikhez egy rövid, tényszerű válaszirány. A válaszokat ne fogalmazd meg helyette szó szerint.
+:::
+
+## Mérés és elemzés
+
+::: {.prompt title="Export értelmezése kódban"}
+Csatoltam egy platformexportot (CSV). Írd le, milyen oszlopok vannak benne és mit jelentenek, majd kódban számold ki: [mutatók definícióval]. Az eredményt táblában add meg, a kódot mutasd meg, és jelöld, ha valamelyik mutató nem számolható.
+:::
+
+::: {.prompt title="Havi médiajelentés vázlata"}
+Az alábbi megjelenéslista (cím, médium, dátum, link, rövid kivonat) alapján készíts havi médiajelentés-vázlatot: a megjelenések száma médiumtípusonként, a fő témák, a hangvétel megoszlása (minden besorolásnál indoklással), három kiemelt megjelenés. A számolást kódban végezd.
+:::
+
+## Tanulás és reflexió
+
+::: {.prompt title="Utólagos értékelés"}
+A [kampány/esemény] lezárult. Az adatok: [eredmények a célokhoz képest]. A csapat tapasztalatai: [jegyzetek]. Készíts egyoldalas utólagos értékelést: mi működött, mi nem, miért (az adatokból és a jegyzetekből, nem feltételezésből), és mit változtatunk legközelebb. Hibáztatás nélkül.
+:::
+
+::: {.prompt title="Prompt javítása"}
+Ezt a promptot használom: [prompt]. A kimenet ezért nem jó: [mi a gond]. Javasolj javított változatot, és magyarázd el, melyik változtatás mit old meg. Ha a probléma nem a promptban, hanem a bemeneti anyagban van, mondd meg.
+:::
+
+## Ellenőrző szempontok
+
+- Minden prompt egységes kártyán, gazdával és verzióval szerepel?
+- A promptok tartalmazzák a forráshoz kötést, a hiányjelzést és a bizonytalanság jelölését?
+- A tár rendszeresen frissül a tapasztalatok alapján?

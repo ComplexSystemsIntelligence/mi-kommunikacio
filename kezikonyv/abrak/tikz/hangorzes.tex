@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=27mm, font=\footnotesize, minimum height=15mm}]
+\node[zolddoboz=27mm, font=\footnotesize, minimum height=15mm] (a) at (0,0) {\textbf{1. Előbb az ember}\\lényeg egy mondatban,\\saját anyag: tények,\\idézetek, részletek};
+\node[b] (b) at (3.4,0) {\textbf{2. Utána a gép}\\vázlat a márkahang-\\útmutató és a\\hangkorpusz alapján};
+\node[zolddoboz=27mm, font=\footnotesize, minimum height=15mm] (c) at (6.8,0) {\textbf{3. Szerkesztés}\\tény, hang, cél:\\„elhinné-e egy\\törzsolvasónk?”};
+\node[b] (d) at (10.2,0) {\textbf{4. Hangnapló}\\a javított eltérések\\rögzítése};
+\node[sotetdoboz=22mm, minimum height=15mm] (e) at (13.4,0) {közzététel};
+\draw[nyil] (a)--(b); \draw[nyil] (b)--(c); \draw[nyil] (c)--(d); \draw[nyil] (d)--(e);
+\node[kiemeltdoboz=44mm, font=\footnotesize] (u) at (5.1,-2.6) {\textbf{márkahang-útmutató és hangkorpusz}\\tiltólista, minták, hangnemskála};
+\draw[nyil] (u.north) -- ++(0,0.62) -| (b.south);
+\draw[nyilv, szaggatott] (d.south) |- node[pos=0.7, below, font=\scriptsize, text=peSzurke] {visszatérő eltérés → új szabály} (u.east);
+\node[felirat, anchor=west] at (-1.35,-1.55) {zöld: emberi döntés};
+\end{tikzpicture}
+\end{document}

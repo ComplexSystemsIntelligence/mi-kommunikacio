@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deepfake-felismerési napló</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Deepfake-felismerési napló</h1><p>MI a kommunikációban – 9. gyakorlat. Saját felismerési arány, magabiztosság és torzítás mérése valódi és szintetikus mintákon.</p></header>
+<main>
+<div class="kartya figyelem"><h2>Hogyan használd?</h2><p>Az oktató vagy egy nyilvános, kutatási célú adatkészlet valódi és szintetikus hang-, kép- és videómintáit nézd meg egyenként. A „tipp” és a „magabiztosság” oszlopot <b>a megoldás megismerése előtt</b> töltsd ki, utána a „valóság” oszlopot. Az alkalmazás nem tartalmaz mintákat, és semmit nem tölt fel.</p></div>
+<div class="kartya"><h2>Napló</h2><div id="lap"></div></div>
+<div class="kartya eredmeny"><h2>Eredmény</h2><div id="ered"></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+munkalap({id:'lap',kulcs:'deepfake',oszlopok:[{n:'minta',cim:'minta azonosítója'},{n:'tipus',cim:'típus',tipus:'select',opciok:['videó','hang','kép','szöveg']},{n:'tipp',cim:'tippem',tipus:'select',opciok:['valódi','szintetikus']},{n:'biz',cim:'magabiztosság (50–100%)',tipus:'num'},{n:'valo',cim:'valóság',tipus:'select',opciok:['?','valódi','szintetikus']},{n:'jel',cim:'mire figyeltem?'}],
+ peldak:{'kitalált mintasor':[1,2,3,4,5,6,7,8,9,10].map(i=>({minta:'M'+i,tipus:i%3?'videó':'hang',tipp:[1,2,3,5,6,8,9].includes(i)?'valódi':'szintetikus',biz:[80,90,70,85,60,75,90,65,80,70][i-1],valo:i%2?'szintetikus':'valódi',jel:''}))},valtozas:ertekel});
+function ertekel(s){const k=s.filter(r=>r.valo==='valódi'||r.valo==='szintetikus');if(!k.length){$('ered').innerHTML='<p class="megj">Még nincs kiértékelhető sor.</p>';return;}
+ const jo=k.filter(r=>r.tipp===r.valo).length,acc=jo/k.length,biz=k.reduce((a,r)=>a+(szam(r.biz)||0),0)/k.length/100;
+ const hamisValodinak=k.filter(r=>r.valo==='szintetikus'&&r.tipp==='valódi').length,valodiHamisnak=k.filter(r=>r.valo==='valódi'&&r.tipp==='szintetikus').length;
+ let t=`<p>Találati arány: <span class="nagyszam">${Math.round(100*acc)}%</span> (${jo}/${k.length}) · átlagos magabiztosság: <b>${Math.round(100*biz)}%</b></p>`;
+ t+=biz-acc>0.1?`<p class="hiba">Túlzott magabiztosság: a magabiztosságod ${Math.round(100*(biz-acc))} százalékponttal meghaladja a találati arányodat.</p>`:'<p class="ok">A magabiztosságod nagyjából megfelel a teljesítményednek.</p>';
+ t+=`<p>Szintetikusat valódinak vélt: <b>${hamisValodinak}</b> · valódit szintetikusnak vélt: <b>${valodiHamisnak}</b>${hamisValodinak>valodiHamisnak?' – a „látni hinni” torzítás jele':''}.</p><p class="megj">Összevetésül: Köbis és munkatársai (2021) kísérletében a résztvevők nem tudták megbízhatóan felismerni a deepfake-eket, inkább a hamisat vélték valódinak, és túlbecsülték a képességüket. A védekezés ezért ellenőrzési eljárásokra épüljön, ne a szemre.</p>`;$('ered').innerHTML=t;}
+</script></body></html>

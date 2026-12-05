@@ -1,0 +1,220 @@
+# 5. fejezet – MI-érettség a kommunikációs szervezetben
+@ sec-erettseg-mit
+E: Mit ír le egy érettségi modell?
++ Egy szervezet képességeinek fejlettségét egymásra épülő szintekben és tartalmi dimenziókban.
+- A munkatársak életkorát és tapasztalatát.
+- A szervezet pénzügyi helyzetét.
+- Egy szoftver verzióinak történetét.
+= Célja a jelenlegi helyzet felmérése, a célállapot kijelölése és a fejlesztési sorrend.
+
+E: Melyik területről terjedtek el az érettségi modellek?
++ a szoftverfejlesztésből (CMM, CMMI)
+- az orvostudományból
+- a pszichológiából
+- a pénzügyi könyvvizsgálatból
+= Ma szinte minden szervezeti képességre létezik érettségi modell.
+
+I+: A kézikönyv szerint az érettségi szint nem verseny, és nem kell minden dimenzióban a legmagasabb szintre törekedni.
+= Egy háromfős csapatnak nincs szüksége ugyanarra az irányítási rendszerre, mint egy nagyvállalatnak.
+
+I-: Az érettségi modell célja, hogy a szervezetek pontszám alapján rangsorolhatók legyenek egymás között.
+= A cél a saját helyzet felmérése és a fejlesztési sorrend; nem öncélú pontszámgyűjtés vagy verseny.
+
+T: Mire jó egy érettségi modell?
++ a szervezet jelenlegi helyzetének felmérésére
++ beszélgetés indítására a csapatban
++ fejlesztési sorrend kialakítására
+- szervezetek közötti versenyre
+= Az érettségi modell tükör, nem rangsor.
+
+@ sec-erettseg-keretek
+E: Hány szintű a Gartner MI-érettségi modellje, és milyen végpontok között?
++ ötszintű, a tudatosságtól (awareness) az átalakító (transformational) szintig
+- háromszintű, a kezdőtől a haladóig
+- tízszintű, a nulla szinttől a mesterszintig
+- kétszintű: van vagy nincs MI
+= A modell hét területen értékel, és vezetői szemléletű.
+
+E: Hány pillérre épül a MITRE MI-érettségi modellje?
++ hat pillérre
+- három pillérre
+- nyolc pillérre
+- tizenkét pillérre
+= A pillérek összesen húsz dimenzióra bomlanak.
+
+T: Melyek a MITRE-modell pillérei?
++ etikus, méltányos és felelős használat
++ stratégia és erőforrások
++ adatok
++ teljesítmény és alkalmazás
+- marketing és értékesítés
+= A hat pillér: felelős használat; stratégia és erőforrások; szervezet; technológiai feltételek; adatok; teljesítmény és alkalmazás.
+
+S: Hány értékelési területet határoz meg az OWASP AIMA 1.0-s változata?
+> 8 ± 0
+= A tantárgy tervezési anyagai öt területről szóltak, de az 1.0-s változat nyolcat határoz meg.
+
+E: Mikor jelent meg az OWASP AIMA 1.0-s változata?
++ 2025 augusztusában
+- 2019-ben
+- 2023 januárjában
+- még nem jelent meg
+= Az OWASP korábbi szoftverbiztonsági érettségi modelljére épül.
+
+P: Párosítsd a keretet a szemléletével!
+~ Gartner :: vezetői, értékteremtési
+~ MITRE :: szervezeti, átfogó
+~ OWASP AIMA :: biztonsági, megfelelőségi
+= A keretet a céltól függően érdemes választani.
+
+E: Melyik keretet ajánlja a kézikönyv egy kommunikációs csapatnak a felelős használat és az adatvédelem részleteinek feltárásához?
++ az OWASP AIMA-t
+- a Gartner-modellt
+- egyiket sem
+- a CMMI-t
+= Az OWASP AIMA biztonsági és megfelelőségi szemléletű, önálló felelős MI területtel.
+
+E: Melyik keret nyilvános és részletesen dokumentált, átfogó önértékeléshez ajánlott?
++ a MITRE-modell
+- a Gartner-modell, amely részben előfizetéses
+- egyik sem nyilvános
+- csak a CMM
+= A MITRE-modell és értékelő eszköze nyilvános.
+
+I+: A gyorsan változó keretrendszereknél a kézikönyv szerint mindig az aktuális, hivatalos változatot kell alapul venni.
+= Erre példa az OWASP AIMA területeinek száma.
+
+I-: A Gartner-modell teljes egészében nyílt és ingyenesen elérhető.
+= A kézikönyv táblázata szerint részben előfizetéses.
+
+@ sec-erettseg-felmeres
+E: Hány dimenzióban méri az érettséget az útmutató önértékelő alkalmazása?
++ hét dimenzióban, ötfokú skálán
+- három dimenzióban, tízfokú skálán
+- húsz dimenzióban, kétfokú skálán
+- egyetlen összpontszámmal
+= Az egyszerűsített szempontrendszer a MITRE-pillérekre épül, kommunikációs sajátosságokkal.
+
+T: Melyek a kommunikációs csapatra szabott érettségi felmérés dimenziói?
++ stratégia és cél
++ szervezet és felelősség
++ emberek és tudás
++ adatok és tudásbázis
++ felelős használat
+- hirdetési költségvetés
+= A hét dimenzió: a fentiek mellett eszközök és technológia, valamint mérés és tanulás.
+
+E: Mit vizsgál az „adatok és tudásbázis” dimenzió?
++ Rendelkezésre állnak-e a közös háttéranyagok (márkahang, perszónák, tényanyag) gépileg is használható formában.
+- Hány terabájt adat van a szervezet szerverein.
+- Milyen gyors az internetkapcsolat.
+- Hány követője van a szervezetnek.
+= A közös háttéranyagok nélkül a gép nem tud a szervezet hangján dolgozni.
+
+E: Mit vizsgál a „felelős használat” dimenzió?
++ Vannak-e szabályok az adatvédelemre, a jelölésre, a szerzői jogokra és az ellenőrzésre.
+- Hány munkatárs használ MI-eszközt.
+- Mennyi pénzt költ a szervezet MI-re.
+- Milyen gyakran frissül a honlap.
+= A felelős használat gyakran elmarad az eszközhasználat mögött.
+
+P: Párosítsd az érettségi szintet a jellemzőjével!
+~ 1 – kezdeti :: egyéni, alkalmi kísérletezés, saját fiókokkal, szabályok nélkül
+~ 3 – meghatározott :: jóváhagyott eszközök, írott szabályok
+~ 5 – optimalizáló :: az MI a tervezés, gyártás és mérés természetes része, folyamatos tanulással
+= A szintek egy kommunikációs csapatra szabott leírások.
+
+E: Miért mond többet a profil kiegyensúlyozatlansága, mint az átlagos szint?
++ Mert a kockázat ott keletkezik, ahol egyes dimenziók (például az eszközök) jóval előrébb tartanak másoknál (például a felelős használatnál).
+- Mert az átlag kiszámítása matematikailag hibás.
+- Mert a kiegyensúlyozatlan profil mindig jobb.
+- Mert a kiegyensúlyozatlanság a szabályozás szerint kötelező.
+= A profil alakja mutatja meg a fejlesztés irányát.
+
+E: Melyik dimenzió kapta a legmagasabb pontot az egyetemi szerkesztőség felmérésében?
++ az eszközök (3)
+- a mérés és tanulás (5)
+- a stratégia (5)
+- a felelős használat (4)
+= A munkatársak közös, jóváhagyott MI-munkakörnyezetet használnak.
+
+E: Miért értelmetlen az érettségi modell nagy része a Kovászház esetében?
++ Mert egyetlen ember végzi a kommunikációt, így jóváhagyási rendre vagy képzési tervre nincs szükség.
+- Mert a pékség nem használ számítógépet.
+- Mert a kisvállalkozásokra tilos érettségi modellt alkalmazni.
+- Mert a pékség érettsége már maximális.
+= Két dimenzió azonban egy kis vállalkozásnál is fontos, például az adatok és a tudásbázis.
+
+T: Milyen kérdések segítenek a profilból a következő lépést kijelölni?
++ Hol a legnagyobb a kiegyensúlyozatlanság?
++ Melyik dimenzió akadályozza leginkább a kommunikációs céljainkat?
++ Mi a legkisebb lépés, amely érezhető változást hoz?
+- Melyik versenytárs áll a legjobban?
+= A lépéseknek a kommunikációs célokhoz kell kötődniük.
+
+E: Mi a kézikönyv szerint az MI bevezetésének leggyakoribb szűk keresztmetszete?
++ A szervezeti kultúra, a tudás, az adatok rendezetlensége és a felelősség tisztázatlansága, ritkán a technológia.
+- Kizárólag a technológia ára.
+- A modellek nyelvi képességei.
+- A számítógépek teljesítménye.
+= A szakirodalom és a gyakorlat tapasztalata ebben egybecseng.
+
+I+: A kézikönyv szerint az érettségi felmérést közösen, több szerepkör bevonásával, bizonyítékokra építve érdemes elvégezni.
+= Az egyéni pontozás helyett a közös felmérés és a bizonyíték ad megbízható képet.
+
+I-: A kézikönyv szerint az érettségi felmérést elég egyszer elvégezni.
+= Néhány havonta érdemes megismételni, hogy a változás nyomon követhető legyen.
+
+E: Mi lehet egy „legkisebb érezhető lépés” a kézikönyv példái szerint?
++ egy közös promptgyűjtemény vagy egy egyoldalas szabályzat
+- egy új, egyedi nyelvi modell fejlesztése
+- a teljes kommunikációs csapat lecserélése
+- több millió forintos szoftverbeszerzés
+= A kis, gyorsan érezhető lépések építik a bizalmat és a gyakorlatot.
+
+E: Mi a kézikönyv szerint az érettségi felmérés módszere egy mondatban?
++ Közösen, bizonyítékok alapján vedd fel a csapat profilját a hét dimenzióban, keresd a kiegyensúlyozatlanságot, és válaszd a legkisebb érezhető lépést.
+- Válaszd ki a legmagasabb szintet célként minden dimenzióban.
+- Hasonlítsd össze magad a versenytársakkal.
+- Bízd a felmérést egy nyelvi modellre.
+= A módszer: keret, közös felmérés, profil, következő lépés, ismétlés.
+
+E: Melyik dimenzióhoz tartozik a kérdés: „Ki dönt az eszközökről, ki felel az MI-vel készült tartalomért?”
++ szervezet és felelősség
+- emberek és tudás
+- eszközök és technológia
+- mérés és tanulás
+= A jóváhagyási rend is ehhez a dimenzióhoz tartozik.
+
+E: Melyik dimenzióhoz tartozik a kérdés: „Mérik-e, mit hoz az MI-használat időben, minőségben, eredményben?”
++ mérés és tanulás
+- stratégia és cél
+- adatok és tudásbázis
+- felelős használat
+= A mérés nélkül a csapat nem tud tanulni a tapasztalataiból.
+
+@ sec-erettseg-keretek
+E: Hány dimenzióra bomlik a MITRE-modell hat pillére?
++ húsz dimenzióra
+- hat dimenzióra
+- negyven dimenzióra
+- kettőre
+= A modell öt szintet használ.
+
+@ sec-erettseg-felmeres
+E: Melyik dimenzióhoz tartozik a kérdés: „Vannak-e közös, a szervezet által jóváhagyott eszközök, vagy mindenki a saját fiókját használja?”
++ eszközök és technológia
+- stratégia és cél
+- emberek és tudás
+- felelős használat
+= A saját fiókok használata adatvédelmi kockázatot is jelent.
+
+E: Melyik dimenzióhoz tartozik a kérdés: „Van-e megfogalmazott elképzelés arról, mire használja a csapat az MI-t?”
++ stratégia és cél
+- szervezet és felelősség
+- mérés és tanulás
+- adatok és tudásbázis
+= A stratégiának a kommunikációs stratégiához kell kapcsolódnia.
+
+I+: A kézikönyv kitalált csapatának profiljában az eszközhasználat előrébb tart, mint a felelős használat szabályai és a mérés.
+= Ez a kommunikációs csapatokban jellemző kiegyensúlyozatlanság.

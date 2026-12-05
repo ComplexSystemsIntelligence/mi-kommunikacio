@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangösszevető</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Hangösszevető</h1><p>MI a kommunikációban – 2. gyakorlat. Saját és gépi szöveg összevetése: mondathossz, szókincs, konkrétumok és tiltólistás, „gépies” fordulatok.</p></header>
+<main>
+<div class="racs szeles"><div class="kartya"><h2>A) Saját (ember által írt) szöveg</h2><textarea id="ta"></textarea></div>
+<div class="kartya"><h2>B) Gépi (vagy gépi segítséggel írt) szöveg</h2><textarea id="tb"></textarea></div></div>
+<div class="kartya"><h2>Tiltólista (soronként egy kifejezés)</h2><textarea id="tilt" style="min-height:6rem"></textarea>
+<button class="masodlagos" onclick="pelda()">példa: Kovászház</button> <button onclick="szamol()">összevetés</button></div>
+<div class="kartya eredmeny"><h2>Összevetés</h2><div id="ered"></div></div>
+<div class="racs szeles"><div class="kartya"><h2>A) kiemelve</h2><div id="ka"></div></div><div class="kartya"><h2>B) kiemelve</h2><div id="kb"></div></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const ALAP=['izgalmas utazás','kulcsfontosságú','innovatív','holisztikus','robusztus','fedezd fel','ne maradj le','kézműves szenvedély','gondosan válogatott','ízvilág','összefoglalva','mélyre ásunk','játékváltoztató','egyedülálló élmény','páratlan'];
+function pelda(){$('ta').value='A kovász ma lusta volt, ezért délután háromra lesz kenyér. Aki reggel jön, annak marad a tegnapi rozsos – szeletelve, félárban. A piacon a harmadik standnál vagyunk, mint mindig.';$('tb').value='Fedezd fel kézműves szenvedéllyel készült kenyereinket! Gondosan válogatott alapanyagokból, innovatív eljárással dolgozunk, hogy egyedülálló élményt nyújtsunk. Ne maradj le a páratlan ízvilágról!';$('tilt').value=ALAP.join('\n');szamol();}
+function stat(t,tilt){const m=mondatok(t),sz=szavak(t),egy=new Set(sz);const talal=tilt.filter(x=>x&&t.toLowerCase().includes(x.toLowerCase()));
+ const harmas=(t.match(/[^,.!?]+,\s[^,.!?]+\s(és|vagy)\s[^,.!?]+/g)||[]).length;
+ return {szo:sz.length,mondat:m.length,atl:m.length?sz.length/m.length:0,ttr:sz.length?egy.size/sz.length:0,szamok:(t.match(/\d+/g)||[]).length,nevek:(t.match(/(?<![.!?]\s)(?<!^)\b[A-ZÁÉÍÓÖŐÚÜŰ][a-záéíóöőúüű]+/g)||[]).length,felk:(t.match(/!/g)||[]).length,tilt:talal,harmas};}
+function kiemel(t,tilt){let h=t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));tilt.filter(x=>x).forEach(x=>{const re=new RegExp('('+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');h=h.replace(re,'<mark style="background:#F6DEDE">$1</mark>');});return '<p>'+h+'</p>';}
+function szamol(){const tilt=$('tilt').value.split('\n').map(x=>x.trim()).filter(x=>x);ment('hang',{a:$('ta').value,b:$('tb').value,t:$('tilt').value});
+ const A=stat($('ta').value,tilt),B=stat($('tb').value,tilt);const sor=(n,a,b,mj)=>`<tr><td>${n}</td><td class="szam">${a}</td><td class="szam">${b}</td><td class="megj">${mj}</td></tr>`;
+ $('ered').innerHTML='<table><tr><th>mutató</th><th class="szam">A) saját</th><th class="szam">B) gépi</th><th>mit jelez?</th></tr>'+sor('szavak',A.szo,B.szo,'')+sor('mondatok',A.mondat,B.mondat,'')+sor('átlagos mondathossz (szó)',fmt(A.atl),fmt(B.atl),'a márkahang-útmutató mondathossz-szabályához mérd')+sor('szókincs változatossága (egyedi szó / összes)',fmt(A.ttr),fmt(B.ttr),'rövid szövegnél óvatosan értelmezd')+sor('számok (konkrétumok)',A.szamok,B.szamok,'a konkrét tény a hang része')+sor('mondat közbeni nagybetűs szavak (nevek, helyek)',A.nevek,B.nevek,'helyi, személyes részletek')+sor('felkiáltójelek',A.felk,B.felk,'túlzott lelkesedés?')+sor('hármas felsorolások gyanúja',A.harmas,B.harmas,'gépi szövegben gyakori szerkezet')+sor('tiltólistás találatok',A.tilt.length,B.tilt.length,(B.tilt.join(', ')||'–'))+'</table><p class="megj">A mutatók tájékoztató jellegűek: nem bizonyítják, hogy egy szöveget gép írt, csak a hang eltéréseire hívják fel a figyelmet. Az értékelés emberi feladat.</p>';
+ $('ka').innerHTML=kiemel($('ta').value,tilt);$('kb').innerHTML=kiemel($('tb').value,tilt);}
+const m=betolt('hang');if(m){$('ta').value=m.a;$('tb').value=m.b;$('tilt').value=m.t;szamol();}else{$('tilt').value=ALAP.join('\n');}
+</script></body></html>

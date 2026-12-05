@@ -1,0 +1,149 @@
+# Üzenetek a gépen át {#sec-gepen-at}
+
+![](../abrak/gen/terkep-03.svg){width=100%}
+
+Az előző két fejezetben a gép a feladó oldalán állt: segített írni, és közben alakította a hangot. Ebben a fejezetben két másik irányból nézzük ugyanezt a láncot. Az egyik a **prompt**: amikor gépnek írunk utasítást, az maga is kommunikációs aktus, és ugyanazok a szabályok érvényesek rá, mint bármely jó üzenetre. A másik a **gépi olvasó**: üzeneteink egyre gyakrabban keresők, összefoglalók és asszisztensek közvetítésével jutnak el az emberekhez, akik így a gép által átírt, rövidített változatot látják. A fejezet arról szól, hogyan kommunikáljunk *a géppel*, és hogyan kommunikáljunk *a gépen át*.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- a promptot kommunikációs aktusként elemezni, és a kooperatív kommunikáció elveivel jobb promptot írni;
+- bemutatni, hogyan torzulhat az üzenet a gépi összefoglalás és közvetítés során, valós példákkal és mérési eredményekkel;
+- megmagyarázni a generatív keresőoptimalizálás (GEO) célját és fő eszközeit;
+- megtervezni egy szervezet tartalmait úgy, hogy azok a gépi olvasó számára is pontosan értelmezhetők legyenek;
+- elkészíteni egy egyszerű láthatósági naplót, amely megmutatja, mit mondanak a generatív keresők a szervezetről.
+:::
+
+Először a promptról lesz szó, mert ez minden további gépi munka kiindulópontja. Utána azt vizsgáljuk, mi történik az üzenettel, amikor gép foglalja össze vagy adja tovább. Végül a gyakorlati kérdésre térünk: hogyan írjunk úgy, hogy a gépi olvasó is jól értsen, és hogyan ellenőrizzük, mit mond rólunk.
+
+## A prompt mint kommunikációs aktus {#sec-gepen-at-prompt}
+
+::: {.fogalom title="Prompt"}
+A **prompt** az a természetes nyelvű utasítás, kérdés vagy szövegkörnyezet, amelyet egy generatív modellnek adunk, és amelynek alapján a modell a választ létrehozza. Részei lehetnek: a szerep, a feladat, a kontextus és a háttéranyag, a minták, a formai követelmények és a korlátozások.
+:::
+
+A promptírást gyakran technikai készségként tanítják („promptmérnökség”), pedig lényegében kommunikációs feladat. Valakinek, aki semmit nem tud a helyzetünkről, el kell magyarázni, mit szeretnénk, miért, kinek és milyen formában. Paul Grice nyelvfilozófus a kooperatív beszélgetés négy elvét (*maximáját*) fogalmazta meg [@grice1989]. Ezek meglepően jól leírják a jó promptot is.
+
+| Grice-elv | A beszélgetésben | A promptban |
+|:--|:--|:--|
+| Mennyiség | Annyi információt adj, amennyi szükséges, se többet, se kevesebbet. | Add meg a célt, a közönséget, a háttéranyagot és a formát; ne zsúfolj bele lényegtelen részleteket. |
+| Minőség | Ne mondj olyat, amit hamisnak gondolsz, vagy amire nincs bizonyítékod. | Csak ellenőrzött tényeket adj át; kérd meg a modellt, hogy jelölje, ha bizonytalan, és ne találjon ki adatot. |
+| Relevancia | Maradj a tárgynál. | Egy prompt, egy feladat; a több lépésből álló munkát bontsd lépésekre. |
+| Mód | Fogalmazz világosan, egyértelműen, rendezetten. | Tagold a promptot (szerep, feladat, anyag, forma), és adj mintát a kívánt kimenetre. |
+
+: Grice kooperatív elvei a promptírásban {#tbl-grice-prompt}
+
+A párhuzamnak van egy fontos korlátja is. A Grice-elvek feltételezik, hogy a beszélgetőtársak közös szándékkal és közös tudással rendelkeznek. A nyelvi modellnek nincs saját szándéka, és nem tudja, mit nem tud. Ezért a promptban azt is ki kell mondani, amit embernek nem kellene: hogy ne találjon ki forrást, hogy jelezze a hiányt, hogy ne hagyjon ki egy lényeges korlátozást. A promptolás technikáiról, a mintákról és a lépésekre bontásról a [-@sec-szovegiras]. fejezet szól részletesen.
+
+::: {.pelda title="Ugyanaz a kérés kétféleképpen"}
+**Gyenge prompt:** „Írj posztot a fesztiválról.”
+
+**Jobb prompt:** „A Fényudvar Fesztivál kommunikációs munkatársa vagy. Írj egy legfeljebb 60 szavas Instagram-posztot a csatolt programból a szombati gyermekprogramokról. Célközönség: kisgyermekes helyi családok. Hangnem: közvetlen, tegező, egyetlen felkiáltójellel. Csak a csatolt programban szereplő időpontokat és helyszíneket használd; ha valamelyik hiányzik, írd: [HIÁNYZIK]. A végén javasolj egy rövid alternatív szöveget képaláírásnak (alt szöveg).”
+
+A második prompt teljesíti a négy elvet. Megadja a szerepet, a feladatot, a közönséget, a formát és a hangnemet (mennyiség és mód). Kizárja a kitalált adatot (minőség). Egyetlen feladatra összpontosít (relevancia).
+:::
+
+## Amikor a gép adja tovább az üzenetet {#sec-gepen-at-tovabbitas}
+
+Az MI-közvetített kommunikáció szűrő és összefoglaló szerepéről az [-@sec-aimc]. fejezetben már volt szó. Ebben a szerepben a gép nem változtatja meg a feladó eredeti üzenetét, a címzett mégis más üzenetet kap, mert csak a gép által rövidített, átírt vagy más forrásokkal összevont változatot látja. A kommunikátor ilyenkor elveszíti az ellenőrzést afölött, amit a közönség végül olvas.
+
+### Torzulás az összefoglalásban {#sec-gepen-at-torzulas}
+
+A jelenség nem elméleti. 2024 végén egy széles körben használt okostelefonos rendszer MI-alapú értesítésösszefoglalói több hírszolgáltató, köztük a BBC értesítéseiből valótlan „szalagcímeket” állítottak elő. Az egyik például azt állította, hogy egy nagy port kavart gyilkossági ügy gyanúsítottja öngyilkos lett, holott ez nem történt meg. A gyártó 2025 januárjában a hír- és szórakoztató alkalmazásokban felfüggesztette a funkciót, a többi összefoglalót pedig dőlt betűvel jelölte, hogy megkülönböztethető legyen az eredeti értesítéstől [@techcrunch2025apple]. Az esetben az a tanulságos, hogy az összefoglaló a hírszolgáltató neve alatt jelent meg. A közönség a szolgáltató hibájának láthatta azt, amit nem a szolgáltató követett el.
+
+A probléma nem egyedi. Az Európai Műsorsugárzók Uniója (EBU) és a BBC 2025 októberében tette közzé az addigi legnagyobb nemzetközi vizsgálatot arról, hogyan válaszolnak a vezető MI-asszisztensek a hírekkel kapcsolatos kérdésekre [@ebu2025integrity]. 18 ország 22 közszolgálati médiumának újságírói 14 nyelven több mint háromezer választ értékeltek. A válaszok 45%-ában találtak legalább egy jelentős problémát, 31%-ában komoly forrásmegjelölési hibát (hiányzó, félrevezető vagy hibás hivatkozást), 20%-ában pedig súlyos pontatlanságot, például kitalált részleteket vagy elavult információt. A hibák nyelvtől, országtól és platformtól függetlenül jelentkeztek.
+
+::: {.hiba title="„Majd a gép jól összefoglalja”"}
+Sok szervezet abból indul ki, hogy ha a honlapján pontos információ áll, a keresők és asszisztensek pontosan adják tovább. A mérések szerint ez nem így van. A gép összevonhat két különböző hírt, elavult oldalt vehet alapul, felcserélheti a dátumokat, és a forrást is rosszul jelölheti meg. A pontos eredeti szöveg szükséges, de nem elégséges feltétel. Rendszeresen ellenőrizni kell, mit mondanak rólunk a gépek, és törekedni kell arra, hogy a tartalmaink nehezen legyenek félreérthetők.
+:::
+
+### A gépi olvasó mint célközönség {#sec-gepen-at-gepi-olvaso}
+
+A kommunikátornak ma két olvasóra kell írnia: az emberre és a gépre. A gépi olvasó (kereső, összefoglaló, asszisztens, ágens) mást vesz észre a szövegben, mint az ember. Nem a hangulatot érzékeli, hanem a világosan kimondott állításokat, a szerkezetet, a dátumokat, a számokat, a forrásokat és az ellentmondásokat. Egy jól megírt, de homályos, utalásokkal teli cikk az embernek élvezetes lehet, a gépi összefoglaló viszont könnyen félreérti. A két szempont nem zárja ki egymást, de tudatosan kell egyensúlyt teremteni közöttük.
+
+::: {.eset eset="B" title="B – Fényudvar: a rossz időpont"}
+A fesztivál honlapján két oldal maradt fenn: a tavalyi és az idei program. Egy látogató megkérdezi egy MI-asszisztenstől, mikor kezdődik a szombati főkoncert. Az asszisztens magabiztosan a tavalyi időpontot mondja, és a fesztivál honlapjára hivatkozik. A látogató lekési a koncertet, és a fesztivál közösségi oldalán panaszkodik. A stáb tanulsága: a régi tartalmakat egyértelműen jelölni kell (például archív felirattal és évszámmal a címben), vagy el kell távolítani. Az idei programban pedig minden időpont mellé ki kell írni a dátumot és az évet.
+:::
+
+## Generatív keresőoptimalizálás {#sec-gepen-at-geo}
+
+A hagyományos keresőoptimalizálás (*search engine optimization*, SEO) célja, hogy egy oldal minél előrébb kerüljön a találati listán. A generatív keresők és asszisztensek azonban nem listát adnak, hanem több forrásból összeállított választ, amelyben egy forrás vagy megjelenik, vagy nem, és ha megjelenik, valamilyen súllyal és megfogalmazásban teszi.
+
+::: {.fogalom title="Generatív keresőoptimalizálás (GEO)"}
+A **generatív keresőoptimalizálás** (*generative engine optimization*, GEO) azoknak az eljárásoknak az összessége, amelyekkel egy tartalom láthatósága és pontos megjelenítése javítható a generatív keresők és MI-asszisztensek által összeállított válaszokban [@aggarwal2024geo].
+:::
+
+Aggarwal és munkatársai vezették be a fogalmat, és mérték először rendszerezetten a hatását [@aggarwal2024geo]. Egy nagy, sokféle kérdést tartalmazó próbakészleten azt vizsgálták, hogyan változik egy forrás láthatósága a generatív válaszokban, ha a tartalmat különféle módon átírják. Eredményeik szerint a megfelelő módosítások a láthatóságot akár 40%-kal is növelhették. A hatásos stratégiák közé tartozott a releváns források idézése, a pontos idézetek és a statisztikai adatok beillesztése. Az egyszerű kulcsszóhalmozás, a klasszikus SEO egyik régi trükkje, nem segített. A stratégiák hatása ráadásul a kérdések területétől függően eltért.
+
+A kommunikációs gyakorlat számára az eredmény üzenete egyszerű és megnyugtató: a generatív keresőkben ugyanaz a tartalom teljesít jól, amely az emberi olvasónak is hasznos. Ilyen a pontos, ellenőrizhető, forrásokkal alátámasztott, világosan tagolt szöveg. A GEO ezért nem „gépbecsapás”, hanem a jó szakmai szöveg gépi olvasóra hangolt változata.
+
+### A gépbarát tartalom elvei {#sec-gepen-at-elvek}
+
+1. **Egy oldal, egy téma, egy egyértelmű állítás.** A cím és az első bekezdés mondja ki a lényeget, név, dátum és hely megadásával.
+2. **Ellenőrizhető tények.** Számok, dátumok, nevek, idézetek, forrásmegjelöléssel. Ezek a gépi válaszokban is könnyen átvehetők.
+3. **Szerkezet.** Beszédes alcímek, rövid bekezdések, gyakori kérdések és válaszok, táblázatok. A géppel olvasható szerkezet az embernek is segít.
+4. **Egyértelmű időbeliség.** Minden időponthoz évszám tartozzon; a régi tartalom legyen archívként jelölve.
+5. **Következetesség.** Ugyanaz a tény ugyanúgy szerepeljen minden csatornán és oldalon. Az ellentmondó adatok összezavarják a gépet, és a rosszabbik változat is bekerülhet a válaszba.
+6. **Strukturált adatok.** A honlap gépi leíró adatai (például az esemény, a szervezet és a termék sémája) segítik a pontos feldolgozást. Ezt a webfejlesztővel érdemes beállítani.
+7. **Hiteles harmadik felek.** A gépek gyakran támaszkodnak független forrásokra: szakmai adatbázisokra, médiamegjelenésekre, lexikonokra. Az ezekben szereplő adatok pontosságára is figyelni kell.
+
+::: {.eset eset="C" title="C – Kovászház: mit mond rólunk a gép?"}
+A tulajdonos tíz kérdést tesz fel három különböző MI-asszisztensnek: „Hol lehet Veszprémben kovászos kenyeret venni?”, „Mikor van nyitva a Kovászház?”, „Van-e gluténmentes termékük?” és hasonlókat. A válaszokat egy táblázatba gyűjti. Kiderül, hogy két asszisztens régi nyitvatartást ad meg, egy pedig egy másik pékség termékét tulajdonítja nekik. A javítás: a honlapon egyértelmű „Rólunk” és „Gyakori kérdések” oldal készül, minden üzlet adataival és a dátummal, amikor utoljára frissítették. A térképszolgáltatásokban egységesítik a nyitvatartást, a helyi hírportál cikkét pedig a pontos adatokkal frissíttetik. Egy hónap múlva a tulajdonos ugyanazt a tíz kérdést újra felteszi, és összeveti a válaszokat.
+:::
+
+### A láthatósági napló {#sec-gepen-at-naplo}
+
+A szervezetnek érdemes rendszeresen, például negyedévente ellenőriznie, mit mondanak róla a gépek. A **láthatósági napló** ennek egyszerű eszköze: egy táblázat, amelyben rögzítjük a feltett kérdést, a megkérdezett asszisztenst, a dátumot, a választ, a hivatkozott forrásokat, azt, hogy megjelent-e benne a szervezet, és hogy a válasz pontos-e. A napló időbeli összevetése megmutatja, hatottak-e a javítások.
+
+A módszernek vannak korlátai. A generatív válaszok ugyanarra a kérdésre is változhatnak (a modellek véletlenszerűen mintavételeznek), és függhetnek a felhasználó helyétől, korábbi beszélgetéseitől és a nyelvtől. Ezért minden kérdést érdemes többször és több asszisztenssel is feltenni, és a napló eredményeit tájékoztató jellegűnek kell tekinteni, nem pontos mérésnek.
+
+::: {.prompt title="Mintaprompt: láthatósági kérdéssor összeállítása"}
+Állíts össze 12 olyan kérdést, amelyet a(z) {{szervezet}} {{célcsoport}} körébe tartozó érdeklődők valószínűleg feltennének egy MI-asszisztensnek, amikor {{témáról}} tájékozódnak. A kérdések fele legyen általános (a szervezet neve nélkül), fele a szervezetre vonatkozó. Kérdésenként jelöld, milyen tényt kell a válasznak helyesen tartalmaznia, és hol található ennek hiteles forrása a honlapon. Ne találj ki tényeket: ahol nem tudod a helyes választ, írd: [ELLENŐRIZENDŐ].
+:::
+
+::: {.osszefoglalo}
+**Kommunikáció a géppel és a gépen át, egy mondatban:** a gépnek is úgy írj, mint egy tájékozatlan, de figyelmes olvasónak, és rendszeresen ellenőrizd, mit ad tovább az üzenetedből.
+
+1. **Prompt:** szerep, feladat, közönség, háttéranyag, minta, forma, korlátozások; a Grice-elvek szerint.
+2. **Gépi továbbítás:** számolj a torzulással; a pontos eredeti szöveg szükséges, de nem elégséges.
+3. **Gépbarát tartalom:** egy oldal, egy állítás; ellenőrizhető tények; szerkezet; évszámmal ellátott időpontok; következetesség; strukturált adatok.
+4. **Láthatósági napló:** rendszeres, több asszisztenssel, többszöri kérdezéssel, időben összevetve.
+:::
+
+::: {.vita}
+1. Ha egy gépi összefoglaló a szervezet neve alatt valótlant állít, kit terhel a felelősség? Elegendő-e a „gépi összefoglaló” jelölés?
+2. Etikus-e a tartalmat kifejezetten a gépi olvasóra optimalizálni? Hol a határ a GEO és a manipuláció között?
+3. Ha a közönség egyre inkább gépi válaszokból tájékozódik, és nem kattint át a forrásra, mi motiválja a szervezeteket és a médiumokat arra, hogy minőségi tartalmat készítsenek?
+4. Lehet-e a promptírás új „kommunikációs írásbeliség”, amelyet minden diáknak tanulnia kell?
+:::
+
+::: {.kutatas}
+1. Hogyan jelennek meg a magyar felsőoktatási intézmények a generatív keresők és asszisztensek válaszaiban, és mely tartalmi jellemzők függenek össze a pontos megjelenítéssel? *(Rendszeres, ismételt kérdezésen alapuló láthatósági vizsgálat.)*
+2. Megismételhetők-e a GEO-kísérletek eredményei magyar nyelvű tartalmakon és kérdéseken? *(A nyilvános mérési eljárás magyar adaptációja.)*
+3. Milyen típusú torzulások fordulnak elő a magyar nyelvű hírek gépi összefoglalásában? *(Az EBU–BBC értékelési szempontjainak magyar alkalmazása.)*
+4. Javítja-e a Grice-elvek szerint felépített promptsablon a kommunikációs hallgatók által írt promptok kimenetének minőségét? *(Kontrollált kísérlet két csoporttal.)*
+:::
+
+::: {.onell}
+1. Melyik Grice-elv felel meg annak a promptszabálynak, hogy „ne találj ki adatot”?
+2. Mit találtak az EBU–BBC vizsgálatban a hírekkel kapcsolatos MI-válaszok pontosságáról?
+3. Mi a különbség a hagyományos keresőoptimalizálás és a GEO célja között?
+4. Miért kell egy láthatósági naplóban minden kérdést többször is feltenni?
+
+::: {.megoldas}
+1. A minőség elve: ne állíts olyat, amit hamisnak gondolsz, vagy amire nincs bizonyítékod.
+2. A válaszok 45%-ában volt legalább egy jelentős probléma, 31%-ában komoly forrásmegjelölési hiba, 20%-ában súlyos pontatlanság; a hibák nyelvtől, országtól és platformtól függetlenül jelentkeztek.
+3. A SEO a találati listán elért helyezést javítja; a GEO azt, hogy a tartalom megjelenjen és pontosan jelenjen meg a generatív keresők által összeállított válaszokban.
+4. Mert a generatív válaszok véletlenszerű mintavétellel készülnek, és függhetnek a felhasználótól, a helytől és a nyelvtől, így egyetlen válasz nem tekinthető megbízható mérésnek.
+:::
+:::
+
+::: {.forras}
+- Aggarwal és munkatársai [-@aggarwal2024geo] a GEO alapcikke.
+- Az EBU és a BBC jelentése [@ebu2025integrity] a gépi hírközvetítés pontosságának legnagyobb nemzetközi vizsgálata.
+- Grice [-@grice1989] a kooperatív kommunikáció klasszikus elmélete, amely a promptírás fogalmi keretéül is szolgál.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 3. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/03-geo-lathatosag.html) láthatósági naplót készítesz egy választott szervezetről, és a `geo-lathatosag` skill segítségével javaslatot teszel a tartalmai pontosítására.
+:::

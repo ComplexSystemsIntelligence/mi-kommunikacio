@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\t/\d/\s in {0/{1. Ember ír,\\gép javít}/{helyesírás, hangnem,\\rövidítés, fordítás}/zolddoboz, 1/{2. Ember vázol,\\gép kifejt}/{a lényeg, a szerkezet\\és a tények emberiek}/doboz, 2/{3. Gép vázol,\\ember átír}/{tényanyagból vázlat,\\érdemi átdolgozás}/doboz, 3/{4. Gép ír,\\ember jóváhagy}/{csak alacsony kockázatú,\\rutinműfajokban}/kiemeltdoboz} {
+  \node[\s=31mm, font=\footnotesize, minimum height=19mm] (n\i) at (\i*3.75,0) {\textbf{\t}\\[2pt]\d};}
+\draw[nyil] (-1.6,-1.6) -- node[below, font=\footnotesize] {nő a gép szerepe a szöveg létrehozásában} (12.9,-1.6);
+\fill[peSotet] (-1.6,1.45) rectangle (12.9,1.95);
+\node[text=white, font=\footnotesize\bfseries] at (5.65,1.7) {a tartalomért, a tényekért és a közzétételért mindegyik szinten ember felel};
+\node[felirat] at (1.85,-2.35) {részvétnyilvánítás, válság,\\vezetői beszéd};
+\node[felirat] at (11.25,-2.35) {metaadat, csatornaváltozat,\\rutinértesítés};
+\end{tikzpicture}
+\end{document}

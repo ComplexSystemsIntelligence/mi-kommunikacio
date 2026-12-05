@@ -1,0 +1,75 @@
+# Bevezetés {.unnumbered}
+
+Ez a gyakorlati útmutató az *MI a kommunikációban* kézikönyv [párja](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/). A kézikönyv azt mutatja meg, hogyan alakítja át a mesterséges intelligencia a kommunikációt, és milyen tudományos eredmények, elvek és szabályok szerint érdemes vele dolgozni. Az útmutató azt, hogy mindezt a saját kezeddel, valós léptékű feladatokon kipróbáld – programozási előismeret nélkül.
+
+A tizenhat gyakorlat a kézikönyv fejezeteit követi, és ugyanazt a három futó esetet használja: a **Pannon Egyetemet** (A eset, kizárólag nyilvános információk alapján), a kitalált **Fényudvar Fesztivált** (B eset, egy kisvárosi fényfesztivál) és a kitalált **Kovászházat** (C eset, egy veszprémi kézműves pékség). A gyakorlatok mellett adattudományi műhely, négy útmutató, skillkönyvtár, projektbank, ötlettár, nyílt esettanulmány és a záróprojekt leírása segíti a munkát ([-@fig-attekintes]. ábra).
+
+![Az útmutató felépítése. A gyakorlatok a kézikönyv hét részét követik; az útmutatók és a skillek minden gyakorlathoz használhatók, a műhely a mérés és a személyre szabás gyakorlatait mélyíti el; minden út a projektekhez és a záróprojekthez vezet.](abrak/gen/labor-attekintes.svg){#fig-attekintes width=100%}
+
+## Mit kínál az útmutató? {.unnumbered}
+
+**Böngészős alkalmazások.** Mind a tizenhat gyakorlathoz önálló, telepítés nélkül futó alkalmazás tartozik: közvetítési lánc elemző, hangösszevető, láthatósági napló, információigény-térkép, érettségi önértékelő, perszóna-kártya, vizuális összevető, promptépítő, deepfake-napló, párbeszédfolyam-tervező, ajánlórendszer-szimulátor, bevonódásiterv-lap, átadási térkép, AI Act-besoroló, hangulatelemző és KPI-kalkulátor. Az alkalmazások az oldalakba ágyazva és külön lapon is megnyithatók, internetkapcsolat nélkül is működnek, adatot nem küldenek sehova, a munkádat pedig a böngésző helyi tárolójában megőrzik (ha a böngésző ezt engedi). Az eredmények CSV- vagy Markdown-fájlként letölthetők.
+
+**Adattudományi műhely.** Négy Colab-notebook mutatja be ugyanazokat a feladatokat két úton: kontrollált, kódban futó modellel és nyelvi modellnek adott prompttal. A műhely azt is megmutatja, hogyan készíttethetsz promptból elemzést, dashboardot és riportot – és hogyan ellenőrizd a számokat.
+
+**Útmutatók.** A munkakörnyezet beállítása (C1), kis alkalmazások készítése vibe codinggal (C2), egy marketingkampány végigvitele (C3) és a prompttár (C4).
+
+**Skillkönyvtár.** Huszonhét telepíthető skill, közöttük a Pannon Egyetem Médiaszerkesztősége számára készült minták általánosított változatai.
+
+**Mintapromptok.** Minden gyakorlat ad mintapromptokat. A promptok mindig kérik, hogy a modell forrásból dolgozzon, jelölje a bizonytalanságait, és ne találjon ki adatot vagy hivatkozást.
+
+## Tanulási eredmények {.unnumbered}
+
+Az útmutató feldolgozása után képes leszel
+
+- egy üzenet útját feltérképezni, és megnevezni, hol és milyen szerepben alakítja a gép;
+- a saját és a szervezeted hangját mérhetővé tenni és megőrizni a gépi egységesedéssel szemben;
+- egy szervezet információigényét és MI-érettségét feltárni, és ebből megalapozott következő lépéseket levezetni;
+- adatból forrásolt perszónákat építeni, és a gépi előtesztet a valódi közönségkutatástól elkülöníteni;
+- szöveget, képet, chatbotot és részvételi elemet tervezni MI-vel, a tény, a hang, a jog és a hitelesség ellenőrzésével;
+- a gépi lépések felügyeletét megtervezni, és egy MI-alkalmazást etikai és jogi szempontból auditálni;
+- szövegeket elemezni, mérési rendszert és kísérletet tervezni, és promptból készült elemzéseket ellenőrizni;
+- kis eszközöket készíteni programozási előismeret nélkül, és a csapat tudását skillekben és prompttárban megosztani.
+
+| Gyakorlat | Kézikönyv | Alkalmazás | Skill | Fő kompetencia |
+|:--|:--|:--|:--|:--|
+| [1. közvetítési lánc](laborok/01-kozvetitesi-lanc.qmd) | 1., 3. | közvetítési lánc elemző | `mi-kozvetites-elemzes` | a gép szerepeinek felismerése |
+| [2. hangőrzés](laborok/02-hangorzes.qmd) | 2. | hangösszevető | `hangorzo` | saját hang és márkahang |
+| [3. GEO-láthatóság](laborok/03-geo-lathatosag.qmd) | 3. | láthatósági napló | `geo-lathatosag` | gépi olvashatóság |
+| [4. információigény](laborok/04-informacioigeny.qmd) | 4. | információigény-térkép | `informacioigeny-terkep` | kérdésből induló adatmunka |
+| [5. MI-érettség](laborok/05-mi-erettseg.qmd) | 5. | érettségi önértékelő | `mi-erettseg-diagnozis` | szervezeti diagnózis |
+| [6. perszónák](laborok/06-perszonak.qmd) | 6. | perszóna-kártya | `perszona-karbantartas`, `perszona-proba` | közönségmodell adatból |
+| [7. vizuális MI](laborok/07-vizualis.qmd) | 7. | vizuális összevető | `vizualis-kritika`, `arculat-ellenorzes` | gépi kép kritikai értékelése |
+| [8. promptépítés](laborok/08-promptepites.qmd) | 3., 8. | promptépítő | `prompt-epito`, `csatornara-szabas` | ember–gép szövegírás |
+| [9. deepfake](laborok/09-deepfake.qmd) | 9. | deepfake-napló | `szintetikus-media-jeloles` | ellenőrzés és válságkezelés |
+| [10. chatbot](laborok/10-chatbot.qmd) | 10. | párbeszédfolyam-tervező | `chatbot-forgatokonyv`, `kozossegkezeles` | párbeszédtervezés |
+| [11. ajánlórendszer](laborok/11-ajanlorendszer.qmd) | 11. | ajánlószimulátor | – | személyre szabás és látókör |
+| [12. bevonás](laborok/12-bevonas.qmd) | 12. | bevonódásiterv-lap | `bevonodasi-terv` | részvétel tervezése |
+| [13. ágensek](laborok/13-agensek.qmd) | 13. | átadási térkép | `agens-atadasi-terv` | felügyelet és átadás |
+| [14. etikai audit](laborok/14-etikai-audit.qmd) | 14. | AI Act-besoroló | `etikai-audit` | megfelelés és etika |
+| [15. sajtóvisszhang](laborok/15-sajtovisszhang.qmd) | 15. | hangulatelemző | `sajtovisszhang-elemzes` | szövegelemzés és validálás |
+| [16. KPI és A/B-teszt](laborok/16-kpi-ab-teszt.qmd) | 16. | KPI-kalkulátor | `kampanyriport`, `ketheti-riport` | mérés és kísérlet |
+
+: A gyakorlatok áttekintése {#tbl-gyakorlatok tbl-colwidths="[22,10,22,24,22]"}
+
+## Hogyan dolgozz a nagy nyelvi modellekkel? {.unnumbered}
+
+A gyakorlatokban a nyelvi modellek gondolkodótársak, vázlatkészítők és ellenőrzők. Öt szabály segít abban, hogy a munka a tiéd maradjon.
+
+1. **Előbb te gondolkodj.** Rögzítsd a lényeget, a tényeket és a saját elképzelésedet, és csak utána kérd a gép segítségét. A kísérletek szerint a társíró modell a véleményünket is elmozdíthatja.
+2. **Adj anyagot és szabályt.** Szerep, feladat, közönség, háttéranyag, minta, forma; és kérd, hogy a modell jelölje a bizonytalanságot, és ne találjon ki semmit.
+3. **Ellenőrizz mindent.** Tényt a forrással, számot kódban vagy táblázatban, hangot az útmutatóval, jogi állítást szakemberrel.
+4. **Dokumentáld a gép szerepét.** Melyik eszközt mire használtad, milyen prompttal, és mit ellenőriztél.
+5. **Vigyázz az adatokkal.** Személyes és bizalmas adat csak jóváhagyott, intézményi környezetbe kerülhet.
+
+::: {.prompt title="Általános keretprompt"}
+Kommunikációs feladatban segítesz. A szervezet: [leírás]. A feladat: [feladat]. A közönség: [kinek]. Az anyag: [tényanyag, minták]. Az eddigi munkám: [saját vázlat]. Kérlek, csak a megadott anyagból dolgozz; ami hiányzik, jelezd „HIÁNYZIK:” kezdettel; a bizonytalan állításokat jelöld (?)-lel; hivatkozást és számot ne találj ki. A végén sorold fel a tényállításokat és a forrásukat.
+:::
+
+## Az adatokról {.unnumbered}
+
+A Pannon Egyetemre vonatkozó példák nyilvános információkra épülnek. A Fényudvar Fesztivál és a Kovászház kitalált szervezetek; a róluk szóló számok, hozzászólások és exportok oktatási célú szintetikus adatok, amelyeket rögzített véletlenmaggal állítunk elő, hogy az eredmények megismételhetők legyenek. A gyakorlatokban saját adattal is dolgozhatsz: ilyenkor a személyes adatokat előbb távolítsd el.
+
+## Technikai tudnivalók {.unnumbered}
+
+Az alkalmazások modern böngészőben (Chrome, Firefox, Edge, Safari) futnak, telefonon is. A notebookok megnyitásához Google-fiók kell; a Colab ingyenes változata minden számításhoz elegendő. A notebookok lefuttatott kimenettel szerepelnek a tárolóban, így futtatás nélkül is olvashatók. A gyakorlatok bármely általános célú MI-asszisztenssel elvégezhetők; a példák a Claude felületét is bemutatják, mert a skillek ehhez készültek. Az útmutató forrása, az alkalmazások, a notebookok és a skillek a [GitHub-tárolóban](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio) érhetők el; a szöveg CC BY-NC-SA 4.0, a kód MIT licenc alatt használható.

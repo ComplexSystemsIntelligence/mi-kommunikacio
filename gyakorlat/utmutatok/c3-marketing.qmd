@@ -1,0 +1,82 @@
+# C3. Marketing és kommunikáció MI-vel: egy kampány végig {#sec-c3 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- egy kampányt a céltól a mérésig MI-támogatással végigvinni, minden lépésben emberi döntéssel;
+- üzenetkészletet, témakártyát és csatornánkénti tartalmat készíteni ellenőrizhető tényanyagból;
+- tartalomnaptárt és A/B-tesztre alkalmas hirdetésváltozatokat tervezni;
+- közösségi kommentekre a válaszadási rend szerint reagálni, és a válságjelet felismerni;
+- a kampány eredményét mérni, és a tanulságokat visszavezetni a munkába.
+:::
+
+Az útmutató egy kisvállalkozás, a **Kovászház** (C eset, kitalált veszprémi kézműves pékség) példáján halad: a pékség új, teljes kiőrlésű kenyerét és a hozzá kapcsolódó szombati kóstolót hirdeti. A lépések egy egyetem, egy fesztivál vagy egy civil szervezet kampányára ugyanígy alkalmazhatók. Minden lépésnél megadjuk a hozzá illő [skillt](../projektek/skillkonyvtar.qmd).
+
+![Egy kampány munkamenete MI-támogatással. Lila betűvel a lépéshez illő skillek; a mérés tanulságai visszakerülnek a kiindulópontba.](../abrak/gen/marketing-folyamat.svg){#fig-marketing width=100%}
+
+## 1. Cél és közönség
+
+Kezdd a kérdéssel ([4. gyakorlat](../laborok/04-informacioigeny.qmd)): mit akarunk elérni, és miből látjuk, hogy sikerült? A Kovászház célja: három hónap alatt heti 40 új kenyér-előrendelés és 60 résztvevő a kóstolón. A közönséget perszónákkal írd le ([6. gyakorlat](../laborok/06-perszonak.qmd)), adatból: vásárlói visszajelzések, a webshop rendelési adatai (személyes adatok nélkül), a közösségi oldalak statisztikái.
+
+::: {.prompt title="Mintaprompt: célok mérhetővé tétele"}
+Kisvállalkozás: [leírás]. Kampány: [mit hirdetünk]. Ezt szeretnénk elérni: [szabad szöveges cél]. Fogalmazz meg belőle legfeljebb három mérhető célt (mutató, kiinduló érték, célérték, határidő), és mindegyikhez írd le, milyen adatból mérjük. Ha a kiinduló értéket nem tudod, írd: „mérendő”.
+:::
+
+## 2. Üzenet
+
+Az üzenetkészlet három kérdésre felel: **miért** csináljuk (érték), **mit** kínálunk (ajánlat), **hogyan** bizonyítjuk (tények, történetek, arcok). Egy-egy konkrét tartalom pedig témakártyával indul, amely hét kérdést tesz fel: lényeg, jelentőség, ember, bizonyíték, hatás, csatorna, cselekvés. A `uzenetkeszlet` és a `temakartya` skill ezt a szerkezetet követi.
+
+::: {.prompt title="Mintaprompt: témakártya tényanyagból"}
+Az alábbi tényanyagból töltsd ki a témakártyát hét pontban: (1) lényeg egy mondatban; (2) miért fontos a [perszóna] számára; (3) ki viszi a történetet; (4) milyen bizonyíték támasztja alá; (5) mit változtat meg; (6) milyen csatornákra illik; (7) mit várunk az olvasótól. Csak a tényanyagból dolgozz; amit nem tudsz kitölteni, ott írd: „HIÁNYZIK”.
+
+Tényanyag: [a pék elmondása a kenyérről, a liszt eredete, a kóstoló időpontja, ár]
+:::
+
+## 3. Gyártás és csatornára szabás
+
+Egy történet, sok formátum: a honlapon tartós cikk, az Instagramon kép és rövid felirat, a Facebookon a helyi közösségnek szóló bejegyzés, a hírlevélben egy ígéret egy olvasónak. Néhány csatornaszabály, amely a legtöbb szervezetnél bevált: egy bejegyzés egy üzenetet és egy célcsoportot szolgál; a történet és a bizonyíték megelőzi a hirdetményt; a honlap a bázis, minden oda vezet; legyen arc. A szöveghez a [8. gyakorlat](../laborok/08-promptepites.qmd) promptszerkezete, a képhez a [7. gyakorlat](../laborok/07-vizualis.qmd) képpromptja használható.
+
+::: {.prompt title="Mintaprompt: csatornára szabás"}
+A jóváhagyott témakártyából készíts változatokat: (a) Instagram-felirat legfeljebb 60 szóban, első sora horog; (b) Facebook-bejegyzés a helyi közösségnek, 80–100 szóban; (c) hírlevélblokk címmel és két mondattal; (d) honlapcikk-vázlat címmel, kétmondatos leaddel és alcímekkel. Hang: a csatolt márkahang-útmutató szerint. Minden változat végén ugyanaz a cselekvésre hívás: [CTA]. A végén sorold fel a tényállításokat és a forrásukat.
+:::
+
+**Tartalomnaptár.** Kérj gördülő, hat–nyolc hetes naptárvázlatot, amely a tartalommixet is figyeli (például emberek és történetek, termék és szakértelem, esemény, szolgáltatás és határidő), és jelzi, ahol nincs felelős vagy anyag.
+
+**Hirdetésváltozatok.** A/B-teszthez egyszerre egy elemet változtass (címsor, kép vagy cselekvésre hívás), és a változatokat a mérés előtt rögzítsd ([16. gyakorlat](../laborok/16-kpi-ab-teszt.qmd)).
+
+## 4. Ellenőrzés
+
+Közzététel előtt öt réteg: **tény** (minden állítás forrásból), **hang** (márkahang-útmutató, [2. gyakorlat](../laborok/02-hangorzes.qmd)), **perszóna** (perszóna-próba), **arculat és akadálymentesség** (színek, kontraszt, alt szöveg, felirat a videón), **jog** (képmás és hozzájárulás, szerzői jog, a gépi tartalom jelölése). A `perszona-proba`, a `hangorzo` és az `arculat-ellenorzes` skill ezekben segít.
+
+## 5. Megjelenés és közösségkezelés
+
+A kommentek és üzenetek kezelésére előre kell **válaszadási rend**: ki, mit, mennyi időn belül válaszol, és mikor továbbít. A `kozossegkezeles` skill hat típusba sorolja a beérkező üzeneteket.
+
+| Típus | Teendő |
+|:--|:--|
+| kérdés | válasz hivatalos forrásból, a forrás linkjével; ha nincs forrás: továbbítás |
+| dicséret | köszönet, lehetőleg személyesen |
+| panasz | elismerés, tény, következő lépés, ígéret nélkül; illetékes megnevezése; személyes adatot csak privát csatornán |
+| kritika | tárgyszerű válasz vagy továbbítás; vitába nem szállunk |
+| **válságjel** | **nem válaszolunk azonnal; továbbítás a válságrend szerint, azonnal** (baleset, biztonsági ügy, súlyos vád, negatív sajtóérdeklődés, hamisított tartalom) |
+| spam, sértő | a csatornafelelős dönt a rejtésről, törlésről |
+
+: Válaszadási rend a közösségi csatornákon {#tbl-valaszadas}
+
+A választ mindig ember küldi el. Válsághelyzetben a gép tényösszesítőt, médiafigyelést és nyilatkozatvázlatot készíthet a döntéshozónak, de nem szólal meg a szervezet nevében ([kézikönyv 9. fejezet](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html#sec-generativ-media-valsag)).
+
+::: {.prompt title="Mintaprompt: válaszjavaslat kommentre"}
+Az alábbi komment a(z) [szervezet] [csatorna] oldalán érkezett: [komment]. Sorold be (kérdés, dicséret, panasz, kritika, válságjel, spam/sértő). Ha válságjel, ne javasolj választ, csak írd: „TOVÁBBÍTANDÓ”, és indokold egy mondatban. Egyébként javasolj legfeljebb 40 szavas választ a márkahang szerint, csak a csatolt GYIK-ból vett tényekkel; ha a válasz nincs benne, javasolj továbbítást.
+:::
+
+## 6. Mérés és tanulás
+
+Mérd a célokat a KPI-rendszer minden szintjén, ne csak az elérést ([16. gyakorlat](../laborok/16-kpi-ab-teszt.qmd)). A kisvállalkozásnál az előrendelések számát egy egyszerű „honnan hallott rólunk?” kérdés is kiegészítheti a rendelésnél. Kéthetente készíts riportot a platformexportokból ([műhely, 3. notebook](../muhely/03-riport-dashboard.qmd); `kampanyriport`, `ketheti-riport` skill), és döntsd el: ami hat, több helyet kap; ami nem, azt kivezetjük. A tanulság visszakerül a perszónákba, a márkahang-útmutatóba és a skillekbe.
+
+## Ellenőrző szempontok
+
+- A célok mérhetők, kiinduló értékkel és határidővel?
+- Minden tartalom témakártyából és ellenőrzött tényanyagból készült?
+- A közzététel előtti ellenőrzés mind az öt rétegre kiterjedt?
+- Van válaszadási rend, és benne a válságjel azonnali továbbítása?
+- A mérés a kimeneteket is vizsgálja, és a tanulság visszakerül a munkába?

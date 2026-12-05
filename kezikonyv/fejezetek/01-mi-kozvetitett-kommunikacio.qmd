@@ -1,0 +1,143 @@
+# Az MI-közvetített kommunikáció {#sec-aimc}
+
+![](../abrak/gen/terkep-01.svg){width=100%}
+
+A kommunikációelmélet évtizedekig azzal a feltevéssel dolgozott, hogy az üzenetet ember írja, a csatorna továbbítja, a címzett pedig ember olvassa. A számítógép-közvetített kommunikáció (*computer-mediated communication*, CMC) kutatása ezt a képet már a kilencvenes években kiegészítette: a csatorna nem semleges, mert alakítja, mit és hogyan mondunk. A nagy nyelvi modellek megjelenésével azonban egy új szereplő lépett a láncba. A gép ma nemcsak továbbítja az üzenetet, hanem módosítja, kiegészíti, sőt meg is írja. Ez a fejezet ennek az átalakulásnak a fogalmi alapjait rakja le. Megmutatja, mit jelent az MI-közvetített kommunikáció, milyen szerepekben jelenik meg a gép, mit tudunk kísérleti eredményekből a hatásairól, és milyen trendek alakítják a következő éveket.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- meghatározni az MI-közvetített kommunikáció fogalmát, és elkülöníteni a gép–ember interakciótól;
+- leírni a gép négy szerepét a kommunikációs láncban (szerkesztő, társszerző, szűrő, szereplő), és mindegyikre példát hozni a saját szakmai környezetedből;
+- összefoglalni, mit mutatnak a kísérleti kutatások az MI-közvetítés nyelvi, kapcsolati és bizalmi hatásairól;
+- értelmezni a kommunikációs szakma MI-vel kapcsolatos főbb trendjeit forrásokkal alátámasztva;
+- kritikusan mérlegelni, mikor erősíti és mikor gyengíti a gép közvetítése a kommunikáció céljait.
+:::
+
+A fejezet három lépésben halad. Először a fogalmat és a klasszikus kommunikációs modellek átalakulását tárgyaljuk, mert a későbbi fejezetek mind erre a keretre épülnek. Utána a kísérleti bizonyítékokat vesszük sorra, mert a szakmai vitákban gyakran keveredik a remény és a félelem a tényekkel. Végül a trendekről lesz szó, hogy lássuk, merre halad a terület, és mire kell felkészülnie egy kommunikációs szervezetnek.
+
+## A fogalom és a keret {#sec-aimc-fogalom}
+
+::: {.fogalom title="MI-közvetített kommunikáció"}
+Az **MI-közvetített kommunikáció** (*AI-mediated communication*, AI-MC) olyan emberek közötti kommunikáció, amelyben egy intelligens ágens a kommunikáló fél nevében, annak kommunikációs céljai érdekében módosítja, kiegészíti vagy létrehozza az üzenetet [@hancock2020aimc].
+:::
+
+A meghatározás három eleme fontos. Az első, hogy **emberek közötti** kommunikációról van szó. Ha valaki egy chatbottal beszélget, és a chatbot nem képvisel egy másik embert, az ember–gép interakció, nem MI-közvetített kommunikáció. Ha viszont az egyetem chatbotja az egyetem nevében válaszol egy jelentkezőnek, akkor a gép egy intézményi kommunikátort képvisel, és a helyzet már a közvetített kommunikáció körébe tartozik. A második elem, hogy a gép a **kommunikáló fél nevében** jár el: a helyesírás-javító, a szövegkiegészítő, a válaszjavaslat és a teljes levelet megíró asszisztens mind a feladó szándékát szolgálja (legalábbis elvben). A harmadik elem a **beavatkozás mértéke**: a módosítástól (helyesírás, hangnem) a kiegészítésen (javasolt mondatfolytatás) át a teljes létrehozásig (megírt sajtóközlemény) terjed.
+
+Hancock, Naaman és Levy cikke azért vált a terület alapművévé, mert rámutatott: a CMC kutatásának bevett elméletei (a benyomásformálás, a bizalom, a kapcsolatépítés, a nyelvi alkalmazkodás elméletei) mind abból indultak ki, hogy a csatorna nem ír bele az üzenetbe. Ha a gép beleír, ezeket az elméleteket újra kell gondolni [@hancock2020aimc]. A kérdés már nem csak az, mit akart mondani a feladó, hanem az is, mennyi maradt meg ebből a szándékból, mennyi lett a gépé, és hogyan értelmezi mindezt a címzett.
+
+### A klasszikus modell és a megváltozott lánc {#sec-aimc-modell}
+
+Shannon és Weaver klasszikus modelljében az üzenet a forrástól a kódolón, a csatornán és a dekódolón át jut el a célhoz, útközben pedig zaj torzítja [@shannon1949]. A modell mérnöki célra készült, de a kommunikációtudomány évtizedekig használta kiindulópontként, mert világosan megmutatja: az üzenet útja nem azonos az üzenettel. Az MI-közvetített kommunikációban ez az út összetettebb lesz. A gép a láncban több ponton is megjelenhet, és mindegyik ponton más szerepet tölt be ([-@fig-aimc-szerepek]. ábra).
+
+![A gép négy szerepe az MI-közvetített kommunikációban. A feladó oldalán szerkesztőként és társszerzőként, a csatornában szűrőként, a címzett oldalán összefoglalóként és válaszadóként jelenik meg; szereplőként pedig önállóan lép kapcsolatba a közönséggel.](../abrak/gen/aimc-szerepek.svg){#fig-aimc-szerepek width=100%}
+
+- **Szerkesztő.** A gép a már megírt üzenetet módosítja: helyesírást javít, hangnemet igazít, rövidít, fordít. A tartalom a feladóé marad, a forma részben a gépé.
+- **Társszerző.** A gép az írás közben javasol: mondatot folytat, változatokat kínál, vázlatot ír. A feladó válogat és szerkeszt, de a gondolatmenet egy része már a gép javaslataiból származik.
+- **Szűrő és összefoglaló.** A gép a csatornában vagy a címzett oldalán áll: rangsorol, ajánl, összefoglal, kiemel. A feladó üzenete nem változik, de a címzett csak a gép által kiválasztott, rövidített változatot látja.
+- **Szereplő.** A gép önállóan lép kapcsolatba a közönséggel egy szervezet nevében: chatbotként válaszol, ágensként leveleket küld, kommenteket osztályoz. A feladó már nem írja meg az egyes üzeneteket, hanem szabályokat, hangnemet és határokat ad.
+
+A négy szerep nem zárja ki egymást. Egy egyetemi hír például születhet úgy, hogy a szerkesztő nyelvi modellel írja (társszerző), majd egy másik eszközzel lerövidíti a közösségi médiára (szerkesztő). A hallgató egy keresőbe épített összefoglalóból értesül róla (szűrő), a kérdésére pedig az egyetem chatbotja válaszol (szereplő). A kommunikátor számára ebből az következik, hogy már nem elég az üzenetet megírni. Azt is végig kell gondolni, hol avatkozik bele gép a láncba, és mit tesz vele.
+
+::: {.eset eset="A" title="A – Egy egyetemi hír útja"}
+Egy kutatócsoport nemzetközi elismerést kap. A szerkesztőség munkatársa a kutatók rövid összefoglalójából nyelvi modell segítségével írja meg a hírt, majd ugyanazzal az eszközzel elkészíti a Facebook-, Instagram- és LinkedIn-változatot. A honlapra feltöltött cikket egy generatív kereső két mondatban foglalja össze annak, aki rákérdez az egyetem kutatási eredményeire. Egy középiskolás pedig az egyetem chatbotjától kérdezi meg, melyik szakon tanít a díjazott professzor. A láncban négyszer avatkozott be gép. A szerkesztőségnek mind a négy pontra figyelnie kell: a szöveg pontosságára, a csatornaváltozatok hangnemére, arra, hogy a cikk jól összefoglalható legyen, és arra, hogy a chatbot naprakész adatból dolgozzon.
+:::
+
+### Mit jelent ez a feladó és a címzett szempontjából? {#sec-aimc-feladocimzett}
+
+A feladó szempontjából az MI-közvetítés lehetőség és kockázat egyszerre. Lehetőség, mert gyorsabban, több változatban, több nyelven és több csatornára tud kommunikálni. Kockázat, mert az üzenet egy része már nem az ő döntése, és a gép a szándékától eltérő hangsúlyokat, tévedéseket vagy egységesített fordulatokat vihet bele. Erről a 2. fejezetben részletesen lesz szó.
+
+A címzett szempontjából a legfontosabb kérdés a **hitelesség**: tudja-e, hogy gép is részt vett az üzenet létrehozásában, és ha tudja, hogyan ítéli meg? A benyomásformálás elméletei szerint az üzenet a feladóról is szól: a gondosan megírt, személyes levél törődést jelez. Ha a címzett úgy véli, hogy a levelet gép írta, ez a jelzés gyengül vagy egészen eltűnik. A következő szakasz kísérleti eredményei pontosan ezt a jelenséget vizsgálják.
+
+## Mit mutatnak a kísérletek? {#sec-aimc-bizonyitekok}
+
+Az MI-közvetített kommunikáció kutatása az elmúlt években a spekulációtól a kísérleti bizonyítékok felé mozdult. Néhány alapvető eredmény ma már jól dokumentált, és a kommunikációs gyakorlat számára is közvetlenül értelmezhető.
+
+### Nyelv, kapcsolat és gyanú {#sec-aimc-hohenstein}
+
+Hohenstein és munkatársai két randomizált kísérletben vizsgálták a válaszjavaslatok (*smart replies*) társas hatásait [@hohenstein2023]. Az eredmények kettősek. Az algoritmikus válaszjavaslatok gyorsították a kommunikációt, növelték a pozitív érzelmi szavak arányát, és a beszélgetőtársak közelebbinek és együttműködőbbnek érezték egymást. Ugyanakkor azt a felet, akiről a partnere *azt gyanította*, hogy gépi javaslatokat használ, negatívabban ítélték meg, függetlenül attól, hogy valóban használt-e ilyet.
+
+Az eredmény a kommunikációs szakma számára két tanulságot hordoz. Az első, hogy a gép nem semleges: elmozdítja a nyelvet egy bizonyos irányba, jelen esetben a pozitívabb, udvariasabb hangnem felé. A második, hogy a **gyanú** önmagában is hat. A közönség nem a tényleges MI-használatra reagál, hanem arra, amit feltételez róla. Egy szervezet ezért nem kerülheti meg azt a kérdést, hogyan és mikor jelzi az MI-használatot. A jelölés ráadásul nem csak jogi kötelezettség lehet ([-@sec-etika]. fejezet), hanem a bizalomépítés eszköze is.
+
+### Szövegek és vélemények elmozdulása {#sec-aimc-jakesch}
+
+Jakesch és munkatársai egy online kísérletben azt vizsgálták, hogyan hat a társíró nyelvi modell arra, amit a résztvevők írnak és gondolnak [@jakesch2023]. A résztvevők egy kérdésről írtak véleményt, egy részük olyan írássegéddel, amely szándékosan az egyik álláspont felé hajlott. Az ilyen asszisztenssel írók szövegeiben gyakrabban jelent meg a modell által előnyben részesített álláspont, és a későbbi attitűdmérésben a véleményük is elmozdult abba az irányba. A szerzők ezt **látens meggyőzésnek** nevezik: a hatás nem nyílt érveléssel, hanem az írás folyamatába ágyazott javaslatokkal jön létre.
+
+A kommunikációs szakember két oldalról is érintett. Íróként azt kell tudnia, hogy a társíró modell nemcsak a stílusát, hanem a gondolatmenetét is befolyásolhatja. Ezért a lényeges állításokat érdemes a modell bevonása *előtt* rögzíteni. Szervezeti döntéshozóként pedig azt kell látnia, hogy egy széles körben használt írássegéd beépített hangsúlyai a szervezet teljes kommunikációjára kihathatnak.
+
+### Termelékenység és minőség {#sec-aimc-termelekenyseg}
+
+A gazdasági kutatások a gépi segítség termelékenységi hatását mérték. Noy és Zhang előre regisztrált kísérletében képzett szakemberek (köztük marketingesek és pályázatírók) foglalkozásukhoz illeszkedő írásfeladatokat végeztek, a résztvevők felének véletlenszerűen hozzáférést adva egy nyelvi modellhez [@noy2023]. A modellt használók átlagosan mintegy 40%-kal rövidebb idő alatt végeztek, munkájuk minőségét a független értékelők 18%-kal jobbnak ítélték, és csökkent a résztvevők közötti teljesítménykülönbség. Brynjolfsson, Li és Raymond egy ügyfélszolgálati környezetben, több mint ötezer munkatárs adatain mutatta ki, hogy a beszélgetéseket segítő MI-asszisztens átlagosan 14%-kal növelte az óránként megoldott ügyek számát. A hatás a kezdő és kevésbé képzett munkatársaknál volt a legnagyobb, a legtapasztaltabbaknál pedig alig volt mérhető [@brynjolfsson2025].
+
+Ezek az eredmények fontosak, de gondosan kell értelmezni őket. A feladatok rövidek, jól körülhatároltak voltak, és nem vizsgálták a hosszú távú hatásokat: a szakmai tudás fejlődését, a szervezeti hang egységesedését, a közönség bizalmát. Egy kommunikációs vezetőnek ezért nem az a kérdése, hogy gyorsabb-e a munka MI-vel (általában igen), hanem az, hogy mit veszíthet közben, és hogyan őrizheti meg azt, ami a szervezet kommunikációját egyedivé és hitelessé teszi.
+
+::: {.hiba title="A termelékenységi eredmény általánosítása"}
+Gyakori hiba a kísérleti termelékenységi eredményeket („40%-kal gyorsabb”) a teljes kommunikációs munkára kivetíteni. A kísérletek rövid, önálló írásfeladatokat mértek. A kommunikációs munka jelentős része viszont kapcsolatépítés, egyeztetés, mérlegelés és felelősségvállalás, amelyet a gép nem gyorsít, legfeljebb támogat. Ráadásul a gyorsabban elkészülő szöveg ellenőrzése is időbe kerül. Az időmegtakarítást mindig a saját munkafolyamaton, a teljes munkamenetre (írás, ellenőrzés, jóváhagyás) érdemes mérni.
+:::
+
+## A közönség és a hírek világa {#sec-aimc-kozonseg}
+
+Az MI-közvetítés nemcsak a feladók munkáját alakítja át, hanem a közönség információszerzését is. A Reuters Intézet 2025-ös *Digital News Report*-ja, amely 48 piac csaknem százezer válaszadójának adatain alapul, először kérdezett rá arra, használnak-e az emberek MI-chatbotokat hírek követésére [@newman2025dnr]. Hetente a válaszadóknak még csak kis része, mintegy 7%-a tette ezt, a 25 év alattiak körében azonban már jóval többen. A közönség többsége ugyanakkor szkeptikus maradt az MI hírkészítésben való használatával szemben, és azokat a megoldásokat fogadta el inkább, amelyekben ember is részt vesz. Ugyanez az intézet 2025 őszén hat ország reprezentatív felmérése alapján azt is kimutatta, hogy a generatív MI-eszközök heti használata egyetlen év alatt jelentősen nőtt [@simon2025genai].
+
+Az adatok azt mutatják, hogy a közönség egyre gyakrabban a gépen keresztül találkozik az intézmények, márkák és médiumok üzeneteivel. A kommunikátor számára ez azt jelenti, hogy a „gépi olvasó” (a kereső, az összefoglaló, az asszisztens) ugyanolyan fontos célközönséggé válik, mint az emberi olvasó. Erről a 3. fejezet szól.
+
+::: {.eset eset="C" title="C – Kovászház: honnan tudnak rólunk?"}
+A pékség tulajdonosa megkérdezi a törzsvásárlóit, honnan hallottak a webáruház új kovászos kenyereiről. A válaszok fele a szokásos: Instagram, ajánlás, kirakat. Néhányan azonban azt mondják, hogy egy MI-asszisztenstől kérdezték meg, hol lehet a környéken jó kovászos kenyeret venni, és az a Kovászházat ajánlotta. A tulajdonos nem tudja, miért éppen őket, és azt sem, mit mondott róluk a gép. Ebből lesz a 3. fejezet gyakorlati kérdése: hogyan lehet megtudni és befolyásolni, mit mondanak rólunk a generatív keresők?
+:::
+
+## Trendek {#sec-aimc-trendek}
+
+A terület gyorsan változik, de néhány irány már most jól látható, és a kommunikációs munka szempontjából tartós következményekkel jár.
+
+1. **A közvetítés mélyül.** A gép a szerkesztő és társszerző szerepéből egyre inkább a szűrő és szereplő szerepébe lép. Az ágensek ([-@sec-agensek]. fejezet) önállóan végeznek több lépésből álló feladatokat: forrásokat gyűjtenek, vázlatot írnak, egyeztetnek, ütemeznek.
+2. **A multimodalitás általánossá válik.** Szöveg, kép, hang és videó ugyanabban a munkafolyamatban készül, és a szintetikus média minősége elérte azt a szintet, amelyen az emberek már nem tudják megbízhatóan megkülönböztetni a valóditól ([-@sec-generativ-media]. fejezet).
+3. **A szöveg egységesedik.** Az írott kommunikáció jelentős része ma már nyelvi modellek közreműködésével készül, és ez nyelvi nyomot hagy. A tudományos szövegek nagy korpuszán például kimutatható, hogy bizonyos „gépies” stílusszavak gyakorisága a nyelvi modellek elterjedése után hirtelen megugrott [@kobak2025]. Erről a 2. fejezet szól részletesen.
+4. **A szabályozás megérkezik.** Az Európai Unió MI-rendelete (AI Act) a kommunikáció szempontjából legfontosabb átláthatósági kötelezettségeket 2026 augusztusától alkalmazandóvá tette ([-@sec-etika]. fejezet és C. függelék).
+5. **A bizalom felértékelődik.** Ahogy a tartalom előállítása olcsóbbá válik, úgy lesz egyre értékesebb az, ami nem gyártható tömegesen: a hiteles forrás, az ellenőrzött tény, az emberi arc, a valódi közösség.
+
+::: {.osszefoglalo}
+**Az MI-közvetített kommunikáció elemzése egy mondatban:** kövesd végig az üzenet útját a feladótól a címzettig, és minden ponton kérdezd meg, ott van-e gép, és ha igen, milyen szerepben.
+
+1. **Térképezd fel a láncot.** Hol írja, módosítja, szűri vagy közvetíti az üzenetet gép?
+2. **Azonosítsd a szerepet.** Szerkesztő, társszerző, szűrő vagy szereplő?
+3. **Mérlegeld a hatást.** Mit nyer és mit veszít a kommunikáció a gép közvetítésével (gyorsaság, pontosság, hangnem, hitelesség)?
+4. **Döntsd el a jelölést.** Tudnia kell-e a címzettnek a gép szerepéről, és ha igen, hogyan közlöd vele?
+5. **Rögzítsd a felelőst.** Ki felel az üzenetért, ha a gép hibázik?
+:::
+
+::: {.vita}
+1. Ha egy intézmény levelét gép írta, de egy munkatárs elolvasta és jóváhagyta, kinek a levele ez? Változik-e a válasz, ha a levél részvétnyilvánítás?
+2. A kísérletek szerint a gépi válaszjavaslatok pozitívabbá teszik a nyelvet. Jó ez a nyilvános kommunikációnak, vagy elfedi a valódi konfliktusokat?
+3. Ha a közönség egyre inkább gépi összefoglalókból tájékozódik, kinek a felelőssége, hogy az összefoglaló pontos legyen: a feladóé, a platformé vagy az olvasóé?
+4. Meddig tartható a „segédeszköz” metafora, ha a gép a szereplő szerepében önállóan kommunikál?
+:::
+
+::: {.kutatas}
+1. Hogyan változik egy intézményi üzenet megítélése (hitelesség, rokonszenv, cselekvési szándék), ha a címzett tudja vagy gyanítja, hogy gép írta? Különbözik-e a hatás a hír, a felhívás és a személyes levél műfajában? *(Kísérleti elrendezés: véletlenszerűen kiosztott jelölt és jelöletlen változatok.)*
+2. Milyen arányban és milyen szerepekben jelenik meg gép a magyar egyetemek és közintézmények kommunikációs láncában? *(Interjúk és dokumentumelemzés a négy szerep szerint.)*
+3. Kimutatható-e a magyar nyelvű intézményi közleményekben a nyelvi modellek elterjedésével járó szókincsváltozás? *(Korpuszelemzés a 2020 előtti és a 2023 utáni szövegek összevetésével, a [-@sec-szovegelemzes]. fejezet módszereivel.)*
+:::
+
+::: {.onell}
+1. Miben különbözik az MI-közvetített kommunikáció az ember–gép interakciótól? Hozz egy-egy példát mindkettőre!
+2. Nevezd meg a gép négy szerepét a kommunikációs láncban!
+3. Mit mutatott ki Hohenstein és munkatársai kísérlete a gyanú hatásáról?
+4. Miért kell óvatosan kezelni a termelékenységi kísérletek eredményeit a kommunikációs munka egészére nézve?
+
+::: {.megoldas}
+1. Az MI-közvetített kommunikációban a gép egy ember nevében, annak céljaiért módosítja, egészíti ki vagy hozza létre az üzenetet, és a kommunikáció végső soron emberek között zajlik (például az egyetem chatbotja az egyetem nevében válaszol). Ember–gép interakcióban a gép nem képvisel másik embert (például valaki szórakozásból beszélget egy általános chatbottal).
+2. Szerkesztő, társszerző, szűrő és összefoglaló, szereplő.
+3. Azt a felet, akiről partnere azt gyanította, hogy algoritmikus válaszjavaslatokat használ, negatívabban ítélték meg, függetlenül attól, hogy valóban használt-e ilyet.
+4. Mert rövid, jól körülhatárolt írásfeladatokat mértek, és nem vizsgálták a kapcsolatépítést, az ellenőrzés idejét, a hosszú távú tudásfejlődést, a szervezeti hang egységesedését és a közönség bizalmát.
+:::
+:::
+
+::: {.forras}
+- Hancock, Naaman és Levy [-@hancock2020aimc] a terület fogalmi alapműve.
+- Hohenstein és munkatársai [-@hohenstein2023], valamint Jakesch és munkatársai [-@jakesch2023] a két legfontosabb kísérleti tanulmány a nyelvi és véleménybeli hatásokról.
+- A Reuters Intézet éves jelentései [@newman2025dnr; @simon2025genai] a közönség MI-használatának legmegbízhatóbb nemzetközi forrásai.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 1. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/01-kozvetitesi-lanc.html) egy saját vagy választott üzenet útját térképezed fel a közvetítési lánc elemzővel, és megjelölöd, hol és milyen szerepben avatkozik be gép.
+:::

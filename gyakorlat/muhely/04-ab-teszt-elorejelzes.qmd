@@ -1,0 +1,48 @@
+# M4. A/B teszt és jegyeladás-előrejelzés {#sec-m-ab .unnumbered}
+
+::: {.cel}
+A műhely végére képes leszel
+
+- két arány különbségére konfidenciaintervallumot és kétmintás z-próbát számolni, és az eredményt közérthetően megfogalmazni;
+- a szükséges mintaméretet a teszt előtt meghatározni;
+- szimulációval megmutatni, miért torzít a folyamatos „belekukucskálás”;
+- egyszerű, megmagyarázható előrejelzést készíteni bizonytalansági sávval.
+:::
+
+**Háttér:** a kézikönyv [16. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html#sec-meres-ab). **Notebook:** [Megnyitás a Google Colabban](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/04_ab_teszt_elorejelzes.ipynb) · [megtekintés a tárolóban](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/04_ab_teszt_elorejelzes.ipynb)
+
+## Mit csinál a notebook?
+
+1. **A/B teszt.** A Kovászház (C eset) hírlevelének két tárgysora, a kézikönyv 16. fejezetének példája: A 2000-ből 440 (22%), B 2000-ből 520 (26%) megnyitás. A különbség 4,0 százalékpont, 95%-os konfidenciaintervallum 1,4–6,6 százalékpont, $z = 2{,}96$, $p = 0{,}003$; a relatív javulás 18%.
+2. **Mintaméret.** 22%-ról 24%-ra javulás kimutatásához (5%-os szint, 80%-os erő) csoportonként 6950 címzett kell; 26%-hoz 1789.
+3. **Kukucskálás.** 2000 szimulált, valójában hatástalan teszt: a végén értékelve 5,2%, tízszer belenézve 19,8% a téves riasztás aránya.
+4. **Előrejelzés.** 50 nap ismert napi jegyeladásából log-lineáris trend és hétvégi hatás, a bizonytalanság maradék-bootstrappal: a várható végösszeg 6114 jegy, 90%-os sáv 5853–6369.
+
+![Jegyeladás-előrejelzés bizonytalansági sávval (a notebook kimenete).](../abrak/gen/nb-04.png){width=85%}
+
+## Feladatok
+
+1. Számold ki a notebookban, mi lenne az A/B-teszt eredménye csoportonként 400 címzettel, ugyanezekkel az arányokkal. Hogyan fogalmaznád meg így az eredményt?
+2. A [16. gyakorlat](../laborok/16-kpi-ab-teszt.qmd) alkalmazásában ellenőrizd, hogy ugyanazt az intervallumot kapod-e.
+3. Mekkora a valószínűsége, hogy a Fényudvar Fesztivál (B eset) eléri a 6000 jegyet? Írd meg két változatban: sajtóközleménybe és belső vezetői összefoglalóba.
+4. Kérd meg egy nyelvi modellt, hogy ugyanerre az adatra készítsen előrejelzést (a notebook kiírja az adatot), és vesd össze a két eredményt. Milyen feltevéseket tett a modell?
+
+::: {.prompt title="Mintaprompt: eredmény vezetőknek"}
+A/B-teszt eredménye: [különbség, intervallum, p-érték]. Írd le két mondatban egy marketingvezetőnek, mit jelent ez, és mit nem jelent. Kerüld a „szignifikáns” szót; az intervallum alsó és felső végét fordítsd le arra, mit várhatunk a gyakorlatban.
+:::
+
+## Ellenőrző szempontok
+
+- A mintaméretet és a teszt hosszát előre rögzítetted?
+- Az eredményt intervallummal közölted?
+- Az előrejelzés feltevései le vannak írva?
+
+::: {.onell}
+1. Mit jelent, hogy a konfidenciaintervallum nem tartalmazza a nullát?
+2. Miért növeli a téves riasztások arányát a többszöri belenézés?
+
+::: {.megoldas}
+1. Hogy 5%-os szinten elvethető az a feltevés, hogy a két változat egyforma; az intervallum ezen felül a hatás valószínű nagyságát is megmutatja.
+2. Mert minden belenézés újabb esélyt ad arra, hogy a véletlen ingadozás átlépje a küszöböt; ha az első ilyen alkalommal leállunk, ezek az esélyek összeadódnak.
+:::
+:::

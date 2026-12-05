@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Információigény-térkép</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Információigény-térkép</h1><p>MI a kommunikációban – 4. gyakorlat. Kérdések, döntések, elemzési szintek, adatforrások és felelősök; a kiválasztott kérdés a CRISP-DM szakaszain.</p></header>
+<main>
+<div class="kartya"><h2>A térkép</h2><div id="lap"></div></div>
+<div class="racs"><div class="kartya eredmeny"><h2>Összesítés</h2><div id="ossz"></div></div><div class="kartya figyelem"><h2>Ellenőrzés</h2><div id="ell"></div></div></div>
+<div class="kartya"><h2>CRISP-DM a legfontosabb kérdésre</h2><div id="crisp"></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const P={'Pannon Egyetem':[{k:'Melyik csatornán és milyen tartalommal érjük el leghatékonyabban a felvételizőket?',d:'a beiskolázási keret csatornák közötti elosztása',t:'operatív',sz:'javasló',f:'platformanalitika, webanalitika, beiratkozási önbevallás',m:'csatornánkénti összevetés, A/B-teszt',mi:'talán',gy:'kéthetente',fel:'mérési felelős',p:5},{k:'Hogyan változik az egyetem megítélése a regionális sajtóban?',d:'a sajtókapcsolati prioritások',t:'kutatási',sz:'magyarázó',f:'médiafigyelés',m:'hangulat- és témaelemzés',mi:'igen',gy:'havonta',fel:'sajtóreferens',p:4},{k:'Mire kíváncsiak leggyakrabban a jelentkezők, és hol nem találnak választ?',d:'a chatbot és a GYIK fejlesztése',t:'operatív',sz:'leíró',f:'chatbotnaplók, levelek, kommentek',m:'szövegelemzés',mi:'igen',gy:'havonta',fel:'közösségkezelő',p:4}]};
+const CR=['A helyzet megértése: cél, döntés, sikerkritérium','Az adatok megértése: forrás, minőség, időszak, korlátok','Előkészítés: gyűjtés, tisztítás, anonimizálás, kézi minta','Modellezés: milyen elemzés, kódban számolva','Értékelés: válaszol-e a kérdésre, mennyire megbízható','Bevezetés: riport, dashboard, ütemezés, felelős'];
+munkalap({id:'lap',kulcs:'infoigeny',oszlopok:[{n:'k',cim:'kérdés'},{n:'d',cim:'döntés, amelyet megalapoz'},{n:'t',cim:'típus',tipus:'select',opciok:['operatív','kutatási']},{n:'sz',cim:'szint',tipus:'select',opciok:['leíró','magyarázó','előrejelző','javasló']},{n:'f',cim:'adatforrás'},{n:'m',cim:'módszer, eszköz'},{n:'mi',cim:'kell MI?',tipus:'select',opciok:['nem','talán','igen']},{n:'gy',cim:'gyakoriság'},{n:'fel',cim:'felelős'},{n:'p',cim:'prioritás (1–5)',tipus:'num'}],peldak:P,valtozas:ossz});
+function ossz(s){const c=(k,v)=>s.filter(x=>x[k]===v).length;$('ossz').innerHTML=`<p>${s.length} kérdés · operatív: ${c('t','operatív')} · kutatási: ${c('t','kutatási')}</p><p>leíró ${c('sz','leíró')} · magyarázó ${c('sz','magyarázó')} · előrejelző ${c('sz','előrejelző')} · javasló ${c('sz','javasló')}</p><p>MI nem kell: ${c('mi','nem')} · talán: ${c('mi','talán')} · igen: ${c('mi','igen')}</p>`;
+ const w=[];s.forEach((x,i)=>{if(!x.d)w.push(`${i+1}. kérdés: nincs döntés – valóban elsőbbségi?`);if(!x.f)w.push(`${i+1}. kérdés: nincs adatforrás.`);if(!x.fel)w.push(`${i+1}. kérdés: nincs felelős.`);if((x.sz==='előrejelző'||x.sz==='javasló')&&x.mi==='igen'&&!/kód|modell|teszt|kísérlet/i.test(x.m||''))w.push(`${i+1}. kérdés: előrejelző/javasló szinten a nyelvi modell önmagában nem megbízható – kódban számolt modell vagy kísérlet kell.`);});
+ $('ell').innerHTML=w.length?'<ul>'+w.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'<p class="ok">A térkép teljes.</p>';
+ const top=[...s].sort((a,b)=>(b.p||0)-(a.p||0))[0];$('crisp').innerHTML=top?`<p><b>${top.k}</b></p><ol>`+CR.map(x=>`<li>${x}<br><input type="text" placeholder="a te válaszod"></li>`).join('')+'</ol>':'<p class="megj">Adj meg legalább egy kérdést.</p>';}
+</script></body></html>

@@ -1,0 +1,20 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=27mm, font=\footnotesize, minimum height=15mm}, sk/.style={font=\scriptsize\ttfamily, text=peLila, align=center}]
+\node[sotetdoboz=27mm, font=\footnotesize, minimum height=15mm] (1) at (0,0) {\textbf{Cél és közönség}\\információigény,\\perszónák};
+\node[b] (2) at (3.2,0) {\textbf{Üzenet}\\ígéret, bizonyíték,\\témakártya};
+\node[b] (3) at (6.4,0) {\textbf{Gyártás}\\szöveg, kép, videó,\\csatornára szabás};
+\node[zolddoboz=27mm, font=\footnotesize, minimum height=15mm] (4) at (9.6,0) {\textbf{Ellenőrzés}\\tény, hang, arculat,\\perszóna, jog};
+\node[b] (5) at (12.8,0) {\textbf{Megjelenés}\\ütemezés,\\közösségkezelés};
+\node[kiemeltdoboz=27mm, font=\footnotesize, minimum height=15mm] (6) at (16.0,0) {\textbf{Mérés}\\KPI, A/B-teszt,\\riport};
+\foreach \a/\b in {1/2,2/3,3/4,4/5,5/6} \draw[nyil] (\a)--(\b);
+\draw[nyil] (6.south) -- ++(0,-1.5) -| node[pos=0.25, below, font=\scriptsize, text=peSzurke] {tanulás: ami hat, több helyet kap; a tapasztalat visszakerül a perszónákba és a skillekbe} (1.south);
+\node[sk] at (0,1.25) {perszona-karbantartas};
+\node[sk] at (3.2,1.25) {uzenetkeszlet\\temakartya};
+\node[sk] at (6.4,1.35) {csatornara-szabas\\prompt-epito · gyartasi-brief};
+\node[sk] at (9.6,1.35) {perszona-proba · hangorzo\\arculat-ellenorzes};
+\node[sk] at (12.8,1.25) {kozossegkezeles};
+\node[sk] at (16.0,1.25) {kampanyriport\\ketheti-riport};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=27mm, font=\footnotesize, minimum height=16mm}]
+\node[sotetdoboz=27mm, font=\footnotesize, minimum height=16mm] (1) at (0,0) {\textbf{1. Szervezet\\és kérdés}\\helyzet, cél,\\információigény};
+\node[b] (2) at (3.2,0) {\textbf{2. Diagnózis}\\közvetítési lánc,\\érettség, láthatóság};
+\node[b] (3) at (6.4,0) {\textbf{3. Közönség}\\perszóna adatból,\\perszóna-próba};
+\node[kiemeltdoboz=27mm, font=\footnotesize, minimum height=16mm] (4) at (9.6,0) {\textbf{4. Megoldás}\\MI-támogatott\\kommunikációs terv};
+\node[pirosdoboz=27mm, font=\footnotesize, minimum height=16mm] (5) at (12.8,0) {\textbf{5. Felelősség}\\átadási térkép,\\etikai audit};
+\node[zolddoboz=27mm, font=\footnotesize, minimum height=16mm] (6) at (16.0,0) {\textbf{6. Mérés}\\KPI-rendszer,\\kísérletterv};
+\node[szurkedoboz=48mm, font=\footnotesize, minimum height=12mm] (7) at (8.0,-2.6) {\textbf{7. Bemutatás és reflexió}\\dosszié, prezentáció, saját hang};
+\foreach \a/\b in {1/2,2/3,3/4,4/5,5/6} \draw[nyil] (\a)--(\b);
+\draw[nyil] (6.south) |- (7.east);
+\draw[nyilv, szaggatott] (7.west) -| node[pos=0.25, below, font=\scriptsize, text=peSzurke] {a visszajelzés új kérdést nyit} (1.south);
+\node[felirat] at (3.2,1.35) {1–5. gyakorlat};
+\node[felirat] at (6.4,1.35) {6. gyakorlat};
+\node[felirat] at (9.6,1.35) {7–12. gyakorlat};
+\node[felirat] at (12.8,1.35) {13–14. gyakorlat};
+\node[felirat] at (16.0,1.35) {15–16. gyakorlat, műhely};
+\end{tikzpicture}
+\end{document}

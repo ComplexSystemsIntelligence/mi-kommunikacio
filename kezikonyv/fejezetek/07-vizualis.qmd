@@ -1,0 +1,152 @@
+# Vizuális kommunikáció és multimodális MI {#sec-vizualis}
+
+![](../abrak/gen/terkep-07.svg){width=100%}
+
+A kommunikáció egyre inkább vizuális: a közösségi média, a honlap, a plakát és a hírlevél is képekkel, grafikákkal, rövid videókkal szólítja meg a közönséget. A generatív képalkotó modellek néhány év alatt jutottak el a furcsa, eltorzult kezeket rajzoló kísérletektől a fotórealisztikus, a valóditól megkülönböztethetetlen képekig. A multimodális modellek pedig nemcsak képet készítenek, hanem képet is „olvasnak”: leírják, elemzik, ellenőrzik. Ez a fejezet azt mutatja be, hogyan működnek ezek a modellek, mire használhatók a kommunikációs munkában, és milyen minőségi, arculati, jogi és etikai kérdéseket vetnek fel.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- közérthetően elmagyarázni a diffúziós képalkotó modellek működési elvét;
+- felsorolni a generatív és az elemző (képet olvasó) MI kommunikációs alkalmazásait;
+- kritikusan értékelni egy gépi képet minőség, arculati illeszkedés, felhasználhatóság és jogi kockázat szempontjából;
+- jó képpromptot írni, és tudni, mikor nem érdemes gépi képet használni;
+- alkalmazni a hitelesség, a jelölés és az akadálymentesség alapszabályait.
+:::
+
+Először a technológiát nézzük meg, mert a modellek korlátai a működésükből következnek. Utána a kommunikációs felhasználási módokat vesszük sorra, a képgenerálástól a képelemzésig. Végül a kritikai értékelés szempontjait tárgyaljuk: a minőséget, az arculatot, a jogi kérdéseket, a hitelességet és az akadálymentességet.
+
+## Hogyan működik a képalkotó modell? {#sec-vizualis-mukodes}
+
+A mai képalkotó modellek többsége a **diffúziós** elven működik [@ho2020ddpm]. A modell tanítása során képeket fokozatosan, sok kis lépésben zajjal „rontanak el”, amíg tiszta zaj nem marad belőlük. A modell azt tanulja meg, hogyan lehet ezt a folyamatot visszafelé végigjárni: egy zajos képből egy kicsit kevésbé zajosat előállítani. Generáláskor a modell tiszta zajból indul, és lépésről lépésre „tisztítja” a képet, a szöveges leírás (a prompt) irányításával ([-@fig-diffuzio]. ábra). A gyakorlatban használt rendszerek a számítás gyorsítására nem magukon a képpontokon, hanem a képek tömörített, úgynevezett *látens* ábrázolásán végzik ezt a folyamatot [@rombach2022].
+
+![A diffúziós képalkotás elve. A tanítás során a képhez fokozatosan zajt adnak; a modell a visszafelé lépést tanulja meg. Generáláskor tiszta zajból indul, és a szöveges leírás irányításával lépésről lépésre képet állít elő.](../abrak/gen/diffuzio.svg){#fig-diffuzio width=100%}
+
+A működésből több, a kommunikációs munka szempontjából fontos következmény adódik.
+
+- **A modell nem „rajzol”, hanem valószínű képet állít elő.** Amit a tanítóképekben gyakran látott, azt jól, amit ritkán, azt rosszul vagy sztereotip módon jeleníti meg. Ebből erednek a jellegzetes hibák is: a szöveg a képen, a kéz és az ujjak, a pontos márkajelek, a valós helyszínek.
+- **A modell a tanítóadatok mintázatait ismétli.** Ha a „professzor” szóra a tanítóképeken főleg idős, fehér férfiak szerepeltek, a modell is ilyet generál, hacsak a prompt mást nem kér. A vizuális sztereotípiák így felerősödhetnek.
+- **A valóságot nem ismeri.** Egy konkrét épület, egy valódi személy vagy egy adott esemény gépi képe nem dokumentáció, hanem kitalált kép, akkor is, ha valószerű.
+
+## Mire jó a vizuális MI a kommunikációban? {#sec-vizualis-felhasznalas}
+
+A vizuális MI kommunikációs felhasználása két nagy csoportra osztható: a **generatív** felhasználásra, amikor képet állítunk elő, és az **elemző** felhasználásra, amikor képet értelmezünk.
+
+**Generatív felhasználás:**
+
+- vázlatok, hangulatképek, ötletek a grafikusnak vagy a fotósnak („moodboard”);
+- illusztrációk elvont témákhoz, ahol nincs fotózható valóság (például egy kutatási eljárás szemléltetése);
+- háttérképek, textúrák, díszítőelemek;
+- egy meglévő kép kiegészítése, kivágása, átméretezése különböző csatornákra;
+- infografikák és adatvizualizációk vázlata (az adatokat azonban mindig pontos eszközzel kell ábrázolni, nem képgenerátorral).
+
+**Elemző felhasználás:**
+
+- képek leírása és alternatív szöveg (alt szöveg) javaslata az akadálymentességhez;
+- nagy képtárak címkézése, kereshetővé tétele;
+- arculati ellenőrzés: logóhasználat, színek, védőzóna;
+- a közösségi médiában megjelenő képek elemzése (milyen vizuális témák, hangulatok jellemzik egy márka vagy egy versenytárs megjelenését).
+
+::: {.eset eset="B" title="B – Fényudvar: három út egy plakáthoz"}
+A fesztivál stábja ugyanarra a feladatra három utat próbál ki: a gyermekprogramokat hirdető közösségi médiás képre. (a) Egy grafikus a fesztivál sablonjából, saját fotókkal készít képet. (b) Egy sablonalapú online tervezőeszköz MI-funkciójával generálnak változatokat. (c) Képgenerátorral, szöveges prompttal hoznak létre illusztrációt. Az összevetés eredménye: a gépi illusztráció (c) a leggyorsabb és hangulatában a legmegkapóbb, de a gyerekek arca kissé „gépies”, a háttérben pedig nem létező várkastély látszik, ami félrevezető lehet. A sablonalapú változat (b) arculatilag rendben van, de egyforma a többi fesztivál hasonló képeivel. A grafikus változata (a) a leglassabb, de valódi helyszínt és valódi gyerekeket mutat, és ezt a látogatók hitelesnek érzik. A stáb úgy dönt, hogy a gépi illusztrációt csak elvont témákhoz (például „nyári éjszaka”) használja, valós helyszínt és embert pedig csak fotón mutat.
+:::
+
+### Jó képprompt {#sec-vizualis-prompt}
+
+A képprompt felépítése hasonló a szöveges prompthoz ([-@sec-gepen-at]. fejezet), de más elemekre kell figyelni:
+
+1. **Téma és tartalom:** mi legyen a képen, konkrétan (kik, mit csinálnak, hol).
+2. **Stílus:** fotó, illusztráció, akvarell, vonalrajz, 3D; és milyen hangulat.
+3. **Kompozíció:** nézőpont, közelség, a fő elem helye, szabad hely a szövegnek.
+4. **Színek és fény:** lehetőleg a szervezet arculati színeihez igazítva.
+5. **Formátum:** képarány a csatornához (négyzet, álló, fekvő).
+6. **Kizárások:** mi ne legyen a képen (szöveg, logó, valós személy, felismerhető márka).
+7. **Sokszínűség:** ha emberek szerepelnek, kérd kifejezetten a sokféleséget, hogy elkerüld a sztereotípiákat.
+
+::: {.prompt title="Mintaprompt: illusztráció elvont témához"}
+Illusztráció egy egyetemi hírhez, amely arról szól, hogyan segít a gépi tanulás a vízminőség előrejelzésében.
+
+Stílus: lapos, modern vektoros illusztráció, letisztult formák, sok szabad tér.
+Színek: mélykék (#285780) és világoskék árnyalatok, egy narancssárga kiemeléssel.
+Tartalom: stilizált tó, felette elvont adatvonalak és pontok; emberek nélkül.
+Kompozíció: fekvő, 16:9, a kép bal harmada üres a címnek.
+Kizárás: ne legyen a képen szöveg, logó vagy felismerhető helyszín.
+:::
+
+## A gépi kép kritikai értékelése {#sec-vizualis-ertekeles}
+
+Egy gépi képet közzététel előtt öt szempont szerint érdemes értékelni.
+
+1. **Minőség és hibák.** Vannak-e torzulások (kezek, arcok, szöveg, perspektíva), értelmetlen részletek, a valóságnak ellentmondó elemek?
+2. **Arculati illeszkedés.** Illeszkedik-e a szervezet vizuális arculatához (színek, stílus, tipográfia, logóhasználat)? A gépi kép könnyen „általános” lesz, és nem a szervezeté.
+3. **Hitelesség és félrevezetés.** Mutat-e a kép olyasmit, ami nem létezik, és ezt a néző valóságnak hiheti (nem létező épület, kitalált esemény, nem valós személy)?
+4. **Jogi kockázat.** Felismerhető-e rajta valós személy, védett márka, mások művének stílusa vagy eleme? Ki a szerző, és felhasználható-e a kép a tervezett célra?
+5. **Akadálymentesség és sokszínűség.** Van-e alt szövege? Megfelelő-e a kontraszt? Tükröz-e sztereotípiát?
+
+### Hitelesség: amikor a gépi kép valódinak hat {#sec-vizualis-hitelesseg}
+
+Nightingale és Farid kísérletében a résztvevők nem tudták megkülönböztetni a gép által generált arcokat a valódiaktól: a találati arány a véletlen szintjén volt. A gépi arcokat ráadásul kissé megbízhatóbbnak is ítélték, mint a valódiakat [@nightingale2022]. A szerzők arra figyelmeztettek, hogy ez visszaélésekre ad lehetőséget. A kommunikációs szervezetnek ebből az következik, hogy a fotórealisztikus gépi képet, különösen ha emberek szerepelnek rajta, nem szabad valódinak feltüntetni. Ilyen kép nem jelenhet meg „ügyfélként”, „hallgatóként” vagy „munkatársként” egy olyan kontextusban, amelyben a néző valódi embert lát benne.
+
+A tartalom eredetének igazolására nemzetközi szabvány is készül. A C2PA (*Coalition for Content Provenance and Authenticity*) specifikációja lehetővé teszi, hogy egy képfájl ellenőrizhető módon magában hordozza készítésének és módosításainak adatait, köztük azt is, hogy MI-vel készült-e [@c2pa2024]. Egyre több kamera, szerkesztőprogram és képgenerátor támogatja. A jogszabályi oldalon az EU MI-rendelete 2026 augusztusától átláthatósági kötelezettségeket ír elő a szintetikus tartalmakra ([-@sec-generativ-media]. és [-@sec-etika]. fejezet).
+
+### Szerzői jog {#sec-vizualis-szerzoi-jog}
+
+A gépi képek szerzői jogi helyzete országonként eltér, és gyorsan változik. Két kérdést érdemes elkülöníteni. Az első: **védett-e a gépi kép?** A legtöbb jogrendszer, köztük a magyar is, a szerzői jogi védelmet emberi alkotó szellemi tevékenységéhez köti. Az Egyesült Államok Szerzői Jogi Hivatala 2025-ös jelentésében arra jutott, hogy a pusztán prompttal létrehozott tartalom nem élvez szerzői jogi védelmet; az emberi alkotói hozzájárulást (például a kiválasztást, az elrendezést, az érdemi átdolgozást) viszont védelem illetheti [@usco2025part2]. A második kérdés: **sért-e a gépi kép mások jogát?** Ez akkor fordulhat elő, ha a kép felismerhetően átvesz egy védett művet, karaktert, márkát vagy valós személy képmását. A kommunikációs gyakorlatban mindkét kérdés miatt óvatosnak kell lenni: a gépi képet nem tekinthetjük kizárólagos saját alkotásunknak, és kerülni kell a felismerhető védett elemeket.
+
+::: {.hiba title="„Csináld olyan stílusban, mint…”"}
+Gyakori, hogy a képpromptban egy ismert művész, illusztrátor vagy márka stílusára hivatkoznak. Ez jogi és etikai szempontból is kockázatos. Élő alkotók stílusát utánozni a munkájuk kisajátítása, egy márka vizuális elemeit felidézni pedig védjegyjogi problémát okozhat. A stílust inkább általános jellemzőkkel írd le (például „lapos vektoros illusztráció, élénk színek, vastag kontúr”), ne nevekkel.
+:::
+
+### Akadálymentesség {#sec-vizualis-akadalymentesseg}
+
+Minden kommunikációs képnek kell alternatív szöveg (alt szöveg), amelyet a képernyőolvasók felolvasnak a látássérült felhasználóknak. A webes akadálymentesség nemzetközi irányelvei (WCAG 2.2) szerint minden nem szöveges tartalomnak szöveges megfelelője kell, hogy legyen, és a szöveg és a háttér között megfelelő kontrasztot kell biztosítani [@wcag22]. A multimodális MI ebben jól segít: képet leír, alt szöveget javasol. A javaslatot azonban ember ellenőrizze, mert a gép nem tudja, mi a kép *szerepe* az adott szövegben. Ugyanaz a kép egy hírben mást közöl, mint egy hirdetésben. A jó alt szöveg rövid (a gyakorlatban jellemzően legfeljebb 125 karakter), a kép tartalmát és célját írja le, és nem kezdődik azzal, hogy „kép, amelyen…”.
+
+::: {.eset eset="A" title="A – Arculat és akadálymentesség egy lépésben"}
+Az egyetemi szerkesztőség minden közzététel előtt egy skill segítségével ellenőrzi a posztokat. A skill az arculati alapszabályok és az akadálymentességi követelmények alapján eltéréslistát készít (logóváltozat, védőzóna, színek, kontraszt, alt szöveg, felirat), és minden képhez kész alt szöveget javasol. A javítás a készítő dolga, és ha egy kérdésre a szabályzat nem ad választ, a skill nem dönt helyette, hanem az arculati felelőshöz irányít.
+:::
+
+::: {.osszefoglalo}
+**A vizuális MI kritikai használata egy mondatban:** a gépi kép valószínű kép, nem dokumentáció; használd ott, ahol nincs fotózható valóság, és közzététel előtt értékeld öt szempont szerint.
+
+1. **Cél:** elvont téma, vázlat, illusztráció; valós ember és helyszín inkább fotón.
+2. **Prompt:** téma, stílus, kompozíció, színek, formátum, kizárások, sokszínűség.
+3. **Értékelés:** minőség, arculat, hitelesség, jogi kockázat, akadálymentesség.
+4. **Jelölés:** fotórealisztikus gépi kép soha ne tűnjön valódi dokumentációnak.
+5. **Alt szöveg:** a gép javasol, az ember a kép szerepéhez igazítja.
+:::
+
+::: {.vita}
+1. Ha egy egyetem a honlapján gépi képet használ „hallgatók a könyvtárban” felirattal, megtévesztés-e ez, ha a kép valószerű, de nem valódi hallgatókat mutat?
+2. Mi lesz a grafikusok és fotósok szerepe egy kommunikációs csapatban, ha a képek egy része gépi úton készül?
+3. A gépi képek olcsóbbá teszik a vizuális kommunikációt. Növeli ez a kis szervezetek esélyeit, vagy még egyformábbá teszi a vizuális nyilvánosságot?
+:::
+
+::: {.kutatas}
+1. Hogyan változik egy intézményi poszt hitelessége és bevonó hatása, ha a kép gépi illusztráció, illetve valódi fotó? Számít-e a jelölés? *(Kísérlet három feltétellel: fotó, jelöletlen gépi kép, jelölt gépi kép.)*
+2. Milyen vizuális sztereotípiákat mutatnak a képgenerátorok a magyar felsőoktatással kapcsolatos promptokra? *(Nagyszámú generált kép tartalomelemzése.)*
+3. Mennyire pontosak és használhatók a multimodális modellek által javasolt alt szövegek a magyar intézményi kommunikációban? *(Látássérült felhasználók bevonásával végzett értékelés.)*
+:::
+
+::: {.onell}
+1. Mi a diffúziós modell működésének alapgondolata?
+2. Miért ismétel sztereotípiákat a képgenerátor?
+3. Mit mutatott ki Nightingale és Farid kísérlete?
+4. Milyen öt szempont szerint érdemes értékelni egy gépi képet?
+
+::: {.megoldas}
+1. A tanítás során a képekhez fokozatosan zajt adnak, a modell a visszafelé lépést tanulja meg; generáláskor tiszta zajból, a szöveges leírás irányításával lépésről lépésre állít elő képet.
+2. Mert a tanítóképek mintázatait reprodukálja: ami ott gyakori volt, azt jeleníti meg valószínűként.
+3. A résztvevők nem tudták megkülönböztetni a gépi arcokat a valódiaktól, és a gépi arcokat kissé megbízhatóbbnak is ítélték.
+4. Minőség és hibák; arculati illeszkedés; hitelesség és félrevezetés; jogi kockázat; akadálymentesség és sokszínűség.
+:::
+:::
+
+::: {.forras}
+- Ho, Jain és Abbeel [-@ho2020ddpm], valamint Rombach és munkatársai [-@rombach2022] a diffúziós modellek két alapcikke.
+- Nightingale és Farid [-@nightingale2022] a gépi arcok megkülönböztethetetlenségéről.
+- A C2PA specifikáció [@c2pa2024] a tartalom eredetének igazolásáról; a WCAG 2.2 [@wcag22] az akadálymentesség nemzetközi irányelve.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 7. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/07-vizualis.html) ugyanarra a vizuális feladatra három utat próbálsz ki, és a vizuális összevető lappal, a `vizualis-kritika` és az `arculat-ellenorzes` skillek segítségével értékeled őket.
+:::

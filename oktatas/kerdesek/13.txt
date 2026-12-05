@@ -1,0 +1,225 @@
+# 13. fejezet – Ágensek a kommunikációban
+@ sec-agensek-fogalom
+E: Mi az MI-ágens a kézikönyv szerint?
++ Olyan rendszer, amely egy kitűzött cél érdekében érzékeli a környezetét, terveket készít, eszközök használatával cselekszik, és figyelembe veszi a cselekvések eredményét.
+- Egy egyszerű chatbot, amely kérdésekre válaszol.
+- Egy ember, aki MI-eszközöket árul.
+- Egy statikus weboldal.
+= A mai ágensek a nyelvi modellt „agyként” használják.
+
+E: Hogyan írja le Russell és Norvig tankönyve a mesterségesintelligencia-kutatást?
++ Racionális ágensek tervezéseként.
+- Neurális hálózatok tanításaként.
+- Szakértői rendszerek építéseként.
+- Robotok programozásaként.
+= Az ágens fogalma régóta központi az MI-kutatásban.
+
+T: Melyek egy nyelvimodell-alapú ágens fő elemei?
++ modell
++ eszközök
++ memória
++ tervezés és visszacsatolás
+- nyomtató
+= A modell a cél és a memória alapján tervez, eszközt hív, megfigyeli az eredményt.
+
+P: Párosítsd az ágens elemét a szerepével!
+~ modell :: értelmezi a célt, tervez és dönt
+~ eszközök :: keresés, fájlkezelés, levélküldés, naptár
+~ memória :: a korábbi lépések és a háttéranyagok
+~ tervezés és visszacsatolás :: lépésekre bontás, végrehajtás, megfigyelés, következő lépés
+= Az emberi felügyelet a kockázatos lépéseknél lép be.
+
+E: Mit mutattak ki Yao és munkatársai a ReAct megközelítéssel?
++ A nyelvi modellek eredményesebben oldanak meg összetett feladatokat, ha az érvelést és a cselekvést váltakozva végzik.
+- Az ágensek akkor a legjobbak, ha soha nem használnak eszközt.
+- A nyelvi modellek nem képesek eszközöket hívni.
+- Az érvelés rontja a feladatmegoldást.
+= Gondolkodnak, eszközt hívnak, megfigyelik az eredményt, és újra gondolkodnak.
+
+E: Mit hoztak létre Park és munkatársai?
++ „Generatív ágenseket”, amelyek egy szimulált közösségben hihető emberi viselkedést mutattak.
+- Egy új keresőmotort.
+- Egy deepfake-felismerő programot.
+- Egy adatvédelmi szabványt.
+= A nyelvimodell-alapú ágensek másik nagy hatású kutatása.
+
+E: Hogyan működhet egy több ágensből álló kommunikációs rendszer a kézikönyv példájában?
++ Egy „kutató” ágens összegyűjti a megjelenéseket, egy „elemző” osztályozza, egy „író” összefoglal, egy „ellenőr” ellenőriz.
+- Minden ágens ugyanazt a feladatot végzi párhuzamosan.
+- Az ágensek egymással versenyeznek a közönség figyelméért.
+- Az ágensek az emberek helyett döntenek a közzétételről.
+= Összetett feladatoknál a szerepek szétosztása segíthet.
+
+I+: A nyelvimodell-alapú ágens nemcsak szöveget ír, hanem eszközökkel cselekszik is, ezért nagyobb a haszna és a kockázata egy chatbotnál.
+= Minél több eszközhöz fér hozzá, annál fontosabb a felügyelet.
+
+I-: Egy ágens a kitűzött célt mindig egyetlen lépésben, visszacsatolás nélkül hajtja végre.
+= Az ágens lépésekre bontja a célt, és az eredmények alapján dönt a következő lépésről.
+
+@ sec-agensek-alkalmazasok
+T: Mely kommunikációs feladatoknál hasznosak elsősorban az ágensek?
++ médiafigyelés és sajtószemle
++ riportkészítés platformexportokból
++ tartalomnaptár ellenőrzése
++ közösségkezelés előkészítése emberi jóváhagyásra
+- válságnyilatkozat önálló közzététele
+= Ismétlődő, több lépésből álló, jól körülhatárolt feladatoknál.
+
+E: Mit csinál minden hétfő reggel az egyetemi szerkesztőség ütemezett ágense a kézikönyv esetében?
++ Összeveti a témabankot és a tartalomnaptárt, és kiemeli a hiányzó felelősöket és a közelgő csúcsidőszakokat.
+- Közzéteszi a heti posztokat.
+- Válaszol a közösségi kommentekre.
+- Elküldi a hírlevelet.
+= Az ágens előkészít, a döntés az ülésen születik.
+
+E: Milyen ütemezett ellenőrzéseket végezhet egy ágens a kézikönyv szerint?
++ a honlap linkjeinek, a nyitvatartási adatoknak és a generatív keresőkben való megjelenésnek a rendszeres ellenőrzését
+- a munkatársak magánleveleinek olvasását
+- a versenytársak rendszereibe való behatolást
+- a közönség személyes profiljainak összegyűjtését
+= Az ellenőrzés kis kockázatú, jól szabályozott feladat.
+
+I+: A kézikönyv szerint a riportkészítő ágensnek a mutatókat kódban kell kiszámítania.
+= A számolás kódra tartozik, nem a nyelvi modell becslésére.
+
+@ sec-agensek-atadas
+P: Párosítsd az emberi felügyelet szintjét a leírásával!
+~ ember a hurokban :: az ágens minden lényeges lépés előtt jóváhagyást kér
+~ ember a hurok felett :: az ágens önállóan dolgozik, az ember figyeli és beavatkozik
+~ ember a hurkon kívül :: az ágens teljesen önállóan, felügyelet nélkül dolgozik
+= Kommunikációs feladatokban a hurkon kívüli működés a nyilvánosság felé nem elfogadható.
+
+E: Mi a kézikönyv szerint az ágensek legfontosabb kommunikációs kérdése?
++ Irányítási: mit bízunk a gépre, és milyen felügyelet mellett.
+- Technikai: melyik programozási nyelven írták az ágenst.
+- Pénzügyi: mennyibe kerül az ágens.
+- Esztétikai: milyen a felülete.
+= A felügyelet és a felelősség kérdése.
+
+T: Milyen két szempont szerint értékeljük a feladatokat az átadási térképen?
++ kockázat: mekkora kárt okozhat egy hiba, és mennyire visszafordítható
++ szabályozottság: mennyire jól körülhatárolt, ismétlődő, egyértelmű a feladat
+- népszerűség a közösségi médiában
+- a feladatot végző munkatárs életkora
+= A két szempont együtt jelöli ki, mi adható át.
+
+E: Mi a teendő egy jól szabályozott, alacsony kockázatú feladattal az átadási térkép szerint?
++ Átadható ágensnek, időszakos emberi ellenőrzéssel.
+- Mindig ember végezze.
+- Teljesen felügyelet nélkül futhat.
+- Nem végezhető el.
+= Például az adatok heti összegyűjtése.
+
+E: Mi a teendő egy egyedi, mérlegelést igénylő, magas kockázatú feladattal?
++ Emberi feladat, az ágens legfeljebb háttéranyagot készíthet.
+- Teljesen átadható az ágensnek.
+- Az ágens önállóan dönt, az ember utólag értesül.
+- Véletlenszerűen kell elosztani.
+= Például egy válságnyilatkozat vagy egy kényes megkeresés kezelése.
+
+E: Melyik elv érvényes az átadási térkép minden mezőjére?
++ A nyilvánosság felé irányuló, vissza nem vonható lépést ember hagyja jóvá.
+- Minden lépést az ágens dönt el.
+- Az ágens mindig publikálhat, ha elég gyors.
+- Az ember csak utólag nézi át az eredményt.
+= Az ágens előkészít, javasol, ellenőriz, de nem publikál.
+
+I+: A kézikönyv szerint az ágens előkészíthet, javasolhat és ellenőrizhet, de nem publikálhat önállóan.
+= A közzététel, a levélküldés és a közönségnek adott válasz emberi jóváhagyást igényel.
+
+E: Mi a „teljes automatizálás csábítása” hiba kockázata?
++ Az ágens rosszul értelmezhet egy helyzetet (például egy tragikus esemény idején vidám posztot tesz közzé), és a hiba gyorsan nagy kárt okoz.
+- Az ágens túl lassan dolgozik.
+- Az ágens túl sok jóváhagyást kér.
+- Az ágens nem tud magyarul.
+= A túlterhelt csapat számára csábító, de nagy kockázatú.
+
+T: Mit tartalmaz a felügyeleti feljegyzés?
++ a folyamat célját és hatókörét
++ az eszközöket és jogosultságokat
++ az emberi felügyelet szintjét
++ a kockázatokat, a naplózást és a leállítást
+- a munkatársak fizetését
+= Minden ágensalapú folyamatról érdemes rövid feljegyzést készíteni.
+
+E: Mit jelent a legkisebb szükséges jogosultság elve?
++ Az ágens csak azokhoz az eszközökhöz és adatokhoz férjen hozzá, amelyek a feladatához feltétlenül szükségesek.
+- Az ágens minden rendszerhez hozzáférjen a hatékonyság érdekében.
+- Az ágensnek ne legyen semmilyen jogosultsága.
+- A jogosultságot a legkisebb beosztású munkatárs adja meg.
+= A túl széles jogosultság a hiba és a visszaélés kockázatát növeli.
+
+E: Miért veszélyes, ha egy ágens e-mailt olvas és küld is?
++ Mert a beérkező levelekben rejtett utasítás (prompt-injektálás) lehet, amely ráveheti az ágenst adatok kiküldésére vagy üzenetküldésre a nevünkben.
+- Mert az e-mailek túl hosszúak az ágensnek.
+- Mert az ágens nem tud e-mailt olvasni.
+- Mert a levelezés lassúvá válik.
+= Az olvasási és küldési jog együtt teszi lehetővé a visszaélést.
+
+E: Mit adhat át a Kovászház tulajdonosa ágensnek a kézikönyv szerint?
++ A heti webáruházi és Instagram-adatok összegyűjtését és egy egyszerű táblázat elkészítését.
+- A vásárlói panaszok önálló megválaszolását.
+- A posztok önálló közzétételét.
+- A beszállítókkal való tárgyalást.
+= A posztvázlatok előkészíthetők, de jóváhagyással.
+
+I-: A felügyeleti feljegyzésben nem szükséges a leállítás módját rögzíteni, mert a jól működő ágenst nem kell leállítani.
+= A leállítás és a naplók átnézése a feljegyzés kötelező eleme.
+
+E: Mi az ágensek irányításának módszere egy mondatban?
++ Az ágens előkészít, javasol és ellenőriz, de a nyilvánosság felé irányuló, vissza nem vonható lépést ember hagyja jóvá; a feladatokat a kockázat és a szabályozottság szerint add át.
+- Az ágens mindent elvégez, az ember pihen.
+- Az ágenseket kerülni kell a kommunikációban.
+- Az ágenst a legszélesebb jogosultsággal kell ellátni.
+= A módszer: feladatok, átadási térkép, felügyeleti szint, jogosultságok, feljegyzés, felülvizsgálat.
+
+I+: A kézikönyv szerint az ágensek naplóit rendszeresen át kell nézni, és a tapasztalatokat be kell építeni a folyamatba.
+= A rendszeres felülvizsgálat a felügyelet része.
+
+E: Melyik felügyeleti szint lassabb, de biztonságos a kézikönyv szerint?
++ ember a hurokban
+- ember a hurok felett
+- ember a hurkon kívül
+- egyik sem biztonságos
+= Itt az ágens minden lényeges lépés előtt jóváhagyást kér.
+
+E: Melyik feladat tartozik az „előkészíthető ágenssel, de jóváhagyás kell” mezőbe?
++ heti posztvázlatok a márkahang-útmutató alapján
+- adatok összegyűjtése egy táblázatba
+- válságnyilatkozat megfogalmazása és közzététele
+- egy egyedi vezetői beszéd megírása
+= A vázlat gyorsíthat, a közzétételről ember dönt.
+
+E: Mi a teendő egy egyedi, mérlegelést igénylő, de alacsony kockázatú feladattal az átadási térképen?
++ Támogatható ágenssel ötletek és háttéranyag szintjén, a döntés emberi.
+- Teljesen átadható felügyelet nélkül.
+- Tilos ágenst használni hozzá.
+- Az ágens önállóan dönt és publikál.
+= A mérlegelés emberi feladat marad.
+
+@ sec-agensek-fogalom
+E: Mi a „memória” szerepe egy nyelvimodell-alapú ágensben?
++ A korábbi lépések, eredmények és a szervezet háttéranyagai, amelyekre az ágens a feladat során támaszkodik.
+- A számítógép merevlemezének mérete.
+- A felhasználó személyes adatainak tárolása.
+- A modell tanítóadatai.
+= A memória teszi lehetővé, hogy az ágens több lépésen át következetes legyen.
+
+@ sec-agensek-alkalmazasok
+E: Miért alkalmas az ágens a médiafigyelésre?
++ Mert ismétlődő, több lépésből álló, jól körülhatárolt feladat: gyűjtés, osztályozás, összefoglalás.
+- Mert a médiafigyelés nem igényel ellenőrzést.
+- Mert a médiafigyelés eredményét azonnal közzé kell tenni.
+- Mert az ágens tudja, mi a jó hír.
+= Az ágens összefoglalóját ember ellenőrzi.
+
+@ sec-agensek-atadas
+I-: Az „ember a hurok felett” felügyeleti szinten az ember minden lépést előre jóváhagy.
+= Ez az „ember a hurokban” szint; a hurok felett az ágens önállóan dolgozik, az ember figyel és beavatkozhat.
+
+E: Melyik kockázatot nevezi meg a feljegyzés a rejtett utasítások kapcsán?
++ a prompt-injektálást
+- a túlmelegedést
+- a helyesírási hibákat
+- a lassú internetet
+= Az ágens által olvasott tartalom utasításokat rejthet.

@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\op in {0/0,1/0.25,2/0.5,3/0.75,4/1} {
+  \begin{scope}[shift={(\i*3,0)}]
+  \fill[peHalvany] (0,0) rectangle (2.2,2.2);
+  \fill[peKek!70] (1.1,1.0) circle (0.55); \fill[peKiemel] (0,0) rectangle (2.2,0.45);
+  \fill[peZold!70] (0.25,0.45) -- (0.75,1.3) -- (1.25,0.45) -- cycle;
+  \pgfmathsetseed{\i*17+3}
+  \foreach \k in {1,...,170} {\fill[peSzurke, opacity=\op] ({rnd*2.15},{rnd*2.15}) rectangle +(0.07,0.07);}
+  \draw[peSzurke, line width=0.4pt] (0,0) rectangle (2.2,2.2);
+  \end{scope}}
+\foreach \i in {0,...,3} {\draw[nyil, draw=peKiemel] (\i*3+2.35,1.45) -- (\i*3+2.85,1.45); \draw[nyil, draw=peKek] (\i*3+2.85,0.75) -- (\i*3+2.35,0.75);}
+\node[font=\footnotesize, text=peKiemel, anchor=west] at (0,2.65) {tanítás: zaj hozzáadása lépésenként →};
+\node[font=\footnotesize, text=peKek, anchor=east] at (14.2,-0.45) {← generálás: zaj eltávolítása lépésenként, a prompt irányításával};
+\node[font=\footnotesize, align=center] at (1.1,-1.15) {kép};
+\node[font=\footnotesize, align=center] at (13.1,-1.15) {tiszta zaj};
+\node[kiemeltdoboz=44mm, font=\footnotesize] at (7.1,-1.6) {prompt: „lapos illusztráció,\\kék kör, zöld háromszög, narancs sáv”};
+\end{tikzpicture}
+\end{document}

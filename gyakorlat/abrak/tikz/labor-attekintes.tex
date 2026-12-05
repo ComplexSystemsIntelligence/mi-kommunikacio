@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  resz/.style={sotetdoboz=30mm, font=\footnotesize\bfseries, minimum height=9mm},
+  l/.style={doboz=30mm, font=\scriptsize, minimum height=9mm}]
+\newcommand{\sor}[6]{\node[resz] at (0,#1) {#2};
+  \foreach \t [count=\k] in {#3} {\node[l] at (0.2+3.4*\k,#1) {\t};}}
+\sor{0}{I. Megérteni}{1. közvetítési lánc,2. hangőrzés,3. GEO-láthatóság}{}{}{}
+\sor{-1.2}{II. Kérdezni}{4. információigény,5. MI-érettség}{}{}{}
+\sor{-2.4}{III. Közönség}{6. perszóna és próba}{}{}{}
+\sor{-3.6}{IV. Alkotni}{7. vizuális MI,8. promptépítés,9. deepfake és válság,10. chatbot}{}{}{}
+\sor{-4.8}{V. Bevonni}{11. ajánlórendszer,12. bevonódási terv}{}{}{}
+\sor{-6.0}{VI. Felelősen dönteni}{13. ágensek átadása,14. etikai audit}{}{}{}
+\sor{-7.2}{VII. Mérni}{15. sajtóvisszhang,16. KPI és A/B-teszt}{}{}{}
+\node[zolddoboz=38mm, font=\scriptsize, minimum height=19mm, align=center] (u) at (18.4,-0.6) {\textbf{Útmutatók}\\C1 munkakörnyezet\\C2 vibe coding\\C3 marketing · C4 prompttár};
+\node[liladoboz=38mm, font=\scriptsize, minimum height=13mm, align=center] (s) at (18.4,-3.0) {\textbf{Skillkönyvtár}\\27 skill a gyakorlatokhoz};
+\node[kiemeltdoboz=38mm, font=\scriptsize, minimum height=19mm, align=center] (m) at (18.4,-5.6) {\textbf{Adattudományi műhely}\\két út: Colab és prompt;\\szövegelemzés, dashboard,\\A/B-teszt, előrejelzés, ajánló};
+\draw[nyilv] (8.6,-7.2) -| (m.south);
+\draw[nyilv] (8.6,-4.8) -- (m.west |- 0,-4.8);
+\node[sotetdoboz=200mm, font=\footnotesize, minimum height=9mm] (z) at (9.2,-8.8) {\textbf{Projektbank · ötlettár · nyílt esettanulmány (PE Médiaszerkesztőség) · záróprojekt}};
+\draw[nyil] (0,-7.65) -- (0,-8.35);
+\end{tikzpicture}
+\end{document}

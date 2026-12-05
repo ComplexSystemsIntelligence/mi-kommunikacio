@@ -1,0 +1,141 @@
+# Projektbank {#sec-projektbank .unnumbered}
+
+::: {.cel}
+A projektbank segít
+
+- a félév során egyéni vagy csoportos projektet választani, amely a kurzus kompetenciáira épül;
+- a projekt célját, kimenetét és ellenőrző szempontjait egyértelműen rögzíteni;
+- a gyakorlatok, a műhely és a skillek eredményeit egy valós vagy kitalált szervezet problémájára alkalmazni.
+:::
+
+A projektek négy típusba tartoznak: **elemző** (adatból tudás), **stratégiai** (tervezés és döntés-előkészítés), **alkotói** (kimenet készítése, akár vibe codinggal) és **kutatási** (tudományos kérdés kis léptékű vizsgálata). Minden projekt valódi szervezettel is elvégezhető, ha a szervezet hozzájárul, és nem kerül sor személyes adatok kezelésére; egyébként a három futó eset (Pannon Egyetem – nyilvános adatokkal, Fényudvar Fesztivál, Kovászház) egyikén.
+
+Minden projekt közös követelménye: dokumentált MI-használat (mely eszköz, milyen prompttal, mit ellenőriztél), forrásolt tények, és egy rövid reflexió arról, mit tett hozzá a gép, és mit nem.
+
+## Áttekintés
+
+| # | Projekt | Típus | Fő kompetencia | Kapcsolódó gyakorlat |
+|:--:|:--|:--|:--|:--|
+| 1 | Egy szervezet gépi tükörképe | elemző | GEO-láthatóság mérése és javítása | 3. |
+| 2 | Sajtóvisszhang két módszerrel | elemző | szövegelemzés, validálás | 15., műhely |
+| 3 | Kampány utólagos értékelése | elemző | KPI, riport, dashboard | 16., műhely |
+| 4 | Hangtérkép | elemző | a saját és a gépi hang mérése | 2. |
+| 5 | Közösségi kérdések tükre | elemző | témafeltárás, GYIK-fejlesztés | 10., 15. |
+| 6 | MI-bevezetési javaslat egy csapatnak | stratégiai | érettség, információigény | 4., 5. |
+| 7 | Márkahang-útmutató és hangkorpusz | stratégiai | hangőrzés | 2. |
+| 8 | Perszónarendszer adatból | stratégiai | közönségkutatás, perszóna-próba | 6. |
+| 9 | Válságkézikönyv hamisított tartalomra | stratégiai | szintetikus média, válságkommunikáció | 9. |
+| 10 | Ágensbevezetés felügyeleti feljegyzéssel | stratégiai | átadási térkép, felügyelet | 13. |
+| 11 | Etikai audit egy valódi eszközről | stratégiai | AI Act, GDPR, torzítás | 14. |
+| 12 | Chatbot-prototípus | alkotói | párbeszédtervezés, RAG | 10. |
+| 13 | Interaktív magyarázó vibe codinggal | alkotói | vibe coding, közérthetőség | C2 |
+| 14 | Részvételi kampány MI-vel | alkotói | bevonás, játékosítás | 12. |
+| 15 | Kampánycsomag egy kisvállalkozásnak | alkotói | marketing-munkamenet | C3, 7., 8. |
+| 16 | Akadálymentes tartalomcsomag | alkotói | arculat, WCAG 2.2 | 7. |
+| 17 | Egységesedés a gyakorlatban | kutatási | a homogenizáció mérése | 2. |
+| 18 | Felismerik-e? | kutatási | MI-jelölés és bizalom | 1., 9. |
+| 19 | Szintetikus válaszadók próbája | kutatási | perszónák validitása | 6. |
+| 20 | Ajánlási napló kutatásként | kutatási | szűrőbuborék, módszertan | 11. |
+| 21 | Prompt mint üzenet | kutatási | Grice-elvek, promptminőség | 8. |
+
+: A projektbank áttekintése {#tbl-projektbank}
+
+## Elemző projektek
+
+::: {.projekt title="1. Egy szervezet gépi tükörképe"}
+**Kérdés:** mit mondanak a generatív keresők egy választott szervezetről, és mennyire pontosan? **Feladat:** legalább húsz kérdés, legalább három asszisztens, két időpontban; hibaelemzés; tartalmi javaslatok; ha a szervezet megvalósít belőlük, ismételt felvétel. **Kimenet:** láthatósági jelentés és javaslatcsomag. **Eszközök:** [3. gyakorlat](../laborok/03-geo-lathatosag.qmd), `geo-lathatosag` skill.
+:::
+
+::: {.projekt title="2. Sajtóvisszhang két módszerrel"}
+**Kérdés:** hogyan változott egy szervezet sajtómegítélése egy év alatt? **Feladat:** legalább 150 megjelenés; kódolási útmutató; két kódoló egy mintán; kontrollált modell (notebook) és promptolt besorolás; a kettő összevetése. **Kimenet:** módszertani és tartalmi jelentés. **Eszközök:** [15. gyakorlat](../laborok/15-sajtovisszhang.qmd), [műhely 2.](../muhely/02-szovegelemzes-colab.qmd), `sajtovisszhang-elemzes`.
+:::
+
+::: {.projekt title="3. Kampány utólagos értékelése"}
+**Kérdés:** elérte-e céljait egy lezárult kampány, és mi tanulható belőle? **Feladat:** KPI-rendszer utólag rögzítve; exportok elemzése kódban; dashboard; promptolt riport és annak ellenőrzése. **Kimenet:** dashboard és vezetői összefoglaló. **Eszközök:** [16. gyakorlat](../laborok/16-kpi-ab-teszt.qmd), [műhely 3.](../muhely/03-riport-dashboard.qmd), `kampanyriport`.
+:::
+
+::: {.projekt title="4. Hangtérkép"}
+**Kérdés:** mennyire különbözik egy szervezet saját hangja a gépi változatoktól, csatornánként? **Feladat:** csatornánként tíz ember által írt minta; ugyanazokra a témákra gépi változatok; mérés a hangösszevetővel; értelmezés. **Kimenet:** hangtérkép és ajánlások. **Eszközök:** [2. gyakorlat](../laborok/02-hangorzes.qmd), `hangorzo`.
+:::
+
+::: {.projekt title="5. Közösségi kérdések tükre"}
+**Kérdés:** mit kérdeznek valójában egy szervezettől, és megtalálják-e rá a választ? **Feladat:** legalább 200 anonimizált kérdés; témafeltárás; összevetés a GYIK-kal és a honlappal; javaslat. **Kimenet:** kérdéstérkép és GYIK-fejlesztési javaslat. **Eszközök:** [10.](../laborok/10-chatbot.qmd) és [15. gyakorlat](../laborok/15-sajtovisszhang.qmd), `kozossegkezeles`.
+:::
+
+## Stratégiai projektek
+
+::: {.projekt title="6. MI-bevezetési javaslat egy csapatnak"}
+**Feladat:** érettségi felmérés a csapattal; információigény-térkép; a legfontosabb kérdés CRISP-DM-vázlata; három kis lépés felelőssel és ellenőrzési móddal. **Kimenet:** egyoldalas javaslat és melléklet. **Eszközök:** [4.](../laborok/04-informacioigeny.qmd), [5. gyakorlat](../laborok/05-mi-erettseg.qmd), `mi-erettseg-diagnozis`, `informacioigeny-terkep`.
+:::
+
+::: {.projekt title="7. Márkahang-útmutató és hangkorpusz"}
+**Feladat:** a szervezet hangjának elemzése; útmutató hangvonásokkal, példapárokkal, tiltólistával, hangnemskálával; csatornánkénti korpusz; a `hangorzo` skill kitöltése és kipróbálása három feladaton. **Kimenet:** útmutató, korpusz, testreszabott skill.
+:::
+
+::: {.projekt title="8. Perszónarendszer adatból"}
+**Feladat:** kérdőív és legalább öt interjú; három-négy forrásolt perszóna-kártya; perszóna-próba egy valódi kampányon; összevetés valódi célcsoporttagok véleményével. **Kimenet:** kártyák, próbajegyzőkönyv, tanulságok. **Eszközök:** [6. gyakorlat](../laborok/06-perszonak.qmd), `perszona-karbantartas`, `perszona-proba`.
+:::
+
+::: {.projekt title="9. Válságkézikönyv hamisított tartalomra"}
+**Feladat:** kockázatfelmérés (kit, mivel lehet hamisítani); hat lépéses eljárás felelősökkel; szövegsablonok; asztali gyakorlat (szimuláció) egy forgatókönyvvel. **Kimenet:** kézikönyv és a szimuláció tanulságai. **Eszközök:** [9. gyakorlat](../laborok/09-deepfake.qmd), `szintetikus-media-jeloles`.
+:::
+
+::: {.projekt title="10. Ágensbevezetés felügyeleti feljegyzéssel"}
+**Feladat:** egy ismétlődő folyamat (például heti médiafigyelés) lépésekre bontása; átadási térkép; felügyeleti feljegyzés; ha lehet, kipróbálás egy ütemezett feladattal, emberi jóváhagyással. **Kimenet:** feljegyzés és próbanapló. **Eszközök:** [13. gyakorlat](../laborok/13-agensek.qmd), [esettanulmány](esettanulmany.qmd), `agens-atadasi-terv`.
+:::
+
+::: {.projekt title="11. Etikai audit egy valódi eszközről"}
+**Feladat:** egy, a szervezetben használt vagy tervezett MI-eszköz auditja; torzításpróba; adatkezelési dokumentáció átnézése; jelentés és javaslatok. **Kimenet:** audit-jelentés. **Eszközök:** [14. gyakorlat](../laborok/14-etikai-audit.qmd), `etikai-audit`.
+:::
+
+## Alkotói projektek
+
+::: {.projekt title="12. Chatbot-prototípus"}
+**Feladat:** szándékok valódi kérdésekből; hiteles tudásbázis; forgatókönyv kényes esetekkel; prototípus egy asszisztens projektjében vagy rendszerprompttal; tesztelés legalább harminc kérdéssel, köztük valódi felhasználókéval. **Kimenet:** prototípus, forgatókönyv, tesztjegyzőkönyv. **Eszközök:** [10. gyakorlat](../laborok/10-chatbot.qmd), `chatbot-forgatokonyv`.
+:::
+
+::: {.projekt title="13. Interaktív magyarázó vibe codinggal"}
+**Feladat:** egy nehezen érthető téma (kutatási eredmény, szabályzat, folyamat) interaktív, egyoldalas magyarázója; felhasználói próba három emberrel; akadálymentességi ellenőrzés. **Kimenet:** HTML-alkalmazás, leírás, promptnapló. **Eszközök:** [C2. útmutató](../utmutatok/c2-vibe-coding.qmd).
+:::
+
+::: {.projekt title="14. Részvételi kampány MI-vel"}
+**Feladat:** bevonódási stratégia; két részvételi elem, amelyben az MI a résztvevőt segíti; szabályzat; kis léptékű kipróbálás és a bevonás mélységének mérése. **Kimenet:** terv, szabályzat, eredmények. **Eszközök:** [12. gyakorlat](../laborok/12-bevonas.qmd), `bevonodasi-terv`.
+:::
+
+::: {.projekt title="15. Kampánycsomag egy kisvállalkozásnak"}
+**Feladat:** a C3. útmutató teljes munkamenete egy valódi vagy kitalált kisvállalkozásra: célok, üzenetkészlet, témakártyák, csatornánkénti tartalmak, képek, naptár, válaszadási rend, mérési terv. **Kimenet:** kampánycsomag. **Eszközök:** [C3. útmutató](../utmutatok/c3-marketing.qmd).
+:::
+
+::: {.projekt title="16. Akadálymentes tartalomcsomag"}
+**Feladat:** egy szervezet tíz meglévő tartalmának akadálymentességi átvilágítása; javított változatok; alt szövegek a kép szerepéhez igazítva; feliratok; rövid útmutató a csapatnak. **Kimenet:** javított csomag és útmutató. **Eszközök:** `arculat-ellenorzes`, `vizualis-kritika`.
+:::
+
+## Kutatási projektek
+
+::: {.projekt title="17. Egységesedés a gyakorlatban"}
+**Kérdés:** egységesebbek-e a gépi segítséggel írt szövegek egy csoporton belül? **Terv:** a csoport fele géppel, fele gép nélkül ír ugyanarra a feladatra; szövegpárok hasonlósága (például TF-IDF koszinusz) a két csoportban; minőségértékelés vak bírálókkal. **Háttér:** a kézikönyv [2. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html).
+:::
+
+::: {.projekt title="18. Felismerik-e? MI-jelölés és bizalom"}
+**Kérdés:** hogyan változik egy szervezeti üzenet megítélése, ha jelöljük a gépi közreműködést? **Terv:** online kísérlet két (jelölt és jelöletlen) változattal, véletlen besorolással; hitelesség- és bizalomskálák. **Etika:** tájékozott beleegyezés, utólagos felvilágosítás.
+:::
+
+::: {.projekt title="19. Szintetikus válaszadók próbája"}
+**Kérdés:** mennyire adják vissza a nyelvi modellek egy hallgatói csoport valódi válaszait? **Terv:** egy rövid kérdőív valódi kitöltése és ugyanannak „szintetikus” kitöltése perszónapromptokkal; az eloszlások és a szórás összevetése. **Háttér:** @argyle2023; @wang2024flatten.
+:::
+
+::: {.projekt title="20. Ajánlási napló kutatásként"}
+**Kérdés:** hogyan változik egy platform ajánlásainak sokfélesége egy szándékos beavatkozás után? **Terv:** több résztvevő két hetes, egységes naplója; beavatkozás a második héten; elemzés. **Korlát:** kis minta, nem kontrollált környezet – a jelentésben ki kell mondani.
+:::
+
+::: {.projekt title="21. Prompt mint üzenet"}
+**Kérdés:** jobb kimenetet adnak-e a Grice-elveket követő promptok? **Terv:** ugyanarra a feladatra rövid és strukturált promptok; a kimenetek vak értékelése tény, hang és cél szerint; a tényhibák számlálása.
+:::
+
+## Ellenőrző szempontok minden projekthez
+
+- A projekt célja és kimenete egyértelmű, és egy valódi kommunikációs problémára felel?
+- A tények forrásoltak, a számolást kód vagy ellenőrizhető táblázat végezte?
+- Dokumentált az MI-használat: eszköz, prompt, ellenőrzés?
+- A személyes adatok és a szerzői jogok kezelése rendben van?
+- A reflexió megmondja, mit tett hozzá a gép, mit nem, és mi maradt emberi döntés?

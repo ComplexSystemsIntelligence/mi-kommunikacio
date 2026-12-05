@@ -1,0 +1,60 @@
+# Ajánlórendszer és látókör: szimuláció és ajánlási napló {#sec-l-ajanlo}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- szimulációval megmutatni, hogyan szűkítheti egy ajánlórendszer visszacsatolási hurka a látókört;
+- a szimuláció paramétereinek (felfedezés, személyre szabás erőssége, kezdeti érdeklődés) hatását értelmezni;
+- egy hétig dokumentálni a saját ajánlási környezetedet egy választott platformon;
+- érvelni a szűrőbuborék-vita mellett és ellen, a kutatási bizonyítékok ismeretében.
+:::
+
+**Háttér:** a kézikönyv [11. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html) (személyre szabás, ajánlórendszerek, szűrőbuborék).
+
+A szűrőbuborék gondolata [@pariser2011] intuitív, de az empirikus kép vegyes: a felhasználók saját döntései gyakran erősebben szűkítik a látókört, mint maga az algoritmus. A szimuláció nem a valóságot modellezi, hanem egy mechanizmust tesz megfoghatóvá.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/ajanlo-szimulator.html" title="Ajánlórendszer-szimulátor" style="width:100%;height:1250px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/ajanlo-szimulator.html)
+
+## Feladatok
+
+1. **Alapfutás.** Futtasd a szimulátort az alapbeállításokkal. Hogyan változik a látókör (a felhasználónak mutatott témák sokfélesége) a körök során?
+2. **Paraméterek.** Változtasd egyenként a felfedezés arányát és a személyre szabás erősségét. Melyik hat erősebben? Van-e olyan beállítás, amelynél a látókör nem szűkül?
+3. **Ajánlási napló.** Egy héten át naponta tíz percig figyeld egy választott platform ajánlásait (hírfolyam, videóajánló, zeneszolgáltatás). Jegyezd fel a témákat, és azt, mire kattintottál. A hét közepén szándékosan kattints egy számodra szokatlan témára. Mi változott?
+4. **Átláthatóság.** Keresd meg, mit árul el a platform az ajánlás szempontjairól (a digitális szolgáltatásokról szóló rendelet, a DSA minden online platformtól megköveteli az ajánlórendszer fő paramétereinek ismertetését, a nagyon nagy platformoktól pedig legalább egy profilalkotáson nem alapuló lehetőséget is). Közérthető ez a tájékoztatás?
+5. **Kommunikációs tanulság.** Írj fél oldalt arról, mit jelent a látókör szűkülése egy kulturális intézmény vagy egyetem kommunikációjára: hogyan juthat el olyanokhoz, akiket az ajánlórendszer nem sorol a „célcsoportba”?
+
+Az ajánlás belső működését a [műhely 5. notebookja](../muhely/05-ajanlorendszer-colab.qmd) kódszinten mutatja be.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: a napló elemzése"}
+Egyhetes ajánlási naplót vezettem (lent). Elemezd: hogyan változott a témák aránya napról napra, és látszik-e hatása a hét közepén tett szándékos kattintásomnak? Különítsd el, mit mutat a napló, és mit nem lehet belőle megállapítani (egy felhasználó, egy hét, nem kontrollált kísérlet).
+:::
+
+::: {.prompt title="Mintaprompt: érvek a szűrőbuborék-vitához"}
+Foglald össze a szűrőbuborék-hipotézis mellett és ellen szóló legfontosabb empirikus eredményeket, szerzőkkel és évszámmal! Csak olyan tanulmányt említs, amelyről biztosan tudod, hogy létezik; ha bizonytalan vagy, jelezd. Külön írd le, mit mondanak a kutatások a felhasználói döntés és az algoritmus szerepének arányáról.
+:::
+
+## Ellenőrző szempontok
+
+- A szimuláció eredményét a mechanizmus szintjén értelmezted, nem a valóságra általánosítva?
+- A napló napi bejegyzései összevethetők, és dokumentált a szándékos beavatkozás?
+- A kommunikációs tanulság konkrét javaslatot tartalmaz?
+
+::: {.onell}
+1. Mi a visszacsatolási hurok egy ajánlórendszerben?
+2. Mit mutatott Bakshy és munkatársai vizsgálata [-@bakshy2015] a Facebookon?
+3. Milyen eszközzel csökkenthető a látókör szűkülése az ajánló oldalán?
+
+::: {.megoldas}
+1. A rendszer a saját ajánlásaira adott reakciókból tanul; amit nem mutat, arra nem kattintanak, így annak súlya tovább csökken, és az ajánlás önmagát erősíti.
+2. Hogy a felhasználók által látott, ideológiailag eltérő tartalmak arányát nagyobb mértékben csökkentette a saját ismerősi kör összetétele és a felhasználók kattintási döntése, mint a hírfolyam rangsoroló algoritmusa.
+3. Felfedezés (véletlenszerű vagy ritkán mutatott tartalmak beemelése), sokszínűségi szempont a rangsorolásban, és a felhasználónak adott választási lehetőség (például nem személyre szabott nézet).
+:::
+:::

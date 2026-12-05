@@ -1,0 +1,51 @@
+# A három futó eset {#sec-esetek}
+
+A könyv módszereit három eset köti össze. Az első valós intézmény: a leírás kizárólag nyilvános információkra és általánosított munkamódszerekre épül, belső adatot és bizalmas tartalmat nem tartalmaz. A másik kettő kitalált szervezet. Nevük, adataik és történetük a könyv céljára készült, valós szereplőkre nem utalnak, de valós kommunikációs helyzeteket modelleznek. Ez a függelék összefoglalja az esetek hátterét és azt, hogy melyik fejezetben milyen szerepet kapnak.
+
+## A – Pannon Egyetem {#sec-eset-a}
+
+**Háttér.** A Pannon Egyetem veszprémi székhelyű, többkampuszos (Veszprém, Nagykanizsa, Zalaegerszeg, Keszthely) állami egyetem, mérnöki, gazdaságtudományi, informatikai, bölcsészettudományi és agrártudományi képzésekkel. Kommunikációja sokféle közönségnek szól: leendő és jelenlegi hallgatóknak, szülőknek, munkatársaknak, ipari és regionális partnereknek, a sajtónak és a nemzetközi közönségnek. A központi kommunikációs munkát egy médiaszerkesztőség fogja össze, amely a karok és kampuszok kommunikátoraival közösen dolgozik.
+
+**Kommunikációs kihívások.** Beiskolázás egy erősen versengő piacon; a regionális beágyazottság és a nemzetközi láthatóság egyidejű erősítése; sokféle csatorna és célcsoport összehangolása; a kutatási eredmények közérthető bemutatása; a felelős MI-használat kereteinek kialakítása.
+
+**A könyvben.** Információigény-térkép ([-@sec-informacioigeny]. fejezet), MI-érettségi profil ([-@sec-erettseg]. fejezet), perszónák ([-@sec-perszonak]. fejezet), arculati és akadálymentességi ellenőrzés ([-@sec-vizualis]. fejezet), szintetikus hang a nemzetközi videókban ([-@sec-generativ-media]. fejezet), chatbot ([-@sec-chatbotok]. fejezet), személyre szabott beiskolázási levelek ([-@sec-szemelyre-szabas]. fejezet), hallgatói nagykövetek ([-@sec-bevonas]. fejezet), ütemezett ágensek ([-@sec-agensek]. fejezet), sajtóvisszhang-elemzés ([-@sec-szovegelemzes]. fejezet), beiskolázási KPI-rendszer ([-@sec-meres]. fejezet). A szerkesztőségi munkarendet a Gyakorlati útmutató esettanulmánya részletesen bemutatja.
+
+## B – Fényudvar Fesztivál (kitalált) {#sec-eset-b}
+
+**Háttér.** Kétnapos nyári zenei és művészeti fesztivál egy dunántúli kisvárosban. Több színpad, gyermek- és családi programok, kísérletező kisszínpad. Kis állandó stáb (igazgató, kommunikációs munkatárs, produkciós vezető), sok önkéntes. A közönség két fő csoportja a helyi és környékbeli családok és a messzebbről érkező zenerajongók.
+
+**Kommunikációs kihívások.** Korlátozott keret és kapacitás; erős szezonalitás; jegyértékesítés előrejelzése; vizuális megjelenés; látogatói kérdések kezelése; válsághelyzetek (időjárás, programváltozás, hamisított tartalom).
+
+**A könyvben.** Információigény ([-@sec-informacioigeny]. fejezet), elavult tartalom a generatív keresőkben ([-@sec-gepen-at]. fejezet), perszóna-próba ([-@sec-perszonak]. fejezet), három út a vizuális tartalomhoz ([-@sec-vizualis]. fejezet), hamisított lemondó videó ([-@sec-generativ-media]. fejezet), programajánló ([-@sec-szemelyre-szabas]. fejezet), részvételi kampány ([-@sec-bevonas]. fejezet), etikai audit ([-@sec-etika]. fejezet), jegyeladási előrejelzés ([-@sec-meres]. fejezet).
+
+## C – Kovászház (kitalált) {#sec-eset-c}
+
+**Háttér.** Családi pékség három üzlettel és egy webáruházzal. A tulajdonos maga végzi a kommunikációt, a sütőmester „a pékség hangja”. Szűkös marketingkeret, erős helyi kötődés, törzsvásárlói kör.
+
+**Kommunikációs kihívások.** A személyes, helyi hang megőrzése; megjelenés a keresőkben és a generatív asszisztensekben; vásárlói értékelések és panaszok kezelése; a webáruház forgalmának növelése; mérés kis adatmennyiségen.
+
+**A könyvben.** Honnan tudnak rólunk ([-@sec-aimc]. fejezet), a márkahang elvesztése és visszaszerzése ([-@sec-egyediseg]. fejezet), láthatóság a generatív keresőkben ([-@sec-gepen-at]. fejezet), kell-e MI ([-@sec-informacioigeny]. fejezet), érettség egy mikrovállalkozásban ([-@sec-erettseg]. fejezet), panaszra adott válasz ([-@sec-szovegiras]. fejezet), gyakori kérdések chatbot helyett ([-@sec-chatbotok]. fejezet), ágensátadás ([-@sec-agensek]. fejezet), értékelések elemzése ([-@sec-szovegelemzes]. fejezet), tárgysor A/B-teszt ([-@sec-meres]. fejezet).
+
+## Az esetek a fejezetekben {#sec-esetek-tabla}
+
+| Fejezet | A – Pannon Egyetem | B – Fényudvar | C – Kovászház |
+|:--|:--:|:--:|:--:|
+| 1. MI-közvetített kommunikáció | igen | | igen |
+| 2. Egyediség | igen | | igen |
+| 3. Üzenetek a gépen át | | igen | igen |
+| 4. Információigény | igen | igen | igen |
+| 5. MI-érettség | igen | | igen |
+| 6. Perszónák | igen | igen | |
+| 7. Vizuális MI | igen | igen | |
+| 8. Szövegírás | | | igen |
+| 9. Generatív média | igen | igen | |
+| 10. Chatbotok | igen | | igen |
+| 11. Személyre szabás | igen | igen | |
+| 12. Bevonás | igen | igen | |
+| 13. Ágensek | igen | | igen |
+| 14. Etika | igen | igen | |
+| 15. Szövegelemzés | igen | | igen |
+| 16. Mérés | igen | igen | igen |
+| 17. Jövő | igen | | |
+
+: A futó esetek előfordulása a fejezetekben {#tbl-esetek}

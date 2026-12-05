@@ -1,0 +1,229 @@
+# 4. fejezet – A kommunikátor információigénye
+@ sec-informacioigeny-tipusok
+E: Mi a kommunikációs információigény?
++ Azoknak a kérdéseknek az összessége, amelyekre egy kommunikációs szervezetnek a döntéseihez választ kell kapnia.
+- A szervezet által gyűjtött összes adat.
+- A sajtó által a szervezetről feltett kérdések.
+- A közösségi média elérési adatai.
+= Kik a közönségei, mit gondolnak, mire reagálnak, mi történik a környezetben, mennyire volt eredményes a kommunikáció.
+
+E: Melyik kérdés operatív információigény?
++ Melyik poszt működött a legjobban a múlt héten?
+- Hogyan változik a márka megítélése egy célcsoportban az elkövetkező években?
+- Milyen értékek mentén választanak egyetemet a középiskolások?
+- Hogyan alakítja át a generatív keresés a szervezet láthatóságát hosszú távon?
+= Az operatív a napi és heti munkát, a kutatási a stratégiai, hosszú távú döntéseket szolgálja.
+
+E: Milyen válasz kell jellemzően az operatív kérdésekre?
++ Gyors, ismétlődő, lehetőleg automatizált: heti riport, médiafigyelés, kommentosztályozás.
+- Egyszeri, mélyinterjús kutatás.
+- Több évig tartó longitudinális vizsgálat.
+- Kizárólag külső tanácsadói elemzés.
+= A két típus más ritmusban, mélységben és eszközökkel elégíthető ki.
+
+P: Párosítsd az elemzés szintjét a kérdésével!
+~ leíró :: mi történt?
+~ magyarázó :: miért történt?
+~ előrejelző :: mi fog történni?
+~ javasló :: mit tegyünk?
+= A szintek egyre több adatot, módszertani tudást és ítélőképességet igényelnek.
+
+E: Melyik elemzési szintbe tartozik a kérdés: „Hány látogató várható a fesztiválon?”
++ előrejelző
+- leíró
+- magyarázó
+- javasló
+= A jövőre vonatkozó becslés előrejelző kérdés.
+
+E: Melyik elemzési szintbe tartozik a kérdés: „Miért esett vissza a jelentkezők száma egy szakon?”
++ magyarázó
+- leíró
+- előrejelző
+- javasló
+= Az okokra kérdez rá.
+
+E: Melyik elemzési szintbe tartozik a kérdés: „Melyik csatornára csoportosítsuk át a hirdetési keretet?”
++ javasló
+- leíró
+- magyarázó
+- előrejelző
+= A javasló szint cselekvési lehetőségek közötti választást támogat.
+
+I+: A kézikönyv szerint a nyelvi modellek a leíró szinten jól teljesítenek, ha pontos adatot kapnak, és a számolást kódban végzik.
+= Az összefoglalás és a riportírás erősségük, a számolás viszont kódra tartozik.
+
+E: Mit kell kezdeni egy nyelvi modell által adott, jól hangzó magyarázattal arra, miért csökkent az elérés?
++ Hipotézisként kell kezelni, és adattal vagy kísérlettel ellenőrizni.
+- Bizonyítéknak kell tekinteni, mert a modell sok adaton tanult.
+- Azonnal közölni kell a vezetéssel döntés alapjaként.
+- Figyelmen kívül kell hagyni, mert a modell sosem ad hasznos ötletet.
+= A modell az okok általános mintázataiból dolgozik, nem tudja, mi történt valójában.
+
+I-: A magyarázó szintű kérdésre egy nyelvi modell válasza bizonyítékként kezelhető, ha meggyőzően hangzik.
+= A meggyőzőség nem bizonyíték; a magyarázat hipotézis, amelyet ellenőrizni kell.
+
+T: Mi igaz az elemzés négy szintjére?
++ A szintek egyre több adatot és ítélőképességet igényelnek.
++ A magasabb szintek nagyobb értéket adhatnak.
+- A javasló szinthez nincs szükség emberi ítéletre.
+- A leíró szint mindig gépi tanulást igényel.
+= A javasló szinten az emberi mérlegelés a legfontosabb.
+
+@ sec-informacioigeny-terkep
+E: Hogyan készül az információigény-térkép a kézikönyv szerint?
++ Műhelymunkában: a csapat (és lehetőleg a vezetés egy képviselője) kérdéseket gyűjt, majd rendezi és rangsorolja őket.
+- A vezető egyedül írja meg.
+- Egy nyelvi modell generálja a szervezet honlapjából.
+- Külső ügynökség készíti el kérdőív alapján.
+= A közös munka a kérdések körét és az egyetértést is biztosítja.
+
+T: Melyek az információigény-térkép oszlopai?
++ kérdés
++ döntés
++ típus és szint
++ adatforrás, módszer és eszköz
++ gyakoriság és felelős
+- költségvetési sor
+= Minden sor egy kérdés a hozzá tartozó döntéssel és végrehajtási adatokkal.
+
+E: Miért fontos az információigény-térképen a „döntés” oszlop?
++ Mert megmutatja, melyik kérdés mögött áll valódi döntés; a döntéshez nem köthető kérdés érdekes lehet, de nem elsőbbségi.
+- Mert a vezetés csak így hagyja jóvá a térképet.
+- Mert a döntés oszlop alapján számolják a költségeket.
+- Mert ebből derül ki, melyik nyelvi modellt kell használni.
+= A döntéshez kötés választja el a fontos kérdést az érdekestől.
+
+E: Hogyan kell megfogalmazni egy kérdést a térképen?
++ Pontosan, például: „Melyik csatornán érjük el leghatékonyabban a 17–19 éves jelentkezőket?”
+- Általánosan, például: „Hogyan legyünk sikeresebbek?”
+- Kulcsszavakkal, például: „TikTok, fiatalok”.
+- Eszközre utalva, például: „Mit tud a legújabb modell?”
+= A pontos kérdésből derül ki, milyen adat és módszer kell hozzá.
+
+E: Mi volt a Fényudvar Fesztivál legfontosabb kérdése az esetben?
++ „Mennyi jegy fogy el, és mikor kell rátenni még egy hirdetési kört?”
+- „Milyen színű legyen a plakát?”
+- „Melyik nyelvi modellt vegyük meg?”
+- „Hány követője van a versenytársnak?”
+= Ez előrejelző és javasló kérdés, a jegyértékesítés napi adatsorára és a korábbi évek görbéjére épül.
+
+I+: A kézikönyv szerint az információigény-térkép egyik legfontosabb haszna, hogy megmutatja: sok kérdéshez nem kell MI, sőt adattudomány sem.
+= Néha egy telefonhívás, egy rövid kérdőív vagy a platform beépített riportja is elég.
+
+I-: Az információigény-térkép célja, hogy minden kérdéshez MI-megoldást rendeljünk.
+= A térkép éppen azt mutatja meg, hol nincs szükség MI-re.
+
+E: Hány kérdést gyűjtött össze az egyetemi kommunikációs csapat a műhelymunkán a kézikönyv esetében?
++ harminckettőt
+- hármat
+- nyolcat
+- több mint százat
+= A rangsorolás után három került az élre.
+
+E: Mi a térképen a „gyakoriság és felelős” oszlop szerepe?
++ Kijelöli, milyen ritmusban kell a választ előállítani, és ki felel érte.
+- Megmutatja, hányszor tették fel a kérdést a műhelyen.
+- A kérdés fontossági sorrendjét adja.
+- A kérdés megfogalmazójának nevét rögzíti.
+= Felelős nélkül a kérdés megválaszolatlan marad.
+
+@ sec-crispdm
+E: Mi a CRISP-DM?
++ Az adatelemzési projektek hat szakaszra bontott folyamatmodellje, amelyet ipari partnerek konzorciuma dolgozott ki az ezredfordulón.
+- Egy nyelvi modell neve.
+- Egy adatvédelmi szabvány.
+- Egy közösségimédia-elemző szoftver.
+= Cross-Industry Standard Process for Data Mining (Chapman és mtsai, 2000).
+
+T: Melyek a CRISP-DM szakaszai?
++ a kommunikációs helyzet (üzleti cél) megértése
++ az adatok megértése és előkészítése
++ modellezés és értékelés
++ bevezetés
+- jogi jóváhagyás
+= A hat szakasz: megértés, adatmegértés, adatelőkészítés, modellezés, értékelés, bevezetés.
+
+E: Melyik CRISP-DM-szakasz kérdése: „Milyen adat áll rendelkezésre, milyen minőségű, milyen időszakra?”
++ az adatok megértése
+- a kommunikációs helyzet megértése
+- a modellezés
+- a bevezetés
+= Az adatmegértés szakasza a rendelkezésre álló adat feltérképezése.
+
+E: Mi következik a CRISP-DM-ben a bevezetés után?
++ Visszacsatolás: az eredmény használata új kérdésekhez vezet vissza.
+- A projekt végleg lezárul, és az adatokat törlik.
+- Egy új modell vásárlása.
+- A kezdeti kérdés elfelejtése.
+= A folyamat körkörös, a visszacsatolás teszi tanulóvá.
+
+I+: A CRISP-DM folyamat körkörös: az értékelés eredménye visszavezethet a megértés szakaszához.
+= Ha az eredmény nem felel a kérdésre, újra kell gondolni a kérdést vagy az adatokat.
+
+E: Melyik CRISP-DM-szakaszban a legjobb beszélgetőtárs a nyelvi modell a kézikönyv szerint?
++ a megértés szakaszában: segít pontosítani a kérdést és felveti a kimaradt szempontokat
+- a bevezetés szakaszában: önállóan dönt az eredmény alkalmazásáról
+- az értékelés szakaszában: helyettesíti a szakmai ítéletet
+- egyikben sem, a CRISP-DM-ben nincs szerepe
+= A felelősség megoszlása szakaszonként más; a döntés emberi marad.
+
+E: Mi volt a Kovászház tulajdonosának eredeti kérése, és mi derült ki a térkép kitöltése közben?
++ Azt szerette volna, hogy „az MI mondja meg, mit posztoljon”, de kiderült, hogy két konkrét kérdés érdekli, amelyekhez nem feltétlenül kell MI.
+- Egy chatbotot szeretett volna, és kiderült, hogy arra van szükség.
+- Új logót szeretett volna, és kiderült, hogy a régi is jó.
+- Hirdetési keretet szeretett volna, és kiderült, hogy nincs rá szüksége.
+= Az eszközből induló kérés helyett a kérdésből induló gondolkodás a térkép haszna.
+
+E: Melyik a kézikönyv CRISP-DM-példájának kérdése?
++ Hogyan alakult az egyetem regionális sajtómegjelenéseinek hangneme az elmúlt fél évben, és mely témák vitték a negatív megjelenéseket?
+- Melyik szak a legnépszerűbb?
+- Hány hallgató lakik kollégiumban?
+- Mennyibe kerül egy sajtótájékoztató?
+= A döntés: a következő félév sajtókapcsolati prioritásai.
+
+I-: A CRISP-DM kizárólag nagy, többéves vállalati adatprojektekre alkalmazható.
+= A kézikönyv kis kommunikációs projektekre (például sajtóvisszhang-elemzés) is alkalmazza.
+
+E: Mi a kézikönyv szerint az információigény feltárásának módszere egy mondatban?
++ A kérdéssel kezdj, ne az eszközzel; minden kérdéshez rendelj döntést, szintet, adatforrást és felelőst, és csak ezután döntsd el, kell-e hozzá MI.
+- Válaszd ki először a legjobb MI-eszközt, majd keress hozzá kérdést.
+- Gyűjts minél több adatot, a kérdések később kiderülnek.
+- Bízd a kérdések megfogalmazását a nyelvi modellre.
+= A módszer öt lépése: gyűjtés, rendezés, rangsorolás, térkép, projekt.
+
+E: Mi a rangsorolás fő szempontja az információigény-térkép készítésekor?
++ Melyik kérdés mögött áll valódi döntés.
+- Melyik kérdést javasolta a legmagasabb beosztású résztvevő.
+- Melyik kérdés a legrövidebb.
+- Melyik kérdéshez van a legtöbb adat.
+= A döntéshez kötött kérdések kapnak elsőbbséget.
+
+I+: Az egyetemi esetben a legfontosabb kérdés operatív és javasló volt, adatforrása a platformok adatai.
+= A csatornák és tartalmak hatékonysága a beiskolázási keret elosztásához kell.
+
+E: Melyik nem tartozik a CRISP-DM adatelőkészítés szakaszába?
++ az eredmény bemutatása a vezetésnek
+- az adatok összegyűjtése
+- az adatok tisztítása
+- az adatok egységesítése
+= Az eredmény bemutatása a bevezetés szakaszához tartozik.
+
+@ sec-informacioigeny-tipusok
+I+: A kutatási információigény stratégiai, hosszú távú kérdésekre vonatkozik, és gyakran egyszeri, mélyebb vizsgálatot igényel.
+= Például: hogyan változik a márka megítélése egy célcsoportban.
+
+@ sec-informacioigeny-terkep
+E: Mit javasol a kézikönyv azokkal a kérdésekkel, amelyekhez nem köthető döntés?
++ Jelölni kell őket, mert érdekesek lehetnek, de nem elsőbbségiek.
+- Azonnal törölni kell őket.
+- Ezekre kell a legtöbb erőforrást fordítani.
+- Ezeket kell a nyelvi modellre bízni.
+= A döntéshez kötés a rangsorolás alapja.
+
+@ sec-crispdm
+E: Melyik CRISP-DM-szakaszban dől el, hogy az eredmény valóban választ ad-e az eredeti kérdésre?
++ az értékelés szakaszában
+- az adatok előkészítésében
+- a modellezésben
+- az adatok megértésében
+= Ha nem, a folyamat visszatér a megértés szakaszához.

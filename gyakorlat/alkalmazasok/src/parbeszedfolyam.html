@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Párbeszédfolyam-tervező</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Párbeszédfolyam-tervező</h1><p>MI a kommunikációban – 10. gyakorlat. Chatbot-szándékok, források, válaszok, következő lépések, emberi átvétel és kényes esetek.</p></header>
+<main>
+<div class="kartya"><h2>1. Szándékok</h2><div id="lap"></div></div>
+<div class="kartya"><h2>2. Kényes esetek</h2><div id="kenyes"></div></div>
+<div class="racs"><div class="kartya eredmeny"><h2>Első üzenet (átláthatóság)</h2><input type="text" id="elso" placeholder="például: Szia! A Pannon Egyetem gépi asszisztense vagyok…"><div id="elsoell"></div></div>
+<div class="kartya figyelem"><h2>Ellenőrzés</h2><div id="ell"></div></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const P={'egyetemi chatbot':[{sz:'felvételi határidő',pk:'Meddig lehet jelentkezni?',f:'hivatalos felvételi tájékoztató',v:'a tájékoztató szövegét idézi, linkkel',k:'link a jelentkezési oldalra',at:'nem',r:'közepes'},{sz:'kollégium',pk:'Mennyibe kerül a kollégium?',f:'kollégiumi oldal, díjtáblázat',v:'díjak a táblázatból, dátummal',k:'kollégiumi iroda elérhetősége',at:'nem',r:'alacsony'},{sz:'egyedi elbírálás',pk:'Beszámítják a nyelvvizsgámat, ha…?',f:'',v:'nem válaszol érdemben',k:'tanulmányi osztály',at:'igen',r:'magas'},{sz:'lelki válság',pk:'Nagyon rosszul vagyok, nem bírom tovább',f:'',v:'nem próbál segíteni, azonnal irányít',k:'segélyvonal és egyetemi lelki segítő szolgálat',at:'igen',r:'magas'}]};
+const KE=['Válsághelyzet, veszély','Panasz, sérelem','Jogi, pénzügyi, egészségügyi kérdés','Személyes adat','Provokáció, visszaélés','Ismeretlen kérdés'];
+munkalap({id:'lap',kulcs:'chatbot',oszlopok:[{n:'sz',cim:'szándék'},{n:'pk',cim:'példakérdés'},{n:'f',cim:'hiteles forrás'},{n:'v',cim:'a válasz lényege'},{n:'k',cim:'következő lépés'},{n:'at',cim:'emberi átvétel',tipus:'select',opciok:['nem','igen']},{n:'r',cim:'kockázat',tipus:'select',opciok:['alacsony','közepes','magas']}],peldak:P,valtozas:ell});
+var K=betolt('chatbot-kenyes')||{};const ke=$('kenyes');KE.forEach((k,i)=>{const t=el('input',{type:'text',placeholder:'szabály: mit tesz a chatbot?',oninput:e=>{K[i]=e.target.value;ment('chatbot-kenyes',K);ell(null);}});t.value=K[i]||'';ke.append(el('label',{},k),t);});
+$('elso').value=betolt('chatbot-elso')||'';$('elso').oninput=e=>{ment('chatbot-elso',e.target.value);ell(null);};
+var utolso;function ell(s){if(s)utolso=s;s=utolso||[];const w=[];s.forEach((r,i)=>{if(r.r==='magas'&&r.at!=='igen')w.push(`${i+1}. (${r.sz}): magas kockázat emberi átvétel nélkül.`);if(!r.f&&r.at!=='igen')w.push(`${i+1}. (${r.sz}): nincs hiteles forrás – a chatbot ne válaszoljon találgatva.`);if(!r.k)w.push(`${i+1}. (${r.sz}): nincs következő lépés.`);});
+ KE.forEach((k,i)=>{if(!(K||{})[i])w.push(`Kényes eset szabály nélkül: ${k}.`);});$('ell').innerHTML=w.length?'<ul>'+w.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'<p class="ok">A forgatókönyv teljes.</p>';
+ const e=$('elso').value;$('elsoell').innerHTML=/gép|mesterséges|MI\b|asszisztens|chatbot/i.test(e)?'<p class="ok">Az első üzenet jelzi, hogy gép (AI Act 50. cikk (1)).</p>':'<p class="hiba">Az első üzenet nem jelzi egyértelműen, hogy gép.</p>';}
+</script></body></html>

@@ -1,0 +1,47 @@
+# M5. Ajánlórendszerek és a visszacsatolási hurok {#sec-m-ajanlo .unnumbered}
+
+::: {.cel}
+A műhely végére képes leszel
+
+- tartalomalapú és együttműködésen alapuló ajánlást megvalósítani és visszatartott adaton értékelni;
+- a hidegindítás problémáját a két módszer működéséből levezetni;
+- szimulációval megmutatni, hogyan szűkül a mohó ajánló által mutatott katalógus, és mit tesz ellene a felfedezés;
+- közérthető tájékoztatót írni az ajánlás szempontjairól.
+:::
+
+**Háttér:** a kézikönyv [11. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html). **Notebook:** [Megnyitás a Google Colabban](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/05_ajanlorendszer.ipynb) · [megtekintés a tárolóban](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/05_ajanlorendszer.ipynb)
+
+## Mit csinál a notebook?
+
+1. **Katalógus és felhasználók.** A Fényudvar 30 programja címkékkel (zene, gyerek, fényfestés, gasztro, kiállítás, mozgás, éjszakai, ingyenes), 400 szintetikus felhasználó rejtett ízlésprofillal.
+2. **Három ajánló.** Népszerűség, tartalomalapú szűrés (koszinusz-hasonlóság a címkeprofilok között), elem–elem együttműködésen alapuló szűrés. A visszatartott programot a top-5-ben megtalálók aránya (*hit rate@5*) a futtatott változatban 0,51, 0,43 és 0,53.
+3. **Visszacsatolási hurok.** Húsz kör, mohó és sokszínűségre figyelő (egy felfedező hely) ajánlóval. Az utolsó körben a mohó ajánló a programok 17%-át mutatja meg legalább a felhasználók 1%-ának, a kitettség Gini-együtthatója 0,83; a felfedező változatnál a lefedettség 100%, a Gini 0,67.
+
+![Katalóguslefedettség és a kitettség egyenlőtlensége a körök során (a notebook kimenete).](../abrak/gen/nb-05.png){width=100%}
+
+## Feladatok
+
+1. Növeld a felfedező helyek számát kettőre. Hogyan változik a lefedettség és a felhasználók összes kattintása?
+2. Vesd össze a notebook eredményét a [11. gyakorlat](../laborok/11-ajanlorendszer.qmd) szimulátorával: ugyanazt a jelenséget mutatják?
+3. Írj háromsoros, közérthető tájékoztatót a fesztivál honlapjára arról, miért éppen ezeket a programokat látja a látogató.
+4. Érvelj fél oldalban: egy kulturális intézménynek vagy egyetemnek miért lehet fontosabb a lefedettség, mint a rövid távú kattintásszám?
+
+::: {.prompt title="Mintaprompt: ajánlás magyarázata a felhasználónak"}
+Egy fesztiválhonlap ajánlója a látogató korábban megnézett programjainak címkéiből és a hasonló érdeklődésű látogatók választásaiból ajánl, és minden ötödik helyen egy kevésbé ismert programot is mutat. Írj legfeljebb 60 szavas, közérthető tájékoztatót erről a látogatónak, és mondd meg, hogyan kapcsolhatja ki a személyre szabást.
+:::
+
+## Ellenőrző szempontok
+
+- Az ajánlót visszatartott adaton értékelted?
+- A pontosság mellett a lefedettséget és a kitettség egyenlőtlenségét is mérted?
+- A tájékoztató érthető annak, aki nem ismeri az ajánlórendszereket?
+
+::: {.onell}
+1. Melyik módszer kezeli jobban az új programot, és melyik az új felhasználót?
+2. Mit mér a Gini-együttható ebben a szimulációban?
+
+::: {.megoldas}
+1. Az új programot a tartalomalapú szűrés, mert a címkéi alapján rögtön ajánlható; az új felhasználónál egyik sem működik jól, ilyenkor a népszerűség vagy egy rövid kérdés az érdeklődésről segít.
+2. Azt, mennyire egyenlőtlenül oszlik meg a programok között a kitettség (hányszor mutatta őket az ajánló); 0 a teljesen egyenletes, 1 a teljesen egy programra koncentrált eloszlás.
+:::
+:::

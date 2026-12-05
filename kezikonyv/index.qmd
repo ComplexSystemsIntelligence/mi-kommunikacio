@@ -1,0 +1,95 @@
+# Előszó {.unnumbered}
+
+Egy egyetem sajtóközleményét ma sokan már nem a honlapon olvassák, hanem egy keresőbe épített mesterséges intelligencia foglalja össze nekik három mondatban. Egy fesztivál programfüzetének szövegét a szervezők nyelvi modellel írják, a látogatók pedig chatbottól kérdezik meg, mikor indul a busz. Egy pékség tulajdonosa hétfőn reggel promptot ír, hogy elkészüljön a heti közösségi médiás tartalom, este pedig egy dashboardon nézi, melyik poszt hozott vásárlót. A három helyzetben közös, hogy a kommunikáció útjába gép került. Ez a gép átírja, kiegészíti, szűri, összefoglalja vagy éppen megszületésekor alakítja az üzenetet. A könyv arról szól, hogyan lehet ebben a helyzetben tudatosan, felelősen és hatékonyan kommunikálni.
+
+A mesterséges intelligencia a kommunikációban egyszerre eszköz, közvetítő és szereplő. **Eszköz**, amikor szöveget, képet, hangot vagy elemzést készít helyettünk vagy velünk. **Közvetítő**, amikor üzeneteink a keresők, ajánlórendszerek és asszisztensek szűrőjén át érnek el a közönséghez. **Szereplő**, amikor chatbotként vagy ágensként maga lép kapcsolatba az emberekkel. A kommunikációs szakembernek mindhárom szerepet értenie kell. Nem programozóként, hanem olyan szakemberként, aki tudja, mit kérdezzen, mit kérjen, mit ellenőrizzen, és hol húzódnak a határok.
+
+## Kinek szól a könyv?
+
+A könyv elsősorban a kommunikáció- és médiatudomány mesterszak hallgatóinak készült, „Az adattudomány és a mesterséges intelligencia mint kommunikációs technika” című tantárgyhoz. Haszonnal forgathatja minden gyakorló kommunikátor, PR-szakember, marketinges, újságíró, szerkesztő és intézményi kommunikációs vezető, aki az MI-t nemcsak használni, hanem érteni és irányítani is szeretné.
+
+Programozási előismeret nem szükséges. Ahol a könyv adatelemzést vagy kódot mutat, ott két utat kínál: egy kész, futtatható Colab-notebookot és egy pusztán promptokra épülő megoldást. A kettő összevetéséből derül ki, mikor melyik megbízható. Az adattudomány módszertani részletei a VII. részben, a kötet végén kapnak helyet. Addigra az olvasó már látja, milyen kommunikációs kérdésekre adnak választ.
+
+## Mit ad a könyv?
+
+A könyv négy dologra tanít.
+
+1. **Érteni a változást.** Az MI-közvetített kommunikáció fogalmán, a kortárs kísérleti kutatásokon és a trendeken keresztül megmutatja, hogyan alakítja át a gép a nyelvet, a bizalmat, a figyelmet és a nyilvánosságot. Szó esik arról is, miért hajlamos egységesíteni a hangunkat, és mit tehetünk az egyediség megőrzéséért.
+2. **Kérdezni és tervezni.** A kommunikációs információigény feltárása, az MI-érettség felmérése és az adatvezérelt közönségismeret segít abban, hogy az eszközhasználat ne öncélú legyen, hanem valódi kommunikációs kérdésre feleljen.
+3. **Alkotni és bevonni.** A szöveg-, kép-, hang- és videóalkotás, a chatbotok, a személyre szabás és a bevonás fejezetei bemutatják, hogyan dolgozhat ember és gép együtt, és mi marad mindig emberi feladat.
+4. **Mérni és felelősen dönteni.** Az ágensek, az etika és a szabályozás, a szövegelemzés és a mérés fejezetei azt mutatják meg, hogyan lehet az MI-t úgy beépíteni a kommunikációs munkába, hogy az eredmény ellenőrizhető, átlátható és jogszerű legyen.
+
+## A könyv felépítése
+
+A könyv hét részből és egy záró fejezetből áll ([-@fig-szerkezet]. ábra). Az I. rész a kommunikáció MI-korszakbeli átalakulásáról szól: a gép közvetítő szerepéről, a hangok egységesedéséről és arról, hogyan jutnak el ma az üzenetek az olvasóhoz. A II. rész azt vizsgálja, milyen kérdésekre keres választ a kommunikátor, és mennyire felkészült rá a szervezete. A III. rész a közönség megismerését, ezen belül a szintetikus perszónák lehetőségeit és korlátait tárgyalja. A IV. rész a közös, ember és gép együttműködésében zajló alkotásé: kép, szöveg, hang, videó és párbeszéd. Az V. rész a személyre szabás, a meggyőzés és a bevonás kérdéseit járja körül. A VI. rész az ágensekkel, az etikával és a szabályozással foglalkozik. A VII. rész az adattudomány kommunikációs eszköztárát mutatja be: a szöveg- és diskurzuselemzést, valamint a mérést. A záró fejezet összefoglal, és a következő évek felé tekint.
+
+![A könyv felépítése. A hét rész a kommunikációs munka ívét követi: a megértéstől és a kérdezéstől az alkotáson és a bevonáson át a felelős döntésig és a mérésig, amelyből új kérdések születnek.](abrak/gen/konyv-szerkezet.svg){#fig-szerkezet width=100%}
+
+Minden fejezet egy kis résztérképpel kezdődik, amely megmutatja, hol tartunk. A fejezetek elején tanulási eredmények és rövid útiterv áll. A végén módszer-összefoglaló, **elgondolkodtató kérdések**, **kutatási kérdések**, önellenőrző kérdések (megoldással) és válogatott továbbolvasnivaló található. A kutatási kérdések mesterszakos dolgozatok, TDK-munkák és szakdolgozatok kiindulópontjai lehetnek.
+
+## Három futó eset
+
+A módszereket három, a könyvön végigvezetett eset köti össze. Az első valós intézmény, kizárólag nyilvános információk és általánosított munkamódszerek alapján. A másik kettő kitalált szervezet, de valós kommunikációs helyzeteket modellez. Részletes leírásuk az [-@sec-esetek]. függelékben található.
+
+::: {.eset eset="A" title="A – Pannon Egyetem: egy regionális egyetem kommunikációja"}
+Többkampuszos, veszprémi székhelyű egyetem. A kommunikáció egyszerre szól leendő és jelenlegi hallgatóknak, szülőknek, munkatársaknak, ipari partnereknek, a régiónak és a nemzetközi közönségnek. Ezen az eseten követjük végig az információigény feltárását, az MI-érettség felmérését, a perszónákat, a médiaszerkesztőségi munkarendet, a chatbotot és a mérést. A szerkesztőségi gyakorlat a Gyakorlati útmutató esettanulmányában részletesen is szerepel.
+:::
+
+::: {.eset eset="B" title="B – Fényudvar Fesztivál: kitalált regionális kulturális fesztivál"}
+Kétnapos nyári zenei és művészeti fesztivál egy dunántúli kisvárosban, kis állandó stábbal és sok önkéntessel. Ezen az eseten mutatjuk be a vizuális alkotást, a generatív médiát, a bevonás és a részvétel tervezését, a személyre szabott programajánlást és a válságkommunikációt egy hamisított videó esetén.
+:::
+
+::: {.eset eset="C" title="C – Kovászház: kitalált családi pékség és márka"}
+Három üzletből és egy webáruházból álló családi pékség, kevés emberrel és szűkös marketingkerettel. Ezen az eseten mutatjuk be a márkahang megőrzését, a generatív keresőkben való megjelenést, a szövegírást, a vásárlói kommentek kezelését, a kampánymérést és az A/B-tesztet.
+:::
+
+## Válogatott útvonalak
+
+A fejezetek önállóan is olvashatók. Néhány javasolt útvonal:
+
+| Útvonal | Ajánlott fejezetek |
+|:--|:--|
+| Gyors bevezetés az MI-alapú kommunikációba | 1., 2., 3., 8., 14., 17. |
+| Stratégiai vezetőknek | 1., 4., 5., 13., 14., 16., 17. |
+| Tartalomkészítőknek és szerkesztőknek | 2., 3., 7., 8., 9., 15. |
+| Marketing és kampány | 3., 6., 11., 12., 16. |
+| Kutatásmódszertan és adat | 6., 15., 16., valamint a kutatási kérdések minden fejezetben |
+| Felelős MI és szabályozás | 2., 9., 11., 13., 14., C. függelék |
+
+: Javasolt olvasási útvonalak {#tbl-utvonalak}
+
+## A gyakorlati útmutató
+
+A kézikönyvhöz külön kötet tartozik: a [*Gyakorlati útmutató*](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/). Ebben minden fejezethez lépésenként vezetett feladat, böngészőben futó alkalmazás és mintapromptok tartoznak. Az útmutatóban található még adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutató a „vibe codinghoz” (programozás természetes nyelvű utasításokkal) és a marketinghez, projektbank, ötlettár, egy egyetemi médiaszerkesztőség esettanulmánya, valamint egy 27 skillből álló könyvtár. A kézikönyv szövegében a **Gyakorlat** feliratú dobozok jelzik, melyik feladat kapcsolódik az adott részhez. A fejezetekhez órai diasorok és önellenőrző tesztek is készültek; ezek a könyv webhelyének *Órai anyagok* oldalán érhetők el.
+
+## Jelölések és szóhasználat
+
+A könyv a magyar szakszavakat használja, és első előfordulásukkor megadja az angol megfelelőjüket. Ahol a magyar szaknyelv még nem állapodott meg, ott a leginkább elterjedt alakot választjuk, és jelezzük az angolt. A teljes magyar–angol fogalomtár a [-@sec-fogalomtar]. függelékben található. A kiemelődobozok jelentése:
+
+- **Tanulási eredmények:** mit tudsz a fejezet végére.
+- **Fogalom:** pontos meghatározás.
+- **Futó eset (A, B, C):** a három eset aktuális lépése.
+- **Kidolgozott példa:** lépésenként végigvitt feladat.
+- **Gyakori buktató:** tipikus tévedés, amelyet a gyakorlatban sokszor látni.
+- **Kitekintés:** haladó vagy szomszédos téma.
+- **Mintaprompt:** kipróbált utasítás, amelyet a saját helyzetre lehet szabni.
+- **Elgondolkodtató kérdések:** vitára szánt felvetések.
+- **Kutatási kérdések:** tudományos vizsgálatra alkalmas kérdések.
+- **Gyakorlat:** a kapcsolódó feladat a gyakorlati útmutatóban.
+- **Önellenőrzés:** kérdések lenyitható megoldással.
+
+::: {.kitekintes title="Az eszközökről és a jelenről"}
+A könyv elvei eszközfüggetlenek. A kidolgozott példák Claude-dal készültek, de a mintapromptok ChatGPT-ben és Geminiben is használhatók. Az eszközök, a modellek és a szabályozás gyorsan változnak: a könyv a 2026. decemberi állapotot rögzíti, és minden jelenre vonatkozó állítást forrással lát el. A konkrét szolgáltatások neveit, árait és lehetőségeit mindig a gyártó aktuális tájékoztatójából kell ellenőrizni.
+:::
+
+::: {.kitekintes title="Az MI használatáról a könyv készítésében"}
+A könyv szövegét, ábráit, alkalmazásait és notebookjait a szerző MI-asszisztens (Claude) segítségével, saját irányítása és szerkesztése mellett készítette, így a könyv maga is példája annak a munkamódnak, amelyről szól. Minden tudományos állítást és hivatkozást a szerző ellenőrzött forrásból vett. Az irodalomjegyzékben a DOI-val ellátott tételek adatait a kiadók vagy az elsődleges tárhelyek oldalán ellenőriztük.
+:::
+
+## Előzmények és köszönetnyilvánítás
+
+A könyv a Pannon Egyetem kommunikáció- és médiatudomány mesterképzésének „Az adattudomány és a mesterséges intelligencia mint kommunikációs technika” tantárgyához készült. Tematikája a tantárgy akkreditált leírását követi. A gyakorlati rész egyes munkamódszerei a Pannon Egyetem Médiaszerkesztőségével közösen kidolgozott, „Claude a kommunikációban” című belső útmutató általánosított és nyilvánossá tett változatai. Köszönöm a szerkesztőség munkatársainak a közös munkát és a visszajelzéseket.
+
+## Javítások és visszajelzés
+
+A könyv nyílt, folyamatosan javított kiadvány. Hibát, pontatlanságot vagy javaslatot a webes változat oldalain található „Hiba vagy javaslat bejelentése” hivatkozáson keresztül lehet jelezni. Minden kiadás saját DOI-azonosítót kap, így pontosan hivatkozható.

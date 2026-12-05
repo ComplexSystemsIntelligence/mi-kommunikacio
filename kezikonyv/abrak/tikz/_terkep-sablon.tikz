@@ -1,0 +1,28 @@
+% Résztérkép a fejezetek elejére: a könyv hét része, a fejezet részének kiemelésével.
+% Használat (külön .tex fájlban):
+%   \def\kiemel{2}  \def\atfogo{0}  \input{_terkep-sablon.tikz}
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+    st/.style={draw=peVilagos, fill=peHalvany, text=peSotet, rounded corners=1.5pt,
+      font=\scriptsize, align=center, inner sep=2pt, minimum height=9mm, text width=19.5mm, line width=0.6pt},
+    on/.style={st, draw=peKiemel, fill=peKiemel, text=white, font=\scriptsize\bfseries, line width=0.9pt}]
+  \foreach \n/\t in {1/{Kommunikáció\\az MI korában},2/{Információigény\\és szervezet},3/{Közönség},
+      4/{Közös\\alkotás},5/{Bevonás és\\meggyőzés},6/{Autonómia és\\felelősség},7/{Adattudomány}} {
+    \def\stil{st}
+    \foreach \h in \kiemel {\ifnum\h=\n \xdef\stil{on}\fi}
+    \node[\stil] (s\n) at ({(\n-1)*2.26},0) {\t};
+  }
+  \foreach \a/\b in {1/2,2/3,3/4,4/5,5/6,6/7}
+    \draw[-{Stealth[length=1.3mm]}, draw=peSzurke, line width=0.5pt] (s\a) -- (s\b);
+  \draw[-{Stealth[length=1.4mm]}, draw=peSzurke, line width=0.5pt, szaggatott]
+    (s7.south) -- ++(0,-0.32) -| node[pos=0.25, below, font=\tiny, text=peSzurke]
+    {mérés és tanulás: az adatból új információigény és új kérdés lesz} (s2.south);
+  \ifnum\atfogo=1
+    \node[draw=peKiemel, fill=peKiemel, text=white, font=\scriptsize\bfseries, rounded corners=1.5pt,
+      minimum width=156mm, minimum height=4.6mm, inner sep=1pt] at ({3*2.26},0.78)
+      {szintézis: a teljes könyv összefoglalása és kitekintés};
+  \fi
+\end{tikzpicture}
+\end{document}

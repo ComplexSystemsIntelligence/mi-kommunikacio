@@ -1,0 +1,63 @@
+# Bevonódási stratégia MI-vel támogatott részvétellel {#sec-l-bevonas}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy szervezet számára meghatározni a kívánt bevonási szintet (figyelem, interakció, részvétel, közös alkotás, közösség);
+- legalább két részvételi elemet tervezni, amelyben az MI a belépési küszöböt csökkenti;
+- a részvétel szabályait (moderálás, jelölés, jogok, adatvédelem) előre rögzíteni;
+- a bevonás mélységét mérő mutatókat választani.
+:::
+
+**Háttér:** a kézikönyv [12. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/12-bevonas.html) (bevonás, játékosítás, érzelmi MI).
+
+A bevonás nem azonos az interakciók számával. Egy lájk figyelem, egy saját fotóval kitöltött pályázat már részvétel, egy közösen írt program pedig közös alkotás. Az MI itt nem a kommunikátort helyettesíti, hanem a résztvevőt segíti: lefordítja, megfogalmazza, vizualizálja az ötletét.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/bevonodasi-terv.html" title="Bevonódásiterv-lap" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/bevonodasi-terv.html)
+
+## Feladatok
+
+1. **Kiindulás.** Válassz szervezetet és célcsoportot (például a Fényudvar és a helyi középiskolások, vagy a Kovászház és a törzsvásárlók). Rögzítsd a stratégiai lapon a célt, a perszónát és a jelenlegi bevonási szintet.
+2. **Célszint.** Határozd meg, milyen szintre szeretnéd eljuttatni a célcsoportot, és miért éppen arra. Milyen belső motivációra építesz (önkifejezés, közösség, tanulás, elismerés)?
+3. **Részvételi elemek.** Tervezz legalább két elemet, amelyben az MI szerepet kap (például: a résztvevők saját fényinstallációs ötletüket képgenerátorral vizualizálják, a legjobbak megvalósulnak; vagy a vásárlók egy chatbottal „kitalálják” a hónap kenyerét). Elemenként add meg: forma, MI szerepe, belépési küszöb, jutalom.
+4. **Szabályok.** Írd le a moderálás, a jelölés, a szerzői és felhasználási jogok és az adatvédelem szabályait. Kié a résztvevő által gépi segítséggel készített kép?
+5. **Mérés.** Válassz mutatókat a bevonás mélységére (például a résztvevők aránya, akik visszatérnek; a beküldött alkotások száma és minősége; a közösségen belüli válaszok aránya), ne csak az elérésre.
+
+::: {.hiba title="Érzelemfelismerés a bevonás „méréseként”"}
+Csábító az arcról vagy hangról „leolvasni”, mennyire tetszik valami a közönségnek. A tudományos irodalom szerint az arckifejezésből nem lehet megbízhatóan következtetni a belső érzelmi állapotra, és az AI Act a munkahelyi és oktatási érzelemfelismerést (orvosi és biztonsági kivételekkel) tiltja. A véleményt kérdezd meg, ne az arcról olvasd le.
+:::
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: részvételi ötletek"}
+Szervezet: [szervezet]. Célcsoport: [perszóna]. Jelenlegi szint: [szint], cél: [szint]. Javasolj öt részvételi formát, amelyben egy MI-eszköz a résztvevők belépési küszöbét csökkenti (nem a szervezet munkáját helyettesíti). Mindegyikhez: mi a résztvevő feladata, mi a gép szerepe, milyen belső motivációra épít, és milyen kockázata van (jogok, moderálás, adatvédelem).
+:::
+
+::: {.prompt title="Mintaprompt: részvételi szabályzat"}
+Írj közérthető, legfeljebb tíz pontos részvételi szabályzatot egy alkotói pályázathoz, amelyben a résztvevők MI-eszközt is használhatnak. Térj ki: a gépi közreműködés jelölésére, a felhasználási jogokra, a moderálásra és a személyes adatok kezelésére. Jogi szöveget ne találj ki; ahol jogászra van szükség, jelezd.
+:::
+
+## Ellenőrző szempontok
+
+- A célszint indokolt, és illeszkedik a perszóna motivációjához?
+- Legalább két részvételi elem van, és az MI a résztvevőt segíti?
+- A szabályok előre rögzítettek, a jogi kérdések jelölve?
+- A mutatók a bevonás mélységét mérik?
+
+::: {.onell}
+1. Mi a különbség az interakció és a részvétel szintje között?
+2. Miért a belső motivációra érdemes építeni?
+3. Mit mond az AI Act az érzelemfelismerésről?
+
+::: {.megoldas}
+1. Az interakció egyszeri, kis ráfordítású reakció (lájk, szavazás, komment), a részvétel a résztvevő saját tartalmát, idejét vagy ötletét igényli (pályázat, beküldött alkotás, esemény szervezése).
+2. Mert a külső jutalom (nyeremény, pont) hatása gyorsan elmúlik, sőt kiszoríthatja a belső érdeklődést; a játékosítás kutatásai szerint a hatás akkor tartós, ha a tevékenység önmagában is értelmes a résztvevőnek.
+3. Tiltja az érzelemfelismerő rendszerek használatát munkahelyen és oktatási intézményben (orvosi és biztonsági kivételekkel); más területeken az érzelemfelismerés a nagy kockázatú kategóriába tartozhat, és átláthatósági kötelezettség is vonatkozik rá.
+:::
+:::

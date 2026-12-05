@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, f/.style={doboz=35mm, font=\footnotesize, minimum height=13mm}]
+\def\R{3.95}
+\node[sotetdoboz=26mm, minimum height=12mm, font=\footnotesize\bfseries] (k) at (0,0) {kommunikációs\\kérdés és adat};
+\node[f] (1) at (90:\R) {\textbf{1. A helyzet megértése}\\cél, döntés, siker};
+\node[f] (2) at (30:\R) {\textbf{2. Az adatok megértése}\\forrás, minőség, korlát};
+\node[f] (3) at (-30:\R) {\textbf{3. Előkészítés}\\gyűjtés, tisztítás,\\címkézés};
+\node[f] (4) at (-90:\R) {\textbf{4. Modellezés}\\elemzés, szövegelemzés,\\előrejelzés};
+\node[f] (5) at (-150:\R) {\textbf{5. Értékelés}\\megbízható? válaszol\\a kérdésre?};
+\node[kiemeltdoboz=35mm, font=\footnotesize, minimum height=13mm] (6) at (150:\R) {\textbf{6. Bevezetés}\\riport, dashboard,\\új gyakorlat};
+\draw[nyil] (1) to[bend left=12] (2); \draw[nyil] (2) to[bend left=12] (3); \draw[nyil] (3) to[bend left=12] (4);
+\draw[nyil] (4) to[bend left=12] (5); \draw[nyil] (5) to[bend left=12] (6); \draw[nyil] (6) to[bend left=12] (1);
+\draw[nyilv] (2) -- (1); \draw[nyilv] (5) -- (k); \draw[nyilv] (k) -- (1);
+\node[felirat, align=left, anchor=west] at (4.9,-3.9) {szürke nyíl: visszalépés\\egy korábbi szakaszba};
+\end{tikzpicture}
+\end{document}

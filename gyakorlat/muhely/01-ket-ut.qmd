@@ -1,0 +1,91 @@
+# M1. Két út az adatelemzéshez: kód és prompt {#sec-m-ket-ut .unnumbered}
+
+::: {.cel}
+A műhely végére képes leszel
+
+- egy kommunikációs adatelemzési feladatot két úton megoldani: Colab-notebookban futó kóddal és nyelvi modellnek adott prompttal;
+- érvelni amellett, mikor melyik út a megfelelő (ismétlődés, adatmennyiség, adatvédelem, ellenőrizhetőség);
+- promptból elemzést, dashboardot és riportot készíttetni úgy, hogy a számolást kód végezze;
+- a gépi eredményt módszeresen ellenőrizni, mielőtt döntés épül rá.
+:::
+
+**Háttér:** a kézikönyv [15. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html#sec-szovegelemzes-ket-ut) (kontrollált modell vagy promptolt elemzés) és [16. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html#sec-meres-riport) (riport és dashboard promptból).
+
+A kommunikációs szakember két, egymást kiegészítő eszközt kap. Az egyik a **kontrollált modell**: egy előre megírt, lefuttatható kód, amely mindig ugyanúgy számol, megmutatja a lépéseit, és nagy adaton is olcsó. A másik a **promptolt nyelvi modell**: szavakban kapja a feladatot, néhány példából megérti, mit várunk, és percek alatt elemzést, ábrát, riportot készít. A műhely mindkettőt bemutatja ugyanazokon a feladatokon – és azt is, hogyan kerül az egyik a másikba: a prompt kódot írhat, amelyet a notebookban futtatunk, a notebook eredményét pedig a nyelvi modell segíthet érthető szöveggé formálni.
+
+![A két út a gyakorlatban. Mindkét út ugyanoda fut be: az eredményt ellenőrizni kell, mielőtt riport és döntés épül rá.](../abrak/gen/ket-ut-gyak.svg){#fig-ket-ut-gyak width=100%}
+
+## Mikor melyik?
+
+| Szempont | Kontrollált modell (Colab) | Promptolt nyelvi modell |
+|:--|:--|:--|
+| Ismétlődés | rendszeres mérés (heti, havi), összevethető idősor | egyszeri, feltáró kérdés |
+| Adatmennyiség | ezres, tízezres nagyságrend is olcsón | kisebb minta, vagy mintavétel |
+| Megismételhetőség | ugyanaz a kód ugyanazt adja | futásonként eltérhet; a promptot és a modellt rögzíteni kell |
+| Átláthatóság | a súlyok, a lépések megnézhetők | az indoklás szöveg, nem a tényleges működés |
+| Adatvédelem | helyben vagy saját környezetben fut | csak jóváhagyott környezetben, személyes adat nélkül |
+| Belépési küszöb | kódolvasás kell (de a notebook vezet) | szavakban megfogalmazható |
+| Kezdeti munka | címkézett tanítóadat kell | néhány jó minta elég |
+
+: A két út összevetése {#tbl-ket-ut}
+
+A kontrollált modell előnye tehát a **kontroll**: tudjuk, mit csinál, és ugyanúgy csinálja holnap is. A nyelvi modellek gyors fejlődése miatt azonban ma már a promptolt út is használható eredményt ad, különösen ha néhány kézzel kódolt mintát is mutatunk neki (*few-shot*). @gilardi2023 szerint egyes szövegbesorolási feladatokban a promptolt modell a crowdsourcing-kódolókat is felülmúlta – de a teljesítmény feladatonként erősen szórt. Ezért mindkét úton ugyanaz a szabály: **validálni kell**.
+
+## Promptból elemzés, dashboard, riport
+
+A mai csevegőfelületek többsége tud kódot futtatni és fájlt készíteni (a Claude elemző eszköze és artifactjai, a ChatGPT adatelemzője, a Gemini a Google Táblázatokban). Ez azt jelenti, hogy a nyelvi modell nem „fejben” számol – ha megkérjük, kódot ír és futtat. Ez a jó gyakorlat alapja.
+
+::: {.prompt title="Mintaprompt: feltáró elemzés egy exportból"}
+Csatoltam egy CSV-fájlt: [mi van benne, oszlopok jelentése]. A kérdésem: [kérdés], mert [milyen döntést támogat].
+
+1. Először írd le, mit látsz az adatban (sorok, időszak, hiányzó értékek), és kérdezz, ha valami nem egyértelmű.
+2. A számításokat kódban végezd, és a kódot mutasd meg.
+3. Készíts legfeljebb három ábrát, amely a kérdésre felel; mindegyik alá egy mondatos értelmezést.
+4. A végén külön sorold fel a feltevéseidet és azt, amit az adatból nem lehet megállapítani.
+Ne találj ki adatot, ami nincs a fájlban.
+:::
+
+::: {.prompt title="Mintaprompt: interaktív dashboard"}
+Ugyanebből az adatból készíts egyoldalas, böngészőben megnyitható HTML-dashboardot: felül négy mutatókártya ([mutatók, definícióval]), alatta időbeli vonaldiagram csatornánként, egy oszlopdiagram a csatornák összevetésére és egy szűrő az időszakra. Színek: #285780 (kék), #E07B39 (narancs); a szöveg és a háttér kontrasztja feleljen meg a WCAG 2.2 AA szintnek. A számításokat a dashboard ugyanabból a CSV-ből végezze, ne beégetett számokkal.
+:::
+
+::: {.prompt title="Mintaprompt: vezetői riport"}
+Az elemzés alapján írj egyoldalas vezetői riportot: (1) három mondatos összefoglaló; (2) a legfontosabb négy szám egy táblában, mindegyik mellett az előző időszak; (3) mi működött és mi nem, egy-egy bekezdésben; (4) két javasolt lépés. Minden számot abból a táblából vegyél, amelyet a kód kiszámolt; ha valamit nem lehet kiszámolni, írd meg. Hangnem: közvetlen, tárgyilagos, szakzsargon nélkül.
+:::
+
+## Az ellenőrzés hét kérdése
+
+1. **Az adat:** a modell ugyanazt az adatot látta-e, mint te (sorok száma, időszak)?
+2. **A definíciók:** úgy számolta-e a mutatókat, ahogy kérted (például összegek hányadosa, nem hányadosok átlaga)?
+3. **A számok:** legalább három kulcsszámot számolj vissza magad (táblázatkezelőben vagy a notebookban).
+4. **Az ábrák:** a tengelyek, mértékegységek, időszakok helyesek? Nem vágott-e le a modell kényelmetlen adatot?
+5. **Az értelmezés:** az állítások következnek-e a számokból, vagy a modell „általános tudásból” egészítette ki őket?
+6. **A hiányok:** jelezte-e, amit nem lehet megállapítani?
+7. **A megismételhetőség:** el van-e mentve a prompt, a modell neve, a dátum és a kód?
+
+::: {.hiba title="A szép dashboard csapdája"}
+A gépi dashboard gyakran meggyőzőbb, mint amennyire megbízható: tiszta színek, kerek számok, magabiztos szöveg. A vizuális minőség nem bizonyítja a számítás helyességét. Minél fontosabb a döntés, annál több számot kell visszaellenőrizni.
+:::
+
+## A műhely notebookjai
+
+| Notebook | Mit mutat meg | Gyakorlat |
+|:--|:--|:--|
+| [Szövegelemzés két úton](02-szovegelemzes-colab.qmd) | szótár, TF-IDF + logisztikus regresszió, few-shot prompt, huBERT | [15.](../laborok/15-sajtovisszhang.qmd) |
+| [Kampányriport és dashboard](03-riport-dashboard.qmd) | platformexportok, arányszámok, kiugró hetek, HTML-dashboard | [16.](../laborok/16-kpi-ab-teszt.qmd) |
+| [A/B teszt és előrejelzés](04-ab-teszt-elorejelzes.qmd) | konfidenciaintervallum, mintaméret, kukucskálás, bootstrap-sáv | [16.](../laborok/16-kpi-ab-teszt.qmd) |
+| [Ajánlórendszer](05-ajanlorendszer-colab.qmd) | tartalomalapú és együttműködésen alapuló szűrés, visszacsatolási hurok | [11.](../laborok/11-ajanlorendszer.qmd) |
+
+A notebookok megnyitásához nem kell semmit telepíteni: a Colab-link a böngészőben nyitja meg őket, egy Google-fiókkal futtathatók. A kód minden cellája magyar magyarázattal kezdődik; aki nem programoz, a cellákat sorban lefuttatva is végigkövetheti az elemzést, és a feladatcellákban – akár nyelvi modell segítségével – maga is módosíthatja a kódot ([C2. útmutató](../utmutatok/c2-vibe-coding.qmd)).
+
+::: {.onell}
+1. Mondj két helyzetet, amikor a kontrollált modell a jobb választás!
+2. Miért kell a nyelvi modelltől azt kérni, hogy kódban számoljon?
+3. Mit kell rögzíteni, hogy egy promptolt elemzés megismételhető legyen?
+
+::: {.megoldas}
+1. Például rendszeres, összevethető mérésnél (havi sajtóvisszhang), nagy adatmennyiségnél, és ha az adat nem kerülhet külső szolgáltatóhoz.
+2. Mert a nyelvi modell szöveggenerálással „számolva” tévedhet; a kód determinisztikusan számol, és a kód maga is ellenőrizhető.
+3. A promptot, a modell nevét és változatát, a dátumot, a bemeneti adatot és a futtatott kódot.
+:::
+:::

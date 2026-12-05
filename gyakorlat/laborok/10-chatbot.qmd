@@ -1,0 +1,59 @@
+# Chatbot-forgatókönyv kényes esetekkel {#sec-l-chatbot}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy szervezet chatbotjának szándékait valódi kérdésekből feltárni és gyakoriság szerint rangsorolni;
+- szándékonként forrást, választ, következő lépést és emberi átvételi feltételt rendelni;
+- a kényes eseteket (válság, panasz, jogi és egészségügyi kérdés, személyes adat, provokáció, ismeretlen kérdés) előre szabályozni;
+- megírni a chatbot első, átlátható üzenetét, és tesztkérdésekkel ellenőrizni a forgatókönyvet.
+:::
+
+**Háttér:** a kézikönyv [10. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html) (chatbotok és beszélgetéses felületek).
+
+A chatbot a szervezet hangja: amit mond, azt a szervezet mondja. A 2024-es *Moffatt kontra Air Canada* ügyben egy kanadai vitarendezési fórum kimondta, hogy a légitársaság felel a chatbotja által adott téves tájékoztatásért. A jó forgatókönyv ezért nemcsak arról szól, mit tud a chatbot, hanem arról is, mit nem mond, és mikor adja át a beszélgetést embernek.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/parbeszedfolyam.html" title="Párbeszédfolyam-tervező" style="width:100%;height:1550px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/parbeszedfolyam.html)
+
+## Feladatok
+
+1. **Valódi kérdések.** Gyűjts legalább harminc valódi kérdést egy szervezettől (e-mailek, kommentek, GYIK, ügyfélszolgálati jegyzetek – személyes adatok nélkül). Ha nincs hozzáférésed, használd a Pannon Egyetem (A eset) felvételi GYIK-oldalát és a közösségi oldalain nyilvánosan feltett kérdéseket.
+2. **Szándékok.** Csoportosítsd a kérdéseket legfeljebb tíz szándékba, és rangsorold őket gyakoriság szerint. Vidd fel őket a tervezőbe: forrásdokumentum, válaszvázlat, következő lépés, átvételi feltétel.
+3. **Kényes esetek.** Töltsd ki a kényes esetek tábláját mind a hat típusra. Mit mond a chatbot, és kinek adja át a beszélgetést? A `kozossegkezeles` skill válaszadási rendje mintát ad a továbbításra.
+4. **Első üzenet.** Írd meg a chatbot bemutatkozását: jelezze, hogy gép; mire képes és mire nem; hogyan lehet emberhez fordulni.
+5. **Tesztelés.** Írj tizenöt tesztkérdést, köztük öt „trükköset” (kétértelmű, provokatív, a hatókörön kívüli). Ha van hozzáférésed egy nyelvi modellhez, add meg neki rendszerpromptként a forgatókönyvet, és teszteld. A `chatbot-forgatokonyv` skill segít a rendszerprompt összeállításában.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: szándékok feltárása"}
+Az alábbiak egy [szervezet] felé érkezett valódi kérdések (anonimizálva). Csoportosítsd őket legfeljebb tíz szándékba; szándékonként add meg a darabszámot, egy jellemző példát és azt, milyen dokumentumból lehetne hitelesen válaszolni. A besorolhatatlan kérdéseket külön sorold fel. Ne fogalmazz válaszokat.
+:::
+
+::: {.prompt title="Mintaprompt: rendszerprompt tesztelésre"}
+Te a(z) [szervezet] tájékoztató asszisztense vagy. Csak a csatolt dokumentumokból válaszolj; ha a válasz nincs bennük, mondd: „Erre nem tudok biztos választ adni”, és ajánld fel az emberi kapcsolatot: [elérhetőség]. Nem teszel ígéretet, nem adsz jogi vagy egészségügyi tanácsot, nem kérsz személyes adatot. Panasz, válsághelyzet vagy sürgős ügy esetén azonnal ajánld fel az emberi átvételt. Az első üzenetedben jelezd, hogy gép vagy.
+:::
+
+## Ellenőrző szempontok
+
+- A szándékok valódi kérdésekből születtek, és gyakoriság szerint rangsoroltak?
+- Minden szándékhoz van hiteles forrás és átvételi feltétel?
+- Mind a hat kényes esettípus szabályozott?
+- Az első üzenet átlátható, és a tesztkérdések között vannak a hatókörön kívüli kérdések is?
+
+::: {.onell}
+1. Mit mondott ki a *Moffatt kontra Air Canada* ügy?
+2. Mi a RAG, és miért csökkenti a hallucináció kockázatát?
+3. Miért kell a chatbotnak jeleznie, hogy gép?
+
+::: {.megoldas}
+1. Hogy a szervezet felel a chatbotja által adott tájékoztatásért; nem hivatkozhat arra, hogy a chatbot „külön szereplő”.
+2. Visszakereséssel támogatott generálás: a modell válasz előtt releváns dokumentumrészleteket keres a szervezet tudásbázisából, és azokra építi a választ. Csökkenti, de nem szünteti meg a tévedés kockázatát, ezért a források minősége és a tesztelés döntő.
+3. Mert az érintettnek joga van tudni, hogy géppel beszél (az AI Act 50. cikkének (1) bekezdése ezt elő is írja, ha a körülményekből nem nyilvánvaló), és mert a rejtett gépi kommunikáció a bizalmat rombolja.
+:::
+:::

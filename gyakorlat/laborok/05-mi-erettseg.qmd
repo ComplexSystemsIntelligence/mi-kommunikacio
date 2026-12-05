@@ -1,0 +1,61 @@
+# Hol tart a csapat? MI-érettségi önértékelés {#sec-l-erettseg}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kommunikációs csapat MI-érettségét hét dimenzióban, bizonyítékokra építve felmérni;
+- a profil kiegyensúlyozatlanságát felismerni és értelmezni;
+- a profilból a kommunikációs célokhoz kötött, kis lépésekből álló fejlesztési javaslatot levezetni;
+- a felmérés korlátait (önbevallás, csoportnyomás, keretválasztás) tudatosan kezelni.
+:::
+
+**Háttér:** a kézikönyv [5. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/05-mi-erettseg.html) (MI-érettség: a MITRE, a Gartner és az OWASP AIMA keretének összevetése).
+
+Az érettségi modell nem rangsor, hanem tükör: azt mutatja meg, mely területeken tart előrébb a csapat, és hol marad le. Egy kommunikációs csapatban jellemző minta, hogy az eszközhasználat gyorsan halad, a szabályok, a közös tudásbázis és a mérés viszont lemarad. Ez a kiegyensúlyozatlanság a kockázat forrása.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/mi-erettseg.html" title="MI-érettségi önértékelő" style="width:100%;height:1500px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/mi-erettseg.html)
+
+Az alkalmazás a hét dimenziót (stratégia és cél; szervezet és felelősség; emberek és tudás; adatok és tudásbázis; eszközök és technológia; felelős használat; mérés és tanulás) ötfokú skálán értékelteti, minden értékhez bizonyítékot kér, és pókhálóábrán mutatja a profilt.
+
+## Feladatok
+
+1. **Mintaprofil.** Töltsd be a beépített példát (a Kovászház háromfős marketingcsapata, C eset). Melyik dimenzió lóg ki a profilból? Mi lehet a következménye?
+2. **Saját felmérés.** Válassz egy valódi csapatot (munkahely, diákszervezet, egyesület, egyetemi kommunikációs egység). Ha lehet, két-három taggal együtt töltsétek ki, mindenki előbb külön, azután közösen. Minden pontszámhoz írjatok bizonyítékot (dokumentum, gyakorlat, példa).
+3. **Eltérések.** Hol tértek el egymástól leginkább az egyéni értékelések? Mit mutat ez a csapat közös képéről?
+4. **Kiegyensúlyozatlanság.** Nevezd meg a profil két leggyengébb dimenzióját, és írd le, milyen kockázatot hordoz, ha az erős dimenziók tovább fejlődnek, a gyengék nem.
+5. **Következő lépések.** Fogalmazz meg legfeljebb három fejlesztési lépést. Mindegyik kapcsolódjon egy kommunikációs célhoz, legyen kicsi és érezhető, és legyen hozzá felelős és ellenőrzési mód. A `mi-erettseg-diagnozis` skill a profil alapján segít a javaslatok megfogalmazásában.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: a profil értelmezése"}
+Egy kommunikációs csapat MI-érettségi profilja (1–5): [dimenziók és pontok, bizonyítékokkal]. Értelmezd a profilt: melyik a legnagyobb kiegyensúlyozatlanság, és milyen kockázatot hordoz? Javasolj legfeljebb három következő lépést, amelyek a csapat kommunikációs céljaihoz ([célok]) kötődnek, kicsik és egy-két hónap alatt érezhetők. Ne javasolj új eszköz beszerzését, ha a gyenge pont nem az eszköz. Ahol a bizonyíték kevés a következtetéshez, jelezd.
+:::
+
+::: {.prompt title="Mintaprompt: kérdések a közös felméréshez"}
+Írj dimenziónként két-két beszélgetésindító kérdést egy kommunikációs csapat MI-érettségi műhelyéhez! A kérdések konkrét gyakorlatra kérdezzenek rá („Mikor használtad utoljára…, és ki nézte át?”), ne véleményre („Mennyire tartod fontosnak…”).
+:::
+
+## Ellenőrző szempontok
+
+- Minden pontszámhoz tartozik bizonyíték?
+- A felmérés több szerepkör nézőpontját tükrözi?
+- A javaslatok a profil gyenge pontjaira válaszolnak, és a kommunikációs célokhoz kötődnek?
+- A lépések kicsik, felelőshöz rendeltek, és ellenőrizhető az eredményük?
+
+::: {.onell}
+1. Miért többet mond a profil kiegyensúlyozatlansága, mint az átlagos szint?
+2. Mi a különbség a MITRE- és az OWASP AIMA-keret célja között?
+3. Miért fontos, hogy a csapattagok előbb külön értékeljenek?
+
+::: {.megoldas}
+1. Mert az átlag elfedheti, hogy egy terület (például az eszközhasználat) jóval előrébb jár, mint a hozzá szükséges szabályozás vagy mérés; ez a különbség okozza a gyakorlati kockázatokat.
+2. A MITRE-modell átfogó szervezeti érettséget mér több pillérben, vezetői párbeszéd és stratégia támogatására; az OWASP AIMA a felelős és biztonságos MI-használat részletes gyakorlataira összpontosít.
+3. Hogy elkerüljék a csoportnyomást és a horgonyhatást (az első kimondott szám befolyásolja a többit), és láthatóvá váljanak a valódi véleménykülönbségek.
+:::
+:::

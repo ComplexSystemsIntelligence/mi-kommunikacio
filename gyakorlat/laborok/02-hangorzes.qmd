@@ -1,0 +1,73 @@
+# A saját hang megőrzése: hangösszevetés és márkahang-útmutató {#sec-l-hang}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy ember által írt és egy gépi (vagy gépi segítséggel írt) szöveget egyszerű, mérhető stílusjegyek alapján összevetni;
+- felismerni a nagy nyelvi modellek tipikus, egységesítő fordulatait a magyar szövegekben;
+- egy választott szervezet számára rövid, használható márkahang-útmutatót készíteni példapárokkal és tiltólistával;
+- az útmutatót mintapéldaként (*few-shot*) beépíteni egy promptba, és ellenőrizni a hatását.
+:::
+
+**Háttér:** a kézikönyv [2. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html) (egységesedés és az egyediség megőrzése).
+
+A kísérletek szerint a nyelvi modellek a szövegeket egy közös, „átlagos” stílus felé húzzák: a segítséggel írt szövegek jobbak lehetnek, de egymáshoz is hasonlóbbak lesznek. Egy szervezet számára ez azt jelenti, hogy a hangja – amiről a közönsége felismeri – észrevétlenül elkophat. A gyakorlatban ezt a jelenséget mérhetővé teszed, majd ellenszert készítesz rá.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/hangosszevet.html" title="Hangösszevető" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/hangosszevet.html)
+
+A hangösszevető mondathosszt, szókincs-változatosságot, a tiltólistás kifejezések és a gépi szövegekre jellemző fordulatok előfordulását méri, és kiemeli őket a szövegben. A mutatók nem „gépidetektorok”: a gépi szöveg megbízható felismerésére ma nincs ilyen eszköz. Arra valók, hogy a hangbeli különbségekről konkrétan tudj beszélni.
+
+## Feladatok
+
+1. **Bemelegítés.** Töltsd be a beépített példapárt (a Kovászház pékség – C eset – két bemutatkozó szövege). Melyik mutatóban tér el leginkább a két szöveg? Egyetértesz-e a kiemelésekkel?
+2. **Saját pár.** Írj 150–200 szavas bemutatkozó szöveget egy általad jól ismert szervezetről (egyesület, munkahely, kedvenc kávézó) a saját hangodon, gép nélkül. Ezután kérd meg egy nyelvi modellt, hogy ugyanarról ugyanilyen terjedelemben írjon. Illeszd be mindkettőt, és hasonlítsd össze.
+3. **Tiltólista.** Gyűjts legalább tíz fordulatot, amely a gépi változatban szerepel, de a szervezet hangjától idegen (például „nem csupán…, hanem…”, „kulcsfontosságú”, „izgalmas utazás”). Vidd fel a tiltólistára, és nézd meg, hány találatot ad a két szövegben.
+4. **Márkahang-útmutató.** Készíts egyoldalas útmutatót a szervezetnek: három-négy hangvonás (mindegyiknél „ilyen, de nem ilyen” pár), szókincs és tiltólista, mondatszabályok, két-három példapár (kerülendő – helyette), hangnemskála (hivatalostól a játékosig, csatornánként).
+5. **Próba.** Add meg az útmutatót és a saját szövegedet mintaként egy nyelvi modellnek, és kérj új szöveget egy másik témáról. Mérd meg az eredményt a hangösszevetővel. Közelebb került a saját hangodhoz?
+
+A `hangorzo` skill ([skillkönyvtár](../projektek/skillkonyvtar.qmd)) ugyanezt a munkamenetet vezeti végig: útmutatóból és mintakorpuszból dolgozik, és minden változtatását indokolja.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: szöveg a saját hangon"}
+Feladat: írj 150 szavas posztot a(z) [szervezet] [téma] témájáról.
+
+Hang: kövesd szigorúan a csatolt márkahang-útmutatót. Az alábbi három szöveg a szervezet saját hangján íródott; a mondathosszt, a megszólítást és a szókincset ezekhez igazítsd, a tartalmukat ne vedd át.
+
+[minta 1] [minta 2] [minta 3]
+
+Tilos: a tiltólista kifejezései; felsorolásjelek; felkiáltójel egynél több.
+
+A végén külön sorban sorold fel, hol tértél el az útmutatótól, és miért.
+:::
+
+::: {.prompt title="Mintaprompt: hangelemzés"}
+Hasonlítsd össze az alábbi két szöveget hangnem, mondatszerkezet, szókincs és megszólítás szerint! Ne azt találgasd, melyiket írta gép; azt írd le, miben különbözik a két hang, konkrét idézetekkel. A végén javasolj három szabályt egy márkahang-útmutatóba, amely az A szöveg hangját őrizné meg.
+
+A: [szöveg] — B: [szöveg]
+:::
+
+## Ellenőrző szempontok
+
+- A saját szöveg valóban gép nélkül készült, és a két szöveg témája, terjedelme összevethető?
+- A tiltólista a szervezet hangjából indul ki, nem általános „MI-szavak” listája?
+- Az útmutató hangvonásai konkrétak, és mindegyikhez van példa?
+- A próba eredményét mérted, nem csak benyomás alapján ítélted meg?
+
+::: {.onell}
+1. Miért nem alkalmas a hangösszevető a gépi szöveg felismerésére?
+2. Mi a hangkorpusz, és miért kell csatornánként külön mintákat gyűjteni?
+3. Mit jelent a „tudatos eltérés” a hangőrzésben?
+
+::: {.megoldas}
+1. Mert a mérhető stílusjegyek (mondathossz, szókincs, fordulatok) emberi szövegben is előfordulnak, a gépi szöveg pedig utasítással könnyen eltéríthető tőlük; a kutatások szerint a gépi szöveg felismerése általánosan nem megbízható. A mutatók a hangbeli különbség leírására valók.
+2. A hangkorpusz a szervezet ember által írt, jellemző szövegeinek gyűjteménye, amelyet mintaként adunk a gépnek. Csatornánként más a műfaj és a hangnem (sajtóközlemény, TikTok-felirat, hírlevél), ezért egyetlen közös minta félrevezetné a modellt.
+3. Időnként olyan formát, szerkezetet vagy hangot választunk, amelyet a gép magától nem javasolna, hogy a kommunikáció ne olvadjon bele a gépi átlagba.
+:::
+:::

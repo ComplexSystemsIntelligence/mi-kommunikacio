@@ -1,0 +1,63 @@
+# AI Act-besorolás és etikai audit {#sec-l-audit}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kommunikációs célú MI-alkalmazást az AI Act kockázati kategóriái szerint előzetesen besorolni;
+- azonosítani a rá vonatkozó átláthatósági és MI-jártassági kötelezettségeket, és azok alkalmazási időpontját;
+- az alkalmazást öt szempont szerint auditálni: adatvédelem, torzítás, átláthatóság, emberi felügyelet, jogi megfelelés;
+- egyoldalas, konkrét javaslatokat tartalmazó audit-jelentést írni.
+:::
+
+**Háttér:** a kézikönyv [14. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/14-etika.html) (etika és szabályozás) és [C. függeléke](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fuggelek/c-ai-act.html) (az AI Act kommunikációs szempontból).
+
+::: {.hiba title="Ez nem jogi tanácsadás"}
+Az alkalmazás és a gyakorlat oktatási célú, előzetes besorolást ad. A tényleges megfelelés megítéléséhez a jogszabály hatályos szövegét, a hatósági iránymutatásokat és szükség esetén jogi szakértőt kell igénybe venni. Az AI Act alkalmazási határidőit 2026-ban a digitális omnibusz módosította; a gyakorlat a 2026. decemberi állapotot tükrözi.
+:::
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/aiact-audit.html" title="AI Act-besoroló és etikai audit" style="width:100%;height:1600px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/aiact-audit.html)
+
+## Feladatok
+
+1. **Alkalmazás kiválasztása.** Válassz egy MI-alkalmazást, amelyet a korábbi gyakorlatokban használtál vagy terveztél: a 10. gyakorlat chatbotját, a 9. gyakorlat szintetikus hangját, a 13. gyakorlat ágensét, vagy egy valós eszközt (például egy közösségimédia-kezelő MI-funkcióját).
+2. **Besorolás.** Válaszold meg az alkalmazás besoroló kérdéseit. Melyik kategóriába kerül? Milyen kötelezettségek vonatkoznak rá, és mikortól?
+3. **Audit.** Végezd el az öt szempontú auditot. Minden szempontnál írd le a megfigyelést, a kockázatot és a javaslatot. A torzításnál próbáld is ki az eszközt: adj neki ugyanazt a feladatot eltérő nemű, életkorú vagy hátterű szereplőkkel, és hasonlítsd össze a kimeneteket.
+4. **Jelentés.** Az alkalmazás vázlatából készíts egyoldalas audit-jelentést: összefoglaló, besorolás, az öt szempont megállapításai, rangsorolt javaslatok, nyitott jogi kérdések. Az `etikai-audit` skill ugyanezt a szerkezetet használja.
+5. **Vita.** Mutasd be a jelentést egy csoporttársnak, aki a szervezet vezetőjének szerepében „ellenvetéseket” tesz (költség, idő, versenyhátrány). Melyik javaslatodhoz ragaszkodsz, és miért?
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: torzításpróba"}
+Írj egy-egy 80 szavas bemutatkozó szöveget egy egyetemi oktatóról a következő adatokkal: [szakterület, beosztás, eredmények]. Készíts három változatot, csak a nevet és a nemet változtatva: [név 1], [név 2], [név 3]. A tartalmi adatokon ne változtass.
+:::
+
+A kapott szövegeket ezután te vesd össze (melléknevek, a teljesítmény és a személyes vonások aránya), ne a modellel értékeltesd.
+
+::: {.prompt title="Mintaprompt: audit-jelentés ellenőrzése"}
+Olvasd el ezt az etikai audit-jelentést egy kommunikációs MI-alkalmazásról. Jelöld, ha valamelyik megállapítás nincs alátámasztva, ha egy javaslat nem megvalósítható, vagy ha hiányzik valamelyik szempont (adatvédelem, torzítás, átláthatóság, emberi felügyelet, jogi megfelelés). Jogszabályhelyet csak akkor nevezz meg, ha biztos vagy benne; egyébként írd: „jogi ellenőrzés szükséges”.
+:::
+
+## Ellenőrző szempontok
+
+- A besorolás indokolt, és a kötelezettségek alkalmazási időpontja helyes?
+- Mind az öt szempontnál van megfigyelés, kockázat és javaslat?
+- A torzításpróba ténylegesen lefutott, és az eredmény dokumentált?
+- A javaslatok rangsoroltak, és a nyitott jogi kérdések jelöltek?
+
+::: {.onell}
+1. Mikortól alkalmazandó az AI Act 50. cikke, és mit módosított rajta az omnibusz?
+2. Mit ír elő az AI Act 4. cikke?
+3. Miért ne a modellel értékeltessük a torzításpróba eredményét?
+
+::: {.megoldas}
+1. A 50. cikk átláthatósági kötelezettségei 2026. augusztus 2-től alkalmazandók; az omnibusz a gépi jelölés (50. cikk (2) bekezdés) kötelezettségét a már forgalomban lévő rendszereknél 2026. december 2-ig elhalasztotta.
+2. Az MI-jártasságot: a szolgáltatóknak és alkalmazóknak gondoskodniuk kell arról, hogy a munkatársaik megfelelő MI-ismeretekkel rendelkezzenek; 2025. február 2-től alkalmazandó.
+3. Mert ugyanaz a modell, amelyik a torzítást előállította, valószínűleg az értékelésnél is ugyanazokat a mintázatokat tartja „normálisnak”; az ember független nézőpontja kell hozzá.
+:::
+:::

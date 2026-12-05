@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perszóna-kártya és perszóna-próba</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Perszóna-kártya és perszóna-próba</h1><p>MI a kommunikációban – 6. gyakorlat. Forrásolt perszóna-kártya és egy szöveg előtesztje a perszóna szemével.</p></header>
+<main>
+<div class="racs szeles"><div class="kartya"><h2>1. Perszóna-kártya</h2><div id="kartya"></div><button class="masodlagos" onclick="pelda()">példa: „Bence”</button> <button class="masodlagos" onclick="letolt('perszona.md',mdK(),'text/markdown;charset=utf-8')">kártya letöltése</button></div>
+<div class="kartya"><h2>2. Perszóna-próba</h2><label>A tesztelt szöveg (poszt, hír, hírlevél, kampányterv)</label><textarea id="szoveg"></textarea><div id="proba"></div>
+<button onclick="prompt_()">mintaprompt a gépi perszóna-próbához</button> <button class="masodlagos" onclick="letolt('perszona-proba.md',mdP(),'text/markdown;charset=utf-8')">próba letöltése</button><textarea id="pr" style="min-height:6rem" readonly></textarea></div></div>
+<div class="kartya figyelem"><h2>Figyelmeztetés</h2><p>A perszóna-próba <b>előteszt, nem kutatás</b>. A lényeges állításokat valódi célcsoporttal (interjú, gyors kérdőív, A/B-teszt) kell ellenőrizni. Személyes adat nem kerülhet a kártyára; a név kitalált.</p></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const M=[['nev','Név és egy mondatos jellemzés'],['helyzet','Élethelyzet'],['kerdesek','Célok és kérdések'],['akadaly','Akadályok'],['szakasz','Döntési szakasz'],['csatorna','Csatornák'],['mero','Mérőszám'],['forras','Források (soronként)'],['nyitott','Nyitott kérdések']];
+const Q=[['kinek','1. Kinek szól? (egy elsődleges perszóna)'],['mit','2. Melyik kérdésére felel a szöveg?'],['vissza','3. Mi tartja vissza? (hossz, hangnem, hiányzó adat)'],['hol','4. Hol éri el? (csatorna)'],['mer','5. Mit mérünk?'],['jav','Három konkrét javítás'],['ell','Mit kell valódi célcsoporttal ellenőrizni?']];
+let K=betolt('perszona')||{};let Pr=betolt('proba')||{};
+function rajz(){const k=$('kartya');k.innerHTML='';M.forEach(([n,c])=>k.append(el('label',{},c),(()=>{const t=el('textarea',{style:'min-height:2.6rem;font-family:inherit;font-size:.86rem',oninput:e=>{K[n]=e.target.value;ment('perszona',K);}});t.value=K[n]||'';return t;})()));
+ const p=$('proba');p.innerHTML='';Q.forEach(([n,c])=>p.append(el('label',{},c),(()=>{const t=el('input',{type:'text',oninput:e=>{Pr[n]=e.target.value;ment('proba',Pr);}});t.value=Pr[n]||'';return t;})()));$('szoveg').value=Pr.szoveg||'';}
+$('szoveg').oninput=e=>{Pr.szoveg=e.target.value;ment('proba',Pr);};
+function pelda(){K={nev:'Bence, 17–18 éves középiskolás, aki két-három egyetemet hasonlít össze',helyzet:'megyeszékhelyen él, érettségi előtt áll; a család anyagi lehetőségei közepesek',kerdesek:'Mit fogok dolgozni ezzel a diplomával? Milyen a hallgatói élet? Mennyibe kerül a kollégium?',akadaly:'hosszú, hivatalos szövegek; hiányzó konkrét adatok a kollégiumról',szakasz:'keresés (Hossler–Gallagher)',csatorna:'Instagram, TikTok, YouTube, nyílt nap',mero:'nyílt napi regisztráció',forras:'jelentkezői kérdőív (2025)\nnyílt napi kérdések gyűjteménye (2026)\nbeiratkozási önbevallás (2025)',nyitott:'Mennyire befolyásolják a szülei?'};ment('perszona',K);rajz();}
+function prompt_(){$('pr').value=`Az alábbi perszóna-kártya szemével véleményezd a csatolt szöveget a perszóna-próba öt lépése szerint (kinek szól, mit kérdez, mi tartja vissza, hol éri el, mit mérünk).\n- Csak a kártya állításaira támaszkodj; ha valamit a kártya alapján nem lehet eldönteni, írd: „a kártya alapján nem eldönthető”.\n- A végén adj három konkrét javítást, és sorold fel, mit kell valódi célcsoporttal ellenőrizni.\n\nKártya:\n${mdK()}\nSzöveg:\n${Pr.szoveg||'{{szöveg}}'}`;}
+function mdK(){return '# Perszóna-kártya\n\n'+M.map(([n,c])=>`**${c}:** ${(K[n]||'').replace(/\n/g,'; ')}`).join('\n\n')+'\n';}
+function mdP(){return '# Perszóna-próba\n\n**Szöveg:** '+(Pr.szoveg||'')+'\n\n'+Q.map(([n,c])=>`**${c}** ${Pr[n]||''}`).join('\n\n')+'\n';}
+rajz();
+</script></body></html>

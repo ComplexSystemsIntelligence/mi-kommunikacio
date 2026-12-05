@@ -1,0 +1,31 @@
+# Az AI Act kommunikációs vonatkozásai {#sec-aiact-fuggelek}
+
+Ez a függelék az EU MI-rendeletének (2024/1689/EU) azokat a rendelkezéseit foglalja össze, amelyek a kommunikációs munkát közvetlenül érintik, a 2026-os módosító rendelettel (*Digital Omnibus on AI*) együtt [@aiact2024; @omnibus2026]. Az összefoglaló a 2026. decemberi állapotot tükrözi. Nem jogi tanácsadás: a pontos követelményeket mindig a hatályos jogszabályszövegből, az Európai Bizottság iránymutatásaiból és szükség esetén jogász bevonásával kell megállapítani.
+
+## A legfontosabb rendelkezések {#sec-aiact-rendelkezesek}
+
+| Rendelkezés | Tartalom | Kommunikációs példa | Alkalmazandó |
+|:--|:--|:--|:--|
+| 4. cikk – MI-jártasság | A szolgáltatók és alkalmazók gondoskodnak munkatársaik megfelelő MI-jártasságáról. | A kommunikációs csapat képzése az alkalmazott MI-eszközökről és korlátaikról. | 2025. február 2. |
+| 5. cikk – Tiltott gyakorlatok | Tilos többek között a jelentős kárt okozó manipulatív technika, a sebezhetőség kihasználása, a munkahelyi és oktatási érzelemfelismerés. | Szorongásra építő célzás; érzelemfelismerő kamera egyetemi rendezvényen. | 2025. február 2. |
+| 50. cikk (1) – Interakció | A közvetlenül emberekkel kommunikáló rendszer jelzi, hogy gép, ha ez nem nyilvánvaló. | Az intézményi chatbot az első üzenetben közli, hogy gép. | 2026. augusztus 2. |
+| 50. cikk (2) – Gépi jelölés | A szintetikus tartalmat előállító rendszerek szolgáltatói gondoskodnak a kimenet géppel olvasható jelöléséről. | A képgenerátor szolgáltatója vízjelet vagy eredetadatot helyez el. | 2026. augusztus 2.; a korábban piacra került rendszereknél 2026. december 2. |
+| 50. cikk (3) – Érzelemfelismerés | Az érzelemfelismerő vagy biometrikus kategorizáló rendszer alkalmazója tájékoztatja az érintetteket. | Ha egy kiállításon ilyen rendszer működik, a látogatókat tájékoztatni kell. | 2026. augusztus 2. |
+| 50. cikk (4) – Deepfake és közérdekű szöveg | A deepfake-et és a közérdekű ügyekről tájékoztató gépi szöveget jelölni kell, kivéve ha a szöveg emberi felülvizsgálaton esett át, és valaki szerkesztői felelősséget vállal érte; művészi, szatirikus, fikciós műveknél enyhébb a kötelezettség. | Szintetikus hangú videó jelölése; gépi hírösszefoglaló jelölése, ha nincs szerkesztői felülvizsgálat. | 2026. augusztus 2. |
+| III. melléklet – Nagy kockázat | Például az oktatásban (felvétel, értékelés) és a foglalkoztatásban használt rendszerek. | Egyetemi felvételi döntést támogató MI (nem kommunikációs, de az intézményt érinti). | 2027. december 2. (a módosítás szerint) |
+
+: Az AI Act kommunikációt érintő főbb rendelkezései {#tbl-aiact-rendelkezesek}
+
+## Teendők egy kommunikációs szervezetben {#sec-aiact-teendok}
+
+1. **Leltár.** Gyűjtsd össze, milyen MI-eszközöket és -folyamatokat használ a csapat (szöveg, kép, hang, videó, chatbot, elemzés, ágens).
+2. **Besorolás.** Minden eszközt sorolj be a kockázati kategóriák szerint; a legtöbb kommunikációs alkalmazás az átláthatósági kötelezettségek vagy a minimális kockázat körébe esik.
+3. **Jelölési gyakorlat.** Alakíts ki egységes jelölési szabályt a chatbotokra, a szintetikus médiára és a gépi szövegekre, a szerkesztői felülvizsgálat rendjével együtt.
+4. **MI-jártasság.** Biztosíts képzést a csapatnak, és dokumentáld.
+5. **Tiltott gyakorlatok kizárása.** Rögzítsd, hogy a csapat nem alkalmaz manipulatív, sebezhetőségre építő technikákat és munkahelyi vagy oktatási érzelemfelismerést.
+6. **Szabályzat és felelős.** Írásos MI-szabályzat (a szervezeti szabályzatokkal összhangban) és kijelölt felelős.
+7. **Felülvizsgálat.** A szabályozás és az iránymutatások változását rendszeresen kövesd.
+
+::: {.kitekintes title="Hol tájékozódj?"}
+A rendelet és a módosító rendelet hivatalos szövege az EUR-Lexen érhető el. Az Európai Bizottság MI-hivatala iránymutatásokat, gyakori kérdéseket és magatartási kódexeket tesz közzé, köztük 2026 júliusában az 50. cikk alkalmazásáról szóló iránymutatást. A nemzeti felügyeleti hatóságok a tagállami végrehajtásért felelnek.
+:::

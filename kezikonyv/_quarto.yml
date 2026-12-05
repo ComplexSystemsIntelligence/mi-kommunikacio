@@ -1,0 +1,145 @@
+project:
+  type: book
+  output-dir: ../_site/kezikonyv
+  pre-render: ../_shared/scripts/prepare.py
+  post-render: ../_shared/scripts/postrender.py
+  resources:
+    - assets/fonts/*.woff2
+    - assets/logo/*
+
+book:
+  title: "MI a kommunikációban"
+  subtitle: "Kézikönyv – az adattudomány és a mesterséges intelligencia mint kommunikációs technika"
+  author: "Abonyi János"
+  date: "2026"
+  date-format: "YYYY"
+  publisher: "Pannon Egyetem"
+  publisher-place: "Veszprém"
+  description: "Nyílt hozzáférésű kézikönyv kommunikációs mesterszakos hallgatóknak és gyakorló kommunikátoroknak: MI-közvetített kommunikáció, egyediség és egységesedés, generatív keresők, információigény és MI-érettség, szintetikus perszónák, vizuális és szöveges alkotás, generatív média és deepfake, chatbotok, személyre szabás és meggyőzés, bevonás, ágensek, etika és szabályozás, szövegelemzés és mérés."
+  output-file: mi-a-kommunikacioban
+  site-url: https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/
+  repo-url: https://github.com/ComplexSystemsIntelligence/mi-kommunikacio
+  repo-subdir: kezikonyv
+  repo-actions: [edit, issue, source]
+  downloads: [pdf, epub]
+  search: true
+  open-graph: true
+  favicon: assets/logo/pe-favicon.png
+  cover-image: abrak/gen/borito.png
+  cover-image-alt: "A MI a kommunikációban kézikönyv borítója"
+  image: abrak/gen/borito.png
+  # Közös sorozatsáv: cím → a könyv nyitóoldala, a két kötet, jobbra a sorozat főoldala
+  navbar:
+    title: "MI a kommunikációban"
+    logo-href: https://complexsystemsintelligence.github.io/mi-kommunikacio/
+    left:
+      - text: "Kézikönyv"
+        href: index.qmd
+      - text: "Gyakorlati útmutató"
+        href: https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/
+    right:
+      - text: "Összes tankönyv"
+        href: https://complexsystemsintelligence.github.io/#textbooks
+  sidebar:
+    style: docked
+    logo: assets/logo/pe-cimer-nevjel-fekvo-kek.svg
+    logo-alt: "Pannon Egyetem"
+    logo-href: https://complexsystemsintelligence.github.io/mi-kommunikacio/
+    collapse-level: 1
+  page-navigation: true
+  page-footer:
+    left: "© 2026 Abonyi János · Pannon Egyetem · CC BY-NC-SA 4.0"
+    right: "[Gyakorlati útmutató](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/)"
+  chapters:
+    - index.qmd
+    - part: "I. rész – Kommunikáció az MI korában"
+      chapters:
+        - fejezetek/01-mi-kozvetitett-kommunikacio.qmd
+        - fejezetek/02-egyediseg.qmd
+        - fejezetek/03-uzenetek-gepen-at.qmd
+    - part: "II. rész – Információigény és szervezet"
+      chapters:
+        - fejezetek/04-informacioigeny.qmd
+        - fejezetek/05-mi-erettseg.qmd
+    - part: "III. rész – Közönség"
+      chapters:
+        - fejezetek/06-perszonak.qmd
+    - part: "IV. rész – Közös alkotás"
+      chapters:
+        - fejezetek/07-vizualis.qmd
+        - fejezetek/08-szovegiras.qmd
+        - fejezetek/09-generativ-media.qmd
+        - fejezetek/10-chatbotok.qmd
+    - part: "V. rész – Bevonás és meggyőzés"
+      chapters:
+        - fejezetek/11-szemelyre-szabas.qmd
+        - fejezetek/12-bevonas.qmd
+    - part: "VI. rész – Autonómia és felelősség"
+      chapters:
+        - fejezetek/13-agensek.qmd
+        - fejezetek/14-etika.qmd
+    - part: "VII. rész – Adattudomány a kommunikátor kezében"
+      chapters:
+        - fejezetek/15-szovegelemzes.qmd
+        - fejezetek/16-meres.qmd
+    - part: "Zárás"
+      chapters:
+        - fejezetek/17-jovo.qmd
+    - irodalom.qmd
+  appendices:
+    - fuggelek/a-esetek.qmd
+    - fuggelek/b-fogalomtar.qmd
+    - fuggelek/c-ai-act.qmd
+    - fuggelek/d-mab-lefedettseg.qmd
+
+lang: hu
+language: ../_shared/_language-hu.yml
+bibliography: ../_shared/references.bib
+link-citations: true
+crossref:
+  chapters: true
+number-sections: true
+filters:
+  - ../_shared/filters/dobozok.lua
+  - ../_shared/filters/kepformatum.lua
+  # a programokat indító és a külső hivatkozások új böngészőlapon nyílnak meg
+  - path: ../_shared/filters/uj-lap.lua
+    at: post-render
+
+format:
+  html:
+    theme:
+      light: [cosmo, ../_shared/pe.scss, ../_shared/sorozat.scss]
+    toc: true
+    toc-depth: 3
+    toc-title: "Ezen az oldalon"
+    number-depth: 3
+    fig-align: center
+    code-copy: true
+    smooth-scroll: true
+    citations-hover: true
+    footnotes-hover: true
+    reference-location: margin
+    lightbox: false
+    html-math-method: mathjax
+  pdf:
+    documentclass: scrbook
+    classoption: [paper=b5, fontsize=10.5pt, open=any, headings=standardclasses]
+    pdf-engine: xelatex
+    geometry: [top=22mm, bottom=24mm, inner=20mm, outer=20mm]
+    toc: true
+    toc-depth: 1
+    number-depth: 3
+    fig-pos: "htbp"
+    include-in-header:
+      - text: |
+          \def\peweb{https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/}
+          \def\peboritofajl{abrak/gen/borito.pdf}
+          \def\pekotet{Kézikönyv}
+      - ../_shared/latex/preamble.tex
+    colorlinks: true
+    keep-tex: false
+  epub:
+    css: ../_shared/epub.css
+    toc: true
+    toc-depth: 2

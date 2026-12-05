@@ -1,0 +1,55 @@
+# Skillkönyvtár {#sec-skillek .unnumbered}
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- elmagyarázni, mi a skill, és miben különbözik a prompttól és a projektutasítástól;
+- telepíteni és a saját szervezetedre szabni a könyvtár skilljeit;
+- egy ismétlődő kommunikációs munkából saját skillt készíteni, kipróbálni és karbantartani.
+:::
+
+A **skill** egy ismétlődő munka leírt módszere: egy mappa, benne egy `SKILL.md` fájl (név, leírás, lépések, szabályok) és kiegészítő anyagok (`references/`: mezők, példák, a szervezet saját szabályai). A modell a skill rövid leírását mindig látja, a teljes tartalmát pedig akkor tölti be, ha a felhasználó kérése illik hozzá. A prompt egyszeri kérés; a projektutasítás egy projekt minden beszélgetésére vonatkozik; a skill viszont egy *munkafajta* tudása, amely bármely beszélgetésben előhívható, és csapatszinten megosztható. A formátumot az Anthropic vezette be a Claude-hoz, és ma más eszközök (például a ChatGPT üzleti változatai és több kódolóasszisztens) is fogadnak hasonló felépítésű skilleket.
+
+![Egy skill felépítése és útja: mappa, tömörítés, telepítés, használat, majd a tapasztalatok alapján új verzió.](../abrak/gen/skill-anatomia.svg){#fig-skill width=100%}
+
+## A könyvtár
+
+A könyvtár 27 skillt tartalmaz. Tizenhárom a Pannon Egyetem Médiaszerkesztősége számára készült minta-skillek általánosított változata ([esettanulmány](esettanulmany.qmd)): a szervezetspecifikus tartalmak helyén **KITÖLTENDŐ** jelölésű referenciafájlok állnak. Tizennégy a gyakorlatokhoz készült új skill. Mindegyik ugyanazokat a közös szabályokat követi: forrásból dolgozik, a hiányt jelzi, nem publikál, személyes adatot nem kezel, és jelöli a bizonytalanságot.
+
+**Az összes skill egy csomagban:** [mi-kommunikacio-skillek.zip](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/skillek/zip/mi-kommunikacio-skillek.zip) · **Forrás:** [a tároló `gyakorlat/skillek` mappája](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/gyakorlat/skillek)
+
+{{< include ../skillek/_tabla.md >}}
+
+: A skillkönyvtár {#tbl-skillek}
+
+## Telepítés
+
+**Claude (web és asztali alkalmazás).** A beállításokban legyen bekapcsolva a kódfuttatás és a fájlkészítés (szervezeti fióknál az adminisztrátor engedélyezi a skilleket). Ezután a skillek kezelésénél (*Customize → Skills*) a „skill feltöltése” lehetőséggel válaszd ki a skill ZIP-fájlját, majd kapcsold be. Szervezeti fióknál az adminisztrátor a skillt az egész csapatnak kioszthatja, így mindenki ugyanazt a verziót használja.
+
+**Claude Code.** Másold a skill mappáját a `~/.claude/skills/` (személyes) vagy a projekt `.claude/skills/` (csapat) mappájába.
+
+**Más eszközök.** Több szolgáltató üzleti változata hasonló formátumú skilleket fogad; a feltöltés módját az adott eszköz súgója írja le. Ha az eszköz nem kezel skillt, a `SKILL.md` tartalma projektutasításként vagy promptként is használható.
+
+**Testreszabás.** Telepítés előtt töltsd ki a `references/` mappa KITÖLTENDŐ fájljait a szervezet jóváhagyott anyagaival (márkahang, perszónák, arculati kivonat, válaszadási rend, mutatók). Módosítás után a skill *mappáját* tömörítsd újra: a ZIP gyökerében a mappa legyen, benne a `SKILL.md`. Bizalmas anyagot ne másolj a skillbe; hivatkozz rá, és a skillt csak jóváhagyott intézményi környezetben használd.
+
+## Saját skill készítése
+
+1. **Igény.** Melyik munka ismétlődik hetente, és melyik okoz egyenetlen minőséget? (Például posztok átírása csatornákra, riport, válasz kommentekre.)
+2. **Váz.** Írd le: név; leírás (mit csinál, és *mikor* kell használni – a modell ez alapján dönt); lépések; szabályok; kimenet formája; references-fájlok.
+3. **Próba három esettel:** egy tipikus, egy határeset, és egy olyan kérés, amelyre a skillnek *nem* szabad elindulnia. Vesd össze az eredményt a kézi munkával.
+4. **Átnézés.** Két kolléga és a skill gazdája; javítás.
+5. **Verzió.** Verziószám és dátum a `SKILL.md` végén, változásnapló, egy közös helyen tárolva.
+6. **Tanulság.** A hibák és ötletek a következő verzióba kerülnek; a skilleket is rendszeresen át kell nézni, ahogyan a csatornákat.
+
+::: {.prompt title="Mintaprompt: skillváz egy ismétlődő munkából"}
+Hetente ezt a munkát végzem: [leírás, két-három valódi példa bemenettel és jó kimenettel]. Készíts belőle skillvázat: (1) név kisbetűvel, kötőjellel; (2) legfeljebb 300 karakteres leírás, amely megmondja, mit csinál és milyen kéréseknél kell használni; (3) számozott lépések; (4) szabályok (forráshoz kötés, hiányjelzés, tiltások); (5) a kimenet formája; (6) milyen references-fájlok kellenek, és mi legyen bennük. Ne találj ki szervezeti szabályt: ahol hiányzik, írd „KITÖLTENDŐ”.
+:::
+
+## Hat játékszabály közös skillekhez
+
+1. **Forrásból dolgozik:** tényt nem talál ki; ami hiányzik, azt jelzi.
+2. **Ember hagy jóvá:** automatikusan semmi nem jelenik meg.
+3. **Egy skill, egy gazda:** verzió és változásnapló.
+4. **Nincs titok a csomagban:** kulcs, jelszó, személyes adat nem kerül bele.
+5. **Közös háttérre épül:** arculat, stratégia, perszónák – hivatkozással.
+6. **Rendszeres áttekintés:** a skilleket is felülvizsgáljuk.

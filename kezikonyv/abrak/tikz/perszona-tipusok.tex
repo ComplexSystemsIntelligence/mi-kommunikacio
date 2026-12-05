@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[nyil] (0,0) -- (14.5,0) node[below left, font=\footnotesize] {adatalap, megbízhatóság};
+\draw[nyil] (0,0) -- (0,4.4) node[above right, font=\footnotesize] {megszólaltathatóság};
+\node[szurkedoboz=34mm, font=\footnotesize, minimum height=17mm] at (2.6,1.4) {\textbf{intuitív perszóna}\\a csapat tapasztalata\\és feltevései; gyors,\\de előítéletes lehet};
+\node[doboz=34mm, font=\footnotesize, minimum height=17mm] at (10.6,1.4) {\textbf{adatvezérelt perszóna}\\kérdőív, interjú,\\analitika; forrásolt,\\karbantartott};
+\node[pirosdoboz=34mm, font=\footnotesize, minimum height=17mm] at (2.6,3.5) {\textbf{szintetikus perszóna\\adatalap nélkül}\\a modell „hangja”;\\félrevezető lehet};
+\node[zolddoboz=34mm, font=\footnotesize, minimum height=17mm] at (10.6,3.5) {\textbf{szintetikus perszóna\\adatvezérelt alapon}\\előtesztre alkalmas;\\valódi ellenőrzés kell};
+\draw[nyilv, szaggatott] (4.5,3.5) -- node[above, font=\scriptsize, text=peSzurke] {a megbízhatóság az adatalapból jön} (8.6,3.5);
+\end{tikzpicture}
+\end{document}

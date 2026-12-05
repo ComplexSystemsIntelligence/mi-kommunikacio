@@ -1,0 +1,168 @@
+# Etika, szabályozás és dezinformáció {#sec-etika}
+
+![](../abrak/gen/terkep-14.svg){width=100%}
+
+A könyv minden fejezetében felmerültek etikai kérdések: a gépi szöveg jelölése, a hang egységesedése, a szintetikus perszónák torzításai, a deepfake, a chatbotért viselt felelősség, a manipulatív személyre szabás, az érzelemfelismerés, az ágensek felügyelete. Az etika ebben a könyvben nem külön blokk, hanem minden témába beépített reflexió. Ez a fejezet ezeket a szálakat fogja össze három irányból. Először az MI-etika elveit tekinti át, amelyek a döntésekhez közös nyelvet adnak. Utána a szabályozást, elsősorban az EU MI-rendeletét és az adatvédelmi rendeletet, amelyek a kötelező kereteket rögzítik. Végül a dezinformációt, amely a kommunikátor felelősségének talán legfontosabb terepe. A fejezet végén egy gyakorlati eszköz, az etikai audit áll.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- ismertetni az MI-etika fő elveit, és alkalmazni őket kommunikációs helyzetekre;
+- bemutatni az EU MI-rendeletének kockázatalapú szerkezetét, alkalmazási ütemtervét és a kommunikációs szervezeteket érintő kötelezettségeit;
+- felismerni az algoritmikus torzítás forrásait és megjelenési formáit a kommunikációban;
+- leírni a dezinformáció terjedésének mintázatait és a kommunikátor eszközeit ellene;
+- etikai auditot végezni egy MI-alapú kommunikációs alkalmazáson.
+:::
+
+## Az MI-etika elvei {#sec-etika-elvek}
+
+Az elmúlt évtizedben számos szervezet fogalmazott meg MI-etikai elveket. Floridi és Cowls ezeket elemezve öt alapelvbe sűrítette a közös magot [@floridi2019]. Négy közülük a bioetikából ismert: a **jótékonyság** (az MI szolgálja az emberek és a társadalom jólétét), az **ártalommentesség** (ne okozzon kárt, védje a magánszférát és a biztonságot), az **autonómia** (őrizze meg az emberek döntési szabadságát) és az **igazságosság** (ne diszkrimináljon, ossza el méltányosan az előnyöket és a terheket). Az ötödik, új elv a **megmagyarázhatóság**: az érthetőség és az elszámoltathatóság, vagyis az, hogy tudjuk, hogyan működik a rendszer, és ki felel érte.
+
+A kommunikációban az elvek konkrét kérdésekké fordíthatók:
+
+| Elv | Kommunikációs kérdés |
+|:--|:--|
+| Jótékonyság | Szolgálja-e az MI-használat a közönség valódi érdekét és a szervezet küldetését? |
+| Ártalommentesség | Okozhat-e kárt (félretájékoztatás, adatvédelmi sérelem, sértő tartalom)? |
+| Autonómia | Tiszteletben tartja-e a közönség döntési szabadságát, vagy manipulál? |
+| Igazságosság | Torzít-e csoportok szerint, kizár-e valakit? |
+| Megmagyarázhatóság | Tudja-e a közönség, hogy MI vesz részt a kommunikációban, és tudjuk-e, ki felel érte? |
+
+: Az MI-etika öt alapelve kommunikációs kérdésekként {#tbl-etika-elvek}
+
+## Szabályozás {#sec-etika-szabalyozas}
+
+### Az EU MI-rendelete {#sec-etika-aiact}
+
+Az EU MI-rendelete (2024/1689/EU, a továbbiakban: AI Act) a világ első átfogó MI-szabályozása [@aiact2024]. Kockázatalapú: a kötelezettségek szigorúsága az MI-rendszer felhasználásával járó kockázattól függ ([-@fig-aiact-piramis]. ábra).
+
+![Az EU MI-rendeletének kockázatalapú szerkezete. A tiltott gyakorlatoktól a minimális kockázatú rendszerekig a kötelezettségek a kockázattal arányosak; az általános célú MI-modellekre külön szabályok vonatkoznak.](../abrak/gen/aiact-piramis.svg){#fig-aiact-piramis width=86%}
+
+1. **Tiltott gyakorlatok:** például a tudatalatti vagy szándékosan manipulatív technikák, amelyek jelentős kárt okoznak; a sebezhető csoportok kihasználása; a társadalmi pontozás; az érzelemfelismerés munkahelyen és oktatási intézményben (egészségügyi és biztonsági kivétellel).
+2. **Nagy kockázatú rendszerek:** például az oktatásban (felvételi, értékelés), a foglalkoztatásban és a közszolgáltatásokhoz való hozzáférésben használt rendszerek. Ezekre szigorú követelmények vonatkoznak: kockázatkezelés, adatminőség, dokumentáció, emberi felügyelet, pontosság.
+3. **Átláthatósági kötelezettségek:** a chatbotok, a szintetikus tartalmat előállító rendszerek, az érzelemfelismerés és a deepfake-ek jelölése (50. cikk, [-@sec-generativ-media]. fejezet).
+4. **Minimális kockázat:** a legtöbb MI-alkalmazás (például a helyesírás-javítás vagy a spamszűrés), amelyre nincs külön kötelezettség.
+
+Az **általános célú MI-modellek** (például a nagy nyelvi modellek) szolgáltatóira külön szabályok vonatkoznak: dokumentáció, a szerzői jogi szabályok tiszteletben tartása, és a rendszerszintű kockázatot jelentő modelleknél további kötelezettségek.
+
+A rendelet szakaszosan lép alkalmazásba. A kommunikációs szervezetek szempontjából a legfontosabb időpontok:
+
+| Időpont | Mi lépett vagy lép alkalmazásba? |
+|:--|:--|
+| 2024. augusztus 1. | A rendelet hatályba lépett. |
+| 2025. február 2. | A tiltott gyakorlatok tilalma és az **MI-jártassági kötelezettség** (4. cikk): az MI-rendszereket alkalmazó szervezeteknek gondoskodniuk kell arról, hogy munkatársaik megfelelő MI-jártassággal rendelkezzenek. |
+| 2025. augusztus 2. | Az általános célú MI-modellekre vonatkozó szabályok. |
+| 2026. augusztus 2. | Az átláthatósági kötelezettségek (50. cikk) és a rendelet általános alkalmazása; a felügyeleti és végrehajtási rendelkezések. |
+| 2026. december 2. | A 2026. augusztus előtt piacra került generatív rendszerek gépi jelölési kötelezettségének határideje (50. cikk (2) bekezdés, a módosító rendelet szerint). |
+| 2027. december 2. | Az önálló (III. melléklet szerinti) nagy kockázatú rendszerekre vonatkozó követelmények (a módosító rendelet szerinti új határidő). |
+
+: Az AI Act alkalmazásának főbb időpontjai a 2026-os módosítással {#tbl-aiact-utemterv}
+
+A 2026-ban elfogadott módosító rendelet (*Digital Omnibus on AI*) a nagy kockázatú rendszerekre vonatkozó követelmények alkalmazását későbbre tolta, az átláthatósági kötelezettségeket azonban lényegében érintetlenül hagyta [@omnibus2026]. A részletes összefoglalót és a kommunikációs szervezetek teendőinek listáját a C. függelék tartalmazza.
+
+::: {.kitekintes title="MI-jártasság mint kötelezettség"}
+Az AI Act 4. cikke szerint az MI-rendszerek szolgáltatóinak és alkalmazóinak meg kell tenniük a szükséges intézkedéseket annak érdekében, hogy munkatársaik és a nevükben eljáró személyek megfelelő MI-jártassággal rendelkezzenek, figyelembe véve tudásukat, tapasztalatukat, képzettségüket és az alkalmazás körülményeit [@aiact2024]. Egy kommunikációs csapat számára ez azt jelenti, hogy az MI-eszközök bevezetése képzés nélkül nemcsak szakmai, hanem jogi hiányosság is lehet. Ez a tantárgy és ez a könyv maga is az MI-jártasság fejlesztését szolgálja.
+:::
+
+### Adatvédelem {#sec-etika-gdpr}
+
+Az általános adatvédelmi rendelet (GDPR) minden olyan MI-használatra vonatkozik, amely személyes adatot érint [@gdpr2016]. A kommunikációs munkában ez gyakoribb, mint gondolnánk: kommentek elemzése, levelek összefoglalása, perszónák építése, személyre szabott kampányok, chatbotok naplói. A legfontosabb szabályok:
+
+- **jogalap:** minden adatkezeléshez kell jogalap (például hozzájárulás vagy jogos érdek);
+- **célhoz kötöttség és adattakarékosság:** csak a cél eléréséhez szükséges adatot szabad kezelni;
+- **tájékoztatás:** az érintetteket tájékoztatni kell az adatkezelésről, a profilalkotásról is;
+- **adatfeldolgozó:** ha külső MI-szolgáltatás dolgozza fel a személyes adatokat, adatfeldolgozási szerződés kell, és tisztázni kell, hogy a szolgáltató felhasználja-e az adatokat a modelljei tanítására;
+- **érzékeny adatok:** egészségi, vallási, politikai és hasonló adatok kezelése szigorúbb feltételekhez kötött.
+
+A gyakorlati szabály egyszerű: **személyes adat nem kerülhet olyan MI-eszközbe, amelyet a szervezet nem hagyott jóvá erre a célra.** Ha egy kommentgyűjteményt vagy egy levelezést kell elemezni, előbb anonimizálni kell, vagy a szervezet által jóváhagyott, megfelelő adatvédelmi garanciákkal rendelkező eszközt kell használni.
+
+::: {.eset eset="A" title="A – Intézményi szabályozás"}
+A Pannon Egyetemen rektori utasítás szabályozza az MI-alapú rendszerek használatát a tanulásban, az oktatásban és a kutatásban. A tantárgy minden feladata ehhez igazodik: az MI-vel készült tartalmat jelölni kell, és minden feladatban elvárás a kritikai reflexió az eszközök korlátairól, torzításairól és etikai vonatkozásairól. A szerkesztőség kommunikációs munkájában ugyanezek az elvek érvényesek, kiegészítve a jelölés, az ellenőrzés és az adatvédelem szerkesztőségi szabályaival.
+:::
+
+## Algoritmikus torzítás {#sec-etika-torzitas}
+
+Az **algoritmikus torzítás** azt jelenti, hogy egy MI-rendszer szisztematikusan eltérő, méltánytalan eredményt ad különböző csoportokra. Broussard könyve sok példán mutatja be, hogyan épülnek be a faji, nemi és fogyatékossággal kapcsolatos előítéletek a technológiába. Szerinte ezek nem egyszerű „hibák”, amelyeket egy javítással el lehet tüntetni, hanem a társadalmi egyenlőtlenségek technológiai tükröződései [@broussard2023]. Bender és munkatársai a nagy nyelvi modellek esetében arra figyelmeztettek, hogy a hatalmas, válogatás nélkül gyűjtött tanítóadatok a domináns nézőpontokat felülreprezentálják, és a modellek ezeket a torzításokat felerősítve adhatják vissza [@bender2021].
+
+A kommunikációban a torzítás több formában jelenik meg:
+
+- **reprezentációs torzítás:** sztereotip képek és szövegek (a „professzor” mindig idős férfi, a „nővér” mindig nő, [-@sec-vizualis]. fejezet);
+- **kulturális torzítás:** a nyugati, angol nyelvű minta túlsúlya ([-@sec-egyediseg]. fejezet);
+- **elérési torzítás:** az ajánlórendszerek és a célzás egyes csoportokat jobban elérnek, mint másokat ([-@sec-szemelyre-szabas]. fejezet);
+- **minőségi torzítás:** a gépi elemzés (például a hangulatelemzés) egyes csoportok nyelvhasználatánál (szleng, nyelvjárás, nem anyanyelvi szöveg) pontatlanabb ([-@sec-szovegelemzes]. fejezet).
+
+A torzítás felismerése és kezelése a kommunikátor feladata is: sokszínű példák kérése a promptokban, a kimenetek csoportok szerinti ellenőrzése, a közönség sokszínűségének figyelembevétele a mérésben, és a torzítás nyílt elismerése, ha előfordul.
+
+## Dezinformáció és a kommunikátor felelőssége {#sec-etika-dezinformacio}
+
+A generatív MI olcsóbbá és tömegesebbé teszi a hamis tartalmak előállítását. Vosoughi, Roy és Aral több mint egy évtizednyi közösségi médiás adat elemzésével kimutatták, hogy a hamis hírek gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak, és ebben az emberi megosztási döntések szerepe nagyobb, mint az automatizált fiókoké [@vosoughi2018]. A hamis hírek újszerűbbnek tűnnek, és erősebb érzelmi reakciót váltanak ki.
+
+A kommunikátornak három szerepe van a dezinformációval szemben.
+
+1. **Nem terjeszt.** Minden tényállítást ellenőriz, a gépi szöveget is ([-@sec-szovegiras]. fejezet), és nem tesz közzé ellenőrizetlen tartalmat, akkor sem, ha az a szervezet érdekét szolgálná.
+2. **Védekezik.** Felkészül a szervezetet érő dezinformációra és hamisításra, válságtervvel ([-@sec-generativ-media]. fejezet).
+3. **Erősít.** Hozzájárul a közönség ellenálló képességéhez. Roozenbeek és munkatársai kimutatták, hogy a manipulációs technikákat bemutató rövid „oltóvideók” (*prebunking*) javították az emberek képességét a félrevezető tartalmak felismerésére, egy nagy videómegosztó platformon végzett terepkísérletben is [@roozenbeek2022]. Az MI ugyanakkor a jó oldalon is használható: Costello és munkatársai kísérletében a személyre szabott, bizonyítékokon alapuló gépi párbeszéd tartósan csökkentette az összeesküvés-elméletekben való hitet [@costello2024].
+
+## Az etikai audit {#sec-etika-audit}
+
+Az etikai audit egy MI-alapú kommunikációs alkalmazás (eszköz, folyamat, kampány) módszeres vizsgálata öt szempont szerint. Az eredmény egy rövid audit-jelentés, amely a kockázatokat és a javasolt intézkedéseket tartalmazza.
+
+1. **Adatvédelem:** milyen személyes adatot kezel, milyen jogalappal, ki fér hozzá, felhasználja-e a szolgáltató a tanításhoz?
+2. **Algoritmikus torzítás:** torzíthat-e csoportok szerint? Ellenőriztük-e?
+3. **Átláthatóság:** tudja-e a közönség, hogy MI vesz részt a kommunikációban? Jelöljük-e?
+4. **Emberi felügyelet:** ki ellenőrzi, ki hagyja jóvá, ki felel? Van-e lehetőség emberi beavatkozásra?
+5. **Jogi megfelelés:** melyik AI Act-kategóriába tartozik? Teljesülnek-e a rá vonatkozó kötelezettségek (különösen az 50. cikk)? Megfelel-e a szervezeti szabályzatnak?
+
+::: {.eset eset="B" title="B – A programajánló auditja"}
+A fesztivál stábja a személyre szabott programajánlót ([-@sec-szemelyre-szabas]. fejezet) auditálja. Adatvédelem: a látogató csak a műfaji érdeklődését adja meg, nevet és e-mail-címet nem; a böngészőben tárolt adat nem jut el a szerverre. Torzítás: a népszerűségi torzítást a „felfedező” ajánlás ellensúlyozza. Átláthatóság: az ajánló felett egy mondat magyarázza, hogyan működik. Emberi felügyelet: a stáb a fesztivál előtt ellenőrzi az ajánlásokat. Jogi megfelelés: minimális kockázatú rendszer, külön kötelezettség nélkül. Az audit egy javaslattal zárul: az ajánló magyarázatát egyszerűbben kell megfogalmazni, mert a tesztelők közül többen nem értették.
+:::
+
+::: {.osszefoglalo}
+**Az etikai mérlegelés módszere egy mondatban:** az öt elvet fordítsd konkrét kérdésekké, ismerd a kötelező kereteket (AI Act, GDPR, szervezeti szabályzat), és minden MI-alkalmazást auditálj öt szempont szerint.
+
+1. **Elvek:** jótékonyság, ártalommentesség, autonómia, igazságosság, megmagyarázhatóság.
+2. **AI Act:** kockázati kategória, átláthatósági kötelezettségek, MI-jártasság, ütemterv.
+3. **GDPR:** jogalap, adattakarékosság, tájékoztatás, adatfeldolgozó, érzékeny adatok.
+4. **Torzítás:** reprezentációs, kulturális, elérési, minőségi.
+5. **Dezinformáció:** nem terjeszt, védekezik, erősít.
+6. **Audit:** adatvédelem, torzítás, átláthatóság, emberi felügyelet, jogi megfelelés.
+:::
+
+::: {.vita}
+1. Elegendő-e az MI-etikai elvek betartása, ha a szabályozás nem követeli meg? Vagy fordítva: elegendő-e a szabályozás betartása etikai mérlegelés nélkül?
+2. A tiltott gyakorlatok között szerepel a manipulatív technika, amely „jelentős kárt” okoz. Hol kezdődik a jelentős kár a kommunikációban?
+3. Felelős-e egy kommunikációs szakember azért, ha a munkája során használt MI-eszköz torzít, de erről nem tudott?
+4. A dezinformáció elleni küzdelemben a gép a probléma része és a megoldás része is lehet. Melyik oldal erősebb ma?
+:::
+
+::: {.kutatas}
+1. Milyen MI-szabályzattal rendelkeznek a magyar egyetemek és közintézmények, és mennyiben fedik le az AI Act kommunikációt érintő kötelezettségeit? *(Dokumentumelemzés.)*
+2. Mennyire ismerik a magyar kommunikációs szakemberek az AI Act átláthatósági kötelezettségeit és az MI-jártassági követelményt? *(Kérdőíves felmérés.)*
+3. Javítják-e a magyar nyelvű oltóvideók a fiatalok képességét az MI-vel készült félrevezető tartalmak felismerésére? *(A nemzetközi kísérlet magyar adaptációja.)*
+4. Milyen torzításokat mutatnak a nyelvi modellek a magyar társadalmi csoportokról szóló szövegekben? *(Szisztematikus generálás és tartalomelemzés.)*
+:::
+
+::: {.onell}
+1. Mi az öt MI-etikai alapelv Floridi és Cowls szerint?
+2. Sorold fel az AI Act négy kockázati szintjét!
+3. Mit ír elő az AI Act 4. cikke, és mióta alkalmazandó?
+4. Mit mutattak ki Vosoughi, Roy és Aral a hamis hírek terjedéséről?
+
+::: {.megoldas}
+1. Jótékonyság, ártalommentesség, autonómia, igazságosság, megmagyarázhatóság.
+2. Tiltott gyakorlatok, nagy kockázatú rendszerek, átláthatósági kötelezettségek alá eső rendszerek, minimális kockázatú rendszerek.
+3. Az MI-jártassági kötelezettséget: a szolgáltatóknak és alkalmazóknak gondoskodniuk kell munkatársaik megfelelő MI-jártasságáról; 2025. február 2. óta alkalmazandó.
+4. A hamis hírek gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak, és ebben az emberi megosztás szerepe nagyobb, mint az automatizált fiókoké.
+:::
+:::
+
+::: {.forras}
+- Az AI Act [@aiact2024] és a módosító rendelet [@omnibus2026] hivatalos szövege az EUR-Lexen érhető el; a C. függelék összefoglalja a kommunikációs vonatkozásokat.
+- Floridi és Cowls [-@floridi2019] az MI-etikai elvek egységes kerete.
+- Broussard [-@broussard2023] az algoritmikus torzításról; Vosoughi, Roy és Aral [-@vosoughi2018] a hamis hírek terjedéséről.
+- A NIST MI-kockázatkezelési keretrendszere [@nist2023airmf] gyakorlati útmutató a kockázatok kezeléséhez.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 14. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/14-etikai-audit.html) az AI Act-besorolóval és az etikai audit lappal megvizsgálsz egy, a korábbi gyakorlatokban használt MI-eszközt, és egyoldalas audit-jelentést készítesz az `etikai-audit` skill segítségével.
+:::

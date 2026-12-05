@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vizuális összevető lap</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Vizuális összevető lap</h1><p>MI a kommunikációban – 7. gyakorlat. Ugyanarra a vizuális feladatra készült változatok értékelése öt szempont szerint.</p></header>
+<main>
+<div class="kartya"><h2>Változatok és pontozás (1–5)</h2><p class="megj">1 = súlyos probléma, 5 = kiváló. A hitelesség és a jogi kockázat 2 vagy kisebb pontszáma esetén a változat nem tehető közzé.</p><div id="lap"></div></div>
+<div class="kartya eredmeny"><h2>Eredmény</h2><div id="ered"></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const SZ=['minoseg','arculat','hiteles','jog','akadaly'];const SN=['minőség, hibák','arculati illeszkedés','hitelesség','jogi kockázat (5 = nincs)','akadálymentesség, sokszínűség'];
+const P={'Fényudvar plakát':[{v:'(a) grafikus, saját fotó',minoseg:5,arculat:5,hiteles:5,jog:5,akadaly:4,alt:'gyerekek kézműveskednek a fesztivál árnyas sátrában',megj:'leglassabb'},{v:'(b) sablon + MI-funkció',minoseg:4,arculat:5,hiteles:4,jog:4,akadaly:3,alt:'',megj:'egyforma a többi fesztiválé'},{v:'(c) képgenerátor',minoseg:3,arculat:3,hiteles:2,jog:3,akadaly:3,alt:'',megj:'nem létező várkastély a háttérben'}]};
+munkalap({id:'lap',kulcs:'vizualis',oszlopok:[{n:'v',cim:'változat'},...SZ.map((s,i)=>({n:s,cim:SN[i],tipus:'num'})),{n:'alt',cim:'alt szöveg (≤125 karakter)'},{n:'megj',cim:'megjegyzés'}],peldak:P,valtozas:ertekel});
+function ertekel(s){let t='<table><tr><th>változat</th><th class="szam">összpont</th><th>döntés</th><th>alt szöveg</th></tr>';s.forEach(r=>{const o=SZ.reduce((a,k)=>a+(szam(r[k])||0),0);const tilt=(szam(r.hiteles)<=2||szam(r.jog)<=2);const alt=(r.alt||'').length;
+ t+=`<tr><td>${r.v||''}</td><td class="szam">${o} / 25</td><td>${tilt?'<span class="cimke c-magas">nem tehető közzé</span>':o>=20?'<span class="cimke c-alacsony">közzétehető</span>':'<span class="cimke c-kozepes">javítandó</span>'}</td><td>${alt===0?'<span class="hiba">hiányzik</span>':alt>125?'<span class="hiba">túl hosszú ('+alt+')</span>':'<span class="ok">rendben ('+alt+')</span>'}</td></tr>`;});$('ered').innerHTML=t+'</table>';}
+</script></body></html>

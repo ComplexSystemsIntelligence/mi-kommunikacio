@@ -1,0 +1,55 @@
+# M2. Szövegelemzés két úton: kontrollált modell és promptolás {#sec-m-szoveg .unnumbered}
+
+::: {.cel}
+A műhely végére képes leszel
+
+- egy hozzászólás-korpuszt szótáralapú és betanított (TF-IDF + logisztikus regresszió) modellel besorolni, és keresztvalidációval értékelni;
+- a betanított modell súlyaiba belenézve értelmezni, mit tanult meg;
+- ugyanazt a feladatot mintapéldákkal promptolt nyelvi modellel elvégezni, és a két eredményt Cohen-féle kappával összevetni;
+- dönteni arról, melyik utat mire érdemes használni.
+:::
+
+**Háttér:** a kézikönyv [15. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html). **Notebook:** [Megnyitás a Google Colabban](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/02_szovegelemzes.ipynb) · [megtekintés a tárolóban](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/02_szovegelemzes.ipynb)
+
+A notebook a Fényudvar Fesztivál (B eset) 800 kitalált közösségimédia-hozzászólásán dolgozik. A korpusz szándékosan tartalmaz nehéz eseteket – tagadást („nem volt rossz, sőt”), iróniát („szuper, másfél órát álltunk sorba”), „…, de …” szerkezetet –, és a valódi kézi kódoláshoz hasonlóan a címkék 4%-a hibás.
+
+## Mit csinál a notebook?
+
+1. **Korpusz.** Mondatsablonokból, rögzített véletlenmaggal állítja elő a hozzászólásokat és a címkéket.
+2. **Szótáralapú besorolás.** Pozitív és negatív szavakat számol, a „nem” utáni szó előjelét megfordítja. Pontossága a futtatott változatban **69,2%**: a „de” szerkezetet és az iróniát nem érti.
+3. **Kontrollált modell.** TF-IDF-jellemzők (szavak és szópárok) és logisztikus regresszió, ötszörös keresztvalidációval. Pontossága **95,1%** – ez gyakorlatilag a 4%-os címkehiba által megszabott felső határ. A modell súlylistája megmutatja, mely kifejezések döntenek: a negatív osztály élén például „de rossz”, „de sehol” áll, vagyis a modell megtanulta, hogy a „de” utáni rész számít.
+4. **Promptolt út.** A notebook elkészít egy few-shot promptot hat mintapéldával és harminc tesztmondattal; a választ visszamásolva kiszámolja az egyezést és a kappát.
+5. **huBERT (választható).** A magyar tweeteken finomhangolt `NYTK/sentiment-hts5-hubert-hungarian` modell [@laki2023sentiment] ötfokú címkéit háromfokúra képezi le.
+
+![A betanított modell tévesztési mátrixa a keresztvalidációban (a notebook kimenete).](../abrak/gen/nb-02.png){width=55%}
+
+## Feladatok
+
+1. Futtasd végig a notebookot, és a hibás besorolások közül keress ötöt, ahol a *címke* a hibás, nem a modell.
+2. Másold be a promptot egy nyelvi modellbe, illeszd vissza a választ, és hasonlítsd össze a kappát a kontrollált modell eredményével ugyanazon a harminc mondaton.
+3. Futtasd le a promptot még egyszer, másik napon vagy másik modellel. Mennyire egyezik a két futás egymással?
+4. Írj egy bekezdést arról, melyik utat választanád egy egyetem havi sajtóvisszhang-elemzéséhez, és melyiket egy egyszeri, gyors közösségimédia-áttekintéshez.
+
+## Ugyanez kód nélkül
+
+Ha nem akarsz notebookot futtatni, a [15. gyakorlat](../laborok/15-sajtovisszhang.qmd) hangulatelemző alkalmazása ugyanezt a munkamenetet (szótár, prompt, kézi kódolás, kappa) a böngészőben végzi el.
+
+::: {.prompt title="Mintaprompt: a notebook módosítása nyelvi modellel"}
+Ez egy Google Colab-notebook cellája, amely TF-IDF-fel és logisztikus regresszióval sorol be szövegeket: [cella kódja]. Módosítsd úgy, hogy a saját CSV-fájlomat olvassa be (oszlopok: `szoveg`, `cimke`), és a végén mentse el a hibás besorolásokat egy külön fájlba. Csak a szükséges sorokat változtasd meg, és magyarázd el, mit módosítottál.
+:::
+
+## Ellenőrző szempontok
+
+- A teljesítményt keresztvalidációval, a tanítóadattól független adaton mérted?
+- A promptolt és a kontrollált modellt ugyanazon a mintán vetetted össze?
+- Dokumentáltad a promptot, a modellt és a futtatás dátumát?
+
+::: {.onell}
+1. Miért nem érheti el a betanított modell a 100%-os pontosságot ezen a korpuszon?
+2. Mit tanulhatunk a modell súlylistájából?
+
+::: {.megoldas}
+1. Mert a címkék 4%-a szándékosan hibás; a modell (helyesen) a mintázatot tanulja meg, ezért ezeken az eseteken „téved” a hibás címkéhez képest.
+2. Hogy mely kifejezések húzzák a döntést az egyes osztályok felé; ebből látszik, értelmes-e, amit a modell tanult, és rávilágíthat az adatgyűjtés vagy a címkézés hibáira.
+:::
+:::

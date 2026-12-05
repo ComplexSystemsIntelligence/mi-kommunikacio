@@ -1,0 +1,42 @@
+# A tantárgyi tematika lefedettsége {#sec-mab}
+
+Ez a függelék azt mutatja meg, hogyan fedi le a könyv „Az adattudomány és a mesterséges intelligencia mint kommunikációs technika” című tantárgy akkreditált tematikájának tizennégy témakörét, és hogyan járul hozzá a tantárgyleírásban rögzített KKK-kompetenciák fejlesztéséhez. A tantárgy tartalmát a tantárgyleírás ismeretkörként rögzíti, ezért a könyv fejezeteinek sorrendje eltérhet a tematika sorrendjétől.
+
+## Témakörök és fejezetek {#sec-mab-temakorok}
+
+| Tematika | Témakör | Kézikönyv | Gyakorlati útmutató |
+|:--:|:--|:--|:--|
+| 1 | A kommunikátor információigénye, CRISP-DM | 4. fejezet | 4. gyakorlat |
+| 2 | MI-érettségi modellek | 5. fejezet | 5. gyakorlat |
+| 3 | Szintetikus perszónák, adatvezérelt közönségmodellezés | 6. fejezet | 6. gyakorlat |
+| 4 | Szöveg- és diskurzuselemzés, médiafigyelés | 15. fejezet | 15. gyakorlat; műhely 1–2. |
+| 5 | Vizuális kommunikáció és multimodális MI | 7. fejezet | 7. gyakorlat |
+| 6 | MI-asszisztált szövegírás, promptolás | 8. fejezet (és 2–3. fejezet) | 2., 3., 8. gyakorlat |
+| 7 | Generatív média, deepfake | 9. fejezet | 9. gyakorlat |
+| 8 | Chatbotok és párbeszédes MI | 10. fejezet | 10. gyakorlat |
+| 9 | Személyre szabás, ajánlórendszerek | 11. fejezet | 11. gyakorlat; műhely 5. |
+| 10 | Közönségbevonás, élménytervezés, érzelmi MI | 12. fejezet | 12. gyakorlat |
+| 11 | Ágensek a kommunikációban | 13. fejezet (és 1. fejezet) | 13. gyakorlat |
+| 12 | Mérés, elemzés, optimalizálás | 16. fejezet | 16. gyakorlat; műhely 3–4. |
+| 13 | Etika, felelős MI, dezinformáció, szabályozás | 14. fejezet (és 2., 9. fejezet), C. függelék | 14. gyakorlat |
+| 14 | Integráció, jövőképek, záróprojekt | 17. fejezet | záróprojekt |
+
+: A tantárgyi tematika témakörei a könyv fejezeteiben {#tbl-mab-temakorok}
+
+## Kompetenciák {#sec-mab-kompetenciak}
+
+| KKK-kompetencia (8.1.1.) | Hogyan fejleszti a könyv? | Fő fejezetek |
+|:--|:--|:--|
+| a) tudás 11. – módszertani ismeretek | Az adattudomány és az MI kommunikációs módszertana: CRISP-DM, érettségi modellek, perszónák, szövegelemzés, KPI, kísérlet. | 4–6., 15–16. |
+| b) képességek 3. – önálló elemzés és szintézis | Információigény-térkép, érettségi profil, sajtóvisszhang-elemzés, záróprojekt. | 4–5., 15., 17. |
+| b) képességek 4. – hazai és külföldi források feldolgozása | Minden fejezet a nemzetközi szakirodalomra épül; a kutatási kérdések forrásfeldolgozást igényelnek. | minden fejezet |
+| b) képességek 6. – kritikai technikák | Eszközök kritikai összevetése (kép, szöveg, kontrollált és promptolt elemzés), deepfake-felismerés, validálás. | 7–9., 15. |
+| b) képességek 12. – önálló koncepciók | Bevonódási stratégia, chatbot-forgatókönyv, ágensátadási terv, kommunikációs stratégia a záróprojektben. | 10., 12–13., 17. |
+| c) attitűd 2. – változások befogadása | MI-közvetített kommunikáció, trendek, jövőképek, feszültségek. | 1–3., 17. |
+| d) autonómia 10. – etikai normák képviselete | Jelölés, egyediség, adatvédelem, AI Act, etikai audit, felügyelet. | 2., 9., 11., 13–14. |
+
+: A tantárgyleírás KKK-kompetenciáinak fejlesztése a könyvben {#tbl-mab-kompetenciak}
+
+## Értékelés {#sec-mab-ertekeles}
+
+A tantárgy kollokviummal zárul. A félévközi projekt (60%) egy valódi szervezetre vonatkozó MI-érettségi diagnózis és adatvezérelt kommunikációs stratégia, amelyet a félév végén mutatnak be a hallgatók ([-@sec-jovo]. fejezet, és a Gyakorlati útmutató záróprojekt-fejezete). A szóbeli vizsga (40%) a tematika kulcsfogalmait és összefüggéseit kéri számon. Ehhez a fejezetek önellenőrző kérdései, az órai anyagok tesztjei és a Gyakorlati útmutató vizsgakérdés-bankja nyújt felkészülési segítséget. Az MI-eszközök használata a tantárgyban az egyetem vonatkozó rektori utasításával összhangban történik: az MI-vel készült tartalmat jelölni kell, és minden feladatban elvárás a kritikai reflexió.

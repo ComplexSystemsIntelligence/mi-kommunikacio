@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[panelcim] at (-0.3,2.3) {tartalomalapú};
+\node[doboz=26mm, font=\footnotesize] (u1) at (0.9,1.2) {korábban kedvelt:\\jazzkoncert};
+\node[doboz=26mm, font=\footnotesize] (c1) at (0.9,-0.4) {hasonló jellemzők:\\jazz, élő, este};
+\node[zolddoboz=26mm, font=\footnotesize] (a1) at (0.9,-2.0) {ajánlás:\\másik jazzkoncert};
+\draw[nyil] (u1)--(c1); \draw[nyil] (c1)--(a1);
+\node[panelcim] at (4.5,2.3) {együttműködésen alapuló};
+\foreach \x/\l in {5.0/A,6.2/B,7.4/C} \node[circle, draw=peKek, fill=peHalvany, minimum size=8mm, font=\footnotesize] (p\l) at (\x,1.2) {\l};
+\node[font=\scriptsize, align=center] at (6.2,0.35) {A és B ízlése hasonló};
+\node[doboz=34mm, font=\footnotesize] (c2) at (6.2,-0.6) {B szerette az\\improvizációs színházat};
+\node[zolddoboz=34mm, font=\footnotesize] (a2) at (6.2,-2.0) {ajánlás A-nak:\\improvizációs színház};
+\draw[ketnyil] (pA)--(pB); \draw[nyil] (c2)--(a2);
+\node[panelcim] at (10.0,2.3) {hibrid};
+\node[doboz=30mm, font=\footnotesize, minimum height=12mm] (h1) at (11.3,0.6) {tartalom +\\hasonló felhasználók +\\környezet (idő, hely)};
+\node[kiemeltdoboz=30mm, font=\footnotesize] (a3) at (11.3,-1.4) {rangsor egy mutatóra\\optimalizálva\\(kattintás, idő)};
+\draw[nyil] (h1)--(a3);
+\node[font=\scriptsize, text=pePiros, align=center] at (11.3,-2.75) {torzítások: népszerűség,\\bevonódás, visszacsatolás};
+\end{tikzpicture}
+\end{document}

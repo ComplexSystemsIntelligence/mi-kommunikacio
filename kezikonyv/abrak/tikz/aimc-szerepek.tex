@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[sotetdoboz=24mm, minimum height=14mm] (f) at (0,0) {Feladó\\(ember vagy\\szervezet)};
+\node[sotetdoboz=24mm, minimum height=14mm] (c) at (14,0) {Címzett\\(közönség)};
+\node[doboz=30mm, minimum height=10mm, font=\footnotesize] (sz) at (4.2,1.1) {\textbf{szerkesztő}\\javít, igazít, rövidít};
+\node[doboz=30mm, minimum height=10mm, font=\footnotesize] (t) at (4.2,-1.1) {\textbf{társszerző}\\javasol, vázol, ír};
+\node[kiemeltdoboz=30mm, minimum height=10mm, font=\footnotesize] (s) at (9.6,0) {\textbf{szűrő, összefoglaló}\\rangsorol, ajánl,\\összefoglal};
+\node[liladoboz=56mm, minimum height=10mm, font=\footnotesize] (sz2) at (7,-3.2) {\textbf{szereplő}\\a szervezet nevében önállóan kommunikál\\(chatbot, ágens)};
+\draw[nyil] (f) -- (sz); \draw[nyil] (f) -- (t);
+\draw[nyil] (sz) -- (s); \draw[nyil] (t) -- (s); \draw[nyil] (s) -- (c);
+\draw[nyilv] (f.south) |- node[pos=0.25, left, font=\scriptsize, text=peSzurke, align=right] {szabályok,\\hangnem,\\határok} (sz2.west);
+\draw[nyil] (sz2.east) -| (c.south);
+\node[felirat] at (2.1,2.25) {a feladó oldalán};
+\node[felirat] at (9.6,1.55) {a csatornában};
+\node[felirat] at (12.4,-2.05) {közvetlenül a közönségnek};
+\end{tikzpicture}
+\end{document}

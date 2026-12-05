@@ -1,0 +1,131 @@
+# Záróprojekt és vizsgakérdések {#sec-zaroprojekt .unnumbered}
+
+::: {.cel}
+A záróprojekt elkészítésével bizonyítod, hogy képes vagy
+
+- egy valódi szervezet kommunikációs helyzetét és MI-érettségét bizonyítékokra építve felmérni;
+- adatból közönségmodellt építeni, és arra MI-támogatott kommunikációs megoldást tervezni;
+- a megoldás felelősségi, etikai és jogi kérdéseit módszeresen kezelni;
+- mérési rendszert tervezni, és az egész munkát érthetően, a saját hangodon bemutatni.
+:::
+
+A záróprojekt a kézikönyv [17. fejezetében](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/17-jovo.html#sec-jovo-zaroprojekt) leírt feladat: **MI-érettségi diagnózis és adatvezérelt kommunikációs stratégia egy valódi szervezet számára.** Öt kötelező eleme: érettségi diagnózis, forrásolt perszónák, legalább két MI-eszköz integrált alkalmazása a munkafolyamat és az emberi felügyelet leírásával, mérési rendszer, etikai kockázatbecslés. A gyakorlatok eredményei építőkövek: a projekt nagy része a félév során, a gyakorlatokban készül el.
+
+![A záróprojekt menete és kapcsolata a gyakorlatokkal. A visszajelzés új kérdést nyithat.](../abrak/gen/zaroprojekt.svg){#fig-zaroprojekt width=100%}
+
+## A szervezet kiválasztása
+
+Valódi szervezettel dolgozz (munkahely, egyesület, kisvállalkozás, egyetemi egység, kulturális intézmény), amelynek egy képviselője hozzájárul, és legalább két alkalommal elérhető. Személyes adatot nem kezelsz; ha a szervezet belső anyagot ad, egyeztesd, mi kerülhet a dossziéba. Ha nem találsz ilyen szervezetet, a Fényudvar Fesztivál vagy a Kovászház (kitalált esetek) is választható, de akkor a közönségkutatást valódi emberekkel (a célcsoportnak megfelelő ismerősökkel, csoporttársakkal) kell elvégezni.
+
+## Lépések mintapromptokkal
+
+**1. Szervezet és kérdés.** Írd le a szervezetet, a kommunikációs célt és a fő problémát; készíts információigény-térképet ([4. gyakorlat](../laborok/04-informacioigeny.qmd)).
+
+::: {.prompt title="Mintaprompt: interjúvázlat a szervezet képviselőjével"}
+Egy [szervezet] kommunikációjáért felelős munkatársával készítek 45 perces interjút egy kurzusprojekthez. Témák: kommunikációs célok, közönségek, csatornák, jelenlegi MI-használat, nehézségek, mérés. Írj tíz nyitott kérdést, és mindegyikhez egy lehetséges továbbkérdezést. A kérdések konkrét gyakorlatra kérdezzenek, ne véleményre.
+:::
+
+**2. Diagnózis.** Vedd fel a közvetítési láncot egy jellemző üzenetre ([1. gyakorlat](../laborok/01-kozvetitesi-lanc.qmd)), az érettségi profilt a csapattal ([5. gyakorlat](../laborok/05-mi-erettseg.qmd)), és ha releváns, a generatív keresős láthatóságot ([3. gyakorlat](../laborok/03-geo-lathatosag.qmd)).
+
+**3. Közönség.** Készíts két-három forrásolt perszóna-kártyát adatból, és végezz perszóna-próbát egy jelenlegi kommunikációs anyagon; ellenőrizd valódi emberekkel ([6. gyakorlat](../laborok/06-perszonak.qmd)).
+
+**4. Megoldás.** Tervezz MI-támogatott kommunikációs megoldást, amelyben legalább két MI-eszköz a munkafolyamat része (például promptkönyvtár és skill a tartalomgyártáshoz, chatbot a GYIK-hoz, ütemezett riport). Írd le a munkafolyamatot folyamatábrán: ki, mit, milyen eszközzel, hol az emberi jóváhagyás. Készíts belőle legalább egy működő mintát (szöveg, kép, prototípus).
+
+::: {.prompt title="Mintaprompt: a megoldás kritikája"}
+Ez egy [szervezet] számára tervezett MI-támogatott kommunikációs megoldás: [leírás, folyamatábra szövegesen]. A szervezet MI-érettségi profilja: [profil]. Vizsgáld meg kritikusan: illeszkedik-e a szervezet érettségéhez; hol hiányzik emberi jóváhagyás; mi történik, ha egy eszköz hibázik vagy megszűnik; mibe kerül a fenntartása (idő, pénz, tudás). Legfeljebb nyolc pontban válaszolj, javaslattal.
+:::
+
+**5. Felelősség.** Készíts átadási térképet és felügyeleti feljegyzést a gépi lépésekre ([13. gyakorlat](../laborok/13-agensek.qmd)), és etikai auditot a megoldásra ([14. gyakorlat](../laborok/14-etikai-audit.qmd)).
+
+**6. Mérés.** Tervezz KPI-rendszert öt szinten kiinduló értékekkel és célokkal, és legalább egy kísérletet (például A/B-tesztet) a megoldás hatásának mérésére ([16. gyakorlat](../laborok/16-kpi-ab-teszt.qmd)).
+
+**7. Bemutatás és reflexió.** Állítsd össze a dossziét, és mutasd be a szervezet képviselőjének és a csoportnak.
+
+::: {.prompt title="Mintaprompt: a dosszié ellenőrzése"}
+Itt a záróprojektem dossziéja: [szöveg]. Ellenőrizd az alábbi szempontok szerint: (1) megvan-e mind az öt kötelező elem; (2) minden tényállításnak van-e forrása; (3) következik-e a megoldás a diagnózisból és a közönségmodellből; (4) van-e emberi jóváhagyás minden nyilvános lépés előtt; (5) mérhető-e a siker. Ne írd át a szöveget, csak a hiányokat jelezd, pontokba szedve.
+:::
+
+## A dosszié tartalma
+
+1. Vezetői összefoglaló (egy oldal).
+2. A szervezet és a kérdés; információigény-térkép.
+3. Diagnózis: közvetítési lánc, érettségi profil, láthatóság.
+4. Közönségmodell: perszóna-kártyák forrásokkal, a próba eredménye.
+5. A megoldás: folyamatábra, eszközök, minták, promptok, skillek.
+6. Felelősség: átadási térkép, felügyeleti feljegyzés, etikai audit.
+7. Mérési rendszer és kísérletterv.
+8. MI-használati napló: mely eszközt mire használtál, milyen prompttal, és mit ellenőriztél.
+9. Reflexió (egy oldal, a saját hangodon): mit tanultál, mit tett hozzá a gép, mit nem, mi maradt emberi döntés.
+
+## Ellenőrző szempontok
+
+| Szempont | Mit vizsgálunk? |
+|:--|:--|
+| Diagnózis | bizonyítékokra épül, a kiegyensúlyozatlanságot felismeri |
+| Közönség | forrásolt kártyák, nyitott kérdések, valódi emberekkel ellenőrizve |
+| Megoldás | következik a diagnózisból, illeszkedik a szervezet érettségéhez, van működő minta |
+| Emberi felügyelet | minden nyilvános és vissza nem vonható lépés előtt emberi jóváhagyás |
+| Etika és jog | az öt auditszempont konkrétan kidolgozva, a nyitott jogi kérdések jelölve |
+| Mérés | öt szintű KPI-rendszer kiinduló értékekkel és célokkal, kísérletterv |
+| Átláthatóság | MI-használati napló, forrásolt tények, ellenőrzött számok |
+| Kommunikáció | világos, a szervezet számára használható, a saját hangon megírt dosszié és bemutatás |
+
+: A záróprojekt ellenőrző szempontjai {#tbl-zaro-szempontok}
+
+## Vizsgakérdés-bank
+
+A szóbeli vagy írásbeli vizsga kérdései a kézikönyv részeit követik. A kérdések nem tényvisszamondást, hanem érvelést várnak: a válaszban egy fogalmat, egy kutatási eredményt és egy gyakorlati példát érdemes összekapcsolni.
+
+**I. Megérteni**
+
+1. Mutasd be az MI-közvetített kommunikáció fogalmát és a gép négy szerepét egy választott üzenet útján!
+2. Mit mutatnak a kísérletek a gépi segítség nyelvi és társas hatásairól, és mi következik ebből a jelölésre?
+3. Miért egységesít a nyelvi modell, és milyen szervezeti eljárásokkal őrizhető meg a saját hang?
+4. Hogyan változtatja meg a generatív keresés a szervezeti kommunikációt, és mit tehet a kommunikátor?
+5. Elemezd a promptot mint kommunikációs aktust a Grice-elvek segítségével!
+
+**II. Kérdezni**
+
+6. Hogyan tárnád fel egy kommunikációs csapat információigényét, és hogyan vinnéd végig a legfontosabb kérdést a CRISP-DM szakaszain?
+7. Hasonlíts össze két MI-érettségi keretet, és érvelj amellett, melyik illik egy kommunikációs csapathoz!
+8. Miért többet mond az érettségi profil kiegyensúlyozatlansága, mint az átlagos szintje?
+
+**III. Közönség**
+
+9. Mitől jó egy perszóna-kártya, és hogyan segítheti a gép az elkészítését?
+10. Helyettesítheti-e a nyelvi modell a célcsoportot? Érvelj a kutatási eredmények alapján!
+
+**IV. Alkotni**
+
+11. Hogyan működik a képalkotó modell, és milyen szempontok szerint értékelnéd egy gépi kép közzétehetőségét?
+12. Mutasd be az ember–gép együttműködés szintjeit a szövegírásban, és választásodat indokold egy válsághelyzeti nyilatkozat példáján!
+13. Milyen kötelezettségeket ír elő az AI Act 50. cikke, és mit jelent ez a szervezetek kommunikációjára?
+14. Tervezz válaszlépéseket egy szervezet vezetőjéről terjedő hamis videóra!
+15. Milyen tervezési elvek szerint készül egy felelős chatbot, és miért felel a szervezet a válaszaiért?
+
+**V. Bevonni**
+
+16. Mit tudunk valójában a szűrőbuborékról? Ütköztesd a hipotézist az empirikus eredményekkel!
+17. Mit mutatnak a gépi meggyőzés kísérletei, és milyen etikai határai vannak a személyre szabásnak?
+18. Mutasd be a bevonás szintjeit, és tervezz MI-vel támogatott részvételi elemet egy szervezetnek!
+19. Miért problematikus az érzelemfelismerés a bevonás mérésében, tudományos és jogi szempontból?
+
+**VI. Felelősen dönteni**
+
+20. Mi az MI-ágens, és milyen elvek szerint döntenéd el, mit adsz át neki egy kommunikációs folyamatból?
+21. Mutasd be az MI-etika öt elvét egy kommunikációs példán!
+22. Milyen kockázati kategóriákat határoz meg az AI Act, és hogyan sorolnál be egy kommunikációs eszközt?
+23. Milyen formái vannak az algoritmikus torzításnak a kommunikációban, és hogyan lehet tesztelni őket?
+24. Mi a kommunikátor felelőssége a dezinformációval szemben?
+
+**VII. Mérni**
+
+25. Hasonlítsd össze a kontrollált modellt és a promptolt nyelvi modellt a szövegelemzésben, és indokold, mikor melyiket választanád!
+26. Miért kell a gépi szövegelemzést kézi mintán validálni, és hogyan méred az egyezést?
+27. Tervezz öt szintű mérési rendszert egy kampányhoz, és indokold, miért nem használsz hirdetési egyenértéket!
+28. Hogyan tervezel és értékelsz ki egy A/B-tesztet, és milyen hibákat kell elkerülni?
+29. Hogyan készíttetnél riportot és dashboardot nyelvi modellel úgy, hogy az eredmény megbízható legyen?
+
+**Zárás**
+
+30. A könyv egy keretben: hogyan kapcsolódik a megértés, a kérdezés, az alkotás, a felelős döntés és a mérés egy valódi kommunikációs munkában? Mutasd be a saját záróprojekted példáján!

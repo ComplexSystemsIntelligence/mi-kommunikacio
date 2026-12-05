@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generatív kereső láthatósági napló</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Generatív kereső láthatósági napló</h1><p>MI a kommunikációban – 3. gyakorlat. Mit mondanak rólunk a generatív keresők és asszisztensek? Kérdések, válaszok, pontosság, időbeli összevetés.</p></header>
+<main>
+<div class="kartya"><h2>Napló</h2><p class="megj">Minden kérdést tegyél fel többször és több asszisztensnek. A „pontos” oszlopban a helyes tényekhez (honlap) viszonyíts.</p><div id="lap"></div></div>
+<div class="racs"><div class="kartya eredmeny"><h2>Összesítés asszisztensenként</h2><div id="ossz"></div></div><div class="kartya figyelem"><h2>Teendők</h2><div id="ten"></div></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const AS=['asszisztens A','asszisztens B','asszisztens C','generatív kereső'];
+const P={'Kovászház':[{kerdes:'Hol lehet Veszprémben kovászos kenyeret venni?',asz:'asszisztens A',datum:'2026-12-01',megjelent:'igen',pontos:'pontos',forras:'saját honlap',megj:''},{kerdes:'Mikor van nyitva a Kovászház?',asz:'asszisztens A',datum:'2026-12-01',megjelent:'igen',pontos:'pontatlan',forras:'térképszolgáltatás (régi adat)',megj:'tavalyi nyitvatartás'},{kerdes:'Mikor van nyitva a Kovászház?',asz:'asszisztens B',datum:'2026-12-01',megjelent:'igen',pontos:'pontatlan',forras:'nincs megadva',megj:'régi nyitvatartás'},{kerdes:'Van-e gluténmentes termékük?',asz:'asszisztens C',datum:'2026-12-01',megjelent:'igen',pontos:'részben',forras:'helyi hírportál',megj:'másik pékség terméke'},{kerdes:'Hol lehet Veszprémben kovászos kenyeret venni?',asz:'generatív kereső',datum:'2026-12-01',megjelent:'nem',pontos:'nem értelmezhető',forras:'–',megj:''}]};
+munkalap({id:'lap',kulcs:'geo',oszlopok:[{n:'kerdes',cim:'kérdés'},{n:'asz',cim:'asszisztens',tipus:'select',opciok:AS},{n:'datum',cim:'dátum'},{n:'megjelent',cim:'megjelentünk?',tipus:'select',opciok:['igen','nem']},{n:'pontos',cim:'pontos?',tipus:'select',opciok:['pontos','részben','pontatlan','nem értelmezhető']},{n:'forras',cim:'hivatkozott forrás'},{n:'megj',cim:'megjegyzés'}],peldak:P,valtozas:ossz});
+function ossz(s){let t='<table><tr><th>asszisztens</th><th class="szam">kérdés</th><th class="szam">megjelenés</th><th class="szam">pontos</th></tr>';const ten=new Set();
+ AS.forEach(a=>{const r=s.filter(x=>x.asz===a);if(!r.length)return;const mj=r.filter(x=>x.megjelent==='igen');const p=mj.filter(x=>x.pontos==='pontos');t+=`<tr><td>${a}</td><td class="szam">${r.length}</td><td class="szam">${Math.round(100*mj.length/r.length)}%</td><td class="szam">${mj.length?Math.round(100*p.length/mj.length)+'%':'–'}</td></tr>`;});
+ s.forEach(x=>{if(x.pontos==='pontatlan'||x.pontos==='részben')ten.add(`„${x.kerdes}” – ellenőrizd a hivatalos forrást és a(z) ${x.forras||'hivatkozott'} adatát.`);if(x.megjelent==='nem')ten.add(`„${x.kerdes}” – nem jelentünk meg: van-e erről egyértelmű, gépbarát oldal?`);});
+ $('ossz').innerHTML=t+'</table><p class="megj">A generatív válaszok változnak: a napló tájékoztató, nem pontos mérés.</p>';$('ten').innerHTML=ten.size?'<ul>'+[...ten].map(x=>'<li>'+x+'</li>').join('')+'</ul>':'<p class="ok">Nincs nyitott teendő.</p>';}
+</script></body></html>

@@ -1,0 +1,88 @@
+# C2. Vibe coding: kis alkalmazások programozási előismeret nélkül {#sec-c2 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- egy kommunikációs munkát segítő kis alkalmazást (űrlap, kalkulátor, programkereső, interaktív magyarázó, dashboard) nyelvi modell segítségével elkészíteni;
+- az alkalmazást úgy leírni, hogy a modell jól értse: cél, felhasználó, képernyők, adatok, szabályok, példák;
+- a próbálgatás és javítás körét hatékonyan vezetni;
+- a kész alkalmazást ellenőrizni (adatvédelem, biztonság, akadálymentesség) és felelősen megosztani;
+- felismerni, mikor kell a vibe coding helyett szakember.
+:::
+
+A *vibe coding* kifejezést Andrej Karpathy használta először 2025. február 2-án egy közösségimédia-bejegyzésben arra a munkamódra, amikor a fejlesztő szavakban mondja el, mit szeretne, a kódot a nyelvi modell írja, és a fejlesztő inkább az eredményt próbálja ki, mint a kódot olvassa. Karpathy maga is „eldobható hétvégi projektekre” ajánlotta. A kommunikációs szakember számára éppen ez a lényeg: kis, jól körülhatárolt eszközök, amelyekhez korábban fejlesztőt kellett volna kérni – egy rendezvény programkeresője, egy hírlevél-feliratkozási kalkulátor, egy kampányhoz készült interaktív magyarázó, egy belső dashboard.
+
+Az útmutató gyakorlatainak 16 böngészős alkalmazása is ezzel a módszerrel, nyelvi modell segítségével készült, majd emberi ellenőrzésen ment át.
+
+![A vibe coding munkamenete. A próba és javítás köre addig fut, amíg az alkalmazás működik; az ellenőrzés hibái a leírás pontosításához vezetnek vissza.](../abrak/gen/vibe-coding.svg){#fig-vibe width=100%}
+
+## Mire jó, és mire nem?
+
+| Jó választás | Nem jó választás |
+|:--|:--|
+| egyoldalas, önálló eszköz (egy HTML-fájl) | személyes adatot gyűjtő vagy tároló rendszer |
+| belső használat, prototípus, ötlet bemutatása | fizetés, bejelentkezés, jelszókezelés |
+| nyilvános adatokon dolgozó kalkulátor, kereső, magyarázó | sok felhasználót kiszolgáló, hosszú távon üzemeltetett szolgáltatás |
+| Colab-notebook módosítása saját adatra | jogi vagy biztonsági következményekkel járó automatizálás |
+
+: Mikor válasszunk vibe codingot? {#tbl-vibe}
+
+A gépi kód biztonsági hibákat tartalmazhat, és a felhasználó gyakran nem veszi észre őket. Ha az alkalmazás személyes adatot kezel, bejelentkezést kér vagy a szervezet rendszereihez kapcsolódik, a vibe coding legfeljebb prototípus lehet – az éles változatot szakembernek kell ellenőriznie.
+
+## A hat lépés mintapromptokkal
+
+A példa: a Fényudvar Fesztivál (B eset) **programkeresője**, amely egy táblázatból mutatja a programokat, és nap, korosztály és ár szerint szűrhető.
+
+**1. Cél.** Egy mondatban: kinek, milyen gondot old meg, és miből látszik, hogy működik. *„A családos látogatók a telefonjukon két kattintással megtalálják a gyerekeknek való ingyenes programokat.”*
+
+**2. Leírás.** Ez a legfontosabb lépés: amit itt nem mondasz el, azt a modell kitalálja.
+
+::: {.prompt title="Mintaprompt: az alkalmazás leírása"}
+Készíts egyetlen, önállóan működő HTML-fájlt (HTML, CSS és JavaScript egy fájlban, külső könyvtár nélkül).
+
+Cél: egy fesztivál programkeresője családoknak, főleg telefonon.
+Adat: az alábbi táblázat (CSV), oszlopok: nap, kezdés, cím, helyszín, korosztály, ár, leírás. [ide másold a 8–10 soros mintát]
+Képernyő: felül cím; alatta három szűrő (nap, korosztály, „csak ingyenes”); alatta a programok kártyákon, időrendben. Ha nincs találat, írja ki: „Ehhez a szűréshez nincs program.”
+Szabályok: magyar nyelv és számformátum; színek #285780 és #E07B39; minimum 16 pontos betű; a szűrők billentyűzettel is kezelhetők; a kontraszt feleljen meg a WCAG 2.2 AA szintnek.
+Ne használj sütit és ne küldj adatot sehova.
+A kód elején magyar megjegyzésben írd le, hogyan cserélhető le az adat.
+:::
+
+**3. Első változat.** Nyisd meg a kapott fájlt a böngészőben (vagy a felület előnézetében), és próbáld ki úgy, ahogy a felhasználó tenné: telefonméretben is.
+
+**4. Javítás.** Egyszerre egy dolgot kérj, pontosan. Ha hibaüzenetet látsz (a böngésző fejlesztői eszközeinek „Console” lapján), másold be szó szerint.
+
+::: {.prompt title="Mintaprompt: célzott javítás"}
+A „csak ingyenes” szűrő bekapcsolásakor a 0 Ft-os programok is eltűnnek. A böngésző konzolja ezt írja: [hibaüzenet]. Javítsd ki csak ezt a hibát, a többi részen ne változtass, és mondd el egy mondatban, mi volt az ok.
+:::
+
+**5. Ellenőrzés.** Mielőtt bárkinek megmutatod:
+
+::: {.prompt title="Mintaprompt: önellenőrzés"}
+Nézd át az alkalmazás kódját a következő szempontok szerint, és sorold fel a problémákat: (1) küld-e adatot bárhova, használ-e sütit vagy helyi tárolót; (2) van-e benne olyan rész, amely felhasználói bevitelt ellenőrzés nélkül illeszt az oldalba; (3) akadálymentesség: címkék, kontraszt, billentyűzetes kezelés, képek alternatív szövege; (4) működik-e 360 pixel széles képernyőn. Ne javíts, csak sorold fel.
+:::
+
+Ezután te is ellenőrizz: próbáld ki billentyűzettel, nézd meg egy kontrasztmérővel, és kérj meg valakit, aki nem látta a leírást, hogy próbálja ki.
+
+**6. Közzététel.** Írd az alkalmazás aljára, ki a gazdája, mikor frissült, és honnan származnak az adatok. Megosztásra használhatod a csevegőfelület megosztható kimenetét (például artifactot), egy belső oldalt vagy egy ingyenes statikus tárhelyet (például GitHub Pages). Mentsd el a végleges promptot és a fájlt verziószámmal.
+
+## Notebookok módosítása
+
+A [műhely](../muhely/01-ket-ut.qmd) Colab-notebookjai ugyanígy alakíthatók a saját adatodra. A szabály itt is: másold be a cellát, mondd el, mit szeretnél, kérj minimális módosítást és magyarázatot, és a végén ellenőrizd, hogy a számok értelmesek-e (például egy ismert érték visszaszámolásával).
+
+## Ellenőrző szempontok
+
+- A leírás tartalmazza a célt, az adatot, a képernyőt és a szabályokat?
+- Az alkalmazás nem gyűjt és nem küld adatot, és ezt ellenőrizted?
+- Akadálymentes, és telefonon is használható?
+- Fel van tüntetve a gazda, a frissítés dátuma és az adatforrás?
+
+::: {.onell}
+1. Miért a leírás a vibe coding legfontosabb lépése?
+2. Mikor nem elég a vibe coding?
+
+::: {.megoldas}
+1. Mert a modell minden, a leírásban nem szereplő döntést maga hoz meg a saját „átlagos” elképzelése szerint; a pontos leírás kevesebb javítási kört és kiszámíthatóbb eredményt ad.
+2. Ha az alkalmazás személyes adatot kezel, bejelentkezést vagy fizetést kér, a szervezet rendszereihez kapcsolódik, vagy hosszú távon sok felhasználót szolgál ki; ilyenkor szakember ellenőrzése és üzemeltetése kell.
+:::
+:::

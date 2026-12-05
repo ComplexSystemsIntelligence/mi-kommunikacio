@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[kiemeltdoboz=112mm, font=\footnotesize, minimum height=12mm] (4) at (0,3.9) {\textbf{Közös munkafolyamat}\\témakártya → gyártás → megjelenés → mérés, a heti ülés ritmusában};
+\node[liladoboz=112mm, font=\footnotesize, minimum height=12mm] (3) at (0,2.6) {\textbf{Közösen használt skillek}\\kontextus → stratégiai üzenet → perszóna → csatornára szabás → ellenőrzés};
+\node[doboz=112mm, font=\footnotesize, minimum height=12mm] (2) at (0,1.3) {\textbf{Közös stratégiai háttér}\\intézményi stratégia, márkaalapok, értékajánlat, auditok, perszónák};
+\node[sotetdoboz=112mm, font=\footnotesize, minimum height=12mm] (1) at (0,0) {\textbf{Közös arculati elemek}\\arculati kézikönyv, kari stílusútmutatók, sablonok, médiatár};
+\node[felirat, anchor=west, align=left] at (6.1,3.25) {gyakran változik,\\a használat formálja};
+\node[felirat, anchor=west, align=left] at (6.1,0.65) {ritkán változik,\\jóváhagyással};
+\draw[ketnyil] (5.9,4.4) -- (5.9,-0.5);
+\draw[nyilv, szaggatott] (-5.9,3.9) -- ++(-0.5,0) |- node[pos=0.25, left, font=\scriptsize, text=peSzurke, align=right] {használat →\\tanulság →\\frissítés} (-5.9,0.0);
+\end{tikzpicture}
+\end{document}

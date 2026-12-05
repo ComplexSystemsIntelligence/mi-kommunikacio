@@ -1,0 +1,234 @@
+# 14. fejezet – Etika, szabályozás és dezinformáció
+@ sec-etika-elvek
+E: Hány alapelvbe sűrítették Floridi és Cowls az MI-etikai elvek közös magját?
++ ötbe
+- háromba
+- tízbe
+- húszba
+= Jótékonyság, ártalommentesség, autonómia, igazságosság, megmagyarázhatóság.
+
+P: Párosítsd az MI-etikai elvet a kommunikációs kérdésével!
+~ jótékonyság :: szolgálja-e az MI-használat a közönség és a társadalom javát?
+~ ártalommentesség :: okozhat-e kárt, például félretájékoztatást?
+~ autonómia :: tiszteletben tartja-e a közönség önálló döntését?
+~ igazságosság :: torzít-e csoportok szerint, kirekeszt-e valakit?
+~ megmagyarázhatóság :: tudja-e a közönség, hogy MI vesz részt, és miért ezt látja?
+= Az elvek konkrét kérdésekké fordítva válnak használhatóvá.
+
+I+: A kézikönyv szerint az MI-etikai elvek akkor használhatók a kommunikációban, ha konkrét kérdésekké fordítjuk őket.
+= Az elvont elv önmagában nem ad döntési támpontot.
+
+I-: Floridi és Cowls öt elve között nem szerepel a megmagyarázhatóság.
+= A megmagyarázhatóság (explicability) éppen az MI-etika sajátos, ötödik elve.
+
+E: Melyik elvhez tartozik a kérdés: „Manipulálja-e a közönséget, vagy tiszteletben tartja az önálló döntését?”
++ autonómia
+- jótékonyság
+- igazságosság
+- megmagyarázhatóság
+= Az autonómia a manipuláció tilalmával is összefügg.
+
+@ sec-etika-szabalyozas
+E: Milyen elven épül fel az EU MI-rendelete (AI Act)?
++ Kockázatalapú: a kötelezettségek szigorúsága az MI-rendszer felhasználásával járó kockázattól függ.
+- Technológiaalapú: minden nyelvi modell egyformán szabályozott.
+- Méretalapú: csak a nagyvállalatokra vonatkozik.
+- Önkéntes: nincs kötelező eleme.
+= A rendelet a világ első átfogó MI-szabályozása (2024/1689/EU).
+
+T: Melyek az AI Act kockázati kategóriái közül valók?
++ tiltott gyakorlatok
++ nagy kockázatú rendszerek
++ átláthatósági kötelezettség alá eső rendszerek
++ minimális kockázatú rendszerek
+- kötelezően államosított rendszerek
+= Az általános célú MI-modellekre külön szabályok vonatkoznak.
+
+E: Melyik a tiltott gyakorlatok közé tartozik az AI Act szerint?
++ jelentős kárt okozó tudatalatti vagy szándékosan manipulatív technikák alkalmazása
+- egy chatbot használata ügyfélszolgálaton
+- képgenerátor használata illusztrációhoz
+- egy hírlevél gépi összefoglalása
+= A tilalom a sebezhetőségek kihasználására is kiterjed.
+
+E: Melyik terület tartozik az AI Act nagy kockázatú rendszerei közé, és érinti az egyetemeket is?
++ az oktatás (például felvételi, értékelés)
+- a közösségimédia-posztok ütemezése
+- a helyesírás-javítás
+- a képek átméretezése
+= A nagy kockázatú rendszerekre szigorú követelmények vonatkoznak.
+
+P: Párosítsd az AI Act időpontját a hozzá tartozó eseménnyel!
+~ 2024. augusztus 1. :: a rendelet hatályba lépett
+~ 2025. február 2. :: a tiltott gyakorlatok tilalma és az MI-jártasság alkalmazandó
+~ 2025. augusztus 2. :: az általános célú MI-modellekre vonatkozó szabályok alkalmazandók
+~ 2026. augusztus 2. :: az átláthatósági kötelezettségek alkalmazandók
+= A rendelet szakaszosan lép alkalmazásba.
+
+E: Mit tett a 2026-os módosító rendelet (Digital Omnibus on AI) a nagy kockázatú rendszerekre vonatkozó követelményekkel?
++ Későbbre tolta az alkalmazásukat, az átláthatósági kötelezettségeket lényegében érintetlenül hagyta.
+- Teljesen eltörölte őket.
+- Azonnal, 2026 januárjától alkalmazandóvá tette őket.
+- Kiterjesztette minden MI-rendszerre.
+= A III. melléklet szerinti nagy kockázatú rendszereknél 2027. december 2-re.
+
+E: Mit ír elő az AI Act 4. cikke (MI-jártasság)?
++ A szolgáltatóknak és alkalmazóknak gondoskodniuk kell arról, hogy a munkatársaik megfelelő MI-ismeretekkel rendelkezzenek.
+- Minden állampolgárnak MI-vizsgát kell tennie.
+- Csak informatikusok használhatnak MI-t.
+- Az MI-rendszereknek olvasni kell tudniuk.
+= 2025. február 2-től alkalmazandó.
+
+I+: Az általános célú MI-modellek szolgáltatóira az AI Act külön szabályokat ír elő, például dokumentációt és a szerzői jogi szabályok tiszteletben tartását.
+= A rendszerszintű kockázatot jelentő modelleknél további kötelezettségek vannak.
+
+T: Melyek a GDPR kommunikációs MI-használatra vonatkozó fő elvei?
++ jogalap
++ célhoz kötöttség és adattakarékosság
++ tájékoztatás, a profilalkotásról is
++ adatfeldolgozói szerződés külső szolgáltatónál
+- a személyes adatok szabad továbbítása a partnereknek
+= A GDPR minden személyes adatot érintő MI-használatra vonatkozik.
+
+E: Mi a kézikönyv gyakorlati szabálya a személyes adatokról?
++ Személyes adat nem kerülhet olyan MI-eszközbe, amelyet a szervezet nem hagyott jóvá erre a célra; szükség esetén előbb anonimizálni kell.
+- Személyes adatot bármilyen MI-eszközbe be lehet tölteni, ha gyors eredmény kell.
+- Csak a nevet kell törölni, minden más adat maradhat.
+- A személyes adatok kezelése nem tartozik a kommunikátorra.
+= Kommentek, levelek, perszónák elemzésénél ez gyakori helyzet.
+
+I+: A Pannon Egyetemen rektori utasítás szabályozza az MI-alapú rendszerek használatát a tanulásban, az oktatásban és a kutatásban.
+= A tantárgy feladatai ehhez igazodnak: jelölés és kritikai reflexió.
+
+I-: Az AI Act átláthatósági kötelezettségeit a 2026-os módosítás teljesen eltörölte.
+= Az átláthatósági kötelezettségeket lényegében érintetlenül hagyta; csak a gépi jelölést halasztotta a korábbi rendszereknél.
+
+@ sec-etika-torzitas
+E: Mit jelent az algoritmikus torzítás?
++ Hogy egy MI-rendszer szisztematikusan eltérő, méltánytalan eredményt ad különböző csoportokra.
+- Hogy a rendszer néha véletlenszerűen hibázik.
+- Hogy a rendszer lassan működik.
+- Hogy a rendszer csak angolul ért.
+= Broussard sok példán mutatja be a beépülő előítéleteket.
+
+P: Párosítsd a torzítás formáját a példájával!
+~ reprezentációs torzítás :: a „professzor” a képeken mindig idős férfi
+~ kulturális torzítás :: a nyugati, angol nyelvű minta túlsúlya
+~ elérési torzítás :: a célzás egyes csoportokat jobban elér
+~ minőségi torzítás :: a hangulatelemzés pontatlanabb nyelvjárási vagy nem anyanyelvi szövegen
+= A torzítás a kommunikáció több pontján megjelenhet.
+
+T: Mit tehet a kommunikátor a torzítás ellen?
++ sokszínű példákat kér a promptokban
++ a kimeneteket csoportok szerint ellenőrzi
++ a közönség sokszínűségét figyelembe veszi a mérésben
++ nyíltan elismeri a torzítást, ha előfordul
+- elrejti a torzítást, hogy ne rontsa a szervezet hírnevét
+= A torzítás felismerése és kezelése a kommunikátor feladata is.
+
+I+: A minőségi torzítás azt jelenti, hogy a gépi elemzés egyes csoportok nyelvhasználatánál pontatlanabb.
+= Szleng, nyelvjárás, nem anyanyelvi szöveg esetén gyakori.
+
+@ sec-etika-dezinformacio
+E: Mit mutattak ki Vosoughi, Roy és Aral több mint egy évtizednyi közösségi médiás adat elemzésével?
++ A hamis hírek gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak.
+- A valódi hírek terjednek gyorsabban.
+- A hamis hírek terjedését kizárólag robotok okozzák.
+- A hamis hírek nem terjednek a közösségi médiában.
+= A generatív MI ráadásul olcsóbbá teszi a hamis tartalmak előállítását.
+
+T: Melyek a kommunikátor három szerepe a dezinformációval szemben a kézikönyv szerint?
++ nem terjeszt
++ védekezik
++ erősít
+- cenzúráz
+= A három szerep: ellenőrzés, felkészülés, a közönség ellenálló képességének erősítése.
+
+E: Mit mutattak ki Roozenbeek és munkatársai az „oltóvideókkal” (prebunking)?
++ A manipulációs technikákat bemutató rövid videók javították a félrevezető tartalmak felismerését, egy nagy videómegosztó platformon végzett terepkísérletben is.
+- Az oltóvideók növelték a hamis hírek terjedését.
+- Az oltóvideók semmilyen hatást nem értek el.
+- Az oltóvideók csak laboratóriumban működtek.
+= Ez az „erősít” szerep egyik eszköze.
+
+E: Mit jelent a „nem terjeszt” szerep?
++ Minden tényállítást ellenőrzünk, a gépi szöveget is, és nem teszünk közzé ellenőrizetlen tartalmat.
+- Nem közlünk semmilyen hírt.
+- Csak a saját szervezetünkről írunk.
+- Minden tartalmat jelölünk hamisként.
+= A kommunikátor maga is lehet a dezinformáció akaratlan terjesztője.
+
+I-: A kézikönyv szerint az MI kizárólag a dezinformáció terjesztésére használható, a védekezésben nincs szerepe.
+= Costello és munkatársai kísérlete szerint a bizonyítékokon alapuló gépi párbeszéd csökkentheti a téves hiedelmeket.
+
+@ sec-etika-audit
+T: Melyek az etikai audit öt szempontja?
++ adatvédelem
++ algoritmikus torzítás
++ átláthatóság
++ emberi felügyelet
++ jogi megfelelés
+- a modell gyártójának tőzsdei árfolyama
+= Az eredmény egy rövid audit-jelentés kockázatokkal és intézkedésekkel.
+
+E: Mire kérdez rá az audit adatvédelmi szempontja?
++ Milyen személyes adatot kezel, milyen jogalappal, ki fér hozzá, felhasználja-e a szolgáltató a tanításhoz.
+- Mennyibe kerül az eszköz.
+- Hány felhasználója van az eszköznek világszerte.
+- Milyen színű a felület.
+= A szolgáltatói adatkezelés gyakran rejtett kockázat.
+
+E: Mit állapított meg a Fényudvar programajánlójának auditja az adatvédelemről?
++ A látogató csak a műfaji érdeklődését adja meg, nevet és e-mail-címet nem, és a böngészőben tárolt adat nem jut el a szerverre.
+- Az ajánló minden látogató teljes profilját gyűjti.
+- Az ajánló személyes adatokat értékesít.
+- Az ajánló nem tárol semmit, és nem is működik.
+= Az adattakarékos tervezés egyszerűsíti a megfelelést.
+
+E: Hogyan kezelte a Fényudvar a programajánló népszerűségi torzítását?
++ „Felfedező” programok beemelésével az ajánlásokba.
+- Az ajánló kikapcsolásával.
+- A kis programok törlésével.
+- A népszerű programok elrejtésével.
+= A sokszínűségi szempont a torzítás kezelésének eszköze.
+
+I+: Az etikai audit tárgya lehet egy eszköz, egy folyamat vagy egy kampány is.
+= Az audit módszeres vizsgálat, nem csak eszközértékelés.
+
+E: Mi az etikai mérlegelés módszere egy mondatban?
++ Az öt elvet fordítsd konkrét kérdésekké, ismerd a kötelező kereteket (AI Act, GDPR, szervezeti szabályzat), és minden MI-alkalmazást auditálj öt szempont szerint.
+- Kövesd a szolgáltató felhasználási feltételeit, és ez elég.
+- Bízd az etikai kérdéseket a jogászokra.
+- Az etika csak a nagy szervezeteket érinti.
+= A módszer: elvek, AI Act, GDPR, torzítás, dezinformáció, audit.
+
+E: Mire kérdez rá az audit emberi felügyeleti szempontja?
++ Ki ellenőrzi a kimenetet, mikor és hogyan avatkozik be ember.
+- Hány ember dolgozik a szervezetben.
+- A munkatársak munkaidejére.
+- A közönség életkorára.
+= Az emberi felügyelet a 13. fejezet átadási térképéhez kapcsolódik.
+
+@ sec-etika-szabalyozas
+E: Mikortól alkalmazandók a III. melléklet szerinti nagy kockázatú rendszerekre vonatkozó követelmények a 2026-os módosítás szerint?
++ 2027. december 2-től
+- 2025. február 2-től
+- 2026. augusztus 2-től
+- soha, a módosítás eltörölte őket
+= A módosítás későbbre tolta a nagy kockázatú követelményeket.
+
+@ sec-etika-torzitas
+E: Melyik torzítási formához tartozik, ha egy ajánlórendszer egyes csoportokhoz nem juttatja el a szervezet üzenetét?
++ elérési torzítás
+- reprezentációs torzítás
+- minőségi torzítás
+- kulturális torzítás
+= A célzás és az ajánlás egyenlőtlen elérést okozhat.
+
+@ sec-etika-audit
+E: Mire kérdez rá az audit átláthatósági szempontja?
++ Tudja-e a közönség, hogy MI vesz részt a kommunikációban, és jelöljük-e.
+- Átlátszó-e a szervezet költségvetése.
+- Mennyire gyors az eszköz.
+- Ki a modell fejlesztője.
+= Az átláthatóság az AI Act 50. cikkéhez is kapcsolódik.

@@ -1,0 +1,65 @@
+# Sajtóvisszhang elemzése két módszerrel {#sec-l-sajto}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy szervezet sajtóvisszhangjából elemzésre alkalmas, anonimizált korpuszt összeállítani;
+- kézi kódolási útmutatót írni, és két kódoló egyezését mérni;
+- ugyanazt a korpuszt szótáralapú és promptolt gépi besorolással is elemezni, és a gépi eredményt a kézi mintán validálni;
+- az eredményt a módszer és a korlátok dokumentálásával riportba foglalni.
+:::
+
+**Háttér:** a kézikönyv [15. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html) (szövegek mint adatok). Kódszintű párja a [műhely 2. notebookja](../muhely/02-szovegelemzes-colab.qmd).
+
+@grimmer2013 óta a szövegelemzés első szabálya: a gépi módszer nem helyettesíti a gondos olvasást, hanem kiegészíti – és minden eredményt validálni kell. A promptolt nyelvi modellek ezen nem változtattak: @gilardi2023 szerint egyes besorolási feladatokban felülmúlják a crowdsourcing-kódolókat, de a teljesítmény feladatonként erősen változik.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/hangulat.html" title="Hangulatelemző gyakorló" style="width:100%;height:1600px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/hangulat.html)
+
+Az alkalmazás egy egyszerű magyar szótárral előzetes besorolást ad, elkészíti a nyelvi modellnek szóló besorolási promptot, a gépi címkéket visszailleszthetővé teszi, és kiszámolja az egyezést (pontosság, Cohen-féle kappa) a kézi kódolással.
+
+## Feladatok
+
+1. **Korpusz.** Gyűjts 40–60 sajtómegjelenést vagy cikkrészletet egy szervezetről egy meghatározott időszakból (a Pannon Egyetemről nyilvános online hírportálokon bőven találsz). Rögzítsd a forrást és a dátumot; a szövegekből csak a szervezetre vonatkozó egy-két mondatot vedd át, és távolítsd el a magánszemélyek nevét.
+2. **Kódolási útmutató.** Írj fél oldalas útmutatót: mit jelent a pozitív, a negatív és a semleges hangvétel *a szervezetre nézve*; hogyan kezeled a vegyes és az idézett véleményeket. Adj mindegyikhez két példát.
+3. **Kézi kódolás.** Egy csoporttárssal függetlenül kódoljátok a korpusz felét. Számoljátok ki az egyezést az alkalmazásban; ahol eltértek, beszéljétek meg, és pontosítsátok az útmutatót.
+4. **Két gépi út.** Futtasd a szótáralapú besorolást, majd a kódolási útmutatóból készült promptot egy nyelvi modellben, és illeszd vissza a címkéket. Hasonlítsd össze mindkét gépi eredményt a kézi kódolással.
+5. **Riport.** Készíts egyoldalas riportot: időszak, források, módszer, a hangvétel megoszlása, a legfontosabb témák, a validálás eredménye, korlátok. A `sajtovisszhang-elemzes` skill ugyanezt a szerkezetet követi.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: besorolás kódolási útmutató alapján"}
+Az alábbi kódolási útmutató szerint sorold be a sajtórészleteket a [szervezet]re vonatkozó hangvétel szerint (pozitív, negatív, semleges). Minden részletet önállóan ítélj meg. Válaszformátum: soronként „sorszám. címke”, és ha bizonytalan vagy, a címke után „(?)”. Ne foglald össze a szövegeket, és ne magyarázz.
+
+Útmutató: [útmutató]
+
+Részletek: [számozott lista]
+:::
+
+::: {.prompt title="Mintaprompt: témák feltárása ellenőrizhetően"}
+Az alábbi 50 sajtórészletből azonosíts legfeljebb hat visszatérő témát. Témánként adj rövid nevet, egy mondatos leírást, és sorold fel azoknak a részleteknek a sorszámát, amelyek a témához tartoznak. Olyan témát ne nevezz meg, amelyhez nem tudsz legalább három részletet rendelni.
+:::
+
+## Ellenőrző szempontok
+
+- A korpusz forrásolt, datált, és magánszemélyek adatait nem tartalmazza?
+- Van írásos kódolási útmutató, és mért egyezés két kódoló között?
+- Mindkét gépi eredményt a kézi kódoláshoz mérted?
+- A riport tartalmazza a módszert és a korlátokat?
+
+::: {.onell}
+1. Miért kell két független kódoló?
+2. Mit mér a Cohen-féle kappa, és miért jobb a nyers egyezési aránynál?
+3. Miért kérjük a modelltől a besorolást egyenként és rögzített formátumban?
+
+::: {.megoldas}
+1. Mert a kódolás értelmezés; két független kódoló egyezése mutatja meg, hogy a kategóriák és az útmutató elég egyértelműek-e, és az eredmény nem egyetlen ember ítélete.
+2. A két kódoló egyezését a véletlen egyezéshez viszonyítja; a nyers arány félrevezető lehet, ha az egyik kategória nagyon gyakori (ilyenkor véletlenül is sokszor egyeznek).
+3. Hogy a válasz gépileg feldolgozható és visszaellenőrizhető legyen, és hogy a modell ne összegezzen vagy keverjen össze részleteket; a számolást (megoszlás, egyezés) utána kód végzi, nem a modell.
+:::
+:::

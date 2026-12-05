@@ -1,0 +1,138 @@
+# Bevonás, élménytervezés és érzelmi MI {#sec-bevonas}
+
+![](../abrak/gen/terkep-12.svg){width=100%}
+
+A kommunikáció nem egyirányú üzenetküldés. A közönség nemcsak befogadja az üzenetet, hanem reagál rá, továbbadja, átírja, kiegészíti, és jó esetben maga is alkotóvá válik. A részvételi kommunikáció, az élménytervezés és a játékosítás régóta a kommunikációs eszköztár része. Az MI ezeket több irányból bővíti: lehetővé teszi a közönség tömeges, személyre szabott bevonását, interaktív élményeket, és olyan technológiákat is, amelyek a közönség érzelmi állapotát próbálják felismerni. Ez utóbbi tudományosan és jogilag is a legvitatottabb terület. Ez a fejezet a bevonás elméleti kereteit, az MI-vel támogatott bevonási formákat és az érzelmi MI lehetőségeit és határait mutatja be.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- leírni a bevonás szintjeit a figyelemtől a közös alkotásig és a közösségig;
+- bemutatni a részvételi kommunikáció, a játékosítás és az immerzív élmények MI-vel támogatott formáit, és értékelni a hatásukról szóló bizonyítékokat;
+- kritikusan értékelni az érzelemfelismerő MI tudományos megalapozottságát;
+- alkalmazni az EU MI-rendeletének az érzelemfelismerésre vonatkozó tilalmait és kötelezettségeit;
+- adatra épülő bevonódási stratégiát tervezni egy szervezet számára.
+:::
+
+Először a bevonás szintjeit és elméleti kereteit tárgyaljuk, mert ezek nélkül a „bevonás” könnyen üres jelszó marad. Utána az MI-vel támogatott bevonási formákat vesszük sorra. Végül az érzelmi MI-ről lesz szó, amely a fejezet legkényesebb része: itt a technológiai lehetőség jóval megelőzi a tudományos megalapozottságot és a társadalmi elfogadottságot.
+
+## A bevonás szintjei {#sec-bevonas-szintek}
+
+A „bevonódás” (*engagement*) a kommunikációs gyakorlatban gyakran egyszerűen a reakciók, megosztások és kommentek számát jelenti. Ez a mérőszám azonban sokféle, egymástól nagyon eltérő viselkedést mos össze. Egy lájk és egy gondosan megírt vélemény, egy megosztás és egy önkéntes jelentkezés mind „bevonódás”, de egészen más mélységű kapcsolatot jelez. Érdemes ezért a bevonás szintjeit megkülönböztetni ([-@fig-bevonas-szintek]. ábra).
+
+![A bevonás szintjei a figyelemtől a közösségig. Felfelé haladva nő a közönség szerepe és befektetése, de csökken az érintettek száma. Az MI minden szinten más eszközt kínál.](../abrak/gen/bevonas-szintek.svg){#fig-bevonas-szintek width=86%}
+
+1. **Figyelem:** a közönség látja és elolvassa az üzenetet.
+2. **Interakció:** reagál, kommentel, kérdez, kitölt egy kvízt.
+3. **Részvétel:** saját tartalmat oszt meg, részt vesz egy kihívásban, szavaz, véleményt ad.
+4. **Közös alkotás:** a szervezettel együtt hoz létre tartalmat, terméket, eseményt.
+5. **Közösség:** tartósan kötődik, maga is képviseli a szervezetet, segít másoknak.
+
+Henry Jenkins a **részvételi kultúra** fogalmával írta le azt a médiakörnyezetet, amelyben a közönség nemcsak fogyaszt, hanem aktívan alkot, terjeszt és újraértelmez tartalmakat [@jenkins2006]. A kommunikációs szervezet számára ez azt jelenti, hogy a közönség nem célpont, hanem partner. A legerősebb kommunikáció gyakran az, amelyet a közönség maga készít és ad tovább.
+
+## MI-vel támogatott bevonás {#sec-bevonas-mi}
+
+### Részvétel és közös alkotás {#sec-bevonas-reszvetel}
+
+Az MI csökkenti a részvétel „belépési küszöbét”: olyanok is alkothatnak, akik korábban nem tudtak volna. Egy fesztivál látogatói gépi segítséggel készíthetnek saját plakátot vagy rövid videót, egy egyetem hallgatói vázlatot írhatnak egy saját történethez, egy pékség vásárlói receptötleteket oszthatnak meg. A szervezet szerepe ilyenkor a keretek megteremtése: a téma, a szabályok, az eszközök és a moderálás. A közönség által készített tartalom hitelesebb lehet a szervezet saját tartalmánál, de kockázatokat is hordoz: jogsértő vagy sértő tartalom, a szervezet arculatától idegen megjelenés, a gépi tartalmak egyformasága ([-@sec-egyediseg]. fejezet).
+
+### Játékosítás {#sec-bevonas-jatekositas}
+
+::: {.fogalom title="Játékosítás"}
+A **játékosítás** (*gamification*) játékokból ismert tervezési elemek (pontok, jelvények, ranglisták, kihívások, szintek, történet) alkalmazása nem játékos környezetben [@deterding2011].
+:::
+
+A játékosítás népszerű bevonási eszköz, de hatása nem automatikus. Hamari, Koivisto és Sarsa empirikus tanulmányokra épülő áttekintése szerint a játékosítás összességében pozitív hatással lehet, de ez erősen függ a környezettől és a felhasználóktól, és a hatás egy része az újdonság múlásával elhalványulhat [@hamari2014]. A jó játékosítás a belső motivációra épít (kíváncsiság, kompetencia, közösség), nem csak a külső jutalmakra. Az MI ebben a személyre szabott kihívásokkal, a dinamikusan alkalmazkodó nehézséggel és az interaktív történetekkel segíthet.
+
+### Immerzív és interaktív élmények {#sec-bevonas-immerziv}
+
+A kiterjesztett valóság (AR), a virtuális valóság (VR) és az interaktív, beszélgetős élmények (például egy kiállítás „beszélő” tárlatvezetője, egy múzeumi tárgy chatbotja) új bevonási formákat kínálnak. A generatív MI ezek előállítását olcsóbbá teszi. A kommunikációs kérdés itt is az, hogy az élmény a közönség céljait és a szervezet üzenetét szolgálja-e, vagy csak technológiai látványosság. Az élmény akkor hatásos, ha valódi kérdésre felel, vagy olyan tapasztalatot ad, amelyet más módon nem lehetne megszerezni.
+
+::: {.eset eset="B" title="B – Fényudvar: „Írd meg a te fesztiválodat!”"}
+A fesztivál a nyár előtt bevonási kampányt indít. A látogatók egy egyszerű online felületen, gépi segítséggel megírhatják, milyen lenne számukra a tökéletes fesztiválnap, és egy illusztrációt is kérhetnek hozzá. A legjobb történetek a fesztivál közösségi oldalán jelennek meg, a szerzők pedig belépőt nyernek. A stáb előre szabályokat rögzít: a gépi illusztrációk jelölve vannak, valós személy nem szerepelhet rajtuk, a beküldött szövegeket moderálják. A kampány adatai a programtervezést is segítik. A történetekből kiderül, hogy sok látogató több csendes, pihenős helyet és több családi programot szeretne, és a stáb ezt be is építi a következő évi tervekbe. A bevonás így nemcsak kommunikációs, hanem tervezési eszköz is lett.
+:::
+
+## Érzelmi MI: lehetőségek és határok {#sec-bevonas-erzelmi}
+
+::: {.fogalom title="Érzelmi MI"}
+Az **érzelmi MI** vagy **affektív számítástechnika** (*affective computing*) olyan rendszerek kutatása és fejlesztése, amelyek az emberi érzelmeket felismerik, értelmezik, szimulálják vagy befolyásolják [@picard1997]. Kommunikációs alkalmazásai közé tartozik a szövegek hangulatelemzése ([-@sec-szovegelemzes]. fejezet), a hang és az arckifejezés alapján történő érzelemfelismerés, valamint az érzelmi állapothoz igazított tartalom.
+:::
+
+Rosalind Picard 1997-es könyve alapozta meg a területet [@picard1997], és azóta számos alkalmazás született. A kommunikációs iparban az érzelemfelismerés ígérete csábító: mérni, hogyan reagál a közönség egy reklámra, egy beszédre, egy termékre, nem a bevallott, hanem a „valódi” érzelmei alapján. Ennek az ígéretnek azonban komoly tudományos korlátai vannak.
+
+### Mit mond a tudomány az arckifejezésekről? {#sec-bevonas-barrett}
+
+Az arckifejezés alapú érzelemfelismerés azon a feltevésen alapul, hogy az érzelmek egyértelműen és egyetemesen leolvashatók az arcról: a mosoly örömet, a szemöldökráncolás haragot jelez. Barrett és munkatársai a terület kutatásainak átfogó áttekintésében arra jutottak, hogy ez a feltevés nem tartható [@barrett2019]. Az emberek ugyanazt az érzelmet helyzettől, kultúrától és személytől függően sokféle arckifejezéssel mutatják, és ugyanaz az arckifejezés sokféle érzelmet jelezhet. Az arckifejezésekből tehát nem lehet megbízhatóan következtetni a belső érzelmi állapotra. A szerzők szerint a technológiai alkalmazások gyakran olyan következtetéseket vonnak le, amelyeket a tudomány nem támaszt alá.
+
+A kommunikátor számára ebből az következik, hogy az érzelemfelismerő rendszerek eredményeit nagy óvatossággal kell kezelni. Egy arckifejezés-elemző eszköz azt mérheti, hogyan mozognak az arcizmok. Azt viszont nem tudja megmondani, mit érez az illető. A szöveges hangulatelemzés más eset: ott a közönség maga fogalmazza meg a véleményét, és a gép ennek a hangnemét osztályozza ([-@sec-szovegelemzes]. fejezet). Ez is pontatlan lehet, de nem a belső állapotra következtet egy testi jelből.
+
+### Szabályozás {#sec-bevonas-szabalyozas}
+
+Az EU MI-rendelete az érzelemfelismerést kiemelten kezeli [@aiact2024]. A munkahelyeken és az oktatási intézményekben **tilos** érzelemfelismerő MI-rendszert alkalmazni, kivéve az egészségügyi vagy biztonsági célú alkalmazásokat. Az ezen kívül eső érzelemfelismerő rendszerek a nagy kockázatú kategóriába tartozhatnak. Az érzelemfelismerő vagy biometrikus kategorizáló rendszereket alkalmazóknak pedig tájékoztatniuk kell az érintetteket a rendszer működéséről (50. cikk). Egy egyetemi kommunikációs csapat például nem használhat olyan eszközt, amely az előadásokon vagy a nyílt napon a hallgatók arckifejezéséből próbál következtetni az érdeklődésükre.
+
+::: {.hiba title="„Mérjük a közönség érzelmeit kamerával”"}
+Rendezvényeken, kiállításokon és üzletekben időnként felmerül, hogy kamerával és érzelemfelismerő szoftverrel mérjék a látogatók reakcióit. Ez tudományosan megalapozatlan (az arckifejezésből nem lehet megbízhatóan következtetni az érzelemre), jogilag kockázatos (oktatási intézményben és munkahelyen tilos, másutt tájékoztatási kötelezettség és adatvédelmi szabályok vonatkoznak rá), és a közönség bizalmát is rombolja. Ha a közönség véleménye érdekel, kérdezd meg: rövid kérdőív, szavazás, beszélgetés, kommentek elemzése.
+:::
+
+## Bevonódási stratégia tervezése {#sec-bevonas-strategia}
+
+Egy adatra épülő bevonódási stratégia a következő lépésekből áll.
+
+1. **Cél:** melyik bevonási szintet akarjuk elérni, és miért (például részvétel a programtervezésben, közösségépítés a hallgatók között)?
+2. **Közönség:** melyik perszónának szól, mi motiválja, mi tartja vissza ([-@sec-perszonak]. fejezet)?
+3. **Adat:** milyen adat alapján tervezünk (korábbi bevonódási adatok, kérdőív, kommentelemzés), és milyen adatot gyűjtünk a bevonás során (minimálisan, jogalappal)?
+4. **Forma:** milyen részvételi elem (kihívás, közös alkotás, szavazás, játékosított elem, interaktív élmény), és milyen szerepe van benne az MI-nek?
+5. **Szabályok:** moderálás, jelölés, jogok, adatvédelem.
+6. **Mérés:** a bevonás mélységének mérése, nem csak a mennyiségéé ([-@sec-meres]. fejezet).
+
+::: {.eset eset="A" title="A – Hallgatói nagykövetek"}
+Az egyetem a beiskolázási kommunikációban egyre inkább hallgatói nagykövetekre épít. Ezek a hallgatók saját tartalmat készítenek, és válaszolnak a felvételizők kérdéseire. A szerkesztőség keretet ad: rövid képzést a hiteles tájékoztatásról és az MI felelős használatáról, közös hangnemútmutatót és egy skillt, amely segít a válaszokat a hivatalos forrásokkal összevetni. A nagykövetek gépi segítséggel is írhatnak, de a tartalom a sajátjuk marad: a saját tapasztalatuk, a saját hangjuk. Ez a legfontosabb érték, amelyet a felvételizők keresnek, és amelyet gép nem pótol.
+:::
+
+::: {.osszefoglalo}
+**A bevonódási stratégia módszere egy mondatban:** határozd meg a kívánt bevonási szintet, adj keretet a közönség részvételének, használd az MI-t a belépési küszöb csökkentésére, és mérd a bevonás mélységét, ne csak a mennyiségét.
+
+1. **Szint:** figyelem, interakció, részvétel, közös alkotás, közösség.
+2. **Perszóna és motiváció:** belső motivációra építs.
+3. **Forma és MI-szerep:** részvétel, játékosítás, interaktív élmény.
+4. **Szabályok:** moderálás, jelölés, jogok, adatvédelem.
+5. **Érzelmi MI:** óvatosan, tudományos és jogi korlátok ismeretében; a véleményt kérdezd meg, ne az arcról olvasd le.
+6. **Mérés:** a bevonás mélysége.
+:::
+
+::: {.vita}
+1. Ha a közönség által gépi segítséggel készített tartalom egyformább, mint a szervezet saját tartalma, kié a felelősség?
+2. Lehet-e a játékosítás manipuláció? Hol a határ a motiválás és a viselkedés kihasználása között?
+3. Ha az érzelemfelismerés tudományosan megalapozatlan, miért terjed mégis? Mit mond ez a technológiai ígéretek kommunikációjáról?
+4. Mennyire kell egy közintézménynek „szórakoztatónak” lennie, hogy bevonja a közönségét?
+:::
+
+::: {.kutatas}
+1. Hogyan befolyásolja az MI-vel támogatott közös alkotás a résztvevők kötődését egy kulturális rendezvényhez? *(Résztvevők és nem résztvevők összehasonlítása kérdőívvel.)*
+2. Milyen kapcsolat van a közösségi médiás bevonódási mutatók és a mélyebb bevonás (önkéntesség, ajánlás, visszatérés) között egy magyar szervezet közönségében? *(Platformadatok és kérdőív összekapcsolása, adatvédelmi szempontok figyelembevételével.)*
+3. Mennyire ismerik a magyar kommunikációs szakemberek az érzelemfelismerő technológiák tudományos és jogi korlátait? *(Kérdőíves felmérés.)*
+:::
+
+::: {.onell}
+1. Sorold fel a bevonás öt szintjét!
+2. Mi a játékosítás, és mitől függ a hatása?
+3. Mit állapítottak meg Barrett és munkatársai az arckifejezések és az érzelmek kapcsolatáról?
+4. Hol tilos az EU MI-rendelete szerint az érzelemfelismerő rendszerek alkalmazása?
+
+::: {.megoldas}
+1. Figyelem, interakció, részvétel, közös alkotás, közösség.
+2. Játékokból ismert tervezési elemek alkalmazása nem játékos környezetben; a hatása erősen függ a környezettől és a felhasználóktól, és az újdonság múlásával gyengülhet.
+3. Az emberek ugyanazt az érzelmet sokféle arckifejezéssel mutatják, és ugyanaz az arckifejezés sokféle érzelmet jelezhet, ezért az arckifejezésből nem lehet megbízhatóan következtetni a belső érzelmi állapotra.
+4. A munkahelyeken és az oktatási intézményekben, az egészségügyi vagy biztonsági célú alkalmazások kivételével.
+:::
+:::
+
+::: {.forras}
+- Jenkins [-@jenkins2006] a részvételi kultúra alapműve.
+- Deterding és munkatársai [-@deterding2011] a játékosítás fogalmi meghatározása; Hamari, Koivisto és Sarsa [-@hamari2014] a hatásáról szóló bizonyítékok áttekintése.
+- Picard [-@picard1997] az affektív számítástechnika alapműve; Barrett és munkatársai [-@barrett2019] az érzelemfelismerés tudományos korlátairól.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 12. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/12-bevonas.html) a bevonódásiterv-lappal egy szervezet számára bevonódási stratégiát tervezel legalább két részvételi elemmel, a `bevonodasi-terv` skill segítségével.
+:::

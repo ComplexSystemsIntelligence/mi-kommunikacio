@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=13cm, height=6.2cm, axis lines=left, xmin=0, xmax=10, ymin=0, ymax=0.62,
+  xtick={1.2,5,8.8}, xticklabels={{gyengébb},{átlagos},{kiemelkedő, egyedi}}, ytick=\empty,
+  xlabel={a szövegek minősége és egyedisége (szemléltető skála)}, ylabel={gyakoriság},
+  every axis label/.style={font=\footnotesize}, tick label style={font=\footnotesize},
+  legend style={draw=none, font=\footnotesize, at={(0.02,0.98)}, anchor=north west}]
+\addplot[domain=0:10, samples=120, very thick, draw=peKek, fill=peKek, fill opacity=0.12] {0.2*exp(-((x-4.6)^2)/(2*1.9^2))};
+\addlegendentry{csak emberi írás: szélesebb eloszlás}
+\addplot[domain=0:10, samples=120, very thick, draw=peKiemel, fill=peKiemel, fill opacity=0.15] {0.58*exp(-((x-5.6)^2)/(2*0.72^2))};
+\addlegendentry{gépi segítséggel: jobb átlag, szűkebb eloszlás}
+\draw[nyilv] (axis cs:4.6,0.215) -- (axis cs:5.5,0.6);
+\node[font=\scriptsize, text=peKiemel, align=left, anchor=west] at (axis cs:6.6,0.45) {egyéni nyereség:\\magasabb átlag};
+\node[font=\scriptsize, text=peKek, align=left, anchor=west] at (axis cs:8.1,0.11) {kollektív veszteség:\\kevesebb egyedi szöveg};
+\end{axis}
+\end{tikzpicture}
+\end{document}

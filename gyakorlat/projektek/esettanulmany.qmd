@@ -1,0 +1,111 @@
+# Nyílt esettanulmány: MI egy egyetemi médiaszerkesztőség munkájában {#sec-esettanulmany .unnumbered}
+
+::: {.cel}
+Az esettanulmány feldolgozása után képes leszel
+
+- leírni, hogyan épül fel egy decentralizált szervezet közös, MI-vel is használható kommunikációs tudásbázisa;
+- a kommunikációs munkát feladatlapokra bontani, és mindegyikhez mintapromptot, skillt és ellenőrzést rendelni;
+- megtervezni egy csapat heti ritmusát, amelyben az MI előkészít, az ember dönt;
+- kritikusan értékelni egy valós bevezetés feltételeit, kockázatait és sikerkritériumait.
+:::
+
+Az esettanulmány a **Pannon Egyetem Médiaszerkesztőségének** 2026 őszén indult munkáját mutatja be, nyílt formában: a belső dokumentumok elérési útjai, a bizalmas stratégiai anyagok és a személyekre vonatkozó adatok nélkül. A szerkesztőség a szerző intézménye; az esettanulmány azt a munkamódszert írja le, amelyet a szerkesztőség számára készült, a napi munkához mintapromptokat, skilleket és ütemezett feladatokat adó belső útmutató rögzít. A skillkönyvtár tizenhárom általánosított skillje ebből a munkából származik ([skillkönyvtár](skillkonyvtar.qmd)).
+
+## A helyzet
+
+Egy többkarú, több kampuszon működő egyetem kommunikációja természeténél fogva szétszórt: a karok, kampuszok, központi egységek saját csatornákat visznek, saját ritmusban. A 2026 őszén végzett csatorna- és sajtóauditok a hazai egyetemeken gyakori mintázatokat mutattak: sok, részben gazdátlan fiók; a történetek helyett hirdetmények túlsúlya; egyenetlen arculathasználat; kevés országos megjelenés, amelyben az egyetem neve szerepel.
+
+A válasz egy **médiaszerkesztőség** lett: koordináló testület, amely nem szervezeti egység, nem ad utasítást, és amelyben a publikálás joga és felelőssége a csatorna gazdájánál marad. A szerkesztőség öt elemre épül (irány, felelős, működés, kapacitás, tanulás), és egy működési láncot követ: cél → felelős → tartalom → csatorna → megjelenés → mérés → tanulás. Az MI-eszközök ugyanezt a logikát követik: **előkészítenek, rendeznek, fogalmaznak és ellenőriznek, a döntés és a publikálás emberi**.
+
+## Négy réteg
+
+A közös munka négy rétegre épül ([-@fig-retegek]. ábra). Az alsó kettő ritkán, jóváhagyással változik; a felső kettőt a napi használat formálja. A skillek akkor adnak egységes eredményt, ha ugyanarra a háttérre épülnek: nem „kitalálnak” üzenetet, hanem a jóváhagyott közös anyagokból dolgoznak.
+
+![A közös tudás négy rétege. A tapasztalat a használatból visszakerül a skillekbe, a perszónákba és a sablonokba.](../abrak/gen/esettanulmany-retegek.svg){#fig-retegek width=88%}
+
+## Feladatlapok
+
+A kommunikációs munka hét területre és huszonöt feladatlapra bomlik. Minden feladatlap ugyanazt a szerkezetet követi: cél és háttér, mintaprompt, ahol érdemes, skill és ütemezett feladat, végül ellenőrzés és tipikus buktatók.
+
+| Terület | Feladatlapok (példák) | Skill |
+|:--|:--|:--|
+| **T** – Tervezés | T1 éves kommunikációs terv vázlata · T2 ígéret és üzenetkészlet bizonyítékokkal · T3 gördülő 6–8 hetes tartalom- és gyártási naptár · T4 éves naptár és beiskolázási gyártási program | `uzenetkeszlet` |
+| **P** – Perszónák | P1 új perszóna-kártya adatból · P2 a perszónák negyedéves frissítése („etetése”) adatból · P3 perszóna-próba minden fontos szövegen | `perszona-karbantartas`, `perszona-proba` |
+| **G** – Tartalomgyártás | G1 témakártya hírből · G2 országos szög · G3 csatornára szabás · G4 rövid videó és YouTube-metaadat · G5 sajtóközlemény, havi sajtóanyag · G6 munkatársi hírlevél · G7 angol nyelvű tartalom | `temakartya`, `orszagos-szog`, `csatornara-szabas`, `youtube-metaadat`, `munkatarsi-hirlevel` |
+| **A** – Arculat | A1 arculat- és akadálymentességi ellenőrzés | `arculat-ellenorzes` |
+| **C** – Csatornák és közösség | C1 fiók- és hozzáférésleltár · C2 új csatorna koncepciójának előkészítése · C3 válasz kommentre és üzenetre | `kozossegkezeles` |
+| **M** – Koordináció | M1 igénybefogadás és első szűrés · M2 feladatkártyák és döntésnapló · M3 gyártási brief · M4 szakértői lista és megszólaló-felkészítés | `gyartasi-brief` |
+| **E** – Mérés és tanulás | E1 kétheti riport platformexportokból · E2 negyedéves média-audit · E3 médiafigyelés és „honnan hallottál?” | `ketheti-riport`, `media-audit` |
+
+: A szerkesztőség feladatlapjai {#tbl-feladatlapok}
+
+Néhány elv, amely a feladatlapokon visszatér:
+
+- **A témakártya hét kérdése** (lényeg, jelentőség, ember, bizonyíték, hatás, csatorna, cselekvés) minden tartalom kiindulópontja; egy kártya egy téma, egy fő üzenet.
+- **Négy szinten beszélünk a közönségről:** stratégiai kulcsszegmens (hipotézis, amelyet validálni kell), közösség, célcsoport és perszóna (konkrét döntési minta). A szintek összekeverése a leggyakoribb hiba.
+- **A perszóna-kártya az MI „olvasási szemüvege”:** döntési helyzetet ír le, nem demográfiai átlagot; minden állítása forrásolt; amit nem tudunk, az nyitott kérdés; negyedévente frissül mért adatból.
+- **Tématérkép és tartalommix:** néhány egyetemi érték (például közösség, régió, gyakorlat és karrier, tudomány, nemzetköziség), és a hírfolyam javasolt aránya (emberek, eredmények, események, szolgáltatások). A kétheti riport megszámolja, hogyan oszlik meg a megjelent tartalom, és jelzi az eltérést.
+- **Állandó sorozatok:** arc, állandó nap, felismerhető cím és sablon, egy felelős. Az MI a sorozatok ismétlődő részeit (kérdéssor, forgatókönyv-sablon, cím és leírás) gyorsítja; az arc, a humor és a hitelesség emberi.
+
+## A heti ritmus
+
+A szerkesztőség hetente rövid ülést tart, mindig ugyanazzal a hat napirendi ponttal. Az előkészítést egy hétfő reggeli ütemezett feladat végzi, amely csak olvas és vázlatot ír – publikálni, küldeni vagy módosítani nem jogosult.
+
+| Napirendi pont | Mit készít elő a gép? |
+|:--|:--|
+| 1. Visszanézés: mi jelent meg, mi működött? | a kétheti riport kivonata, kiugró és gyenge tartalmak |
+| 2. Naptár: két hét véglegesítése, gördítés | naptárjavaslat; hiányzó felelősök; közelgő csúcsidőszakok témakártya nélkül |
+| 3. Beérkezett témák | témakártyák a beküldésekből |
+| 4. Országos szög | hírérték-szűrés, sajtóajánlat-vázak |
+| 5. Gyártás és kapacitás | gyártási briefek, kapacitás-ütközések |
+| 6. Feladatok, döntések | feladatkártyák és döntésnapló az ülés után |
+
+: A heti ülés és a gépi előkészítés {#tbl-heti-ules}
+
+## Ütemezett feladatok
+
+| Feladat | Gyakoriság | Kimenet | Emberi lépés |
+|:--|:--|:--|:--|
+| heti ülés előkészítése | hetente, hétfő reggel | egy dokumentum a hat ponttal | az ülés dönt |
+| naptárgördítési javaslat | hetente | javaslat a következő hetekre | a naptárgazda elfogadja |
+| kétheti riport | kéthetente | riport és összefoglaló | értelmezés az ülésen |
+| munkatársi hírlevél-vázlat | a hírlevél ritmusában | vázlat | szerkesztés, küldés emberi |
+| médiafigyelés | hetente | megjelenéslista, hangvétel | ellenőrzés |
+| perszóna-frissítési javaslat | negyedévente | javaslat soronként forrással | a kártyagazda dönt |
+| csúcsidőszak-figyelő | hetente | figyelmeztetés nyolc héttel a csúcs előtt, ha nincs témakártya | tervezés |
+
+: Ütemezett feladatok a szerkesztőség ritmusában {#tbl-utemezett}
+
+A bevezetési sorrend fokozatos: először a naptárjavaslat és a kétheti riport, majd a hírlevél-vázlat, a többi csak a működés megszilárdulása után. Minden ütemezett feladatnak gazdája van, a jogosultsága a legkisebb szükséges (olvasás, írás csak egy kijelölt mappába), és minden kifelé ható lépés tiltott ([13. gyakorlat](../laborok/13-agensek.qmd)).
+
+## Tudásmegosztás és tanulás
+
+A tudás egy helyen él: a skillek verzióval és változásnaplóval, a bevált promptok gazdával és állapottal egy közös promptkönyvtárban, a háttéranyagok egy közös projektben. Szervezeti fióknál az adminisztrátor osztja ki a skilleket, így mindenki ugyanazt a verziót használja. A heti ülés végén öt perc jut egy tanulságra és egy javításra; negyedévente a skilleket is átnézik, ahogyan a csatornákat. Egy skill útja: igény → váz → próba három esettel (tipikus, határeset, és amire nem szabad elindulnia) → közös átnézés → verzió → tanulság.
+
+Az új munkatársak és hallgatói szerkesztők bevezetése ugyanerre épül: hozzáférés a közös projekthez és a skillekhez, majd mentorral egy témakártya, egy perszóna-próba és egy csatornára szabás.
+
+## Etikai és jogi keret
+
+- **Szintetikus tartalom:** a gépi kép, hang, videó jelölése az AI Act 50. cikke szerint; valós személy hamis ábrázolása tilos.
+- **Képmás és hozzájárulás:** hallgatói és munkatársi fotó, videó csak hozzájárulással; kiskorúnál szülői hozzájárulással.
+- **Személyes adat:** kommentelők, jelentkezők, címlisták csak adatvédelmi egyeztetés után, intézményi környezetben.
+- **Bizalmas stratégia:** csak jóváhagyott intézményi MI-környezetben használható, kifelé nem idézzük.
+- **Felelősség:** az MI-vel készült anyagért a publikáló felel; csak azt ígérjük, ami igaz.
+- **Válsághelyzet:** a gép tényösszesítőt, sűrített médiafigyelést és nyilatkozatvázlatot készíthet a döntéshozónak; önállóan nem közöl, nem vállal és nem tagad felelősséget.
+
+## Sikerkritériumok
+
+A próbaidőszak akkor tekinthető sikeresnek, ha a heti ülés csomag rendszeresen elkészül, a skilleknek gazdája és verziója van, a riport kéthetente megvan, és a kollégák szerint kevesebb a párhuzamos munka. A mérőszámokra (közösségi interakciós arányok, országos megjelenések, gondozott fiókok aránya) a szerkesztőség az őszi auditokból vett kiinduló értékeket és 12 hónapos célokat rögzített – azzal a kifejezett megjegyzéssel, hogy a célok javaslatok, és a belső megélés legalább ilyen fontos.
+
+## Feladatok
+
+1. **Rétegek.** Válassz egy szervezetet, és írd le a négy réteg tartalmát nála. Melyik réteg hiányzik vagy gyenge? Mi lesz a következménye az MI-használatra?
+2. **Feladatlap.** Készíts egy saját feladatlapot a fenti szerkezetben (cél, mintaprompt, skill, ellenőrzés, buktatók) egy olyan munkára, amely a táblázatban nem szerepel (például egy esemény utáni beszámoló).
+3. **Heti csomag.** Írd meg egy szervezet hétfő reggeli ütemezett feladatának utasítását: mit olvas, mit ír, hova, és mit tilos megtennie. Ellenőrizd a [13. gyakorlat](../laborok/13-agensek.qmd) szempontjai szerint.
+4. **Kritika.** Milyen kockázatai vannak annak, ha a skillek és az ütemezett feladatok elterjednek egy decentralizált szervezetben (egységesedés, felelősség elmosódása, függőség egy szolgáltatótól)? Hogyan kezeli ezeket az esettanulmány, és mi marad nyitva?
+
+::: {.vita}
+1. Ha a szerkesztőség minden tartalma ugyanazokra a skillekre épül, hogyan őrizhető meg a karok és a kampuszok saját hangja?
+2. Hol a határ a „gép előkészít, ember dönt” elvében, ha az ember egyre inkább csak jóváhagyja, amit a gép javasol?
+3. Mit jelent a „belső megélés” mérőszámként, és mérhető-e egyáltalán?
+:::

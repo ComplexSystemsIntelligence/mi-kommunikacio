@@ -1,0 +1,223 @@
+# 9. fejezet – Generatív média: szintetikus hang, videó és deepfake
+@ sec-generativ-media-alkotas
+T: Melyek a szintetikus hang és videó kommunikációs felhasználásai közül valók a kézikönyv szerint?
++ narráció és felolvasott változatok
++ fordítás és szinkron a beszélő hangszínével
++ akadálymentesség
++ gyors magyarázó videók
+= A felhasználás feltétele a hozzájárulás és az átláthatóság.
+
+E: Mi a feltétele annak, hogy egy valós személy hangját vagy arcát klónozzuk?
++ Az érintett kifejezett, írásos hozzájárulása a cél, a csatornák és az időtartam pontos megjelölésével.
+- Elég, ha az illető nyilvános szereplő.
+- Elég, ha a felvétel a szervezet archívumában van.
+- Semmilyen feltétel nincs, ha a videó jó célt szolgál.
+= Ez nemcsak etikai, hanem jogi követelmény is (személyiségi jog, adatvédelem).
+
+E: Hogyan készültek az egyetemi angol nyelvű szakbemutató videók a kézikönyv A esetében?
++ A magyar videókat gépi fordítással és a professzorok saját hangjából klónozott szintetikus hanggal készítették el, előzetes hozzájárulással és jelöléssel.
+- Hivatásos színészek szinkronizálták őket.
+- A professzorok tudta nélkül klónozták a hangjukat.
+- Csak angol feliratot kaptak.
+= A hozzájárulás és a jelölés tette elfogadhatóvá a megoldást.
+
+I+: A kézikönyv szerint a szintetikus hang akadálymentességi célokat is szolgálhat, például felolvasott szövegekkel a látássérülteknek.
+= Az alkotói felhasználás haszna valódi, ha átlátható.
+
+I-: A szintetikus videó használata a kézikönyv szerint minden esetben tilos a szervezeti kommunikációban.
+= Hozzájárulással, célhoz kötötten és jelölve használható.
+
+@ sec-generativ-media-deepfake
+E: Mi a deepfake a kézikönyv (és az AI Act) meghatározása szerint?
++ MI-vel létrehozott vagy manipulált kép-, hang- vagy videótartalom, amely létező személyekre, helyekre, eseményekre hasonlít, és valódinak tűnhet.
+- Minden számítógéppel szerkesztett fénykép.
+- A közösségi média szűrőivel készült szelfik.
+- A rajzfilmek és animációk.
+= A meghatározás kulcsa a valódiság látszata.
+
+T: Milyen szinteken írták le Chesney és Citron a deepfake-ek kockázatait?
++ a magánszféra és a személyes jó hírnév
++ a demokratikus nyilvánosság
++ a nemzetbiztonság
+- a szoftveripar
+= Korai, nagy hatású jogi elemzésük 2019-ben jelent meg.
+
+E: Mit jelent a „hazug osztalék” (liar's dividend)?
++ Hogy a deepfake-ek ismertsége miatt a valódi felvételeket is le lehet tagadni hamisítványként.
+- Hogy a hamisítók pénzt keresnek a deepfake-eken.
+- Hogy a hazugság gyorsabban terjed az igazságnál.
+- Hogy a deepfake-ek készítőit megjutalmazzák a platformok.
+= A valódi felvételek is gyanússá válnak, ami a hitelességet általában rontja.
+
+T: Melyek a kommunikációs szervezeteket érő leggyakoribb deepfake-fenyegetések?
++ megszemélyesítés: hamis üzenet a vezető nevében
++ hamis bejelentés egy meg nem történt eseményről
++ hírnévrontás
+- a szervezet logójának megváltoztatása a saját honlapján
+= Ezekre előre elkészített eljárás kell.
+
+E: Mit mutatott Köbis, Doležalová és Soraperra előre regisztrált kísérlete?
++ Az emberek nem tudják megbízhatóan felismerni a deepfake videókat, és sem a figyelemfelhívás, sem az anyagi ösztönzés nem javított a pontosságon.
+- A figyelemfelhívás után a résztvevők szinte minden hamisítványt felismertek.
+- Az anyagi ösztönzés jelentősen javította a felismerést.
+- A deepfake videók könnyen felismerhetők a pislogásról.
+= A résztvevők ráadásul túlbecsülték a saját felismerési képességüket.
+
+E: Miért egyre kevésbé működnek a „figyelj a jelekre” típusú tanácsok?
++ Mert a technológia fejlődésével a korábbi árulkodó jelek (furcsa pislogás, rossz szájmozgás) eltűnnek.
+- Mert az emberek nem figyelnek eléggé.
+- Mert a jeleket tilos keresni.
+- Mert a deepfake-ek mindig fekete-fehérek.
+= A védekezés ellenőrzési eljárásokra, nem az emberi szemre épül.
+
+E: Mi a „szakértői szemmel felismerem” hiba lényege?
++ A szakemberek túlbecsülik a saját felismerési képességüket, és éppen ez a magabiztosság teszi őket sebezhetővé.
+- A szakemberek túl óvatosak, és mindent hamisítványnak tartanak.
+- A szakemberek nem ismerik a deepfake fogalmát.
+- A szakemberek mindig helyesen ítélnek.
+= Gyanús felvételnél a szervezet ellenőrzési eljárását kell követni.
+
+I+: A kézikönyv szerint a deepfake elleni védekezés nem az emberi szemre, hanem ellenőrzési eljárásokra (forrás, hivatalos csatorna, eredetigazolás) épül.
+= Az eljárás akkor is működik, ha a hamisítvány tökéletes.
+
+I-: A kísérletek szerint egy rövid figyelemfelhívás után az emberek megbízhatóan felismerik a deepfake videókat.
+= Köbis és munkatársai szerint a figyelemfelhívás nem javította a pontosságot.
+
+E: Mit érdemes tenni, ha egy vezető nevében váratlan, sürgős utasítás érkezik hang- vagy videóüzenetben (például pénzátutalásra)?
++ Más, hivatalos csatornán visszaellenőrizni az érintettnél, mielőtt bármit teszünk.
+- Azonnal végrehajtani, mert sürgős.
+- Továbbküldeni a kollégáknak véleményezésre.
+- Közzétenni a közösségi médiában.
+= A megszemélyesítés a leggyakoribb fenyegetések egyike.
+
+@ sec-generativ-media-szabalyozas
+E: Mióta alkalmazandók az AI Act 50. cikkének átláthatósági kötelezettségei?
++ 2026. augusztus 2. óta
+- 2024. augusztus 1. óta
+- 2028. január 1-jétől
+- még nem alkalmazandók
+= Az 50. cikk négyféle átláthatósági kötelezettséget ír elő.
+
+T: Melyek az AI Act 50. cikkének átláthatósági kötelezettségei?
++ az ember–gép interakció jelzése (például chatbotnál)
++ a szintetikus tartalom gépi jelölése a szolgáltató részéről
++ tájékoztatás érzelemfelismerés és biometrikus kategorizálás esetén
++ a mélyhamisítvány jelzése az alkalmazó részéről
+- minden közösségimédia-bejegyzés előzetes hatósági engedélyezése
+= A négy kötelezettség különböző szereplőkre (szolgáltató, alkalmazó) vonatkozik.
+
+E: Mit halasztott el a 2026-os módosító rendelet (Digital Omnibus) az 50. cikk kapcsán?
++ A gépi jelölés (50. cikk (2) bekezdés) kötelezettségét a 2026. augusztus előtt piacra került rendszereknél 2026. december 2-ig.
+- Az összes átláthatósági kötelezettséget 2030-ig.
+- A chatbotok jelölését végleg eltörölte.
+- Semmit, az 50. cikket nem érintette.
+= A többi átláthatósági kötelezettséget nem változtatta meg.
+
+E: Kinek a kötelezettsége a szintetikus tartalom géppel olvasható jelölése?
++ a tartalmat előállító rendszer szolgáltatójáé
+- a tartalmat megosztó magánszemélyé
+- a nemzeti médiahatóságé
+- a közönségé
+= A szolgáltató vízjelet vagy eredetadatot helyez el a kimenetben.
+
+E: Kinek a kötelezettsége jelezni, hogy egy mélyhamisítvány mesterségesen jött létre?
++ az alkalmazóé, aki a tartalmat előállítja vagy felhasználja
+- kizárólag a modell fejlesztőjéé
+- a platformé, ahol megjelenik
+- senkié, mert nincs ilyen kötelezettség
+= Egy szervezet, amely szintetikus videót tesz közzé, alkalmazóként felel a jelzésért.
+
+I+: Az AI Act szerint a chatbotokat úgy kell kialakítani, hogy az érintettek tudják: géppel beszélnek, hacsak ez a körülményekből nem nyilvánvaló.
+= Ez az ember–gép interakcióra vonatkozó átláthatósági kötelezettség.
+
+I-: Az AI Act átláthatósági szabályai csak a nagy kockázatú rendszerekre vonatkoznak.
+= Az 50. cikk kötelezettségei a kockázati besorolástól függetlenül vonatkoznak az érintett rendszerekre.
+
+@ sec-generativ-media-valsag
+T: Melyek a hamisított tartalom esetén követendő válaszlépések a kézikönyv szerint?
++ észlelés
++ ellenőrzés
++ döntés
++ válasz
++ jogi és platformlépések, majd tanulás
+- a hamis videó újraközlése nagyobb felbontásban
+= A jogi és platformlépések párhuzamosan futnak a nyilvános kommunikációval.
+
+E: Mit mutatott Vosoughi, Roy és Aral nagyszabású vizsgálata?
++ A hamis hírek gyorsabban és szélesebb körben terjednek a közösségi médiában, mint az igazak.
+- Az igaz hírek mindig gyorsabban terjednek.
+- A hamis hírek terjedését kizárólag robotok okozzák.
+- A hamis hírek nem érnek el nagy közönséget.
+= Ezért a gyorsaság a válaszban döntő.
+
+E: Mit kell tenni az ellenőrzés lépésében?
++ Megkérdezni az érintettet hivatalos csatornán, megkeresni az eredeti forrást, és rögzíteni a hamis tartalmat bizonyítékként.
+- Azonnal nyilvános cáfolatot közölni ellenőrzés nélkül.
+- Törölni minden kommentet a szervezet oldalán.
+- Megvárni, amíg a hír magától elcsendesedik.
+= A bizonyíték (képernyőkép, link, időpont) a jogi és platformlépésekhez is kell.
+
+E: Miért lehet hiba egy kis elérésű hamisítvány nyilvános cáfolata?
++ Mert a cáfolat új közönséghez juttathatja el a hamis tartalmat, és felerősítheti a terjedését.
+- Mert a cáfolat jogilag tilos.
+- Mert a cáfolat mindig hatástalan.
+- Mert a kis elérésű tartalom nem lehet hamis.
+= Ilyenkor gyakran elég a platformnál kérni az eltávolítást.
+
+E: Milyen legyen a cáfoló üzenet a kézikönyv szerint?
++ Gyors, rövid, tényszerű, a hivatalos csatornákon, és a valóságot mondja el a hamis állítás felesleges ismétlése nélkül.
+- Hosszú, részletes, a hamis videó újraközlésével.
+- Ironikus és támadó hangnemű.
+- Kizárólag a nyomtatott sajtóban.
+= A hamis állítás ismétlése megerősítheti azt az emlékezetben.
+
+E: Mi tette lehetővé a Fényudvar stábjának gyors reagálását a hamis lemondási videóra?
++ Az előre elkészített eljárás és üzenetsablonok.
+- Az, hogy a videó rossz minőségű volt.
+- Az, hogy a fesztivált tényleg lemondták.
+- Az, hogy a platform azonnal törölte a videót.
+= A válságterv előre elkészítve hatékony, nem a válság közben.
+
+I+: A kézikönyv szerint a válságterv utolsó lépése a tanulás: utólagos értékelés arról, mi működött, és mit kell változtatni az eljáráson.
+= A tanulságok frissítik az előre elkészített eljárást.
+
+E: Mi a generatív média felelős kezelése egy mondatban?
++ Alkotóként hozzájárulással és átláthatóan használd a szintetikus hangot és videót, védekezőként pedig ellenőrzési eljárásokra, ne az emberi szemre építs.
+- Soha ne használj szintetikus médiát, és minden gyanús tartalmat azonnal cáfolj.
+- A szintetikus média szabadon használható, ha jó célt szolgál.
+- Bízz a munkatársak szakértői szemében.
+= A módszer négy eleme: alkotói használat, felismerés, szabályozás, válságterv.
+
+E: Melyik szervezeti szabály kapcsolódik közvetlenül az észlelés lépéséhez?
++ A közösségkezelési szabály, amely szerint a válságjelet azonnal továbbítani kell.
+- A márkahang-útmutató.
+- A tartalomnaptár.
+- A beszerzési szabályzat.
+= A közösségkezelés a hamis tartalom észlelésének egyik fő forrása.
+
+@ sec-generativ-media-alkotas
+E: Mit kell megőrizni a szintetikus tartalmakról a kézikönyv szerint az átláthatóság érdekében?
++ Az eredetadatokat (például C2PA-adatokat), hogy a tartalom keletkezése ellenőrizhető maradjon.
+- A modell forráskódját.
+- A munkatársak jelszavait.
+- A közönség személyes adatait.
+= Az alkotói használat elemei: hozzájárulás, célhoz kötöttség, jelölés, eredetadatok megőrzése.
+
+@ sec-generativ-media-deepfake
+I+: A kísérletek szerint a résztvevők túlbecsülték a saját deepfake-felismerési képességüket.
+= A túlzott magabiztosság maga is kockázat.
+
+@ sec-generativ-media-valsag
+E: Melyik kérdésre felel a döntés lépése hamisított tartalom esetén?
++ Mekkora az elérés és a kár, és kell-e nyilvános cáfolat, vagy elég a platformnál kérni az eltávolítást?
+- Melyik munkatársat kell felelősségre vonni?
+- Hogyan lehet a hamis videót tovább terjeszteni?
+- Melyik nyelvi modell készítette a videót?
+= Az arányos válasz elkerüli a hamis tartalom felerősítését.
+
+E: Mit tartalmaz a jogi és platformlépés?
++ Bejelentést a platformnak, szükség esetén jogi lépéseket és az érintett személy támogatását.
+- A szervezet közösségi fiókjainak törlését.
+- A hamis videó újraközlését cáfolattal.
+- A sajtó kizárását.
+= Ez párhuzamosan fut a nyilvános kommunikációval.

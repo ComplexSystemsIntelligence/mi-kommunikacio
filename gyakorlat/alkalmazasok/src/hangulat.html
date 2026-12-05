@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangulatelemző gyakorló</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Hangulatelemző gyakorló</h1><p>MI a kommunikációban – 15. gyakorlat. Lexikonalapú és promptolt hangulatelemzés összevetése kézi kódolással: pontosság és Cohen-féle kappa.</p></header>
+<main>
+<div class="kartya"><h2>1. Szövegek (soronként egy, személyes adatok nélkül)</h2><textarea id="sz" style="min-height:10rem"></textarea><button class="masodlagos" onclick="pelda()">példa: pékségértékelések</button> <button onclick="elemez()">elemzés</button></div>
+<div class="kartya"><h2>2. Gépi besorolás promptból (nem kötelező)</h2><p class="megj">A gomb mintapromptot készít a szövegekből. A nyelvi modell válaszából a besorolásokat (soronként egy: pozitív / semleges / negatív) másold az alsó mezőbe.</p><button class="masodlagos" onclick="$('pr').value=promptSz()">mintaprompt</button><textarea id="pr" style="min-height:6rem" readonly></textarea><label>A modell besorolásai (soronként egy)</label><textarea id="llm" style="min-height:6rem"></textarea></div>
+<div class="kartya"><h2>3. Besorolások és kézi kódolás</h2><div id="tab"></div></div>
+<div class="kartya eredmeny"><h2>4. Validálás</h2><div id="val"></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const POZ='jó jól kiváló szuper finom kedves gyors friss ajánlom imádom szeretem tökéletes remek köszönöm köszi csodás nagyszerű elégedett örülök fantasztikus barátságos segítőkész ízletes megéri isteni kellemes pontos tiszta szép hangulatos legjobb'.split(' ');
+const NEG='rossz rosszul lassú drága nyers régi száraz sajnos csalódás csalódott hideg kevés hiányzott elfogyott sosem soha udvariatlan piszkos késve késik borzasztó szörnyű gyenge kellemetlen bosszantó probléma hiba mocskos undorító zárva'.split(' ');
+const TAG=['nem','sem','se','nincs','nincsen'];
+let KZ=betolt('hangulat-kezi')||[];
+function lex(t){const sz=szavak(t);let p=0;sz.forEach((w,i)=>{let e=POZ.some(x=>w.startsWith(x))?1:NEG.some(x=>w.startsWith(x))?-1:0;if(e&&i>0&&TAG.includes(sz[i-1]))e=-e;p+=e;});return p>0?'pozitív':p<0?'negatív':'semleges';}
+function pelda(){$('sz').value=['Nagyon finom volt a kovászos, holnap is jövök!','Szombaton délben már nem volt kenyér.','Hánykor nyitnak vasárnap?','Kedvesek az eladók, a kifli is friss.','A kenyér belül nyers volt, csalódás.','Persze, a nyolcórás nyitás tényleg korán van…','Nem rossz, de drága.','Imádom a rozsos kenyerüket!','Lassú volt a kiszolgálás, de megérte várni.','Elfogyott minden, mire odaértem.'].join('\n');KZ=['pozitív','negatív','semleges','pozitív','negatív','negatív','semleges','pozitív','pozitív','negatív'];ment('hangulat-kezi',KZ);elemez();}
+function sorok(){return $('sz').value.split('\n').map(x=>x.trim()).filter(x=>x);}
+function promptSz(){return 'Sorold be az alábbi szövegeket egyenként: pozitív, semleges vagy negatív. Kimenet: soronként csak a kategória, a szövegek sorrendjében, más szöveg nélkül. Ha nem egyértelmű, a legvalószínűbbet válaszd.\n\n'+sorok().map((x,i)=>`${i+1}. ${x}`).join('\n');}
+const C=['pozitív','semleges','negatív'];
+function kappa(a,b){const n=a.length;if(!n)return NaN;const po=a.filter((x,i)=>x===b[i]).length/n;const pe=C.reduce((s,c)=>s+(a.filter(x=>x===c).length/n)*(b.filter(x=>x===c).length/n),0);return pe===1?1:(po-pe)/(1-pe);}
+function elemez(){ment('hangulat-sz',$('sz').value);ment('hangulat-llm',$('llm').value);const s=sorok(),L=s.map(lex),M=$('llm').value.split('\n').map(x=>x.trim().toLowerCase()).filter(x=>x).map(x=>C.find(c=>x.startsWith(c.slice(0,4)))||'?');
+ const tb=el('table',{},el('tr',{},el('th',{},'#'),el('th',{},'szöveg'),el('th',{},'lexikon'),el('th',{},'nyelvi modell'),el('th',{},'kézi kódolás')));
+ s.forEach((x,i)=>{const se=el('select',{onchange:e=>{KZ[i]=e.target.value;ment('hangulat-kezi',KZ);validal(L,M);}},...['–',...C].map(c=>{const o=el('option',{value:c},c);if(KZ[i]===c)o.selected=true;return o;}));tb.append(el('tr',{},el('td',{},String(i+1)),el('td',{},x),el('td',{},L[i]),el('td',{},M[i]||'–'),el('td',{},se)));});
+ $('tab').innerHTML='';$('tab').append(tb);validal(L,M);}
+$('llm').oninput=()=>elemez();
+function validal(L,M){const idx=L.map((_,i)=>i).filter(i=>C.includes(KZ[i]));if(!idx.length){$('val').innerHTML='<p class="megj">Kódold kézzel a szövegeket (legalább egy részüket).</p>';return;}
+ const sor=(nev,P)=>{const j=idx.filter(i=>C.includes(P[i]));if(!j.length)return `<tr><td>${nev}</td><td colspan="3" class="megj">nincs adat</td></tr>`;const ac=j.filter(i=>P[i]===KZ[i]).length/j.length;return `<tr><td>${nev}</td><td class="szam">${j.length}</td><td class="szam">${Math.round(ac*100)}%</td><td class="szam">${fmt(kappa(j.map(i=>P[i]),j.map(i=>KZ[i])),2)}</td></tr>`;};
+ $('val').innerHTML='<table><tr><th>módszer</th><th class="szam">kézzel kódolt</th><th class="szam">egyezés</th><th class="szam">Cohen-kappa</th></tr>'+sor('lexikonalapú',L)+sor('promptolt nyelvi modell',M)+'</table><p class="megj">A beépített lexikon szándékosan kicsi és egyszerű (tagadáskezeléssel): jól látszanak a korlátai (irónia, vegyes hangnem). A kappa 0,6 fölött általában elfogadható, 0,8 fölött jó egyezést jelez. Kis mintán az értékek bizonytalanok.</p>';}
+$('sz').value=betolt('hangulat-sz')||'';$('llm').value=betolt('hangulat-llm')||'';if($('sz').value)elemez();
+</script></body></html>

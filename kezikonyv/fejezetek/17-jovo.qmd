@@ -1,0 +1,116 @@
+# A kommunikátor 2030-ban {#sec-jovo}
+
+![](../abrak/gen/terkep-17.svg){width=100%}
+
+A könyv hét része a kommunikációs munka ívét követte: a változás megértésétől és a kérdések megfogalmazásától az alkotáson és a bevonáson át a felelős döntésig és a mérésig. Ez a záró fejezet a részleteket egységes képpé rendezi, és a következő évek felé tekint. Nem jóslatot ad, mert a terület változása ehhez túl gyors, és a jóslatok a technológia történetében ritkán váltak be. Inkább azokat az irányokat, feszültségeket és kompetenciákat foglalja össze, amelyekre a kommunikációs szakembernek a következő években szüksége lesz, bárhogyan alakul is a technológia.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- összefoglalni a könyv fő gondolatmenetét egy egységes keretben;
+- megnevezni a kommunikáció MI-korszakbeli átalakulásának fő feszültségeit;
+- leírni a kommunikátor szerepének várható változásait és a hozzájuk tartozó kompetenciákat;
+- megalapozott jövőképet alkotni egy szervezet kommunikációjáról;
+- összeállítani a záróprojektet a könyv módszereinek integrálásával.
+:::
+
+## A könyv egy keretben {#sec-jovo-keret}
+
+A könyv fejezetei egyetlen kérdés köré rendeződnek: **hogyan maradhat a kommunikáció emberi, hiteles és hatékony, ha a láncba gép került?** A válasz négy rétegből áll ([-@fig-jovo-keret]. ábra).
+
+![A könyv összefoglaló kerete. A megértés (a gép szerepei, az egységesedés, a gépi olvasó) és a kérdezés (információigény, érettség, közönség) alapozza meg az alkotást és a bevonást; ezeket a felelősség (felügyelet, etika, szabályozás) és a mérés (szövegelemzés, KPI, kísérlet) keretezi, amelyből új kérdések születnek.](../abrak/gen/jovo-keret.svg){#fig-jovo-keret width=100%}
+
+1. **Megérteni.** A gép négy szerepben van jelen a kommunikációban: szerkesztőként, társszerzőként, szűrőként és szereplőként ([-@sec-aimc]. fejezet). Egységesíti a hangot ([-@sec-egyediseg]. fejezet), és az üzenetek egyre inkább rajta keresztül jutnak el a közönséghez ([-@sec-gepen-at]. fejezet).
+2. **Kérdezni.** Az eszköz előtt a kérdés jön: mit akarunk tudni, milyen döntéshez ([-@sec-informacioigeny]. fejezet), mennyire vagyunk felkészülve ([-@sec-erettseg]. fejezet), és kihez beszélünk ([-@sec-perszonak]. fejezet).
+3. **Alkotni és bevonni.** A gép gyorsít és lehetőséget teremt képben, szövegben, hangban, videóban és párbeszédben ([-@sec-vizualis]–[-@sec-chatbotok]. fejezet), a személyre szabásban és a bevonásban ([-@sec-szemelyre-szabas]. és [-@sec-bevonas]. fejezet). A tény, a hang és a felelősség azonban ember kezében marad.
+4. **Felelősen dönteni és mérni.** Az ágensek felügyelete ([-@sec-agensek]. fejezet), az etika és a szabályozás ([-@sec-etika]. fejezet), a szövegelemzés validálása ([-@sec-szovegelemzes]. fejezet) és a mérés ([-@sec-meres]. fejezet) adja a keretet, amelyből új kérdések születnek.
+
+## Feszültségek {#sec-jovo-feszultsegek}
+
+A következő évek kommunikációját nem egyetlen trend, hanem néhány tartós feszültség fogja alakítani. Ezek nem oldódnak fel, hanem minden szervezetnek újra és újra egyensúlyt kell találnia bennük.
+
+**Hatékonyság és hitelesség.** A gép gyorsabbá és olcsóbbá teszi a tartalomgyártást [@noy2023; @brynjolfsson2025], de a közönség gyanakodva fogadja a gépi kommunikációt [@hohenstein2023], és a hírekkel kapcsolatban is szkeptikus marad [@newman2025dnr]. Minél olcsóbb a tartalom, annál értékesebb a hiteles forrás, az ellenőrzött tény és az emberi arc.
+
+**Egyéni javulás és kollektív szegényedés.** A gép az egyes szövegeket jobbá teszi, a szövegek összességét viszont egyformábbá [@doshi2024; @agarwal2025]. A tanítóadatok gépi tartalommal való telítődése hosszú távon a modellek minőségét is veszélyeztetheti [@shumailov2024]. Az egyediség megőrzése egyre inkább versenyelőny és közös felelősség lesz.
+
+**Személyre szabás és közös nyilvánosság.** A gép egyre finomabban szabhatja személyre az üzeneteket, és egyre meggyőzőbben érvelhet [@salvi2025]. A demokratikus nyilvánosság azonban közös tényeken és közös beszélgetéseken alapul. A kommunikátornak döntenie kell, hol húzódik a határ a releváns tájékoztatás és a nyilvánosság széttöredezése között.
+
+**Automatizálás és felelősség.** Az ágensek egyre több feladatot vehetnek át, de a felelősség a szervezetnél marad [@moffatt2024]. Minél több a gép, annál fontosabb az emberi felügyelet, a világos jóváhagyási rend és az elszámoltathatóság.
+
+**Gyorsaság és szabályozás.** A technológia gyorsabban változik, mint a szabályozás és a szervezeti gyakorlat. Az EU MI-rendelete keretet ad [@aiact2024], de a kommunikációs szakma etikai ítélőképességét nem pótolja.
+
+## A kommunikátor szerepe {#sec-jovo-szerep}
+
+A kommunikátor szerepe nem tűnik el, hanem átalakul. A tartalom előállításának egy része a géphez kerül, a kommunikátor munkája pedig a következő területek felé tolódik:
+
+- **a kérdések gazdája:** ő tudja, mit kell kérdezni, és milyen döntéshez kell a válasz;
+- **a hang őrzője:** ő felel azért, hogy a szervezet egyedi, hiteles hangon szóljon;
+- **a tények kapuőre:** ő ellenőrzi, ami a gépből kijön, mielőtt a közönség elé kerül;
+- **a rendszer tervezője:** ő tervezi meg a munkafolyamatokat, a skilleket és az ágensek feladatait, és ő rögzíti, hol kell emberi jóváhagyás;
+- **a kapcsolatok gondozója:** ő tartja a valódi kapcsolatot a közönséggel, a médiával és a partnerekkel, amit gép nem pótol;
+- **az etikai lelkiismeret:** ő mérlegeli, mit szabad és mit nem, és ő képviseli ezt a szervezetben.
+
+Ezek a szerepek a tantárgy és a könyv célkitűzésével összhangban egy metakészségben foglalhatók össze: **a kommunikációs problémák adatvezérelt, kritikus és felelős megközelítésének képességében.** Az eszközök néhány év alatt elavulnak. Ez a képesség megmarad, és ez teszi a kommunikátort alakítóvá, nem csupán alkalmazkodóvá.
+
+::: {.eset eset="A" title="A – Az egyetemi szerkesztőség öt év múlva"}
+Képzeljük el az egyetemi szerkesztőséget öt év múlva. A rutinfeladatok egy részét (metaadatok, csatornaváltozatok, médiafigyelés, riportok adatgyűjtése) ágensek végzik, emberi jóváhagyással. A munkatársak ideje felszabadult. Többet vannak a kampuszon, több történetet gyűjtenek, több hallgatói és oktatói arcot mutatnak meg, és többet beszélgetnek a közönséggel. A szerkesztőség legértékesebb eszköze nem a legújabb modell, hanem a jól karbantartott közös tudásbázis: a márkahang, a perszónák, a bizonyíték-tár, a skillek. És természetesen az a szakmai ítélőképesség, amely eldönti, mi kerülhet a nyilvánosság elé. Ez a jövőkép nem jóslat, hanem lehetőség, amelyet a szerkesztőség a mai döntéseivel alakít.
+:::
+
+## A záróprojekt {#sec-jovo-zaroprojekt}
+
+A tantárgy záróprojektje a könyv módszereit egyetlen feladatban integrálja: **MI-érettségi diagnózis és adatvezérelt kommunikációs stratégia egy valódi szervezet számára.** A projekt öt kötelező eleme:
+
+1. **MI-érettségi diagnózis** a hét dimenzió szerint ([-@sec-erettseg]. fejezet), a következő lépésekkel;
+2. **perszónák és közönségmodell** forrásolt perszóna-kártyákkal ([-@sec-perszonak]. fejezet);
+3. **legalább két MI-eszköz integrált alkalmazása** a kommunikációs folyamatban, a munkafolyamat és az emberi felügyelet leírásával ([-@sec-szovegiras]–[-@sec-agensek]. fejezet);
+4. **mérési rendszer** a KPI-szintek szerint ([-@sec-meres]. fejezet);
+5. **etikai kockázatbecslés** az etikai audit öt szempontja szerint ([-@sec-etika]. fejezet).
+
+A projekt lépéseit, a mintapromptokat és az ellenőrző szempontokat a [Gyakorlati útmutató záróprojekt-fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/zaroprojekt.html) tartalmazza.
+
+::: {.osszefoglalo}
+**A könyv egy mondatban:** a gép a kommunikáció minden pontján jelen van; a kommunikátor feladata, hogy megértse a szerepét, jól kérdezzen, a géppel együtt alkosson és vonjon be, és mindezt felelősen, mérhetően és a saját hangján tegye.
+
+1. **Megérteni:** a gép négy szerepe, az egységesedés, a gépi olvasó.
+2. **Kérdezni:** információigény, érettség, közönség.
+3. **Alkotni és bevonni:** kép, szöveg, hang, videó, párbeszéd, személyre szabás, részvétel.
+4. **Felelősen dönteni:** felügyelet, etika, szabályozás.
+5. **Mérni és tanulni:** szövegelemzés, KPI, kísérlet, és az ezekből születő új kérdések.
+:::
+
+::: {.vita}
+1. Melyik feszültség lesz a legfontosabb a következő években a te szakterületeden? Miért?
+2. Ha a gép egyre jobban ír, mi marad a kommunikációs szakma magja?
+3. Kinek a feladata, hogy a közös információs tér minősége ne romoljon a gépi tartalom tömegétől: a szakmáé, a platformoké, a szabályozóké vagy a közönségé?
+4. Milyen kompetenciát tanítana még ez a könyv, ha öt év múlva írnák újra?
+:::
+
+::: {.kutatas}
+1. Hogyan változnak a kommunikációs munkakörök és a hozzájuk elvárt kompetenciák a magyar munkaerőpiacon az MI elterjedésével? *(Álláshirdetések szövegelemzése több év adatain.)*
+2. Milyen jövőképeket fogalmaznak meg a magyar kommunikációs vezetők az MI-ről, és ezek mennyiben térnek el a nemzetközi trendjelentésektől? *(Delphi-vizsgálat vagy interjúk.)*
+3. Hogyan változik a kommunikációs hallgatók szakmai identitása és önbizalma egy MI-központú tantárgy hatására? *(Előtte–utána kérdőív és reflexiós naplók elemzése.)*
+:::
+
+::: {.onell}
+1. Milyen négy rétegből áll a könyv összefoglaló kerete?
+2. Nevezz meg legalább három tartós feszültséget, amely a következő évek kommunikációját alakítja!
+3. Milyen szerepek felé tolódik a kommunikátor munkája?
+4. Melyek a záróprojekt kötelező elemei?
+
+::: {.megoldas}
+1. Megérteni; kérdezni; alkotni és bevonni; felelősen dönteni és mérni.
+2. Hatékonyság és hitelesség; egyéni javulás és kollektív szegényedés; személyre szabás és közös nyilvánosság; automatizálás és felelősség; gyorsaság és szabályozás.
+3. A kérdések gazdája, a hang őrzője, a tények kapuőre, a rendszer tervezője, a kapcsolatok gondozója, az etikai lelkiismeret.
+4. MI-érettségi diagnózis; perszónák és közönségmodell; legalább két MI-eszköz integrált alkalmazása; mérési rendszer; etikai kockázatbecslés.
+:::
+:::
+
+::: {.forras}
+- A Reuters Intézet éves jelentései [@newman2025dnr; @simon2025genai] a közönség és a média MI-vel kapcsolatos változásainak legmegbízhatóbb követői.
+- Davenport és Bean [-@davenport2022allin] a szervezeti MI-bevezetés vezetői szempontjairól.
+- A könyv fejezeteinek kutatási kérdései együtt olvasva a terület nyitott kérdéseinek térképét adják.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató záróprojekt-fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/zaroprojekt.html) lépésről lépésre, mintapromptokkal vezet végig a záróprojekten. A [projektbank](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/projektbank.html) további projektötleteket kínál.
+:::

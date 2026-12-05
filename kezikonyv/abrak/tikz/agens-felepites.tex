@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[kiemeltdoboz=26mm, font=\footnotesize, minimum height=11mm] (cel) at (0,1.9) {\textbf{cél}\\„heti sajtószemle”};
+\node[sotetdoboz=30mm, minimum height=16mm] (m) at (4.4,1.9) {nyelvi modell:\\tervez, dönt,\\értelmez};
+\node[doboz=28mm, font=\footnotesize, minimum height=11mm] (mem) at (4.4,-0.6) {\textbf{memória}\\korábbi lépések,\\háttéranyagok};
+\node[doboz=36mm, font=\footnotesize, minimum height=19mm] (esz) at (9.6,1.9) {\textbf{eszközök}\\keresés, fájlok,\\táblázat, naptár,\\levél (csak jóváhagyással)};
+\node[zolddoboz=30mm, font=\footnotesize, minimum height=11mm] (emb) at (9.6,-0.9) {\textbf{emberi felügyelet}\\jóváhagyás a kockázatos\\és nyilvános lépés előtt};
+\node[szurkedoboz=26mm, font=\footnotesize, minimum height=11mm] (ki) at (13.6,1.9) {\textbf{kimenet}\\javaslat, vázlat,\\riport};
+\draw[nyil] (cel)--(m); \draw[ketnyil] (m)--(mem);
+\draw[nyil] (m.20) -- node[above, font=\scriptsize] {eszközhívás} (esz.west |- m.20);
+\draw[nyil] (esz.west |- m.-20) -- node[below, font=\scriptsize] {megfigyelés} (m.-20);
+\draw[nyil] (esz)--(ki); \draw[nyil, draw=peZold] (emb)--(esz);
+\node[felirat] at (4.4,3.25) {gondolkodik → cselekszik → megfigyel → újra gondolkodik};
+\end{tikzpicture}
+\end{document}

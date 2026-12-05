@@ -1,0 +1,65 @@
+# Három út egy képhez: vizuális MI kritikai értékelése {#sec-l-vizualis}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- ugyanazt a vizuális kommunikációs feladatot három úton megoldani: emberi tervezéssel, sablonalapú MI-funkcióval és képgenerátorral;
+- jó képpromptot írni (téma, stílus, kompozíció, színek, formátum, kizárások, sokszínűség);
+- a változatokat öt szempont szerint értékelni: minőség, arculat, hitelesség, jogi kockázat, akadálymentesség;
+- dönteni a jelölésről és megírni a kép alternatív szövegét.
+:::
+
+**Háttér:** a kézikönyv [7. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html) (vizuális kommunikáció MI-vel).
+
+A gépi kép valószínű kép, nem dokumentáció: azt mutatja, ami egy leírásra „jellemző”, nem azt, ami megtörtént. Ott a leghasznosabb, ahol nincs fotózható valóság (elvont téma, vázlat, illusztráció), és ott a legkockázatosabb, ahol a néző valóságnak hiheti.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/vizualis-osszevet.html" title="Vizuális összevető lap" style="width:100%;height:1250px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/vizualis-osszevet.html)
+
+## Feladatok
+
+1. **Feladat kiválasztása.** Válassz egy valós vizuális feladatot: a Fényudvar Fesztivál (B eset) gyermekprogramjainak közösségi képe, a Kovászház (C eset) új kenyerének bejelentése, vagy egy egyetemi rendezvény meghívója.
+2. **Három változat.** (a) Készíts egy változatot saját fotóval vagy grafikával, egy sablonból. (b) Készíts egyet egy sablonalapú tervezőeszköz MI-funkciójával. (c) Készíts egyet képgenerátorral, a lenti promptsablon alapján; legalább két iterációval, és jegyezd fel a promptokat.
+3. **Értékelés.** Pontozd mindhárom változatot az összevető lapon (1–5) az öt szempont szerint, és minden pontszámhoz írj egy mondatos indoklást. Kérj meg egy csoporttársat is, hogy függetlenül pontozzon.
+4. **Arculat.** Ellenőrizd a legjobbnak ítélt változatot a szervezet arculati szabályai szerint (az `arculat-ellenorzes` skill segít): színek, betűk, logóhasználat, kontraszt.
+5. **Jelölés és alt szöveg.** Döntsd el, kell-e jelölni a gépi közreműködést, és írd meg a kép alternatív szövegét úgy, hogy a kép *szerepét* adja vissza az adott posztban, ne csak a tartalmát.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: képprompt"}
+Téma: családok egy esti fényfesztiválon, gyerekek világító lampionokkal egy kisvárosi téren.
+Stílus: meleg tónusú, kissé festményszerű digitális illusztráció, nem fotórealisztikus.
+Kompozíció: széles kép, a tér közepén a családok, előtérben két gyerek háttal; a felső harmadban üres hely a feliratnak.
+Színek: mélykék éjszakai ég, borostyán és narancs fények.
+Formátum: 4:5 arány, közösségi médiához.
+Kizárások: nincs felirat, logó, felismerhető valós épület vagy személy.
+Sokszínűség: különböző korú és összetételű családok.
+:::
+
+::: {.prompt title="Mintaprompt: alt szöveg a kép szerepéhez"}
+Ez a kép egy [csatorna] posztban jelenik meg, amelynek célja: [cél]. A kép tartalma: [leírás]. Írj legfeljebb 125 karakteres alternatív szöveget, amely a képnek a posztban betöltött szerepét adja vissza. Ne kezdd azzal, hogy „Kép, amelyen”, és ne ismételd meg a poszt szövegét.
+:::
+
+## Ellenőrző szempontok
+
+- Mindhárom út ugyanarra a feladatra készült, összevethető feltételekkel?
+- A pontozás indokolt, és van független második értékelés?
+- A hitelesség és a jogi kockázat szempontja konkrét elemekre mutat rá (nem létező épület, felismerhető személy, védett stílus)?
+- A jelölésről hozott döntés és az alt szöveg a kép szerepéhez igazodik?
+
+::: {.onell}
+1. Miért nem dokumentáció a gépi kép?
+2. Mondj két tipikus képhibát, amelyet közzététel előtt ellenőrizni kell!
+3. Mikor különösen fontos a gépi kép jelölése?
+
+::: {.megoldas}
+1. Mert a modell a tanítóadatok mintázataiból állít elő egy, a leírásra jellemző képet; nem rögzít megtörtént eseményt vagy létező helyszínt.
+2. Például torzult kezek vagy arcok, értelmetlen vagy hibás felirat, lehetetlen perspektíva, nem létező épület vagy tárgy a háttérben.
+3. Ha a kép fotórealisztikus, és a néző valós eseménynek, helyszínnek vagy személynek hiheti; ilyenkor a félrevezetés kockázata és (az AI Act 50. cikke szerint a mélyhamisítványoknál) a jogi kötelezettség is fennáll.
+:::
+:::

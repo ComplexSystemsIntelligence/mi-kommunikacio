@@ -1,0 +1,210 @@
+# 11. fejezet – Személyre szabás, ajánlórendszerek és meggyőzés
+@ sec-szemelyre-szabas-ajanlo
+E: Mi az ajánlórendszer?
++ Olyan algoritmus, amely a felhasználó korábbi viselkedése, jellemzői és mások viselkedése alapján megbecsüli, mi érdekelheti, és rangsorolva kínálja fel.
+- Egy kereső, amely a felhasználó kérdésére pontos választ ad.
+- A szervezet által kézzel összeállított ajánlólista.
+- Egy hirdetésblokkoló program.
+= Ricci és munkatársai kézikönyve a terület alapműve.
+
+P: Párosítsd az ajánlórendszer típusát a működésével!
+~ tartalomalapú ajánlás :: a tartalom jellemzőit veti össze a felhasználó korábbi érdeklődésével
+~ együttműködésen alapuló szűrés :: a hasonló viselkedésű felhasználók választásaiból következtet
+~ hibrid rendszer :: a kettőt kombinálja
+= Ma a hibrid rendszerek a legelterjedtebbek.
+
+E: Mit optimalizálnak jellemzően az ajánlórendszerek?
++ egy mérhető mutatót: kattintást, megtekintési időt, reakciót, vásárlást
+- a felhasználó hosszú távú jóllétét
+- a társadalmi sokféleséget
+- a tartalom tényszerű pontosságát
+= Ebből több, a kommunikáció szempontjából fontos torzítás következik.
+
+T: Melyek az ajánlórendszerek kommunikáció szempontjából fontos torzításai?
++ népszerűségi torzítás
++ bevonódás-optimalizálás
++ hidegindítás
+- tökéletes semlegesség
+= A rendszerek nem semlegesek: a választott mutató alakítja, mit látunk.
+
+E: Mi a népszerűségi torzítás?
++ A már népszerű tartalom még több megjelenést kap, a kis szereplők nehezebben jutnak láthatósághoz.
+- A népszerű tartalmakat a rendszer elrejti.
+- A felhasználók csak népszerű embereket követnek.
+- A rendszer véletlenszerűen ajánl.
+= Kulturális intézmények, kis szervezetek számára különösen fontos jelenség.
+
+E: Mi a hidegindítás problémája?
++ Az új tartalomról vagy új felhasználóról kevés az adat, ezért a rendszer nehezen ajánl.
+- A szerverek télen lassabban indulnak.
+- A felhasználók az első napokban nem kattintanak.
+- A régi tartalmak elavulnak.
+= A tartalomalapú ajánlás az új tartalmat jobban kezeli.
+
+I+: A kézikönyv szerint az érzelmileg erős, megosztó tartalom gyakran jobban teljesít a bevonódási mutatókon, ezért az ajánlórendszer felerősítheti.
+= Ez a bevonódás-optimalizálás egyik kockázata.
+
+I-: Az ajánlórendszerek semlegesek: csak azt mutatják, ami a felhasználót valóban érdekli.
+= A rendszerek egy kiválasztott mutatót optimalizálnak, és ebből torzítások következnek.
+
+@ sec-szemelyre-szabas-buborek
+E: Ki tette népszerűvé a szűrőbuborék fogalmát?
++ Eli Pariser, 2011-es könyvével
+- Alan Cooper, 1999-ben
+- Shoshana Zuboff, 2019-ben
+- Claude Shannon, 1949-ben
+= Pariser szerint mindenki a saját, láthatatlan információs buborékában él.
+
+E: Mi a mai szakirodalmi kép a szűrőbuborékról?
++ A személyre szabás hozzájárulhat a látókör szűküléséhez, de a hatás erőssége vitatott, és a felhasználók saját választásai legalább annyira számítanak.
+- A szűrőbuborék minden platformon bizonyítottan erős és egyforma.
+- A szűrőbuborék nem létezik, a kutatások cáfolták.
+- A szűrőbuborékot kizárólag a felhasználók okozzák.
+= A hatás platformonként és felhasználói csoportonként eltér.
+
+I+: Bakshy és munkatársai Facebook-vizsgálata szerint a felhasználók saját ismerősi köre és kattintási döntései nagyobb mértékben szűkítették a látott tartalmakat, mint a rangsoroló algoritmus.
+= Ez árnyalja a szűrőbuborék-hipotézist.
+
+E: Mit vett észre a Fényudvar stábja a programajánlóval kapcsolatban?
++ Hogy a rendszer szinte csak a népszerű főszínpados programokat ajánlotta, a kisebb programok háttérbe szorultak.
+- Hogy senki nem használta az ajánlót.
+- Hogy az ajánló véletlenszerű programokat mutatott.
+- Hogy az ajánló a látogatók személyes adatait kiszivárogtatta.
+= Ez a népszerűségi torzítás tipikus megjelenése.
+
+E: Milyen megoldás csökkenti a látókör szűkülését az ajánló oldalán?
++ felfedezés: a kevésbé ismert tartalmak tudatos beemelése az ajánlásokba
+- a népszerűségi súly további növelése
+- a felhasználói választás megszüntetése
+- az ajánlások elrejtése
+= A sokszínűségi szempont a rangsorolásban is megjelenhet.
+
+I-: A kézikönyv szerint a szűrőbuborék-hatás mértéke tudományosan egyértelműen eldőlt.
+= A hatás erőssége vitatott, és platformonként eltér.
+
+@ sec-szemelyre-szabas-meggyozes
+E: Mit mutattak ki Matz és munkatársai a nyelvi modellek előtt?
++ A közösségimédia-viselkedésből becsült személyiséghez igazított hirdetések több kattintást és vásárlást hoztak, mint a nem illeszkedők.
+- A személyiséghez igazított hirdetések hatástalanok.
+- A felhasználók felismerték és elutasították a pszichológiai célzást.
+- A pszichológiai célzás csak politikai hirdetéseknél működik.
+= A tanulmány a pszichológiai célzás hatékonyságát és veszélyeit is megmutatta.
+
+E: Mit talált Salvi és munkatársai kísérlete?
++ A résztvevő néhány szociodemográfiai adatához igazított érvekkel a nyelvi modell a kiegyenlítetlen vitapárok 64,4%-ában meggyőzőbb volt az embernél.
+- A nyelvi modell soha nem volt meggyőzőbb az embernél.
+- A személyre szabás nélküli modell sokkal meggyőzőbb volt, mint a személyre szabott.
+- A résztvevők minden esetben felismerték a gépet.
+= Személyre szabás nélkül a modell előnye kisebb és nem szignifikáns volt.
+
+S: Salvi és munkatársai kísérletében a személyre szabott érvekkel dolgozó modell a kiegyenlítetlen vitapárok hány százalékában bizonyult meggyőzőbbnek az embernél?
+> 64,4 ± 0,5 %
+= Az előny a párbeszédből és az érvek egyéni igazításából fakadt.
+
+E: Mit talált Hackenburg és Margetts nagyszabású kísérlete?
++ A gépi politikai üzenetek általában meggyőzőek voltak, de a demográfiai és politikai adatokhoz igazított üzenetek összességében nem voltak meggyőzőbbek.
+- A személyre szabott üzenetek sokszor meggyőzőbbek voltak.
+- A gépi üzenetek egyáltalán nem voltak meggyőzőek.
+- A kísérlet csak tíz résztvevővel készült.
+= A kísérletben több mint nyolcezer résztvevő vett részt.
+
+E: Mit mutatott Costello, Pennycook és Rand kísérlete?
++ A résztvevő saját érveire reagáló, bizonyítékokon alapuló párbeszéd átlagosan mintegy 20%-kal csökkentette az összeesküvés-elméletben való hitet, és a hatás két hónap múlva is fennállt.
+- Az összeesküvés-elméletekben hívőket semmilyen párbeszéd nem befolyásolja.
+- A párbeszéd erősítette az összeesküvés-elméletben való hitet.
+- A hatás egy nap után eltűnt.
+= Ez a jó célú gépi meggyőzés példája.
+
+S: Costello és munkatársai szerint a párbeszéd átlagosan hány százalékkal csökkentette az összeesküvés-elméletben való hitet?
+> 20 ± 2 %
+= A hatás két hónap múlva is mérhető volt.
+
+I+: A kézikönyv szerint a három kísérlet együtt azt sugallja, hogy a gépi meggyőzés ereje elsősorban a párbeszédből és az egyéni érvekre való reagálásból fakad, kevésbé a demográfiai célzásból.
+= A kutatások azonban kontrollált környezetben, adott kérdéseken készültek.
+
+E: Mikor válik a személyre szabás manipulációvá a kézikönyv szerint?
++ Ha a címzett sebezhetőségére épít, vagy a címzett tudta nélkül, az érdeke ellenére befolyásol.
+- Ha a címzett érdeklődési területének megfelelő információt mutat.
+- Ha a címzett lakóhelye alapján releváns tájékoztatást ad.
+- Minden személyre szabás manipuláció.
+= A személyre szabás nem eleve manipuláció; a relevancia és a manipuláció összemosása hiba.
+
+I-: A kézikönyv szerint a személyre szabás minden formája manipuláció.
+= A releváns tájékoztatás (például mérnöki szakok információja az érdeklődőnek) nem manipuláció.
+
+@ sec-szemelyre-szabas-etika
+E: Mit ír elő a GDPR a személyes adatok kezeléséről a személyre szabás kapcsán?
++ Jogalap kell (például hozzájárulás vagy jogos érdek), és külön szabályok vonatkoznak a profilalkotásra.
+- A személyes adatok szabadon felhasználhatók marketingcélra.
+- Csak a pénzügyi adatok védettek.
+- A GDPR csak a nagyvállalatokra vonatkozik.
+= Az adatvédelem alapvetően meghatározza a személyre szabás kereteit.
+
+T: Melyek a felelős személyre szabás elvei a kézikönyv szerint?
++ adattakarékosság
++ átláthatóság
++ választhatóság
++ a sebezhetőség tilalma
+- minél több adat gyűjtése a pontosabb célzás érdekében
+= A címzett tudja, hogy személyre szabott üzenetet kap, és kikapcsolhatja.
+
+E: Mit jelent az adattakarékosság elve?
++ Csak annyi adatot gyűjts, amennyi a cél eléréséhez szükséges.
+- Az adatokat a lehető legolcsóbb tárhelyen tárold.
+- Az adatokat soha ne töröld.
+- Az adatokat csak papíron tárold.
+= Ez a GDPR egyik alapelve is.
+
+E: Mire épült az egyetem személyre szabott beiskolázási levele a kézikönyv esetében?
++ Kizárólag arra, amit a jelentkező a regisztrációkor maga adott meg: az érdeklődési területére és a lakóhelyére.
+- A jelentkező közösségi médiás profiljának elemzésére.
+- Megvásárolt adatbázisokra.
+- A jelentkező becsült személyiségére.
+= Az átláthatóság és az adattakarékosság itt együtt érvényesült.
+
+I+: A felelős személyre szabás egyik elve, hogy a címzett kikapcsolhassa a személyre szabást.
+= Ez a választhatóság elve.
+
+E: Melyik kérdés tartozik a személyre szabás etikai próbájához a kézikönyv szerint?
++ Vállalnánk-e nyilvánosan, hogy így szabtuk személyre az üzenetet?
+- Hány kattintást hoz?
+- Mennyibe kerül az adatgyűjtés?
+- Megelőzzük-e vele a versenytársakat?
+= Az etikai próba: tudja-e a címzett, vállalnánk-e nyilvánosan, szolgálja-e a címzett érdekét.
+
+E: Mi a felelős személyre szabás módszere egy mondatban?
++ Szabd személyre azt, ami a címzettnek releváns, a címzett tudtával, a lehető legkevesebb adattal, és soha ne a sebezhetőségére építs.
+- Gyűjts minél több adatot, és célozz minél pontosabban.
+- Kerüld a személyre szabást minden esetben.
+- Bízd a személyre szabást teljesen az algoritmusra.
+= A mérésben a rövid távú mutatók mellett a bizalom is számít.
+
+I-: Ha egy személyre szabott kampány több kattintást hoz, az etikai szempontból is igazolja.
+= A kattintás rövid távú mutató; az etikai próba a címzett tudtát, a nyilvános vállalhatóságot és a címzett érdekét vizsgálja.
+
+@ sec-szemelyre-szabas-ajanlo
+E: Melyik ajánlási típus kezeli jobban az új, még senki által nem választott tartalmat?
++ a tartalomalapú ajánlás, mert a tartalom jellemzői alapján rögtön ajánlható
+- az együttműködésen alapuló szűrés
+- egyik sem kezeli
+- a népszerűségi rangsor
+= Az együttműködésen alapuló szűréshez korábbi választások kellenek.
+
+@ sec-szemelyre-szabas-meggyozes
+I+: A kézikönyv szerint a gépi meggyőzés kutatásai kontrollált környezetben, adott kérdéseken készültek, ezért óvatosan kell általánosítani őket.
+= A valódi kampánykörnyezet ettől eltérhet.
+
+@ sec-szemelyre-szabas-etika
+E: Mit jelent a sebezhetőség tilalma a személyre szabásban?
++ Soha ne célozzunk a címzett szorongására, függőségére, anyagi nehézségére vagy más sebezhetőségére.
+- Ne küldjünk üzenetet idősebb embereknek.
+- Ne használjunk érzelmi hangvételt.
+- Ne szabjuk személyre a kiskorúaknak szóló, releváns tájékoztatást sem.
+= A sebezhetőségre építő személyre szabás manipuláció.
+
+E: Mit kell mérni a személyre szabás hatásánál a rövid távú mutatók mellett?
++ a bizalmat és a szervezet küldetésének szempontjait
+- csak a kattintásokat
+- csak a költséget
+- semmit, a személyre szabás önmagában siker
+= A felelős gyakorlat hosszú távú hatással is számol.

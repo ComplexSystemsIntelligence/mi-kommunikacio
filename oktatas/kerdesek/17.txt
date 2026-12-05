@@ -1,0 +1,222 @@
+# 17. fejezet – A kommunikátor 2030-ban
+@ sec-jovo-keret
+E: Milyen kérdés köré rendeződnek a könyv fejezetei?
++ Hogyan maradhat a kommunikáció emberi, hiteles és hatékony, ha a láncba gép került?
+- Melyik a legjobb nyelvi modell?
+- Hogyan lehet a kommunikációs csapatot leépíteni?
+- Hogyan lehet a legtöbb követőt szerezni?
+= A válasz négy rétegből áll.
+
+T: Melyek a könyv összefoglaló keretének rétegei?
++ megérteni
++ kérdezni
++ alkotni és bevonni
++ felelősen dönteni és mérni
+- versenytársakat lemásolni
+= A megértés és a kérdezés alapozza meg az alkotást és a bevonást.
+
+E: Melyik réteghez tartozik a gép négy szerepe, az egységesedés és a gépi olvasó?
++ megérteni
+- kérdezni
+- alkotni és bevonni
+- mérni
+= Ez a könyv I. részének tartalma.
+
+E: Melyik réteghez tartozik az információigény, az érettség és a közönség?
++ kérdezni
+- megérteni
+- alkotni és bevonni
+- felelősen dönteni
+= Az eszköz előtt a kérdés jön.
+
+I+: A kézikönyv szerint a mérésből és a tanulásból új kérdések születnek, így a keret körkörös.
+= A szövegelemzés, a KPI és a kísérlet eredményei visszavezetnek a kérdezéshez.
+
+I-: A könyv kerete szerint az alkotás és a bevonás megelőzi a kérdezést.
+= A kérdezés alapozza meg az alkotást és a bevonást.
+
+@ sec-jovo-feszultsegek
+T: Melyek a kézikönyvben leírt tartós feszültségek?
++ hatékonyság és hitelesség
++ egyéni javulás és kollektív szegényedés
++ személyre szabás és közös nyilvánosság
++ automatizálás és felelősség
++ gyorsaság és szabályozás
+- olcsóság és drágaság
+= Ezek nem oldódnak fel; a szervezeteknek újra és újra egyensúlyt kell találniuk.
+
+E: Melyik kutatásokra épül a „hatékonyság és hitelesség” feszültség?
++ A termelékenységi kísérletekre (Noy és Zhang; Brynjolfsson és mtsai) és a gyanú hatására vonatkozó kísérletre (Hohenstein és mtsai).
+- Kizárólag a szabályozási szövegekre.
+- A hangulatelemzés módszertanára.
+- Az ajánlórendszerek technikai leírására.
+= A gép gyorsít, de a közönség gyanakodva fogadja a gépi kommunikációt.
+
+E: Melyik feszültséghez tartozik Doshi és Hauser, valamint Agarwal és munkatársai eredménye?
++ egyéni javulás és kollektív szegényedés
+- automatizálás és felelősség
+- gyorsaság és szabályozás
+- személyre szabás és közös nyilvánosság
+= A gép az egyes szövegeket jobbá, az összességet egyformábbá teszi.
+
+E: Melyik feszültséghez kapcsolódik a Moffatt-ügy?
++ automatizálás és felelősség
+- hatékonyság és hitelesség
+- egyéni javulás és kollektív szegényedés
+- gyorsaság és szabályozás
+= Az ágensek egyre több feladatot vehetnek át, de a felelősség a szervezetnél marad.
+
+E: Melyik feszültséghez kapcsolódik Salvi és munkatársai meggyőzési kísérlete?
++ személyre szabás és közös nyilvánosság
+- automatizálás és felelősség
+- egyéni javulás és kollektív szegényedés
+- gyorsaság és szabályozás
+= A finoman személyre szabott, meggyőző gépi érvelés a közös nyilvánosságot is érinti.
+
+I+: A kézikönyv szerint a technológia gyorsabban változik, mint a szabályozás és a szervezeti gyakorlat.
+= Ez a „gyorsaság és szabályozás” feszültség.
+
+I-: A kézikönyv szerint a felsorolt feszültségek néhány éven belül végleg feloldódnak.
+= A feszültségek tartósak; folyamatosan egyensúlyt kell találni bennük.
+
+@ sec-jovo-szerep
+T: Mely szerepek felé tolódik a kommunikátor munkája a kézikönyv szerint?
++ a kérdések gazdája
++ a hang őrzője
++ a tények kapuőre
++ a rendszer tervezője
+- a gépek helyettesítője minden rutinfeladatban
+= A tartalom előállításának egy része a géphez kerül.
+
+E: Mit jelent, hogy a kommunikátor „a tények kapuőre”?
++ Ő ellenőrzi, ami a gépből kijön, mielőtt a közönség elé kerül.
+- Ő őrzi a szervezet épületének bejáratát.
+- Ő dönti el, mely hírek jelenhetnek meg a sajtóban.
+- Ő tárolja a szervezet adatait.
+= A tényellenőrzés felértékelődik, ahogy a tartalomgyártás olcsóbbá válik.
+
+E: Mit jelent, hogy a kommunikátor „a hang őrzője”?
++ Ő felel azért, hogy a szervezet egyedi, hiteles hangon szóljon.
+- Ő a szervezet hivatalos bemondója.
+- Ő készíti a hangfelvételeket.
+- Ő kezeli a szervezet zenei jogait.
+= A 2. fejezet hangőrző módszere ehhez ad eszközt.
+
+E: Mit jelent, hogy a kommunikátor „a rendszer tervezője”?
++ Ő tervezi meg a munkafolyamatot, amelyben ember és gép együtt dolgozik, a felügyelettel együtt.
+- Ő programozza a nyelvi modelleket.
+- Ő vásárolja a számítógépeket.
+- Ő tervezi a szervezet logóját.
+= Skillek, ágensek, jóváhagyási pontok tervezése.
+
+E: Milyen metakészségben foglalhatók össze a kommunikátor új szerepei a kézikönyv szerint?
++ A kommunikációs problémák adatvezérelt, kritikus és felelős megközelítésének képességében.
+- A legújabb eszközök gyors elsajátításában.
+- A programozási nyelvek ismeretében.
+- A gépi szöveg felismerésében.
+= Az eszközök néhány év alatt elavulnak, a gondolkodásmód marad.
+
+I+: A kézikönyv szerint a kommunikátor szerepe nem tűnik el, hanem átalakul.
+= A munka a kérdezés, a hang, a tények és a rendszer felé tolódik.
+
+E: Mit képzel el a kézikönyv az egyetemi szerkesztőségről öt év múlva?
++ A rutinfeladatok egy részét ágensek végzik emberi jóváhagyással, a munkatársak pedig több időt töltenek az emberekkel, a történetekkel és a minőséggel.
+- A szerkesztőséget teljesen gépek váltják fel.
+- A szerkesztőség felhagy az MI használatával.
+- A szerkesztőség csak riportokat készít.
+= A felszabaduló idő a gépi munka nem gyártható részeire fordítható.
+
+I-: A kézikönyv szerint a legfontosabb kompetencia egy konkrét eszköz kezelésének ismerete.
+= Az eszközök gyorsan elavulnak; a metakészség az adatvezérelt, kritikus és felelős megközelítés.
+
+@ sec-jovo-zaroprojekt
+E: Mi a tantárgy záróprojektjének feladata?
++ MI-érettségi diagnózis és adatvezérelt kommunikációs stratégia egy valódi szervezet számára.
+- Egy nyelvi modell programozása.
+- Egy szakdolgozat irodalmi áttekintése.
+- Egy reklámfilm forgatása.
+= A projekt a könyv módszereit egyetlen feladatban integrálja.
+
+T: Melyek a záróprojekt kötelező elemei?
++ MI-érettségi diagnózis a hét dimenzió szerint
++ perszónák és közönségmodell forrásolt kártyákkal
++ legalább két MI-eszköz integrált alkalmazása a felügyelet leírásával
++ mérési rendszer a KPI-szintek szerint
++ etikai kockázatbecslés az audit öt szempontja szerint
+- egy új nyelvi modell betanítása
+= Az öt elem a könyv részeit fogja össze.
+
+E: Hol találhatók a záróprojekt lépései, mintapromptjai és ellenőrző szempontjai?
++ a Gyakorlati útmutató záróprojekt-fejezetében
+- a kézikönyv irodalomjegyzékében
+- a szervezet honlapján
+- a nyelvi modell súgójában
+= A gyakorlatok eredményei a projekt építőkövei.
+
+E: Hány MI-eszközt kell legalább integráltan alkalmazni a záróprojektben?
++ kettőt
+- egyet
+- ötöt
+- egyet sem
+= A munkafolyamatot és az emberi felügyeletet is le kell írni.
+
+I+: A záróprojekt mérési rendszerét a 16. fejezet KPI-szintjei szerint kell felépíteni.
+= Inputtól a hatásig, kiinduló értékekkel és célokkal.
+
+E: Mi a könyv egy mondatban?
++ A gép a kommunikáció minden pontján jelen van; a kommunikátor feladata, hogy megértse a szerepét, jól kérdezzen, a géppel együtt alkosson és vonjon be, és mindezt felelősen, mérhetően és a saját hangján tegye.
+- A gép átveszi a kommunikációt, a kommunikátor feladata a gép kezelése.
+- A gépet kerülni kell a kommunikációban.
+- A kommunikáció lényege a minél több tartalom előállítása.
+= A keret öt eleme: megérteni, kérdezni, alkotni és bevonni, felelősen dönteni, mérni és tanulni.
+
+E: Melyik fejezet módszere adja a záróprojekt etikai kockázatbecslésének szempontjait?
++ a 14. fejezet etikai auditja
+- a 2. fejezet márkahang-útmutatója
+- a 7. fejezet képpromptja
+- a 11. fejezet ajánlórendszere
+= Adatvédelem, torzítás, átláthatóság, emberi felügyelet, jogi megfelelés.
+
+E: Melyik fejezet módszere adja a záróprojekt közönségmodelljét?
++ a 6. fejezet perszónamunkája
+- a 13. fejezet átadási térképe
+- a 9. fejezet válságterve
+- a 15. fejezet témafeltárása
+= Forrásolt perszóna-kártyák, perszóna-próba, valódi ellenőrzés.
+
+I-: A záróprojektben elegendő egy kitalált szervezetet választani, valódi emberek bevonása nélkül.
+= A projekt valódi szervezetre épül; kitalált eset esetén is valódi emberekkel kell elvégezni a közönségkutatást.
+
+E: Milyen szerepben jelenik meg a kommunikátor, amikor eldönti, mit kell kérdezni és milyen döntéshez kell a válasz?
++ a kérdések gazdájaként
+- a hang őrzőjeként
+- a tények kapuőreként
+- a rendszer tervezőjeként
+= Ez a 4. fejezet információigény-térképének logikája.
+
+E: Melyik feszültségre válasz a hangőrző munkafolyamat?
++ egyéni javulás és kollektív szegényedés
+- gyorsaság és szabályozás
+- automatizálás és felelősség
+- személyre szabás és közös nyilvánosság
+= A saját hang megőrzése ellensúlyozza az egységesedést.
+
+@ sec-jovo-keret
+E: Melyik réteghez tartozik a felügyelet, az etika és a szabályozás?
++ felelősen dönteni
+- megérteni
+- kérdezni
+- alkotni és bevonni
+= A felelős döntés keretezi az alkotást és a bevonást.
+
+@ sec-jovo-feszultsegek
+E: Mit jelent a „hatékonyság és hitelesség” feszültség egy szervezet számára?
++ A gép gyorsítja és olcsóbbá teszi a tartalomgyártást, de a közönség bizalma a gépi kommunikáció iránt kisebb lehet.
+- A hatékony szervezetek mindig hitelesek.
+- A hitelesség nem mérhető, ezért nem számít.
+- A gép használata mindig növeli a hitelességet.
+= A szervezetnek egyensúlyt kell találnia a kettő között.
+
+@ sec-jovo-szerep
+I+: A kézikönyv szerint a felszabaduló időt azokra a munkákra érdemes fordítani, amelyek nem gyárthatók tömegesen: kapcsolatok, történetek, minőség.
+= Ez összhangban van a „bizalom felértékelődik” trenddel.

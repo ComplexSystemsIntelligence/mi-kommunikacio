@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bevonódásiterv-lap</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Bevonódásiterv-lap</h1><p>MI a kommunikációban – 12. gyakorlat. Bevonódási stratégia legalább két részvételi elemmel, adatra építve, szabályokkal és mérőszámokkal.</p></header>
+<main>
+<div class="racs szeles"><div class="kartya"><h2>Stratégia</h2><div id="alap"></div></div><div class="kartya"><h2>Részvételi elemek</h2><div id="lap"></div></div></div>
+<div class="kartya eredmeny"><h2>Ellenőrzés és összefoglaló</h2><div id="ell"></div><button class="masodlagos" onclick="letolt('bevonodasi-terv.md',md(),'text/markdown;charset=utf-8')">letöltés (Markdown)</button></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const A=[['szerv','Szervezet'],['cel','Cél: mit akarunk elérni a bevonással?'],['szint','Kívánt bevonási szint (figyelem, interakció, részvétel, közös alkotás, közösség)'],['persz','Perszóna és motivációja'],['adat','Milyen adatra építünk a tervezésben?'],['gyujt','Milyen adatot gyűjtünk a bevonás során (minimálisan, jogalappal)?']];
+let S=betolt('bevonas-alap')||{};const a=$('alap');A.forEach(([n,c])=>{const t=el('input',{type:'text',oninput:e=>{S[n]=e.target.value;ment('bevonas-alap',S);ell(null);}});t.value=S[n]||'';a.append(el('label',{},c),t);});
+const L=munkalap({id:'lap',kulcs:'bevonas',oszlopok:[{n:'elem',cim:'elem'},{n:'forma',cim:'forma',tipus:'select',opciok:['közös alkotás','kihívás','szavazás','játékosítás','interaktív élmény','felhasználói tartalom','egyéb']},{n:'mi',cim:'az MI szerepe'},{n:'szab',cim:'szabályok (moderálás, jelölés, jogok)'},{n:'mero',cim:'mérőszám (mélység is!)'}],
+ peldak:{'Fényudvar':[{elem:'„Írd meg a te fesztiválodat!”',forma:'közös alkotás',mi:'szöveg- és illusztrációsegéd a beküldéshez',szab:'moderálás; gépi kép jelölése; valós személy nem szerepelhet',mero:'beküldések száma; a történetekből átvett programötletek'},{elem:'családi programszavazás',forma:'szavazás',mi:'nincs',szab:'egy szavazat/fő, név nélkül',mero:'részvételi arány a családi perszónában'}]},valtozas:ell});
+var utolso;function ell(s){if(s)utolso=s;s=utolso||[];const w=[];if(s.length<2)w.push('Legalább két részvételi elem kell.');s.forEach((r,i)=>{if(!r.szab)w.push(`${i+1}. elem: nincsenek szabályok.`);if(!r.mero)w.push(`${i+1}. elem: nincs mérőszám.`);});if(!S.adat)w.push('Nincs megadva, milyen adatra épül a terv.');if(/érzelem|arc|kamera/i.test(JSON.stringify(s)))w.push('Érzelemfelismerés vagy kamera? Tudományosan megalapozatlan, oktatásban és munkahelyen tilos (AI Act); kérdezd meg inkább a közönséget.');
+ $('ell').innerHTML=w.length?'<ul>'+w.map(x=>'<li class="hiba">'+x+'</li>').join('')+'</ul>':'<p class="ok">A terv teljes.</p>';}
+function md(){return '# Bevonódási terv\n\n'+A.map(([n,c])=>`**${c}:** ${S[n]||''}`).join('\n\n')+'\n\n## Részvételi elemek\n\n'+L.md();}
+</script></body></html>

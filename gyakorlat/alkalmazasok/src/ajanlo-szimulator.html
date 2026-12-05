@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajánlórendszer-szimulátor</title>
+<style>/*KOZOS_CSS*/
+</style></head><body>
+<header class="app"><h1>Ajánlórendszer-szimulátor</h1><p>MI a kommunikációban – 11. gyakorlat. Hogyan szűkíti a látókört a visszacsatolási hurok, és mit tesz a felfedező ajánlás és a népszerűségi súly?</p></header>
+<main>
+<div class="racs"><div class="kartya"><h2>Beállítások</h2>
+<label>felfedező ajánlások aránya: <b id="fv">10%</b></label><input type="range" id="fel" min="0" max="50" value="10">
+<label>népszerűségi súly: <b id="nv">30%</b></label><input type="range" id="nep" min="0" max="100" value="30">
+<label>tanulási ütem (mennyire erősít a kattintás): <b id="tv">0,3</b></label><input type="range" id="tan" min="5" max="80" value="30">
+<label>körök száma</label><input type="number" id="kor" value="40" min="5" max="200">
+<button onclick="futtat()">szimuláció</button><p class="megj">A felhasználó kezdetben minden témát kissé eltérően kedvel; az ajánló minden körben 5 tartalmat ajánl, a felhasználó a kedvelt témákra nagyobb eséllyel kattint, és a rendszer a kattintásokból tanul. A véletlenszám-generátor rögzített, így az eredmény megismételhető.</p></div>
+<div class="kartya eredmeny"><h2>A látókör alakulása</h2><div id="d1" class="diagram"></div><div id="ossz"></div></div></div>
+<div class="kartya"><h2>A témák aránya az utolsó 10 kör ajánlásaiban</h2><div id="d2" class="diagram"></div></div>
+</main>
+<footer class="app">© 2026 Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről.</footer>
+<script>/*KOZOS_JS*/
+const T=['jazz','rock','elektronikus','komolyzene','színház','gyerekprogram','kiállítás','beszélgetés'];const NEP=[0.9,1,0.8,0.3,0.4,0.6,0.3,0.2];
+function rnd(s){return()=>{s=(s*1664525+1013904223)%4294967296;return s/4294967296;};}
+['fel','nep','tan'].forEach(id=>$(id).oninput=()=>{$('fv').textContent=$('fel').value+'%';$('nv').textContent=$('nep').value+'%';$('tv').textContent=fmt($('tan').value/100,2);});
+function entropia(c){const s=c.reduce((a,b)=>a+b,0);if(!s)return 0;return -c.reduce((a,b)=>b?a+b/s*Math.log2(b/s):a,0);}
+function futtat(){const R=rnd(42),fel=$('fel').value/100,nep=$('nep').value/100,tan=$('tan').value/100,N=Math.min(200,Math.max(5,szam($('kor').value)||40));
+ let pref=[0.6,0.5,0.45,0.35,0.4,0.3,0.3,0.25];let w=pref.slice();const E=[],veg=new Array(8).fill(0);
+ for(let k=0;k<N;k++){const pont=w.map((x,i)=>(1-nep)*x+nep*NEP[i]*Math.max(...w));const ajanl=[];
+  for(let j=0;j<5;j++){let i;if(R()<fel)i=Math.floor(R()*8);else{const cs=pont.map((p,ii)=>ajanl.includes(ii)?-1:p);i=cs.indexOf(Math.max(...cs));}ajanl.push(i);}
+  const cnt=new Array(8).fill(0);ajanl.forEach(i=>{cnt[i]++;if(R()<pref[i])w[i]+=tan*(1-w[i]);else w[i]-=tan*0.3*w[i];});
+  E.push([k+1,entropia(cnt)]);if(k>=N-10)cnt.forEach((c,i)=>veg[i]+=c);}
+ vonaldiagram($('d1'),{sorok:[{nev:'az ajánlások sokfélesége (entrópia, bit)',pontok:E},{nev:'maximum (5 különböző téma)',pontok:[[1,Math.log2(5)],[N,Math.log2(5)]],szaggatott:true,szin:'#6B7280'}],xcimke:'kör',ycimke:'sokféleség [bit]',ymin:0,ymax:2.5});
+ const tot=veg.reduce((a,b)=>a+b,0);oszlopdiagram($('d2'),T.map((t,i)=>({nev:t,ertek:veg[i]/tot*100,felirat:fmt(veg[i]/tot*100,2)+'%'})).sort((a,b)=>b.ertek-a.ertek));
+ const lat=veg.filter(x=>x>0).length;$('ossz').innerHTML=`<p>Az utolsó 10 körben <b>${lat}</b> témát látott a felhasználó a 8-ból.</p><p class="megj">Kísérletezz: mi történik felfedező ajánlás nélkül (0%)? És ha a népszerűségi súly 100%?</p>`;}
+futtat();
+</script></body></html>

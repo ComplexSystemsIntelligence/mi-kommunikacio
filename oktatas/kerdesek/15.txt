@@ -1,0 +1,218 @@
+# 15. fejezet – Szöveg- és diskurzuselemzés, médiafigyelés
+@ sec-szovegelemzes-alapelvek
+T: Melyek Grimmer és Stewart automatikus szövegelemzésre vonatkozó alapelvei közül valók?
++ Minden nyelvi modell hibás, de némelyik hasznos.
++ A gép kiegészíti az embert, nem helyettesíti.
++ Nincs mindenre jó módszer.
++ Validálni, validálni, validálni.
+- A gépi eredmény ellenőrzés nélkül is megbízható.
+= A négy alapelv a nyelvi modellek korában is érvényes.
+
+E: Mit jelent a szövegelemzés validálása?
++ Az automatikus elemzés eredményét egy független, megbízható mércével, jellemzően kézzel kódolt mintával vetjük össze.
+- A szöveg helyesírásának ellenőrzését.
+- A modell gyártójának megbízhatóságát.
+- A szövegek számának megduplázását.
+= A kézi minta lehetőleg két független kódoló munkája.
+
+E: Mivel mérik a kézi kódolás megbízhatóságát?
++ két kódoló egyezésének mutatójával, például Cohen-féle kappával vagy Krippendorff-alfával
+- a kódolók életkorával
+- a kódolásra fordított idővel
+- a szövegek hosszával
+= Az egyezés mutatja meg, elég egyértelműek-e a kategóriák.
+
+I+: Grimmer és Stewart szerint a módszert a kérdéshez és az adathoz kell választani, mert nincs mindenre jó módszer.
+= Ez az alapelv a két út választásában is érvényes.
+
+E: Miért kell két független kódoló a kézi mintához?
++ Mert a kódolás értelmezés, és két kódoló egyezése mutatja meg, hogy a kategóriák és az útmutató elég egyértelműek-e.
+- Mert egy kódoló nem tudja befejezni a munkát.
+- Mert a szabályozás előírja.
+- Mert így gyorsabb.
+= Egyetlen ember ítélete nem megbízható mérce.
+
+I-: A Cohen-féle kappa a nyers egyezési arányt adja meg, a véletlen egyezést nem veszi figyelembe.
+= A kappa éppen a véletlen egyezéshez viszonyítja a megfigyelt egyezést.
+
+@ sec-szovegelemzes-hangulat
+E: Mit osztályoz a hangulatelemzés?
++ Egy szöveg értékelő hangnemét: pozitív, semleges, negatív, vagy egy folytonos skálán.
+- A szöveg nyelvét.
+- A szöveg szerzőjének életkorát.
+- A szöveg hosszát.
+= A kommunikációban a legelterjedtebb szövegelemzési feladat.
+
+P: Párosítsd a hangulatelemzési megközelítést a működésével!
+~ lexikonalapú :: szótár rendel értéket a szavakhoz, szabályokkal kiegészítve
+~ gépi tanulásos :: kézzel címkézett példákon tanított modell osztályoz
+~ promptolt nyelvi modell :: utasítással, néhány példával kérjük az osztályozást
+= A három megközelítés átláthatóságban, megismételhetőségben és rugalmasságban különbözik.
+
+E: Melyik megközelítés a legátláthatóbb, de a legrosszabb az irónia és a szövegkörnyezet kezelésében?
++ a lexikonalapú
+- a gépi tanulásos
+- a promptolt nyelvi modell
+- mindhárom egyforma
+= A szótár minden döntése visszakövethető, de nem érti a kontextust.
+
+E: Melyik megközelítés megismételhetősége korlátozott a modellváltozások miatt?
++ a promptolt nyelvi modell
+- a lexikonalapú
+- a rögzített gépi tanulásos modell
+- egyik sem
+= A szolgáltatók frissítik a modelleket, és a válaszok futásonként is eltérhetnek.
+
+E: Mit mutattak ki Gilardi, Alizadeh és Kubli?
++ Egy nyelvi modell több szövegbesorolási feladatban (relevancia, álláspont, téma, keretezés) felülmúlta a crowdsourcing-kódolókat.
+- A nyelvi modellek minden feladatban rosszabbak a crowdsourcing-kódolóknál.
+- A nyelvi modellek nem képesek szövegeket osztályozni.
+- A szakértő kódolók mindig rosszabbak a gépnél.
+= A teljesítmény feladatonként erősen eltér, ezért validálni kell.
+
+T: Mi igaz a gépi tanulásos hangulatelemzésre?
++ Kézzel címkézett tanítóadat kell hozzá.
++ Rögzített modellként teljesen megismételhető.
++ Jobban kezeli a szövegkörnyezetet, mint a lexikon.
+- Nem igényel semmilyen adatot.
+= Magyar nyelvre a huBERT-alapú finomhangolt modellek is elérhetők.
+
+I+: A lexikonalapú elemzéshez nincs szükség címkézett tanítóadatra, de jó szótár kell hozzá.
+= A szótár minősége határozza meg az eredményt.
+
+I-: A promptolt hangulatelemzés eredménye mindig pontosan ugyanaz, ha ugyanazt a promptot futtatjuk.
+= A válaszok futásonként és modellváltozatonként eltérhetnek.
+
+@ sec-szovegelemzes-tema
+E: Mit vizsgál a témafeltárás (topic modeling)?
++ Milyen témák fordulnak elő egy nagy szöveggyűjteményben, előre megadott kategóriák nélkül.
+- Melyik szöveg a legérdekesebb.
+- Ki írta a szövegeket.
+- Hány szó van a szövegekben.
+= Feltáró módszer, amely a nagy korpuszok áttekintését segíti.
+
+E: Mi a látens Dirichlet-allokáció (LDA)?
++ Klasszikus témafeltáró módszer, amely a dokumentumokat témák keverékeként, a témákat szavak eloszlásaként írja le.
+- Egy nyelvi modell neve.
+- Egy adatvédelmi eljárás.
+- Egy hangulatelemző szótár.
+= Blei és munkatársai 2003-ban vezették be.
+
+E: Mi a témafeltárás legnagyobb nehézsége?
++ Az értelmezés: a módszer szócsoportokat ad, a témák jelentését és elnevezését az embernek kell megadnia.
+- A futtatás ideje.
+- A szövegek letöltése.
+- Az eredmények kinyomtatása.
+= Az elnevezés szubjektív, ezért dokumentálni kell.
+
+I+: A BERTopic a nyelvi modellek szövegbeágyazásait használja a témák feltárására.
+= Grootendorst módszere a modern témafeltárás egyik elterjedt eszköze.
+
+@ sec-szovegelemzes-ket-ut
+T: Melyek a kontrollált modell előnyei a kézikönyv szerint?
++ megismételhetőség
++ auditálhatóság
++ méretezhetőség és alacsony költség nagy adaton
++ adatvédelem: helyben futtatható
+- korlátlan rugalmasság újratanítás nélkül
+= A rugalmasság a promptolt elemzés előnye.
+
+T: Melyek a promptolt elemzés előnyei a kézikönyv szerint?
++ rugalmasság: bármilyen szavakkal leírható kategóriarendszer azonnal alkalmazható
++ gyorsaság és alacsony belépési küszöb
++ jó minőség, különösen mintákkal
+- teljes megismételhetőség
+= A megismételhetőség a kontrollált modell előnye.
+
+E: Milyen munkamegosztást javasol a kézikönyv a két út között?
++ A kategóriarendszer kialakításához és a feltáró elemzéshez promptolt modellt, a rendszeres, nagy mennyiségű, időben összevetendő elemzéshez kontrollált modellt.
+- Mindig csak a promptolt modellt.
+- Mindig csak a kontrollált modellt.
+- A két utat soha nem szabad együtt használni.
+= A két út nem versenytársa, hanem kiegészítője egymásnak.
+
+E: Mi a helyes eljárás, ha egy nyelvi modelltől azt kérdezzük, hány százalékuk negatív száz kommentnek?
++ A modell minden szöveget egyenként sorol be rögzített formátumban, a megoszlást pedig kód számolja ki.
+- Elfogadjuk a modell által mondott százalékot.
+- Megkérjük a modellt, hogy becsüljön.
+- Csak az első tíz kommentet vizsgáljuk.
+= A modell nem feltétlenül számol, hanem becsülhet.
+
+I+: A kézikönyv szerint mindkét út eredményét ugyanazon a kézzel kódolt mintán kell validálni.
+= Csak így vethető össze a két út teljesítménye.
+
+E: Mit tett az egyetem a sajtóvisszhang két úton való elemzésekor a kézikönyv A esetében?
++ Két munkatárs 100 véletlenszerű cikket kézzel kódolt, majd a teljes anyagot kontrollált modellel és promptolt modellel is elemezték, és a kézi mintához mérték őket.
+- Csak a promptolt modellt használták, validálás nélkül.
+- A teljes anyagot kézzel kódolták.
+- A médiafigyelő szolgáltató számait vették át ellenőrzés nélkül.
+= A két kódoló egyezését Krippendorff-alfával mérték.
+
+I-: A kézikönyv szerint a promptolt elemzés eredményeit nem szükséges validálni, mert a nyelvi modellek pontosabbak az embernél.
+= Minden eredményt validálni kell; a teljesítmény feladatonként eltér.
+
+@ sec-szovegelemzes-mediafigyeles
+E: Mi a médiafigyelés?
++ A szervezet sajtó- és online megjelenéseinek folyamatos gyűjtése, osztályozása és értékelése.
+- A munkatársak közösségi médiás tevékenységének ellenőrzése.
+- A versenytársak megfigyelése rejtett eszközökkel.
+- A televíziós műsorok felvétele.
+= A szövegelemzés legelterjedtebb kommunikációs alkalmazása.
+
+E: Mit tartalmaz egy jó médiafigyelési riport a számokon túl?
++ Értelmezést: mely témák és források vitték a megjelenéseket, mi változott, mi a teendő.
+- Csak a megjelenések számát.
+- A megjelenések teljes szövegét.
+- A riport készítőjének életrajzát.
+= A nyelvi modellek az értelmezésben és a riport megírásában segíthetnek.
+
+E: Mi volt a Kovászház kétszáz értékelésének validálási eredménye?
++ Húsz kézzel besorolt értékelésből tizennyolc egyezett a gép besorolásával; a két eltérés ironikus megjegyzés volt.
+- Mind a húsz eltért.
+- A tulajdonos nem ellenőrizte a gépet.
+- A gép nem tudta besorolni az értékeléseket.
+= Az irónia a gépi besorolás tipikus nehézsége.
+
+S: A Kovászház esetében a kézi minta hány százalékában egyezett a gépi besorolás?
+> 90 ± 1 %
+= Húszból tizennyolc egyezés.
+
+I+: A kereskedelmi médiafigyelő szolgáltatások beépített hangulatelemzésének eredményét is érdemes kézi mintán ellenőrizni.
+= A beépített elemzés módszere gyakran nem átlátható.
+
+E: Mi a szövegelemzés módszere egy mondatban?
++ A kérdéshez válassz módszert, a kontrollált és a promptolt utat a céljuk szerint használd, a számokat kódban számold, és minden eredményt validálj kézzel kódolt mintán.
+- Használd mindig a legújabb nyelvi modellt, validálás nélkül.
+- Kerüld az automatikus szövegelemzést.
+- Bízd a számolást a nyelvi modellre.
+= A hat lépés: kérdés és adat, kézi minta, módszer, futtatás, validálás, értelmezés.
+
+E: Mit kell tenni a szövegek személyes adataival elemzés előtt?
++ Anonimizálni kell őket, különösen ha külső MI-eszközbe kerülnek.
+- Semmit, a szövegek nyilvánosak.
+- Fel kell tüntetni őket a riportban.
+- Külön adatbázisba kell gyűjteni őket.
+= A GDPR a nyilvános kommentekre is vonatkozhat.
+
+E: Melyik magyar nyelvre előtanított modellt említi a kézikönyv a kontrollált szövegelemzés eszközeként?
++ a huBERT-et
+- a GPT-2-t
+- a Word2Vec-et
+- a VADER-t
+= A huBERT finomhangolt változatai magyar hangulatelemzésre is elérhetők.
+
+@ sec-szovegelemzes-hangulat
+E: Milyen egyszerű szabályokkal egészítik ki a lexikonalapú elemzést?
++ tagadás és fokozás kezelésével (például „nem jó”, „nagyon jó”)
+- a szöveg fordításával
+- a szerző azonosításával
+- a szöveg rövidítésével
+= A szabályok segítenek, de az iróniát nem oldják meg.
+
+@ sec-szovegelemzes-ket-ut
+E: Miért fontos a megismételhetőség a havi sajtóvisszhang-elemzésben?
++ Mert csak így vethetők össze a hónapok: ugyanaz a módszer ugyanazon az adaton ugyanazt adja.
+- Mert a szabályozás előírja.
+- Mert így kevesebb cikk kell.
+- Mert így gyorsabb a letöltés.
+= A promptolt modell változása az idősort torzíthatja.

@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, r/.style={doboz=34mm, font=\footnotesize, minimum height=17mm}]
+\node[r] (r1) at (0,0) {\textbf{I. Kommunikáció\\az MI korában}\\1–3. fejezet\\gép szerepei, egyediség,\\gépi olvasó};
+\node[r] (r2) at (4.1,0) {\textbf{II. Információigény\\és szervezet}\\4–5. fejezet\\kérdések, CRISP-DM,\\MI-érettség};
+\node[r] (r3) at (8.2,0) {\textbf{III. Közönség}\\6. fejezet\\adatvezérelt és\\szintetikus perszónák};
+\node[r] (r4) at (12.3,0) {\textbf{IV. Közös alkotás}\\7–10. fejezet\\kép, szöveg, hang,\\videó, chatbot};
+\node[r] (r5) at (12.3,-2.6) {\textbf{V. Bevonás és\\meggyőzés}\\11–12. fejezet\\személyre szabás,\\részvétel};
+\node[r] (r6) at (8.2,-2.6) {\textbf{VI. Autonómia és\\felelősség}\\13–14. fejezet\\ágensek, etika,\\szabályozás};
+\node[r] (r7) at (4.1,-2.6) {\textbf{VII. Adattudomány}\\15–16. fejezet\\szövegelemzés,\\mérés, kísérlet};
+\node[kiemeltdoboz=34mm, font=\footnotesize, minimum height=17mm] (r8) at (0,-2.6) {\textbf{Zárás}\\17. fejezet\\szintézis,\\a kommunikátor 2030-ban};
+\draw[nyil] (r1)--(r2); \draw[nyil] (r2)--(r3); \draw[nyil] (r3)--(r4); \draw[nyil] (r4)--(r5);
+\draw[nyil] (r5)--(r6); \draw[nyil] (r6)--(r7); \draw[nyil] (r7)--(r8);
+\draw[nyilv, szaggatott] (r7.north) -- node[right, font=\scriptsize, text=peSzurke, align=left] {új kérdések\\a mérésből} (r2.south);
+\node[felirat] at (6.15,1.35) {megérteni \quad→\quad kérdezni \quad→\quad alkotni \quad→\quad bevonni \quad→\quad felelősen dönteni \quad→\quad mérni};
+\end{tikzpicture}
+\end{document}

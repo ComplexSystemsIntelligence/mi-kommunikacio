@@ -1,0 +1,158 @@
+# Ágensek a kommunikációban {#sec-agensek}
+
+![](../abrak/gen/terkep-13.svg){width=100%}
+
+Az eddigi fejezetekben a gép egyetlen feladatot végzett: megírt egy szöveget, generált egy képet, válaszolt egy kérdésre. Az MI-ágensek ennél többre képesek. Egy célt kapnak, és ennek eléréséhez maguk tervezik meg és hajtják végre a lépéseket: forrásokat keresnek, dokumentumokat olvasnak, táblázatot töltenek ki, levelet fogalmaznak, naptárt egyeztetnek, és mindezt eszközök használatával, akár emberi beavatkozás nélkül. A kommunikációs munkában az ágensek a sajtószemle összeállításától a heti riporton át a közösségi médiás tartalmak ütemezéséig sok ismétlődő feladatot átvehetnek. Ez a fejezet azt mutatja be, hogyan működnek az ágensek, milyen kommunikációs feladatokra alkalmasak, és legfőképpen azt, hogyan lehet eldönteni, mit adjunk át a gépnek, és mi maradjon emberi kézben.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- meghatározni az MI-ágens fogalmát, és leírni a felépítését (modell, eszközök, memória, tervezés);
+- bemutatni az ágensek kommunikációs alkalmazásait és a több ágensből álló rendszerek elvét;
+- az emberi felügyelet szintjeit megkülönböztetni és tudatosan alkalmazni;
+- átadási térképpel eldönteni, mely kommunikációs feladatok adhatók át ágensnek, és melyek nem;
+- felügyeleti feljegyzést készíteni egy ágensalapú kommunikációs folyamatról, a kockázatokkal együtt.
+:::
+
+Először az ágens fogalmát és felépítését tárgyaljuk, mert az ágensek kockázatai a felépítésükből következnek. Utána a kommunikációs alkalmazásokat vesszük sorra. A fejezet súlypontja az irányításon van: az emberi felügyelet szintjein, az átadási döntésen és a kockázatokon.
+
+## Mi az MI-ágens? {#sec-agensek-fogalom}
+
+::: {.fogalom title="MI-ágens"}
+Az **MI-ágens** olyan rendszer, amely egy kitűzött cél érdekében érzékeli a környezetét, terveket készít, és eszközök használatával cselekszik, a cselekvések eredményét pedig figyelembe veszi a további lépéseinél. A mai, nyelvi modellekre épülő ágensek a modellt „agyként” használják, amely eldönti, melyik eszközt mikor hívja meg (keresés, dokumentumolvasás, táblázatkezelés, levélküldés, naptár), és hogyan értelmezi az eredményt.
+:::
+
+Az ágens fogalma régóta központi szerepet játszik a mesterségesintelligencia-kutatásban. Russell és Norvig tankönyve az egész tudományterületet racionális ágensek tervezéseként írja le [@russell2022]. Az MI-közvetített kommunikáció meghatározása is erre a fogalomra épül [@hancock2020aimc]. Az újdonság az, hogy a nagy nyelvi modellek természetes nyelven kapott célokat képesek lépésekre bontani és végrehajtani.
+
+### Az ágens felépítése {#sec-agensek-felepites}
+
+Egy nyelvimodell-alapú ágens négy fő elemből áll ([-@fig-agens-felepites]. ábra).
+
+![Egy nyelvimodell-alapú ágens felépítése. A modell a cél és a memória alapján tervez, eszközt hív, megfigyeli az eredményt, és ezek alapján dönt a következő lépésről; az emberi felügyelet a kockázatos lépések előtt jóváhagyást kér.](../abrak/gen/agens-felepites.svg){#fig-agens-felepites width=100%}
+
+1. **Modell:** a nyelvi modell, amely értelmezi a célt, tervez és dönt.
+2. **Eszközök:** azok a külső funkciók, amelyeket az ágens meghívhat: webes keresés, fájlok olvasása, táblázatkezelés, levél vagy üzenet küldése, naptár, a szervezet saját rendszerei.
+3. **Memória:** a korábbi lépések, eredmények és a szervezet háttéranyagai, amelyekre az ágens a feladat során támaszkodik.
+4. **Tervezés és visszacsatolás:** az ágens a célt lépésekre bontja, végrehajt egy lépést, megfigyeli az eredményt, és ennek alapján dönti el, mi legyen a következő lépés.
+
+Yao és munkatársai a **ReAct** megközelítésben azt mutatták meg, hogy a nyelvi modellek eredményesebben oldanak meg összetett feladatokat, ha az érvelést (*reasoning*) és a cselekvést (*acting*) váltakozva végzik: gondolkodnak, eszközt hívnak, megfigyelik az eredményt, és újra gondolkodnak [@yao2023react]. Park és munkatársai pedig olyan „generatív ágenseket” hoztak létre, amelyek egy szimulált környezetben hihető emberi viselkedést mutattak: emlékeztek, terveztek, kapcsolatokat építettek egymással [@park2023agents]. Ez a kutatás a szintetikus perszónák ([-@sec-perszonak]. fejezet) és a közönségszimulációk egyik előzménye is.
+
+### Több ágensből álló rendszerek {#sec-agensek-tobb}
+
+Összetett feladatoknál több ágens is együttműködhet, mindegyik a saját szerepében. Egy kommunikációs példa: egy „kutató” ágens összegyűjti a heti sajtómegjelenéseket, egy „elemző” ágens osztályozza őket, egy „író” ágens elkészíti az összefoglalót, egy „ellenőrző” ágens pedig összeveti az összefoglalót a forrásokkal. A több ágensből álló rendszer rugalmasabb és ellenőrizhetőbb lehet, de nehezebb átlátni, mi történik benne, és a hibák egyik ágenstől a másikig terjedhetnek.
+
+## Kommunikációs alkalmazások {#sec-agensek-alkalmazasok}
+
+Az ágensek a kommunikációs munkában elsősorban az ismétlődő, több lépésből álló, jól körülhatárolt feladatoknál hasznosak:
+
+- **médiafigyelés és sajtószemle:** a megjelenések összegyűjtése, osztályozása, összefoglalása, a heti szemle elkészítése;
+- **riportkészítés:** a platformexportok összegyűjtése, a mutatók kiszámítása kódban, a riport megírása ([-@sec-meres]. fejezet);
+- **tartalomnaptár:** a témabank és a naptár összevetése, a hiányzó felelősök és a közelgő csúcsok jelzése;
+- **előkészítő kutatás:** háttéranyag gyűjtése egy témához, forrásokkal;
+- **közösségkezelés előkészítése:** a kommentek osztályozása és válaszjavaslatok, emberi jóváhagyásra;
+- **ütemezett ellenőrzések:** a honlap linkjeinek, a nyitvatartási adatoknak, a generatív keresőkben való megjelenésnek a rendszeres ellenőrzése.
+
+::: {.eset eset="A" title="A – Ütemezett feladatok a szerkesztőségben"}
+Az egyetemi szerkesztőség néhány ismétlődő feladatot ütemezett ágensre bízott. Minden hétfőn reggel, a heti ülés előtt egy ágens összeveti a témabankot és a tartalomnaptárt, és kiemeli a következő két hét hiányzó felelőseit, valamint a hat–nyolc héten belüli éves csúcsokat, amelyekhez még nincs témakártya. Egy másik ágens hetente összeállítja az előző hét sajtómegjelenéseinek összefoglalóját. Mindkét ágens kizárólag *javaslatot* készít: semmit nem tesz közzé, nem küld el, és nem módosít a naptárban. A javaslatot a heti ülésen a szerkesztőség tárgyalja meg, és ember dönt.
+:::
+
+## Mit adjunk át, és mit ne? {#sec-agensek-atadas}
+
+Az ágensek legfontosabb kommunikációs kérdése nem technikai, hanem irányítási: mit bízunk a gépre, és milyen felügyelet mellett?
+
+### Az emberi felügyelet szintjei {#sec-agensek-felugyelet}
+
+- **Ember a hurokban** (*human-in-the-loop*): az ágens minden lényeges lépés előtt jóváhagyást kér. Lassabb, de biztonságos.
+- **Ember a hurok felett** (*human-on-the-loop*): az ágens önállóan dolgozik, az ember figyeli, és szükség esetén beavatkozik.
+- **Ember a hurkon kívül** (*human-out-of-the-loop*): az ágens teljesen önállóan dolgozik, emberi felügyelet nélkül. Kommunikációs feladatokban, különösen a nyilvánosság felé irányuló lépéseknél, ez a szint nem javasolt.
+
+### Az átadási térkép {#sec-agensek-terkep}
+
+Az átadási térkép egy egyszerű eszköz annak eldöntésére, mely feladatok adhatók át ágensnek. Minden feladatot két szempont szerint értékelünk:
+
+1. **Kockázat:** mekkora kárt okozhat egy hiba? (Hírnév, jog, pénz, emberek.) Mennyire visszafordítható?
+2. **Szabályozottság:** mennyire jól körülhatárolt, ismétlődő, egyértelmű szabályokkal leírható a feladat?
+
+| | Alacsony kockázat | Magas kockázat |
+|:--|:--|:--|
+| **Jól szabályozott, ismétlődő** | **Átadható** ágensnek, időszakos ellenőrzéssel (például linkellenőrzés, metaadatok, adatgyűjtés a riporthoz). | **Előkészíthető** ágenssel, de minden kimenetet ember hagy jóvá (például heti riport a vezetésnek, csatornaváltozatok közzététele). |
+| **Egyedi, mérlegelést igénylő** | **Támogatható** ágenssel ötletek és vázlatok formájában (például témajavaslatok, háttérkutatás). | **Emberi feladat**, az ágens legfeljebb háttéranyagot gyűjt (például válságkommunikáció, panaszkezelés, vezetői nyilatkozat). |
+
+: Az átadási térkép: a kockázat és a szabályozottság szerint {#tbl-atadasi-terkep}
+
+Egy elv minden mezőre érvényes: **a nyilvánosság felé irányuló, vissza nem vonható lépést (közzététel, levélküldés, válasz a közönségnek) ember hagyja jóvá.** Az ágens előkészít, javasol, ellenőriz, de nem publikál.
+
+::: {.hiba title="A teljes automatizálás csábítása"}
+Egy ágens, amely magától írja és teszi közzé a posztokat, válaszol a kommentekre és küldi a hírlevelet, csábító lehet egy túlterhelt kommunikációs csapatnak. A kockázatok azonban nagyok. Az ágens rosszul értelmezhet egy helyzetet (például egy tragikus esemény napján vidám posztot tesz közzé), hallucinálhat, vagy rosszindulatú bemenet téríthet el a céljától. Az ágensek egyik jól dokumentált sebezhetősége a **promptinjekció**: a feldolgozott tartalomba (egy weboldalba, egy levélbe, egy kommentbe) rejtett utasítás, amely átveszi az irányítást az ágens felett. Az OWASP a nyelvimodell-alkalmazások legfontosabb biztonsági kockázatai között az első helyen tartja számon [@owasp2025llmtop10]. Egy közösségi médiás kommentekre válaszoló ágenst egy rosszindulatú komment olyan válaszra „utasíthat”, amely a szervezet nevében jelenik meg.
+:::
+
+### A felügyeleti feljegyzés {#sec-agensek-feljegyzes}
+
+Minden ágensalapú kommunikációs folyamatról érdemes rövid felügyeleti feljegyzést készíteni. A feljegyzés tartalma:
+
+1. **A folyamat célja és hatóköre:** mit végez az ágens, milyen bemenetekből, milyen kimenettel.
+2. **Eszközök és jogosultságok:** mihez fér hozzá az ágens, mit tehet (olvasás, írás, küldés)? A legkisebb szükséges jogosultság elve szerint.
+3. **Emberi felügyelet:** melyik felügyeleti szinten működik, ki hagyja jóvá, mit?
+4. **Kockázatok és kezelésük:** hallucináció, félreértelmezés, promptinjekció, adatvédelem, és hogyan kezeljük őket.
+5. **Naplózás és ellenőrzés:** mit rögzítünk az ágens működéséről, ki és milyen gyakran nézi át?
+6. **Leállítás:** ki és hogyan állíthatja le az ágenst, ha baj van?
+
+::: {.prompt title="Mintaprompt: felügyeleti feljegyzés vázlata"}
+Egy kommunikációs folyamat ágensre bízását tervezem: {{folyamat leírása}}.
+
+Készíts egyoldalas felügyeleti feljegyzés-vázlatot a következő pontokkal: cél és hatókör; eszközök és jogosultságok (a legkisebb szükséges jogosultság elve szerint); emberi felügyelet szintje és jóváhagyási pontok; kockázatok (hallucináció, félreértelmezés, promptinjekció, adatvédelem) és kezelésük; naplózás és ellenőrzés; leállítás.
+
+Jelöld, mely lépések irányulnak a nyilvánosság felé; ezeknél mindig emberi jóváhagyást írj elő. Ahol a leírásom alapján nem dönthető el valami, kérdezz rá.
+:::
+
+::: {.eset eset="C" title="C – Kovászház: mit vegyen át az ágens?"}
+A pékség tulajdonosa az átadási térkép segítségével dönt. Átadható: a heti webáruházi és Instagram-adatok összegyűjtése és egy egyszerű táblázat elkészítése. Előkészíthető, jóváhagyással: a heti posztok vázlata a márkahang-útmutató alapján. Emberi feladat marad: a vásárlói panaszokra adott válasz és minden, ami allergénekkel, egészséggel kapcsolatos. Az ágens hozzáfér a táblázathoz és a posztvázlatok mappájához, de nem tud közzétenni, és nem fér hozzá a vásárlók személyes adataihoz.
+:::
+
+::: {.osszefoglalo}
+**Az ágensek irányításának módszere egy mondatban:** az ágens előkészít, javasol és ellenőriz, de a nyilvánosság felé irányuló, vissza nem vonható lépést ember hagyja jóvá; a feladatokat a kockázat és a szabályozottság szerint add át.
+
+1. **Feladatok azonosítása:** ismétlődő, több lépésből álló munkák.
+2. **Átadási térkép:** kockázat és szabályozottság szerint.
+3. **Felügyeleti szint:** ember a hurokban vagy a hurok felett; a nyilvánosság felé mindig jóváhagyással.
+4. **Jogosultságok:** a legkisebb szükséges.
+5. **Felügyeleti feljegyzés:** cél, eszközök, felügyelet, kockázatok, naplózás, leállítás.
+6. **Rendszeres felülvizsgálat:** a naplók átnézése, a tapasztalatok beépítése.
+:::
+
+::: {.vita}
+1. Ha egy ágens hibásan tesz közzé egy posztot, ki a felelős: aki beállította, aki jóváhagyta a folyamatot, vagy a szervezet vezetője?
+2. Az ágensek átveszik az ismétlődő kommunikációs feladatokat. Mi lesz a kezdő kommunikátorok tanulási útja, ha éppen ezekből a feladatokból tanulták a szakmát?
+3. Lehet-e egy ágens „kreatív” kommunikátor, vagy a kreativitás fogalma eleve kizárja a gépet?
+4. Elfogadható-e, hogy egy szervezet ágensek segítségével sokkal több tartalmat tesz közzé, mint korábban? Mi ennek a hatása a közös információs térre?
+:::
+
+::: {.kutatas}
+1. Milyen kommunikációs feladatokat bíznak ágensekre a magyar szervezetek, és milyen felügyeleti gyakorlatot alkalmaznak? *(Kérdőív és esettanulmányok.)*
+2. Mennyire pontosak az ágensek által készített sajtószemlék és riportok az emberi munkához képest, és milyen hibatípusok jellemzőek? *(Összehasonlító értékelés.)*
+3. Hogyan változik egy kommunikációs csapat munkaszervezése és szakmai identitása ágensek bevezetése után? *(Etnográfiai vizsgálat, interjúk.)*
+:::
+
+::: {.onell}
+1. Milyen négy elemből áll egy nyelvimodell-alapú ágens?
+2. Mi a ReAct megközelítés lényege?
+3. Mi a promptinjekció, és miért veszélyes egy kommunikációs ágens esetében?
+4. Melyik feladatcsoport marad az átadási térkép szerint emberi feladat?
+
+::: {.megoldas}
+1. Modell, eszközök, memória, tervezés és visszacsatolás.
+2. Az érvelés és a cselekvés váltakozása: a modell gondolkodik, eszközt hív, megfigyeli az eredményt, és újra gondolkodik.
+3. A feldolgozott tartalomba rejtett utasítás, amely átveheti az irányítást az ágens felett; egy kommunikációs ágens így a szervezet nevében tehet közzé nem kívánt tartalmat.
+4. Az egyedi, mérlegelést igénylő és magas kockázatú feladatok (például válságkommunikáció, panaszkezelés, vezetői nyilatkozat).
+:::
+:::
+
+::: {.forras}
+- Russell és Norvig [-@russell2022] az ágensfogalom tankönyvi alapja.
+- Yao és munkatársai [-@yao2023react], valamint Park és munkatársai [-@park2023agents] a nyelvimodell-alapú ágensek két nagy hatású kutatása.
+- Az OWASP nyelvimodell-alkalmazásokra vonatkozó kockázati listája [@owasp2025llmtop10] a biztonsági kockázatokról.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 13. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/13-agensek.html) az átadási térkép alkalmazással egy kommunikációs folyamat automatizálását tervezed meg, és felügyeleti feljegyzést készítesz az `agens-atadasi-terv` skill segítségével.
+:::

@@ -1,0 +1,63 @@
+# Láthatóság a generatív keresőkben: láthatósági napló {#sec-l-geo}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- módszeresen felmérni, mit és milyen pontosan mondanak a generatív keresők és asszisztensek egy szervezetről;
+- a válaszokat pontosság, teljesség, frissesség és forrásmegjelölés szerint értékelni;
+- az eltérések lehetséges okait a szervezet saját tartalmaiban megkeresni;
+- konkrét, ellenőrizhető tartalmi javaslatokat tenni a gépi olvashatóság javítására.
+:::
+
+**Háttér:** a kézikönyv [3. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html#sec-gepen-at-geo) (generatív keresőoptimalizálás).
+
+Egyre több ember nem a találati listát olvassa, hanem egy generatív kereső vagy asszisztens összefoglalóját. Ezzel a szervezet üzenete egy újabb közvetítőn halad át, amely válogat, összefoglal – és tévedhet. A generatív keresőoptimalizálás (GEO) kutatása szerint a tartalom szerkezete és forrásolása befolyásolja, hogy a generatív válaszok mennyire támaszkodnak rá. A gyakorlatban egy szervezet „gépi tükörképét” veszed fel.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/geo-naplo.html" title="Generatív kereső láthatósági napló" style="width:100%;height:1400px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/geo-naplo.html)
+
+## Feladatok
+
+1. **Kérdéssor.** Válassz egy szervezetet (a Pannon Egyetem – A eset – vagy egy általad ismert intézmény, cég, egyesület). Írj nyolc kérdést, amelyet a célközönsége valószínűleg feltesz (például „Milyen mesterszakok vannak a Pannon Egyetemen?”, „Mennyibe kerül a kollégium?”, „Ki a rektor?”). Legyen köztük legalább két tényszerű, két összehasonlító és egy friss eseményre vonatkozó kérdés.
+2. **Felvétel.** Tedd fel a kérdéseket legalább két generatív asszisztensnek, lehetőleg kétszer, külön beszélgetésben. Minden választ rögzíts a naplóban: pontosság, teljesség, frissesség, forrásmegjelölés, hangnem.
+3. **Összesítés.** Az alkalmazás asszisztensenként összesít. Hol a legtöbb hiba? Van-e elavult adat, összekevert intézmény, kitalált tény?
+4. **Okkeresés.** A három legsúlyosabb hibánál keresd meg a szervezet honlapján azt a tartalmat, amelyből a helyes válasznak származnia kellene. Létezik egyáltalán? Egyértelmű, datált, egy oldalon egy állítást tartalmaz?
+5. **Javaslat.** Írj legfeljebb tíz pontból álló tartalmi javaslatot (például GYIK-oldal, datált tények, strukturált adatok, következetes elnevezések). A `geo-lathatosag` skill segít a javaslatok rendszerezésében.
+
+::: {.hiba title="Egyszeri kérdezés"}
+A generatív válaszok kérdésenként, időpontonként és felhasználónként változnak. Egyetlen kérdés egyetlen válaszából nem lehet következtetni. Kérdezz többször, több asszisztenst, és dátumozd a felvételt – a napló értéke az ismétlésben van.
+:::
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: kérdéssor generálása"}
+Egy [szervezet típusa] célközönségei: [célcsoportok]. Írj célcsoportonként öt kérdést, amelyet valószínűleg egy generatív keresőnek tesznek fel a szervezetről. Keverd a tényszerű, az összehasonlító, a gyakorlati és a friss eseményre vonatkozó kérdéseket. Ne válaszolj a kérdésekre.
+:::
+
+::: {.prompt title="Mintaprompt: tartalmi javaslat a napló alapján"}
+Csatoltam egy láthatósági naplót (CSV): kérdések, asszisztensek válaszai és az értékelésük. Azonosítsd a három leggyakoribb hibatípust, és mindegyikhez javasolj konkrét tartalmi módosítást a szervezet honlapján (milyen oldal, milyen szerkezet, milyen adat). Ne állíts semmit a keresők belső működéséről, amit nem tudsz alátámasztani; ahol feltételezel, jelöld.
+:::
+
+## Ellenőrző szempontok
+
+- A kérdések a célközönség valódi kérdéseit tükrözik?
+- Minden válasz dátummal, asszisztenssel és ismétléssel rögzítve van?
+- A hibák okát a saját tartalomban kerested, nem a keresőt hibáztattad?
+- A javaslatok konkrétak, megvalósíthatók, és mérhető lesz a hatásuk egy ismételt felvétellel?
+
+::: {.onell}
+1. Miért kell ugyanazt a kérdést többször feltenni?
+2. Mondj három tartalmi jellemzőt, amely a gépi olvashatóságot segíti!
+3. Miért fontos az évszám a dátumok mellett?
+
+::: {.megoldas}
+1. Mert a generatív válaszok valószínűségi folyamatból születnek, és időben, felhasználónként is változnak; csak ismételt felvételből látszik, mi a jellemző válasz.
+2. Például: egy oldal egy fő állítással; ellenőrizhető, forrásolt tények; világos szerkezet címsorokkal; datált időpontok; következetes elnevezések; strukturált adatok (schema.org).
+3. Mert az évszám nélküli dátumot a gép (és az ember is) más évre vonatkoztathatja, így elavult információt adhat tovább aktuálisként.
+:::
+:::

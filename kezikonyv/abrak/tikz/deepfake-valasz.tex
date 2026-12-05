@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=26mm, font=\footnotesize, minimum height=14mm}]
+\node[pirosdoboz=26mm, font=\footnotesize, minimum height=14mm] (1) at (0,0) {\textbf{1. Észlelés}\\médiafigyelés,\\közösségkezelés};
+\node[b] (2) at (3.3,0) {\textbf{2. Ellenőrzés}\\érintett, eredeti forrás,\\bizonyíték rögzítése};
+\node[b] (3) at (6.6,0) {\textbf{3. Döntés}\\elérés, kár: nyilvános\\cáfolat vagy eltávolítás?};
+\node[zolddoboz=26mm, font=\footnotesize, minimum height=14mm] (4) at (9.9,0) {\textbf{4. Válasz}\\gyors, rövid, tényszerű,\\hivatalos csatornán};
+\node[b] (6) at (13.2,0) {\textbf{6. Tanulás}\\utólagos értékelés,\\eljárás pontosítása};
+\node[szurkedoboz=48mm, font=\footnotesize] (5) at (8.25,-2.4) {\textbf{5. Jogi és platformlépések}\\bejelentés, eltávolítás, az érintett támogatása};
+\draw[nyil] (1)--(2); \draw[nyil] (2)--(3); \draw[nyil] (3)--(4); \draw[nyil] (4)--(6);
+\draw[nyil] (3.south) |- (5.west); \draw[nyil] (5.east) -| (6.south);
+\draw[nyilv, szaggatott] (6.north) -- ++(0,0.75) -| node[pos=0.25, above, font=\scriptsize, text=peSzurke] {előre elkészített eljárás, amelyet a tanulságok frissítenek} (1.north);
+\end{tikzpicture}
+\end{document}

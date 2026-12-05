@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\def\n{7}
+\foreach \r in {1,...,5} {\draw[peVilagos, line width=0.4pt] (90:\r*0.62) \foreach \i in {1,...,6} {-- ({90-\i*360/7}:\r*0.62)} -- cycle;}
+\foreach \i/\t in {0/{Stratégia\\és cél},1/{Szervezet és\\felelősség},2/{Emberek\\és tudás},3/{Adatok és\\tudásbázis},4/{Eszközök és\\technológia},5/{Felelős\\használat},6/{Mérés és\\tanulás}} {
+  \draw[peVilagos] (0,0) -- ({90-\i*360/7}:3.1);
+  \node[font=\footnotesize, align=center, text=peSotet] at ({90-\i*360/7}:3.85) {\t};}
+\foreach \r in {1,...,5} \node[font=\tiny, text=peSzurke, anchor=south west] at (0.02,\r*0.62) {\r};
+\draw[peKek, line width=1.3pt, fill=peKek, fill opacity=0.15] (90:2*0.62) -- ({90-1*360/7}:2*0.62) -- ({90-2*360/7}:2.5*0.62) -- ({90-3*360/7}:3*0.62) -- ({90-4*360/7}:3.5*0.62) -- ({90-5*360/7}:1.5*0.62) -- ({90-6*360/7}:1.5*0.62) -- cycle;
+\foreach \i/\v in {0/2,1/2,2/2.5,3/3,4/3.5,5/1.5,6/1.5} \fill[peKek] ({90-\i*360/7}:\v*0.62) circle (1.6pt);
+\node[font=\scriptsize, text=peKiemel, align=left, anchor=west] at (2.2,-3.9) {lemaradás: felelős használat,\\mérés és tanulás};
+\node[font=\scriptsize, text=peKek, align=left, anchor=west] at (4.4,0.2) {előrébb tart: eszközök,\\adatok és tudásbázis};
+\end{tikzpicture}
+\end{document}

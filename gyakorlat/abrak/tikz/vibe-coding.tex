@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=28mm, font=\footnotesize, minimum height=15mm}]
+\node[sotetdoboz=28mm, font=\footnotesize, minimum height=15mm] (1) at (0,0) {\textbf{1. Cél}\\kinek, milyen gondra,\\mi a siker?};
+\node[b] (2) at (3.4,0) {\textbf{2. Leírás}\\képernyők, adatok,\\szabályok, példák};
+\node[b] (3) at (6.8,0) {\textbf{3. Első változat}\\a modell megírja,\\te kipróbálod};
+\node[kiemeltdoboz=28mm, font=\footnotesize, minimum height=15mm] (4) at (10.2,0) {\textbf{4. Javítás}\\egyszerre egy kérés,\\hibaüzenettel};
+\node[zolddoboz=28mm, font=\footnotesize, minimum height=15mm] (5) at (13.6,0) {\textbf{5. Ellenőrzés}\\adat, biztonság,\\akadálymentesség};
+\node[szurkedoboz=28mm, font=\footnotesize, minimum height=15mm] (6) at (17.0,0) {\textbf{6. Közzététel}\\leírás, verzió,\\gazda};
+\draw[nyil] (1)--(2); \draw[nyil] (2)--(3); \draw[nyil] (3)--(4); \draw[nyil] (4)--(5); \draw[nyil] (5)--(6);
+\draw[nyil] (4.south) -- ++(0,-0.9) -| node[pos=0.25, below, font=\scriptsize, text=peSzurke] {próba és javítás, amíg működik} (3.south);
+\draw[nyilv, szaggatott] (5.north) -- ++(0,0.9) -| node[pos=0.25, above, font=\scriptsize, text=peSzurke] {ha az ellenőrzés hibát talál, vissza a leíráshoz} (2.north);
+\end{tikzpicture}
+\end{document}

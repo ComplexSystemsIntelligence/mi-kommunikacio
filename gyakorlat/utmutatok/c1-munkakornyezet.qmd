@@ -1,0 +1,66 @@
+# C1. Munkakörnyezet: eszközök, projektek, skillek, szabályok {#sec-c1 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- eligazodni a mai MI-asszisztensek fő építőelemei között (beszélgetés, projekt és tudásbázis, skill, konnektor, artifact, ütemezett feladat, ágens);
+- saját vagy csapatszintű munkakörnyezetet beállítani egy kommunikációs feladathoz;
+- projektutasítást írni, amely a szervezet hangját, közönségét és szabályait rögzíti;
+- betartani az adatvédelmi és felelősségi alapszabályokat.
+:::
+
+Ez az útmutató **eszközfüggetlen**: a fogalmak a nagy szolgáltatók (Anthropic Claude, OpenAI ChatGPT, Google Gemini, Microsoft Copilot) felületén hasonlóan működnek, csak a nevük és a menüjük tér el. A példák a Claude felületét használják, mert a könyv skilljei ehhez készültek; az elvek bárhol alkalmazhatók. A felületek gyorsan változnak, ezért a menüpontok helyett a funkciókra koncentrálunk.
+
+## Az építőelemek
+
+| Elem | Mire való? | Kommunikációs példa |
+|:--|:--|:--|
+| **Beszélgetés** | egyszeri feladat, gondolkodótárs | egy poszt három változata |
+| **Projekt és tudásbázis** | tartós háttér: dokumentumok és állandó utasítás minden beszélgetéshez | márkahang-útmutató, perszónák, arculati kivonat egy helyen |
+| **Skill** | egy ismétlődő munka leírt módszere, amelyet a modell akkor tölt be, ha a kérés illik hozzá | témakártya, perszóna-próba, kétheti riport |
+| **Konnektor** | hozzáférés a szervezet rendszereihez (levelezés, naptár, dokumentumtár) | a legfrissebb tényanyag olvasása másolás nélkül |
+| **Artifact / vászon** | önálló, megosztható kimenet: dokumentum, weboldal, dashboard, diasor | interaktív kampánydashboard |
+| **Kódfuttatás** | a modell kódot ír és futtat, fájlt készít | arányszámok kiszámolása egy exportból |
+| **Ütemezett feladat** | ismétlődő munka rögzített időpontban | hétfő reggeli riportvázlat |
+| **Ágens** | több lépésből álló munka eszközhasználattal | médiafigyelés: keresés, rendezés, összefoglaló |
+
+: Az MI-asszisztensek építőelemei {#tbl-epitoelemek}
+
+A [kézikönyv 13. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html) szerint minél több eszközhöz fér hozzá a gép, annál fontosabb a felügyelet: az előkészítés lehet automatikus, a nyilvánosság felé irányuló lépés nem.
+
+## Beállítás lépésről lépésre
+
+1. **Fiók.** Szervezeti munkához szervezeti (intézményi) fiókot használj, ha van: ott a szervezet szabályozza az adatkezelést, és a beállítások nem a te magánügyed. Nézd meg, használja-e a szolgáltató a beszélgetéseket modelltanításra, és hol kapcsolható ki.
+2. **Projekt.** Hozz létre projektet a szervezetnek vagy a kampánynak. Töltsd fel a háttéranyagokat: márkahang-útmutató ([2. gyakorlat](../laborok/02-hangorzes.qmd)), perszónák ([6. gyakorlat](../laborok/06-perszonak.qmd)), arculati kivonat, ellenőrzött tényanyag. Személyes adatot és bizalmas stratégiai anyagot ne tölts fel, csak jóváhagyott környezetben.
+3. **Projektutasítás.** Írd meg az állandó utasítást (lásd lent).
+4. **Skillek.** Telepítsd a munkádhoz szükséges skilleket a [skillkönyvtárból](../projektek/skillkonyvtar.qmd).
+5. **Konnektorok.** Csak azt kapcsold be, amire szükség van, és csak olvasási joggal, ahol lehet.
+6. **Próba.** Adj a projektnek három feladatot: egy tipikusat, egy határesetet és egy olyat, amelyet el kell utasítania (például személyes adat kérése). Javítsd az utasítást a tapasztalatok szerint.
+
+::: {.prompt title="Minta: projektutasítás egy kommunikációs csapatnak"}
+Ebben a projektben a(z) [szervezet] kommunikációs csapatának dolgozol.
+
+Háttér: a projekt dokumentumai közül a márkahang-útmutató, a perszónák és az arculati kivonat mérvadó. Tényállítást csak a feltöltött tényanyagra vagy a felhasználó által megadott forrásra építs; ami hiányzik, azt jelezd „HIÁNYZIK:” kezdettel.
+
+Hang: [két-három hangvonás]. Megszólítás: [tegező/magázó] csatornánként a márkahang-útmutató szerint.
+
+Szabályok: nem írsz kitalált idézetet, adatot vagy hivatkozást; személyes adatot nem kérsz és nem dolgozol fel; a kész szöveg végén felsorolod a tényállításokat és a forrásukat; ha egy kérés jogi, egészségügyi vagy válságkommunikációs kérdést érint, jelzed, hogy emberi döntés kell.
+
+Kimenet: alapértelmezésben magyarul, a kért csatorna formai szabályai szerint.
+:::
+
+## Hat alapszabály
+
+1. **Forrásból dolgozunk.** A gép nem talál ki tényt; amit nem tud, azt jelzi.
+2. **Ember hagy jóvá.** Automatikusan semmi nem jelenik meg a nyilvánosság előtt.
+3. **Nincs titok a csomagban.** Jelszó, hozzáférési kulcs, személyes adat nem kerül promptba, projektbe, skillbe.
+4. **Közös háttérre építünk.** A hang, a perszónák, az arculat egy helyen él, és mindenki ugyanazt használja.
+5. **Jelölünk, ahol kell.** A gépi közreműködés jelöléséről a [14. gyakorlat](../laborok/14-etikai-audit.qmd) és a kézikönyv C. függeléke szerint döntünk.
+6. **Tanulunk.** A hibák és a jó megoldások visszakerülnek az utasításba és a skillekbe.
+
+## Ellenőrző szempontok
+
+- A munkakörnyezet szervezeti fiókban van, és tisztázott az adatkezelés?
+- A projekt háttéranyagai ellenőrzöttek és naprakészek?
+- A projektutasítás tartalmazza a forráshoz kötést, a hiányjelzést és a tiltásokat?
+- A három próbafeladat lefutott, és az utasítás javult tőlük?

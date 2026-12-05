@@ -1,0 +1,223 @@
+# 7. fejezet – Vizuális kommunikáció és multimodális MI
+@ sec-vizualis-mukodes
+E: Milyen elven működik a mai képalkotó modellek többsége?
++ diffúziós elven
+- szabályalapú rajzoló programként
+- adatbázisból kikeresett képek összevágásával
+- kézzel rajzolt sablonok kitöltésével
+= A tanítás során a képekhez fokozatosan zajt adnak, a modell a visszafelé lépést tanulja meg.
+
+E: Honnan indul a diffúziós modell generáláskor?
++ tiszta zajból, amelyet a szöveges leírás irányításával lépésről lépésre képpé alakít
+- egy meglévő fényképből
+- egy üres fehér vászonból, amelyre vonalakat húz
+- a felhasználó vázlatából
+= Ez a tanításkor megtanult „zajtalanítás” megfordítása.
+
+I+: A kézikönyv szerint a képalkotó modell nem „rajzol”, hanem valószínű képet állít elő.
+= Amit a tanítóképekben gyakran látott, azt jól, amit ritkán, azt rosszabbul.
+
+E: Mi történhet, ha egy fogalomhoz (például „professzor”) a tanítóképeken főleg egyféle ember szerepelt?
++ A modell ezt a mintázatot ismétli, és sztereotip képet ad.
+- A modell véletlenszerűen választ, így a kép kiegyensúlyozott lesz.
+- A modell megtagadja a kép elkészítését.
+- A modell a felhasználó fényképét használja.
+= A sokszínűséget a promptban tudatosan kérni kell.
+
+I-: A képalkotó modell ismeri a valóságot, ezért egy konkrét épületet vagy valódi személyt hitelesen ábrázol.
+= A modell nem ismeri a valóságot; konkrét helyet vagy személyt kitalált részletekkel jeleníthet meg.
+
+@ sec-vizualis-felhasznalas
+P: Párosítsd a vizuális MI felhasználását a céljával!
+~ hangulatkép (moodboard) :: irány és ötlet a grafikusnak vagy a fotósnak
+~ alt szöveg javaslata :: akadálymentesség a látássérült felhasználóknak
+~ illusztráció elvont témához :: szemléltetés ott, ahol nincs fotózható valóság
+~ képtár címkézése :: nagy képgyűjtemény kereshetővé tétele
+= A vizuális MI képet állít elő (generatív) vagy képet értelmez (elemző).
+
+T: Melyek a vizuális MI generatív felhasználásai közül valók?
++ vázlatok, hangulatképek
++ illusztráció elvont témához
++ meglévő kép kiegészítése, átméretezése csatornákra
+- arculati ellenőrzés logóhasználatra
+= Az arculati ellenőrzés elemző felhasználás.
+
+E: Mi volt a Fényudvar „három út egy plakáthoz” esetében a gépi illusztráció (c) problémája?
++ A gyerekek arca kissé gépies volt, a háttérben pedig nem létező várkastély látszott, ami félrevezető lehet.
+- Túl lassan készült el.
+- Nem volt elég színes.
+- Túl drága volt.
+= A gépi illusztráció gyors és hangulatos volt, de hitelességi gondot okozott.
+
+E: Mi volt a sablonalapú (b) változat gyengesége a Fényudvar esetében?
++ Arculatilag rendben volt, de egyforma lett más fesztiválok hasonló képeivel.
+- Súlyos arculati hibákat tartalmazott.
+- Nem lehetett közösségi médiában használni.
+- Szerzői jogi pert okozott.
+= A sablonok egységesítő hatása a vizuális kommunikációban is jelentkezik.
+
+T: Mi tartozik egy jó képpromptba a kézikönyv szerint?
++ téma és tartalom
++ stílus és hangulat
++ kompozíció és szabad hely a szövegnek
++ formátum, képarány a csatornához
++ kizárások
+- egy élő művész neve a stílus megadásához
+= Élő alkotó stílusára hivatkozni jogi és etikai szempontból kockázatos.
+
+I+: A kézikönyv szerint a vizuális MI ott a leghasznosabb, ahol nincs fotózható valóság, például egy elvont téma vagy egy kutatási eljárás szemléltetésénél.
+= Valós személyt, helyszínt, eseményt inkább fotón érdemes bemutatni.
+
+E: Miért érdemes a képpromptban a felirat helyét szabadon hagyatni, és magát a feliratot nem a modellel elkészíttetni?
++ Mert a képalkotó modellek gyakran hibás vagy értelmetlen szöveget írnak a képbe, és a képbe ágyazott szöveg az akadálymentességet is rontja.
+- Mert a felirat mindig tilos a képeken.
+- Mert a modellek nem ismerik a betűket.
+- Mert a felirat növeli a kép fájlméretét.
+= A feliratot utólag, a szervezet betűtípusával érdemes elhelyezni.
+
+@ sec-vizualis-ertekeles
+T: Melyek a gépi kép értékelésének öt szempontja?
++ minőség és hibák
++ arculati illeszkedés
++ hitelesség és félrevezetés
++ jogi kockázat
++ akadálymentesség és sokszínűség
+- a modell neve és ára
+= Közzététel előtt mind az öt szempontot érdemes megvizsgálni.
+
+E: Mit mutatott ki Nightingale és Farid kísérlete?
++ A résztvevők a véletlen szintjén különböztették meg a gépi arcokat a valódiaktól, és a gépi arcokat kissé megbízhatóbbnak is ítélték.
+- A résztvevők könnyen felismerték a gépi arcokat.
+- A gépi arcokat a résztvevők visszataszítónak találták.
+- A kísérlet csak állatképeket vizsgált.
+= A fotórealisztikus gépi kép ezért komoly hitelességi kockázat.
+
+E: Mire szolgál a C2PA-specifikáció?
++ Arra, hogy a fájl ellenőrizhető módon hordozza készítésének és módosításainak adatait, köztük azt is, hogy MI készítette-e.
+- A képek tömörítésére.
+- A képek automatikus színkorrekciójára.
+- A szerzői jogi díjak beszedésére.
+= Coalition for Content Provenance and Authenticity – az eredetigazolás szabványa.
+
+I+: A legtöbb jogrendszer, köztük a magyar is, a szerzői jogi védelmet emberi alkotó szellemi tevékenységéhez köti.
+= A pusztán prompttal létrehozott tartalom ezért jellemzően nem élvez védelmet.
+
+E: Mire jutott az Egyesült Államok Szerzői Jogi Hivatala 2025-ös jelentése?
++ A pusztán prompttal létrehozott tartalom nem élvez szerzői jogi védelmet; az emberi alkotói hozzájárulás viszont védhető lehet.
+- Minden gépi kép a prompt írójának tulajdona.
+- A gépi képek a modell fejlesztőjének tulajdonában vannak.
+- A gépi képeket tilos kereskedelmi célra használni.
+= A helyzet országonként eltér és gyorsan változik.
+
+E: Miért kockázatos a „csináld olyan stílusban, mint…” típusú képprompt?
++ Mert élő alkotók stílusának utánzása a munkájuk kisajátítása, egy márka vizuális elemeinek felidézése pedig védjegyjogi problémát okozhat.
+- Mert a modellek nem értik az ilyen kérést.
+- Mert az ilyen képek mindig rossz minőségűek.
+- Mert a szabályozás minden stílusmegjelölést tilt.
+= A stílust inkább jellemzőkkel (színek, technika, hangulat) érdemes leírni.
+
+E: Mit ír elő a WCAG 2.2 a nem szöveges tartalmakra?
++ Minden nem szöveges tartalomnak szöveges megfelelője kell, hogy legyen, amely ugyanazt a célt szolgálja.
+- A képek legfeljebb 100 kilobájtosak lehetnek.
+- Minden képhez videót is kell készíteni.
+- A képeket fekete-fehérben kell közölni.
+= Az alt szöveget a képernyőolvasók felolvassák a látássérült felhasználóknak.
+
+E: Milyen legyen egy jó alt szöveg?
++ A kép szerepét adja vissza az adott környezetben, tömören.
+- A kép minden részletét felsorolja.
+- Mindig „Kép, amelyen” kezdettel induljon.
+- Ismételje meg a poszt teljes szövegét.
+= A gép javasolhat alt szöveget, az ember a kép szerepéhez igazítja.
+
+I-: Díszítő képnél is részletes alt szöveget kell írni.
+= Díszítő képnél üres alt a helyes, hogy a képernyőolvasó ne terhelje feleslegesen a felhasználót.
+
+E: Mikor különösen fontos a gépi kép jelölése?
++ Ha a kép fotórealisztikus, és a néző valós eseménynek, helyszínnek vagy személynek hiheti.
+- Ha a kép rajzos illusztráció egy elvont témához.
+- Ha a kép kizárólag belső használatra készül.
+- Soha, mert a gépi képeket nem kell jelölni.
+= Fotórealisztikus gépi kép soha ne tűnjön valódi dokumentációnak.
+
+E: Mit tesz az egyetemi szerkesztőség minden közzététel előtt a kézikönyv A esetében?
++ Egy skill segítségével arculati és akadálymentességi eltéréslistát készít a posztokról.
+- Minden képet képgenerátorral készít.
+- A posztokat külső ügynökséggel ellenőrizteti.
+- Nem ellenőriz semmit.
+= A skill logóváltozatot, védőzónát, színeket, kontrasztot, alt szöveget, feliratot vizsgál.
+
+I+: A kézikönyv szerint a gépi kép könnyen „általános” lesz, és nem a szervezeté – ezért az arculati illeszkedés külön értékelési szempont.
+= A sablonok és a gépi átlag a vizuális hangot is egységesítik.
+
+E: Mi a vizuális MI kritikai használatának módszere egy mondatban?
++ A gépi kép valószínű kép, nem dokumentáció; használd ott, ahol nincs fotózható valóság, és közzététel előtt értékeld öt szempont szerint.
+- Mindig gépi képet használj, mert olcsóbb.
+- A gépi képet soha ne használd.
+- A gépi képet csak a minőség szerint értékeld.
+= A módszer: cél, prompt, értékelés, jelölés, alt szöveg.
+
+T: Melyek a gépi képek tipikus hibái, amelyeket közzététel előtt ellenőrizni kell?
++ torzult kezek, arcok
++ hibás vagy értelmetlen felirat
++ lehetetlen perspektíva
++ nem létező épület vagy tárgy
+= A „minőség és hibák” szempont ezekre figyel.
+
+I-: A szerzői jogi helyzet a gépi képeknél minden országban azonos és állandó.
+= Országonként eltér és gyorsan változik.
+
+E: Mi a C2PA-adatok egyik korlátja?
++ Hiányuk nem bizonyítja a hamisítást, és az adatok el is távolíthatók.
+- Csak nyomtatott képeken működnek.
+- Csak az Egyesült Államokban érvényesek.
+- Megakadályozzák a kép megosztását.
+= Az eredetigazolás a meglévő adatok alapján működik.
+
+E: Melyik elemző felhasználás segít az akadálymentességben?
++ képek leírása és alt szöveg javaslata
+- hangulatképek generálása
+- háttértextúrák készítése
+- logóváltozatok tervezése
+= A gépi javaslatot ember igazítja a kép szerepéhez.
+
+E: Miért kell a sokszínűséget a képpromptban tudatosan kérni?
++ Mert a modell a tanítóadatok mintázatait ismétli, és enélkül sztereotip képeket adhat.
+- Mert a szabályozás minden képre kvótát ír elő.
+- Mert a modellek csak így adnak színes képet.
+- Mert a sokszínű kép mindig jobban teljesít.
+= A reprezentációs torzítás a vizuális MI ismert kockázata.
+
+@ sec-vizualis-mukodes
+I+: A diffúziós modell a tanítás során azt tanulja meg, hogyan lehet egy zajos képből egy kevésbé zajosat előállítani.
+= Ezt a visszafelé lépést ismétli generáláskor.
+
+@ sec-vizualis-felhasznalas
+E: Mire valók a vizuális MI hangulatképei (moodboard) a kommunikációs munkában?
++ Ötletnek és iránynak a grafikus vagy a fotós számára, nem kész anyagnak.
+- Közvetlen közzétételre dokumentációként.
+- A szervezet logójának lecserélésére.
+- Jogi bizonyítéknak.
+= A vázlat szerepében a gépi kép kis kockázatú és hasznos.
+
+E: Mi volt a grafikus által saját fotókkal készített (a) változat erőssége a Fényudvar esetében?
++ Hiteles és a fesztiválhoz illő volt, bár több időbe került.
+- Ez volt a leggyorsabb.
+- Ez tartalmazta a legtöbb gépi elemet.
+- Ez volt a legolcsóbb.
+= A három út összevetése az idő, a hitelesség és az egyediség közötti mérlegelést mutatja meg.
+
+@ sec-vizualis-ertekeles
+E: Melyik értékelési szemponthoz tartozik a kérdés: „Felismerhető-e rajta valós személy vagy védett márka?”
++ jogi kockázat
+- minőség és hibák
+- arculati illeszkedés
+- akadálymentesség
+= A jogi kockázat a szerzőséget és a felhasználhatóságot is érinti.
+
+E: Melyik értékelési szemponthoz tartozik a kérdés: „Mutat-e a kép olyasmit, ami nem létezik, és ezt a néző valóságnak hiheti?”
++ hitelesség és félrevezetés
+- arculati illeszkedés
+- jogi kockázat
+- minőség és hibák
+= Ez a fotórealisztikus gépi képek fő kockázata.

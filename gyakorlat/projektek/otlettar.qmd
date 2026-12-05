@@ -1,0 +1,79 @@
+# Ötlettár: mit mire használhatunk? {#sec-otlettar .unnumbered}
+
+::: {.cel}
+Az ötlettár segít
+
+- egy kommunikációs feladathoz megtalálni, milyen MI-támogatás jöhet szóba, és milyen ellenőrzés kell hozzá;
+- felismerni, mire *nem* érdemes gépet használni;
+- ötletgeneráló promptokkal saját felhasználási ötleteket találni, és azokat józanul megszűrni.
+:::
+
+Az ötlettár nem eszközlista: az eszközök gyorsan változnak, a feladatok és a buktatók sokkal lassabban. Minden sor egy kommunikációs feladat, a hozzá illő gépi támogatás, és az, amire közben figyelni kell. A gyakorlati rész oldalai és a skillek a részleteket adják.
+
+## Ötletek feladatok szerint
+
+| Feladat | Mire használható az MI? | Mire figyelj? | Hol a részletek? |
+|:--|:--|:--|:--|
+| Közönség megismerése | kérdőív- és interjúelemzés, szegmensjavaslat, perszóna-vázlat | forrásjelölés; a szintetikus válaszadó nem adat | 6. gyakorlat |
+| Információigény | kérdések rendezése, CRISP-DM-vázlat | a döntés emberi; ne legyen MI ott, ahol táblázat is elég | 4. gyakorlat |
+| Üzenetek | üzenetkészlet-változatok, bizonyítéktár rendezése | csak igaz, bizonyítható ígéret | C3, `uzenetkeszlet` |
+| Ötletelés | témaötletek, címváltozatok, formátumok | az első tíz ötlet a legátlagosabb; kérj szokatlant | lent |
+| Szövegírás | vázlat, átirat, rövidítés, csatornára szabás | tény, hang, cél, kockázat ellenőrzése | 8. gyakorlat |
+| Saját hang | stílusjavítás útmutató szerint, tiltólista | egységesedés; tudatos eltérés | 2. gyakorlat |
+| Fordítás, nemzetközi tartalom | nyersfordítás, kulturális magyarázat | nem szó szerinti fordítás; anyanyelvi lektor | C4 |
+| Képek, grafika | illusztráció, vázlat, változatok, alt szöveg | hitelesség, jog, arculat, jelölés | 7. gyakorlat |
+| Videó, hang | felirat, átirat, metaadat, forgatókönyv-váz | szintetikus hang csak hozzájárulással | 9. gyakorlat, `youtube-metaadat` |
+| Közösségkezelés | osztályozás, válaszjavaslat, visszatérő kérdések | válságjel azonnal emberhez; a választ ember küldi | C3, `kozossegkezeles` |
+| Chatbot | GYIK-asszisztens hiteles dokumentumokból | a szervezet felel a válaszaiért | 10. gyakorlat |
+| Személyre szabás | hírlevél-változatok, ajánlás | átláthatóság, adattakarékosság, nem a sebezhetőségre építünk | 11. gyakorlat |
+| Bevonás | résztvevők ötleteinek vizualizálása, fordítás, segített megfogalmazás | moderálás, jogok; érzelemfelismerés nem | 12. gyakorlat |
+| Automatizálás | heti riportvázlat, médiafigyelés, naptárgördítés | nyilvános lépés csak jóváhagyással | 13. gyakorlat |
+| Megfelelés | előzetes AI Act-besorolás, audit-vázlat | nem jogi tanácsadás | 14. gyakorlat |
+| Szövegelemzés | hangulat- és témaelemzés | validálás kézi mintán | 15. gyakorlat, műhely |
+| Mérés | riport, dashboard, A/B-kiértékelés, előrejelzés | számolás kódban; minden szám ellenőrzése | 16. gyakorlat, műhely |
+| Kis eszközök | kalkulátor, kereső, interaktív magyarázó | adatvédelem, akadálymentesség | C2 |
+| Tudásmegosztás | projektutasítás, skill, prompttár, betanító anyag | gazda és verzió; rendszeres frissítés | C1, C4, skillkönyvtár |
+
+: Ötletek feladatok szerint {#tbl-otletek}
+
+## Mire ne használjuk?
+
+- **Ahol a hitelesség a lényeg:** részvétnyilvánítás, bocsánatkérés, személyes köszönet, vezetői megszólalás válsághelyzetben. Itt legfeljebb vázlat és ellenőrzés jöhet szóba.
+- **Ahol nincs ellenőrizhető forrás:** friss eseményről, belső ügyről, amit a gép nem tudhat.
+- **Ahol személyes vagy bizalmas adat kerülne jóváhagyatlan eszközbe.**
+- **Ahol a döntést nem lehet visszacsinálni,** és a gép önállóan cselekedne.
+- **Ahol a közönség joggal várja, hogy ember szóljon hozzá** – és nem tudná meg, hogy nem az történt.
+
+## Ötletgeneráló promptok
+
+A gépi ötletelés első körében az átlagos, kézenfekvő ötletek jönnek. A jó ötletgeneráló prompt ezért korlátot ad, szokatlant kér, és szűrni is segít.
+
+::: {.prompt title="Feladatleltár"}
+A munkám egy [szervezet] kommunikációs csapatában: [szerep, tipikus heti feladatok]. Sorold fel, melyik feladatomban segíthet egy nyelvi modell, és mindegyiknél add meg: mit csinálna a gép, mit csinálnék én, milyen ellenőrzés kell, és mekkora a kockázat (alacsony, közepes, magas). Olyan feladatot is jelölj, ahol szerinted nem érdemes gépet használni, és indokold.
+:::
+
+::: {.prompt title="Szokatlan ötletek korláttal"}
+Adj tíz ötletet [téma] kommunikálására [közönség] számára. Feltételek: legalább három ötlet ne használjon közösségi médiát; legalább kettő épüljön a közönség részvételére; egyik se legyen olyan, amit egy átlagos [szervezettípus] már csinál. Az ötletek mellé egy mondat: miért működhet, és mi a legnagyobb kockázata.
+:::
+
+::: {.prompt title="Ötletek szűrése"}
+Itt van tizenöt kampányötlet: [lista]. Értékeld őket három szempont szerint (illeszkedés a célhoz: [cél]; megvalósíthatóság [erőforrások] mellett; kockázat), 1–5 pontskálán, egy-egy mondatos indoklással. Ne rangsorolj végleg: emeld ki a három legígéretesebbet, és mondd meg, milyen információ kellene a döntéshez.
+:::
+
+::: {.prompt title="Analógiák más területekről"}
+Hogyan oldanák meg ezt a kommunikációs problémát egy múzeumban, egy sportklubban és egy közösségi könyvtárban: [probléma]? Területenként egy ötlet, és hogy mi vehető át belőle a mi szervezetünkben ([szervezet]).
+:::
+
+::: {.prompt title="Ördögügyvéd"}
+Ez a kampányötletünk: [ötlet]. Legyél ördögügyvéd: írd le a három legerősebb ellenérvet, a legvalószínűbb félreértést a közönség részéről, és egy forgatókönyvet, amelyben az ötlet visszafelé sül el. Ezután javasolj módosítást, amely a legsúlyosabb kockázatot csökkenti.
+:::
+
+::: {.prompt title="MI-felhasználási ötletek egy szervezetnek"}
+Szervezet: [leírás]. Kommunikációs céljai: [célok]. MI-érettsége: [rövid leírás vagy profil]. Javasolj öt MI-felhasználást, amelyek közül legalább kettő a közönség bevonását szolgálja, és legalább egy a csapat belső munkáját könnyíti. Mindegyikhez: szükséges adat és eszköz, emberi szerep, a siker mérőszáma, az etikai és jogi kérdések. A szervezet érettségi szintjénél nagyobb lépést ne javasolj.
+:::
+
+## Ellenőrző szempontok
+
+- Az ötlet egy valódi kommunikációs feladatra felel, nem az eszközből indul?
+- Világos, mit csinál a gép, mit az ember, és ki hagy jóvá?
+- Meg van nevezve az ellenőrzés módja és a kockázat?

@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[sotetdoboz=30mm, font=\footnotesize, minimum height=14mm] (a) at (0,0) {\textbf{adat és kérdés}\\exportok, szövegek,\\a döntés, amit segít};
+\node[doboz=42mm, font=\footnotesize, minimum height=17mm] (n) at (5.2,1.6) {\textbf{1. út: Colab-notebook}\\kód futtatja a kontrollált\\modellt; a lépések rögzítve};
+\node[kiemeltdoboz=42mm, font=\footnotesize, minimum height=17mm] (p) at (5.2,-1.6) {\textbf{2. út: prompt}\\a nyelvi modell elemez,\\dashboardot, riportot ír};
+\node[zolddoboz=36mm, font=\footnotesize, minimum height=17mm] (e) at (10.6,0) {\textbf{ellenőrzés}\\számok visszaszámolása,\\kézi minta, egyezés};
+\node[szurkedoboz=30mm, font=\footnotesize, minimum height=14mm] (r) at (14.8,0) {\textbf{riport és döntés}\\módszer, korlátok,\\értelmezés};
+\draw[nyil] (a.east) -- ++(0.4,0) |- (n.west); \draw[nyil] (a.east) -- ++(0.4,0) |- (p.west);
+\draw[nyil] (n.east) -- ++(0.5,0) |- (e.west); \draw[nyil] (p.east) -- ++(0.5,0) |- (e.west);
+\draw[nyil] (e) -- (r);
+\draw[nyilv, szaggatott] (p.north) -- node[right=2pt, pos=0.5, fill=white, font=\scriptsize, text=peSzurke, align=left] {a prompt kódot is írhat,\\amely a notebookba kerül} (n.south);
+\draw[nyilv, szaggatott] (r.south) -- ++(0,-2.6) -| node[pos=0.25, below, font=\scriptsize, text=peSzurke] {új kérdés, frissebb adat: a kör újraindul} (a.south);
+\node[font=\scriptsize, text=peKek, align=center] at (5.2,3.05) {megismételhető, auditálható, olcsó nagy adaton};
+\node[font=\scriptsize, text=peKiemel, align=center] at (5.2,-3.05) {gyors, rugalmas, mintapéldákkal használható};
+\end{tikzpicture}
+\end{document}

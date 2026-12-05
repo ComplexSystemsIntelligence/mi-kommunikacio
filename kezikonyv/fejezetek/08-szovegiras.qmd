@@ -1,0 +1,150 @@
+# Szövegírás nagy nyelvi modellekkel {#sec-szovegiras}
+
+![](../abrak/gen/terkep-08.svg){width=100%}
+
+A szövegírás a kommunikációs munka gerince, és egyben az a terület, amelyet a nagy nyelvi modellek a leggyorsabban és a legmélyebben alakítottak át. Sajtóközlemény, poszt, hírlevél, beszéd, válaszlevél, összefoglaló, pályázati szöveg: a gép mindegyikhez tud vázlatot írni, néhány másodperc alatt. Az előző fejezetekben azt láttuk, hogy ez nem semleges segítség: a gép egységesíti a hangot, elmozdíthatja a véleményt, és a közönség gyanakodva fogadhatja. Ez a fejezet a gyakorlati oldalra összpontosít. Bemutatja, hogyan működik egy nyelvi modell, milyen korlátai vannak, hogyan lehet jól promptolni, milyen szintjei vannak az ember és a gép együttműködésének, és mikor kell jelölni a gépi közreműködést.
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- közérthetően elmagyarázni a nagy nyelvi modellek működését és fő korlátait (hallucináció, frissesség, kontextus);
+- alkalmazni a legfontosabb promptolási technikákat (szerep és kontextus, minták, lépésekre bontás, önellenőrzés);
+- megkülönböztetni az ember–gép együttműködés szintjeit, és tudatosan választani közülük;
+- olyan írási munkafolyamatot tervezni, amelyben a tények, a felelősség és a hang ember kezében maradnak;
+- dönteni az MI-közreműködés jelöléséről a műfaj és a kontextus alapján.
+:::
+
+A fejezet a működéssel kezd, mert a korlátok megértése nélkül a promptolás csak trükkök gyűjteménye marad. Ezután a promptolás technikáit tárgyaljuk, majd az együttműködés szintjeit és a munkafolyamatot. Végül a jelölés és az etika kérdéseire térünk.
+
+## Hogyan működik a nagy nyelvi modell? {#sec-szovegiras-mukodes}
+
+A nagy nyelvi modell (*large language model*, LLM) olyan neurális hálózat, amelyet hatalmas mennyiségű szövegen tanítottak arra, hogy egy szövegkörnyezet alapján megjósolja a következő **tokent**, vagyis szót vagy szórészletet. A mai modellek a transzformer architektúrára épülnek, amelynek kulcsa a **figyelmi mechanizmus** (*attention*): a modell minden szó feldolgozásakor „megnézi”, mely más szavak fontosak a szövegkörnyezetben [@vaswani2017]. Szöveg generálásakor a modell tokenről tokenre halad: kiszámítja a lehetséges következő tokenek valószínűségét, választ közülük, hozzáfűzi a szöveghez, és ismétli a folyamatot ([-@fig-llm-mukodes]. ábra).
+
+![A nagy nyelvi modell működésének vázlata. A modell a szövegkörnyezetből a következő token valószínűségi eloszlását számítja ki, választ belőle, hozzáfűzi a szöveghez, és újra kezdi. A választás véletlenszerűségét a mintavételi beállítások szabályozzák.](../abrak/gen/llm-mukodes.svg){#fig-llm-mukodes width=100%}
+
+A puszta előtanítás után a modelleket további lépésekben finomhangolják: utasításkövetésre, párbeszédre és emberi visszajelzések alapján a segítőkész, biztonságos válaszokra. Ettől lesz a modell „asszisztens”, amely kérdésekre válaszol és feladatokat végez. A működés lényege azonban nem változik: a modell valószínű szöveget állít elő, nem pedig tényeket keres ki egy adatbázisból.
+
+### A három fő korlát {#sec-szovegiras-korlatok}
+
+**Hallucináció.** A modell magabiztosan állíthat valótlant: kitalált adatot, nem létező forrást, téves idézetet, rossz dátumot. A szakirodalom ezt **hallucinációnak** nevezi, és a nyelvi generálás egyik legjobban dokumentált problémájaként tartja számon [@ji2023hallucination]. Oka a működésben rejlik: a modell a valószínű folytatást keresi, és egy valószerűen hangzó, de hamis állítás is lehet valószínű. A hallucináció különösen veszélyes ott, ahol a pontosság kritikus: neveknél, számoknál, dátumoknál, idézeteknél, jogi és egészségügyi állításoknál.
+
+**Frissesség.** A modell tudása a tanítóadatok lezárásának időpontjáig terjed. Ami azóta történt, azt csak akkor tudja, ha a rendszer keresővel, csatolt dokumentumokkal vagy más forrással egészíti ki a modellt ([-@sec-chatbotok]. fejezet).
+
+**Kontextus.** A modell egyszerre csak korlátozott mennyiségű szöveget tud „szem előtt tartani” (ez a **kontextusablak**). A mai modellek kontextusablaka nagy, akár több könyvnyi szöveg is belefér, de a nagyon hosszú anyagok közepén lévő részletekre a modellek gyakran kevésbé figyelnek. A modell ráadásul csak azt tudja a szervezetről, amit a promptban vagy a csatolt anyagokban megadunk neki.
+
+::: {.hiba title="A forrásmegjelölés vakon elfogadása"}
+A nyelvi modellek kérésre hivatkozásokat is adnak, és ezek gyakran teljesen valószerűek: létező folyóirat, ismert szerző, hihető cím. Ennek ellenére lehetnek kitaláltak. Kommunikációs anyagba, sajtóközleménybe vagy tanulmányba soha ne kerüljön olyan hivatkozás, adat vagy idézet, amelyet ember nem ellenőrzött az eredeti forrásban. Ez a könyv minden hivatkozását így ellenőriztük.
+:::
+
+## A promptolás technikái {#sec-szovegiras-promptolas}
+
+A promptírás kommunikációs alapjairól a 3. fejezetben volt szó ([-@sec-gepen-at]. fejezet, Grice-elvek). Itt a leggyakrabban használt, a szakirodalomban is vizsgált technikákat foglaljuk össze.
+
+1. **Szerep és kontextus.** A prompt elején add meg, kinek a nevében, milyen helyzetben és kinek ír a modell. A szervezet háttéranyagát (márkahang, tényanyag, perszónák) csatold, vagy egy projekt tudásbázisában tedd elérhetővé ([C1. útmutató](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c1-munkakornyezet.html)).
+2. **Minták (*few-shot*).** Két-három jó példa a kívánt kimenetre sokat javít az eredményen. A nagy nyelvi modellek azon képességét, hogy néhány példából megértik a feladatot, Brown és munkatársai mutatták ki rendszerezetten [@brown2020fewshot]. A kommunikációban a minta a hangkorpuszból származhat ([-@sec-egyediseg]. fejezet).
+3. **Lépésekre bontás.** Összetett feladatnál kérd a modellt, hogy lépésenként haladjon, vagy bontsd a feladatot több egymást követő promptra (vázlat, majd kifejtés, majd rövidítés, majd ellenőrzés). A lépésenkénti gondolkodás javíthatja a több lépést igénylő feladatok eredményét [@wei2022cot].
+4. **Formai előírás.** Add meg a hosszt, a szerkezetet, a csatornát és a kimenet formáját (például táblázat, felsorolás, címmel és leaddel).
+5. **Korlátozások és hiányjelzés.** Mondd ki, mit nem szabad (kitalált adatot, bizonyos kifejezéseket), és kérd, hogy a modell jelölje a hiányokat és a bizonytalanságokat (például: [HIÁNYZIK: …], [ELLENŐRIZENDŐ]).
+6. **Önellenőrzés.** Kérd a modellt, hogy a szöveg után sorolja fel azokat az állításokat, amelyeket ellenőrizni kell, vagy vesse össze a szöveget a csatolt tényanyaggal.
+7. **Iteráció.** Az első válasz ritkán a legjobb. Adj konkrét visszajelzést („rövidebb, kevesebb jelző, az első mondat a lényeg”), és kérj új változatot.
+
+::: {.prompt title="Mintaprompt: sajtóközlemény tényanyagból"}
+Szerep: a(z) {{szervezet}} sajtókommunikációs munkatársa vagy.
+
+Feladat: a csatolt tényanyagból írj legfeljebb 300 szavas sajtóközleményt.
+
+Szerkezet: cím (legfeljebb 12 szó, benne a szervezet neve); lead (a hat kérdés: ki, mit, mikor, hol, miért, hogyan); két kifejtő bekezdés; egy idézet a csatolt idézetek közül, szó szerint; zárás a kapcsolattartó adataival.
+
+Szabályok: csak a tényanyagban szereplő állításokat használd; idézetet ne fogalmazz át és ne találj ki; ahol adat hiányzik: [HIÁNYZIK: …]; kerüld a márkahang-útmutató tiltólistáját.
+
+Végül: külön listában sorold fel a szövegben szereplő összes nevet, számot és dátumot, a tényanyag megfelelő sorával együtt, hogy ellenőrizni lehessen.
+
+Tényanyag: {{csatolva}} · Idézetek: {{csatolva}} · Márkahang-útmutató: {{csatolva}}
+:::
+
+## Az együttműködés szintjei {#sec-szovegiras-szintek}
+
+Az ember és a gép közös szövegírásának különböző szintjei vannak, aszerint, hogy ki hozza a tartalmat, ki írja a szöveget, és ki felel érte ([-@fig-egyuttmukodes]. ábra).
+
+![Az ember–gép együttműködés szintjei a szövegírásban. A balról jobbra haladva nő a gép szerepe a szöveg létrehozásában, de a tartalomért, a tényekért és a közzétételért mindegyik szinten ember felel.](../abrak/gen/egyuttmukodes.svg){#fig-egyuttmukodes width=100%}
+
+1. **Ember ír, gép javít.** A szöveget ember írja, a gép helyesírást, nyelvhelyességet, érthetőséget javít, rövidít vagy fordít.
+2. **Ember vázol, gép kifejt.** Az ember rögzíti a lényeget, a szerkezetet és a tényeket, a gép ebből szöveget ír, az ember szerkeszti.
+3. **Gép vázol, ember átír.** A gép tényanyagból vázlatot ír, az ember érdemben átdolgozza, saját hangjára és tudására építve.
+4. **Gép ír, ember jóváhagy.** A gép kész szöveget ír, az ember ellenőrzi és jóváhagyja. Ez a szint csak jól körülhatárolt, ismétlődő, alacsony kockázatú műfajokban (például csatornaváltozatok, metaadatok, rutinértesítések) javasolt, szigorú ellenőrzési renddel.
+
+A szint megválasztása a műfajtól, a kockázattól és a szöveg személyességétől függ. Egy rutin rendezvényértesítő a 4. szinten is készülhet. Egy részvétnyilvánítás, egy válsághelyzeti nyilatkozat vagy egy vezetői beszéd viszont az 1. vagy 2. szinten kell, hogy maradjon. Itt a közönség joggal várja el, hogy a szöveg mögött valódi emberi gondolat és felelősség álljon.
+
+::: {.eset eset="C" title="C – Kovászház: válasz egy panaszra"}
+Egy vásárló a Google-értékelésben panaszkodik, hogy a kovászos kenyér belül nyers volt. A tulajdonos kéri a gépet, hogy írjon választ. A gép udvarias, de általános szöveget ír („Sajnáljuk a kellemetlenséget, minőségünk fontos számunkra…”). A tulajdonos nem ezt küldi el. Felhívja a sütőmestert, kiderül, hogy aznap a kemence hőmérséklete ingadozott. Ezután maga írja meg a választ: elnézést kér, megmondja, mi történt, és felajánl egy friss kenyeret. A gépet csak arra használja, hogy a szövegét átnézze helyesírási szempontból. A válasz alá több törzsvásárló is pozitív megjegyzést ír. Az eset tanulsága: a panaszkezelésben az egyediség és a tény (mi történt valójában) többet ér a tökéletes megfogalmazásnál.
+:::
+
+### A munkafolyamat és az ellenőrzés {#sec-szovegiras-ellenorzes}
+
+A gépi segítséggel írt szöveg ellenőrzése nem egyszerű korrektúra. Négy rétegből áll.
+
+1. **Tényellenőrzés:** minden név, szám, dátum, idézet és állítás egyezik-e a forrással?
+2. **Hangellenőrzés:** a szervezet hangján szól-e a szöveg, nincs-e benne gépies fordulat ([-@sec-egyediseg]. fejezet)?
+3. **Célellenőrzés:** a perszóna kérdésére felel-e, a csatornához illik-e ([-@sec-perszonak]. fejezet)?
+4. **Kockázatellenőrzés:** sérthet-e valakit, félrevezethet-e, van-e benne jogi vagy etikai probléma?
+
+A kutatások szerint a gépi segítség a kevésbé tapasztalt szerzők munkáját javítja a leginkább [@noy2023; @brynjolfsson2025]. Ez lehetőség a kommunikációs csapatok számára: a kezdők gyorsabban érhetnek el elfogadható minőséget. Ugyanakkor kockázatot is hordoz. Ha a kezdő munkatárs nem tanulja meg a szakma alapjait, nem tudja megítélni, mikor ír rosszul a gép. Pavlik már a nyelvi modellek tömeges elterjedésének kezdetén arra figyelmeztetett, hogy az újságírás- és médiaoktatásnak tudatosan kell beépítenie ezeket az eszközöket. Nem tiltással, hanem a kritikus használat tanításával [@pavlik2023].
+
+## Jelölés és etika {#sec-szovegiras-jeloles}
+
+Kell-e jelölni, ha egy szöveg gépi segítséggel készült? A válasz a műfajtól, a kontextustól és a beavatkozás mértékétől függ, és részben jogi kérdés is ([-@sec-etika]. fejezet). A gyakorlatban három kérdés segít dönteni.
+
+1. **Számít-e a közönségnek, hogy ember írta?** Személyes levélnél, véleménycikknél, vezetői üzenetnél igen. Egy rendezvényértesítőnél kevésbé.
+2. **Mennyi a gép szerepe?** A helyesírás-javítás nem igényel jelölést. A gép által írt és ember által csak jóváhagyott szöveg igen.
+3. **Mit ír elő a szabályozás és a szervezeti szabályzat?** Az EU MI-rendelete bizonyos esetekben kötelező jelölést ír elő, különösen a közérdekű ügyekről tájékoztató, gép által generált szövegeknél, kivéve ha azt ember felülvizsgálta és szerkesztői felelősséget vállal érte [@aiact2024]. Sok egyetem és munkahely saját szabályzatot is alkotott.
+
+Hohenstein és munkatársai kísérlete szerint a közönség negatívabban ítéli meg azt, akiről MI-használatot feltételez [@hohenstein2023]. Ez nem érv a titkolózás mellett. A gyanú a titkolózás miatt erős. Az átlátható, következetes jelölés és a felelősség vállalása hosszú távon építi a bizalmat.
+
+::: {.osszefoglalo}
+**A gépi szövegírás módszere egy mondatban:** a lényeget, a tényeket és a felelősséget tartsd ember kezében, a gépnek adj szerepet, anyagot, mintát és szabályokat, és a kész szöveget négy rétegben ellenőrizd.
+
+1. **Szint választása:** a műfaj, a kockázat és a személyesség szerint.
+2. **Prompt:** szerep és kontextus, minták, lépések, forma, korlátozások, hiányjelzés, önellenőrzés.
+3. **Iteráció:** konkrét visszajelzés, új változat.
+4. **Ellenőrzés:** tény, hang, cél, kockázat.
+5. **Jelölés:** a közönség elvárása, a gép szerepe és a szabályozás szerint.
+:::
+
+::: {.vita}
+1. Ha egy vezető beszédét a kommunikációs csapat gép segítségével írja, és a vezető elmondja, kinek a beszéde ez? Más-e a helyzet, mint a hagyományos beszédíró esetében?
+2. A kutatások szerint a kezdők profitálnak legtöbbet a gépi segítségből. Ha ez így van, hogyan tanulják meg a kezdők a szakmát?
+3. Megtévesztés-e, ha egy szervezet nem jelöli a gépi közreműködést egy olyan szövegben, amelyet ember gondosan átdolgozott?
+4. Van-e olyan kommunikációs műfaj, amelyben a gépi szövegírást elvből el kellene vetni?
+:::
+
+::: {.kutatas}
+1. Hogyan változik a magyar intézményi sajtóközlemények átvételi aránya és hangneme a gépi segítség bevezetése után? *(Előtte–utána összehasonlítás médiafigyelési adatokkal.)*
+2. Mely ellenőrzési lépések szűrik ki leghatékonyabban a gépi szövegek ténybeli hibáit egy kommunikációs csapatban? *(Kontrollált kísérlet beépített hibákkal.)*
+3. Hogyan fejlődik a kommunikációs hallgatók írói kompetenciája, ha a gépet az együttműködés különböző szintjein használják? *(Kvázikísérleti elrendezés több csoporttal egy félév során.)*
+4. Milyen arányban tartalmaznak hallucinációt a nyelvi modellek magyar nyelvű, intézményi témájú kimenetei, és mennyire csökkenti ezt a csatolt tényanyag? *(Szisztematikus generálás és tényellenőrzés.)*
+:::
+
+::: {.onell}
+1. Mi a token, és mit jósol meg a nyelvi modell?
+2. Mi a hallucináció, és miért fordul elő?
+3. Milyen technikát nevezünk *few-shot* promptolásnak?
+4. Melyik együttműködési szintet javasolnád egy válsághelyzeti nyilatkozathoz, és miért?
+
+::: {.megoldas}
+1. A token szó vagy szórészlet; a modell a szövegkörnyezet alapján a következő token valószínűségi eloszlását számítja ki, és ebből választ.
+2. A modell magabiztosan állít valótlant (kitalált adatot, forrást, idézetet). Azért fordul elő, mert a modell valószínű szöveget állít elő, nem tényeket keres ki, és egy hihetően hangzó, de hamis állítás is lehet valószínű.
+3. Amikor a promptban néhány példát adunk a kívánt kimenetre, és a modell ezekből érti meg a feladatot.
+4. Az 1. vagy a 2. szintet (ember ír, gép javít; vagy ember vázol, gép kifejt), mert a válsághelyzetben a közönség valódi emberi felelősséget és gondolatot vár, és a pontosság, a hangnem, a jogi következmények kockázata magas.
+:::
+:::
+
+::: {.forras}
+- Vaswani és munkatársai [-@vaswani2017] a transzformer architektúra alapcikke.
+- Ji és munkatársai [-@ji2023hallucination] a hallucináció jelenségének átfogó áttekintése.
+- Bender és munkatársai [-@bender2021] a nagy nyelvi modellek kockázatairól szóló, sokat idézett kritikai tanulmány.
+- Pavlik [-@pavlik2023] a generatív MI és a média- és újságíróoktatás kapcsolatáról.
+:::
+
+::: {.labor}
+A [Gyakorlati útmutató 8. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/08-promptepites.html) a promptépítő alkalmazással ugyanarról a témáról három változatot készítesz (önálló, gépi segítséggel szerkesztett, promptmérnöki), és kritikailag összeveted őket. A `prompt-epito` és a `csatornara-szabas` skillek segítenek.
+:::

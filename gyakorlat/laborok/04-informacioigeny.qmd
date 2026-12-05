@@ -1,0 +1,61 @@
+# Mit akarunk tudni? Információigény-térkép és CRISP-DM {#sec-l-igeny}
+
+::: {.cel}
+A gyakorlat végére képes leszel
+
+- egy kommunikációs szervezet információigényét kérdések formájában összegyűjteni;
+- a kérdéseket operatív és kutatási, illetve leíró, magyarázó, előrejelző és javasló típusba sorolni;
+- minden kérdéshez döntést, adatforrást, módszert, gyakoriságot és felelőst rendelni;
+- a legfontosabb kérdést a CRISP-DM hat szakaszán végiggondolni, és eldönteni, kell-e hozzá MI.
+:::
+
+**Háttér:** a kézikönyv [4. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/04-informacioigeny.html) (információigény és a CRISP-DM).
+
+Az MI-projektek többsége nem az algoritmuson bukik el, hanem azon, hogy nem világos, milyen kérdésre keresnek választ, és ki dönt az eredmény alapján. Ez a gyakorlat a kérdéssel kezd, nem az eszközzel.
+
+## Az alkalmazás
+
+```{=html}
+<iframe src="../alkalmazasok/informacioigeny.html" title="Információigény-térkép" style="width:100%;height:1500px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Az alkalmazás megnyitása külön lapon](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/informacioigeny.html)
+
+## Feladatok
+
+1. **Gyűjtés.** Válassz szervezetet: a Fényudvar Fesztivált (B eset), a Kovászházat (C eset) vagy egy valódi szervezetet. Gyűjts össze legalább tizenkét kérdést, amelyre a kommunikációs csapatnak választ kellene kapnia (például „Melyik csatornáról érkeznek a jegyvásárlók?”, „Miért esett vissza a hírlevél megnyitási aránya?”). Ha csoportban dolgoztok, mindenki külön írjon, és csak utána vessétek össze.
+2. **Rendezés.** Vidd fel a kérdéseket a térképre. Mindegyiknél add meg a típust (operatív vagy kutatási) és a szintet (leíró, magyarázó, előrejelző, javasló).
+3. **Döntéshez kötés.** Minden kérdéshez írd oda, milyen döntés függ tőle. Amelyik mögött nincs döntés, azt jelöld – ezek az „érdekes, de nem fontos” kérdések. Az alkalmazás ellenőrző panele figyelmeztet a hiányos sorokra.
+4. **Adat és módszer.** Rendelj adatforrást, módszert és eszközt a kérdésekhez. Hol elég egy táblázat, és hol indokolt gépi tanulás vagy nyelvi modell?
+5. **CRISP-DM.** A legfontosabb kérdést vidd végig a hat szakaszon (üzleti megértés, adatmegértés, adatelőkészítés, modellezés, értékelés, bevezetés). Szakaszonként egy-két mondat elég, de legyen benne a siker mérőszáma és a visszacsatolás.
+
+## Mintapromptok
+
+::: {.prompt title="Mintaprompt: kérdések rendezése"}
+Az alábbi kérdéseket egy [szervezet] kommunikációs csapata gyűjtötte. Sorold be mindegyiket: operatív vagy kutatási; leíró, magyarázó, előrejelző vagy javasló. Kérdésenként egy mondatban írd le, milyen döntést támogathat. Ha egy kérdés mögött nem látsz döntést, írd: „nincs döntés”. Ne egészítsd ki a listát új kérdésekkel.
+
+[kérdések]
+:::
+
+::: {.prompt title="Mintaprompt: CRISP-DM-vázlat"}
+A kérdés: [kérdés]. A döntés: [döntés]. A rendelkezésre álló adatok: [adatok]. Vázold a CRISP-DM hat szakaszát erre a projektre, szakaszonként legfeljebb három mondatban! Az értékelési szakaszban nevezz meg egy mérhető sikerkritériumot. Ha az adatokból a kérdés nem válaszolható meg, ezt mondd ki az elején.
+:::
+
+## Ellenőrző szempontok
+
+- A kérdések a szervezet valódi helyzetéből indulnak, nem az eszközök kínálatából?
+- Minden fontos kérdéshez tartozik döntés és felelős?
+- A módszerválasztás arányos a kérdéssel (nem MI ott, ahol egy táblázat is elég)?
+- A CRISP-DM-vázlat tartalmaz sikerkritériumot és visszacsatolást?
+
+::: {.onell}
+1. Mi a különbség az operatív és a kutatási információigény között?
+2. Mondj példát egy előrejelző és egy javasló kérdésre egy fesztivál kommunikációjában!
+3. Miért a „bevezetés” utáni visszacsatolás a CRISP-DM egyik legfontosabb eleme?
+
+::: {.megoldas}
+1. Az operatív igény a napi működéshez kell, rendszeresen ismétlődik (például heti elérés); a kutatási igény egy-egy mélyebb, gyakran egyszeri kérdésre keres választ (például miért nem jönnek a helyi fiatalok).
+2. Előrejelző: „Hány jegyet adunk el a fesztivál előtti utolsó héten?”; javasló: „Melyik csatornára csoportosítsuk át a hirdetési keret maradékát?”
+3. Mert az eredmény használata új kérdéseket és tapasztalatokat hoz, és a modell, az adatok, a környezet is változik; visszacsatolás nélkül a projekt egyszeri marad, és elavul.
+:::
+:::

@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[sotetdoboz=30mm, minimum height=12mm] (k) at (0,0) {kommunikációs\\kérdés és szövegek};
+\node[doboz=40mm, font=\footnotesize, minimum height=16mm] (a) at (5.0,1.5) {\textbf{kontrollált modell}\\lexikon, finomhangolt huBERT,\\LDA; notebookban futtatva};
+\node[kiemeltdoboz=40mm, font=\footnotesize, minimum height=16mm] (b) at (5.0,-1.5) {\textbf{promptolt nyelvi modell}\\feladat, kategóriák és\\minták szavakban};
+\node[zolddoboz=34mm, font=\footnotesize, minimum height=16mm] (v) at (10.2,0) {\textbf{validálás}\\ugyanazon a kézzel\\kódolt mintán};
+\node[szurkedoboz=30mm, font=\footnotesize, minimum height=12mm] (d) at (14.0,0) {döntés: melyikre\\építünk, mire?};
+\draw[nyil] (k)--(a.west); \draw[nyil] (k)--(b.west); \draw[nyil] (a.east)--(v); \draw[nyil] (b.east)--(v); \draw[nyil] (v)--(d);
+\node[font=\scriptsize, text=peKek, align=center] at (5.0,3.0) {megismételhető, auditálható,\\olcsó nagy adaton, helyben futtatható};
+\node[font=\scriptsize, text=peKiemel, align=center] at (5.0,-3.0) {rugalmas, gyors, kevés címkézett adat,\\indoklást is ad};
+\end{tikzpicture}
+\end{document}

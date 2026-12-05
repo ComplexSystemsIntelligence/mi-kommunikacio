@@ -1,0 +1,217 @@
+# 12. fejezet – Bevonás, élménytervezés és érzelmi MI
+@ sec-bevonas-szintek
+E: Miért félrevezető a „bevonódás” szokásos mérőszáma (reakciók, megosztások, kommentek száma)?
++ Mert sokféle, egymástól nagyon eltérő viselkedést mos össze.
+- Mert a reakciók számát a platformok nem közlik.
+- Mert a kommentek mindig negatívak.
+- Mert a megosztások nem számíthatók ki.
+= Egy lájk és egy beküldött alkotás egészen más mélységű bevonódás.
+
+P: Párosítsd a bevonás szintjét a jellemzőjével!
+~ figyelem :: látja és elolvassa az üzenetet
+~ interakció :: reagál, kommentel, kitölt egy kvízt
+~ részvétel :: saját tartalmat oszt meg, részt vesz egy kihívásban
+~ közös alkotás :: a szervezettel együtt hoz létre tartalmat vagy eseményt
+~ közösség :: tartós kapcsolat a szervezettel és egymással
+= Felfelé haladva nő a közönség befektetése, de csökken az érintettek száma.
+
+E: Mi történik a bevonás szintjein felfelé haladva?
++ Nő a közönség szerepe és befektetése, de csökken az érintettek száma.
+- Nő az érintettek száma és csökken a befektetés.
+- Minden szinten ugyanannyi ember érintett.
+- Csökken a közönség szerepe.
+= A mélyebb bevonás kevesebb, de elkötelezettebb embert ér el.
+
+E: Mit írt le Henry Jenkins a részvételi kultúra fogalmával?
++ Azt a médiakörnyezetet, amelyben a közönség nemcsak fogyaszt, hanem aktívan alkot, terjeszt és újraértelmez tartalmakat.
+- A televíziós nézettségmérés módszerét.
+- A politikai részvétel csökkenését.
+- A szervezetek belső kommunikációját.
+= A közönség nem passzív címzett, hanem résztvevő.
+
+I+: A kézikönyv szerint az MI a bevonás minden szintjén más eszközt kínál.
+= A figyelemtől a közösségig más-más gépi támogatás illik.
+
+I-: A legmagasabb bevonási szint mindig a legjobb cél minden szervezetnek.
+= A célszintet a szervezet céljához és a perszóna motivációjához kell igazítani.
+
+@ sec-bevonas-mi
+E: Hogyan csökkentheti az MI a részvétel belépési küszöbét?
++ Olyanok is alkothatnak gépi segítséggel (például saját plakát, rövid videó, történetvázlat), akik korábban nem tudtak volna.
+- A részvételt kötelezővé teszi.
+- A résztvevők helyett ő alkot.
+- Pénzjutalmat fizet a résztvevőknek.
+= A gép a résztvevőt segíti, nem a szervezet munkáját helyettesíti.
+
+E: Mi a játékosítás (gamification) Deterding és munkatársai szerint?
++ Játékokból ismert tervezési elemek (pontok, jelvények, ranglisták, kihívások) alkalmazása nem játékos környezetben.
+- Számítógépes játékok fejlesztése marketingcélra.
+- A munkatársak szórakoztatása munkaidőben.
+- Szerencsejátékok szervezése.
+= A fogalom 2011-ben vált a kutatás bevett terminusává.
+
+E: Mit talált Hamari, Koivisto és Sarsa áttekintése a játékosítás hatásáról?
++ Összességében pozitív lehet, de erősen függ a környezettől és a felhasználóktól, és egy része az újdonság múlásával elhalványulhat.
+- Minden esetben jelentős, tartós pozitív hatású.
+- Mindig káros.
+- Semmilyen hatása nincs.
+= A hatás nem automatikus.
+
+E: Mire épít a jó játékosítás a kézikönyv szerint?
++ A belső motivációra: kíváncsiságra, kompetenciára, közösségre.
+- Kizárólag külső jutalmakra, például nyereményekre.
+- A résztvevők közötti kemény versenyre.
+- A büntetésre.
+= A külső jutalom hatása gyorsan elmúlhat.
+
+T: Milyen módokon segítheti az MI a játékosítást?
++ személyre szabott kihívásokkal
++ dinamikusan alkalmazkodó nehézséggel
++ interaktív történetekkel
+- a résztvevők érzelmeinek kamerás mérésével
+= Az érzelemfelismerés tudományosan és jogilag is problémás.
+
+E: Mi volt a Fényudvar „Írd meg a te fesztiválodat!” kampányának lényege?
++ A látogatók gépi segítséggel megírhatták és illusztrálhatták a saját tökéletes fesztiválnapjukat, a legjobb ötletek pedig megvalósulhattak.
+- A fesztivál nyelvi modellel írta meg a teljes programot.
+- A látogatók érzelmeit kamerával mérték.
+- A fesztivál a résztvevők adatait értékesítette.
+= Ez részvétel és közös alkotás, ahol a gép a résztvevőt segíti.
+
+I+: A generatív MI a kézikönyv szerint olcsóbbá teszi az interaktív, beszélgetős élmények (például egy kiállítás „beszélő” tárlatvezetőjének) előállítását.
+= Az immerzív és interaktív élmények új bevonási formák.
+
+I-: Az MI-vel támogatott részvételnél nincs szükség moderálásra és szabályokra.
+= A moderálás, a jelölés, a jogok és az adatvédelem szabályait előre rögzíteni kell.
+
+@ sec-bevonas-erzelmi
+E: Mi az érzelmi MI (affektív számítástechnika)?
++ Olyan rendszerek kutatása és fejlesztése, amelyek az emberi érzelmeket felismerik, értelmezik, szimulálják vagy befolyásolják.
+- A gépek saját érzelmeinek kutatása.
+- Érzelmes reklámok gyártása.
+- A munkatársak hangulatának kérdőíves mérése.
+= Rosalind Picard 1997-es könyve alapozta meg a területet.
+
+E: Mire jutott Barrett és munkatársai átfogó áttekintése az arckifejezés alapú érzelemfelismerésről?
++ Arra, hogy az arckifejezésekből nem lehet megbízhatóan következtetni a belső érzelmi állapotra.
+- Arra, hogy az érzelmek egyetemesen és egyértelműen leolvashatók az arcról.
+- Arra, hogy a mosoly mindig örömet jelez.
+- Arra, hogy a gépek pontosabban olvasnak az arcokból, mint az emberek.
+= Ugyanazt az érzelmet sokféle arckifejezéssel mutatjuk, és ugyanaz az arckifejezés sokféle érzelmet jelezhet.
+
+I+: Barrett és munkatársai szerint az emberek ugyanazt az érzelmet helyzettől, kultúrától és személytől függően sokféle arckifejezéssel mutatják.
+= Ez cáfolja az egyetemes leolvashatóság feltevését.
+
+E: Mit mérhet valójában egy arckifejezés-elemző eszköz a kézikönyv szerint?
++ Azt, hogyan mozognak az arcizmok, nem azt, mit érez az ember.
+- Az ember valódi érzelmeit.
+- Az ember szándékait.
+- Az ember személyiségét.
+= Az eredményeket nagy óvatossággal kell kezelni.
+
+E: Mit tilt az AI Act az érzelemfelismeréssel kapcsolatban?
++ Az érzelemfelismerő MI-rendszerek alkalmazását munkahelyeken és oktatási intézményekben, egészségügyi vagy biztonsági célú kivételekkel.
+- Az érzelemfelismerést minden körülmények között.
+- Csak a hangalapú érzelemfelismerést.
+- Semmit, az érzelemfelismerés szabadon használható.
+= Más területeken átláthatósági kötelezettség vonatkozik rá.
+
+E: Miért hibás ötlet egy rendezvényen kamerával és érzelemfelismerő szoftverrel mérni a látogatók reakcióit?
++ Mert tudományosan megalapozatlan, jogilag kockázatos, és a közönség bizalmát rombolja.
+- Mert a kamerák túl drágák.
+- Mert a látogatók mindig mosolyognak.
+- Mert a szoftver csak angolul működik.
+= A véleményt meg kell kérdezni, nem az arcról leolvasni.
+
+T: Melyek az érzelmi MI kommunikációs alkalmazásai közül valók a kézikönyv szerint?
++ szövegek hangulatelemzése
++ érzelemre reagáló chatbotok
++ arckifejezés- és hangelemzés (nagy óvatossággal)
+- a közönség gondolatainak olvasása
+= A szöveges hangulatelemzés validálva használható, az arcalapú elemzés tudományosan vitatott.
+
+I-: Az érzelemfelismerő rendszerek megbízhatóan mérik, mit érez a közönség egy reklám közben.
+= A tudomány szerint az arckifejezésből nem lehet megbízhatóan következtetni az érzelemre.
+
+@ sec-bevonas-strategia
+T: Melyek a bevonódási stratégia tervezésének lépései?
++ cél: melyik bevonási szintet akarjuk elérni
++ közönség: melyik perszónának szól, mi motiválja
++ adat: milyen adat alapján tervezünk
++ szabályok és mérés
+- a versenytárs kampányának lemásolása
+= A forma és az MI szerepe a cél és a közönség után következik.
+
+E: Hogyan érdemes mérni egy bevonódási stratégia eredményét?
++ A bevonás mélységével, nem csak a mennyiségével (például visszatérők aránya, beküldött alkotások, közösségen belüli válaszok).
+- Kizárólag a lájkok számával.
+- Az elérés nagyságával.
+- A kampány költségével.
+= A mélység mutatja meg, elértük-e a kívánt szintet.
+
+E: Mit kapnak a hallgatói nagykövetek a szerkesztőségtől a kézikönyv A esetében?
++ Keretet: rövid képzést a hiteles tájékoztatásról és az MI felelős használatáról, valamint szabályokat.
+- Kész, gép által írt szövegeket, amelyeket közzé kell tenniük.
+- Semmilyen támogatást.
+- Teljes szerkesztői jogot a hivatalos csatornákon.
+= A nagykövetek saját tartalmat készítenek, a hitelesség a saját hangjukból fakad.
+
+I+: A kézikönyv szerint a bevonás szabályai közé tartozik a moderálás, a gépi közreműködés jelölése, a felhasználási jogok és az adatvédelem.
+= Ezeket a részvétel indulása előtt kell rögzíteni.
+
+E: Kié lehet a felhasználási jog egy résztvevő által gépi segítséggel készített pályázati képen?
++ Ezt a részvételi szabályzatban előre rögzíteni kell, szükség esetén jogi ellenőrzéssel.
+- Automatikusan a szervezeté.
+- Automatikusan a modell fejlesztőjéé.
+- Senkié, ezért szabadon használható.
+= A szerzőség és a felhasználás kérdése a gépi segítségnél bonyolultabb.
+
+E: Mi a bevonódási stratégia módszere egy mondatban?
++ Határozd meg a kívánt bevonási szintet, adj keretet a közönség részvételének, használd az MI-t a belépési küszöb csökkentésére, és mérd a bevonás mélységét, ne csak a mennyiségét.
+- Gyűjts minél több lájkot.
+- Mérd a közönség érzelmeit kamerával.
+- Hagyd, hogy az MI helyettesítse a közönség részvételét.
+= A módszer: szint, perszóna és motiváció, forma és MI-szerep, szabályok, érzelmi MI óvatosan, mérés.
+
+E: Mit kell tenni kiskorú résztvevők esetén egy részvételi kampányban?
++ Szülői hozzájárulást kell kérni, és fokozott adatvédelmi gondossággal kell eljárni.
+- Kiskorúak nem vehetnek részt semmilyen kampányban.
+- Ugyanúgy kell kezelni őket, mint a felnőtteket.
+- Elég az iskola hozzájárulása.
+= A képmás és a személyes adatok kezelése kiskorúaknál szigorúbb szabályokhoz kötött.
+
+I-: A kézikönyv szerint a bevonás tervezésénél először az MI-eszközt kell kiválasztani, és ahhoz kell célt keresni.
+= A stratégia a céllal és a közönséggel kezdődik; az eszköz és az MI szerepe ezután jön.
+
+E: Melyik motivációs forrásra épít a legtartósabban a részvétel a kézikönyv szerint?
++ belső motivációra (önkifejezés, közösség, tanulás, elismerés)
+- kizárólag pénzjutalomra
+- kötelezésre
+- versenytársak kizárására
+= A külső jutalom hatása gyorsan elmúlhat.
+
+E: Melyik bevonási szinthez tartozik egy online kvíz kitöltése?
++ interakció
+- figyelem
+- közös alkotás
+- közösség
+= Az interakció kis ráfordítású, egyszeri reakció.
+
+E: Melyik bevonási szinthez tartozik, ha a látogatók a szervezettel együtt állítanak össze egy programot?
++ közös alkotás
+- figyelem
+- interakció
+- részvétel
+= A közös alkotásban a közönség a szervezettel együtt hoz létre valamit.
+
+@ sec-bevonas-mi
+I+: Hamari és munkatársai szerint a játékosítás hatásának egy része az újdonság múlásával elhalványulhat.
+= Ezért a tartós hatáshoz belső motivációra kell építeni.
+
+@ sec-bevonas-erzelmi
+E: Ki alapozta meg az affektív számítástechnika területét 1997-es könyvével?
++ Rosalind Picard
+- Henry Jenkins
+- Lisa Feldman Barrett
+- Sebastian Deterding
+= Picard könyve óta számos alkalmazás született.
