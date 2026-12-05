@@ -1,0 +1,20 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  szint/.style={rounded corners=3pt, line width=1pt, minimum height=14mm, align=left, inner sep=5pt, font=\footnotesize},
+  pelda/.style={font=\footnotesize\itshape, text width=70mm, align=left, text=peSotet}]
+\foreach \i/\w/\c/\n/\d/\p in {
+ 0/40/peLila/1. Zsigeri/{kimondatlan hiányérzet}/{„valami nem stimmel a jelentkezőkkel”},
+ 1/46/peKozep/2. Tudatos/{homályos, de tudatos leírás}/{„mintha kevesebben érdeklődnének irántunk”},
+ 2/52/peKek/3. Formalizált/{pontos, kimondott kérdés}/{„csökkent-e a nyílt napra regisztrálók száma két év alatt, és melyik megyében?”},
+ 3/58/peKiemel/4. Kompromisszumos/{a rendszerhez igazított kérdés}/{„regisztrációs export megyénként, 2024--2026” -- vagy egy prompt}}{
+  \node[szint, draw=\c, fill=\c!12, text width=\w mm, anchor=west] (s\i) at (0,-\i*1.75) {\textbf{\n}\\\d};
+  \node[pelda, anchor=west] at (10.4,-\i*1.75) {\p};
+  \draw[nyilv, \c] (s\i.east) -- (10.3,-\i*1.75);
+}
+\draw[nyil, line width=1.5pt] (-0.6,0.4) -- (-0.6,-5.65) node[midway, left=2pt, font=\footnotesize, align=right, text=peSotet] {egyre\\pontosabb,\\de egyre\\inkább a\\rendszerhez\\igazított};
+\draw[pePiros, line width=1pt, densely dashed, rounded corners=4pt] (-0.15,-6.2) rectangle (18.2,-4.6);
+\node[font=\scriptsize\bfseries, text=pePiros, anchor=north east] at (18.15,-6.25) {ellenőrizd: még mindig azt kérdezi, amit tudni akarsz?};
+\end{tikzpicture}
+\end{document}

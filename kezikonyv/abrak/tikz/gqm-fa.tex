@@ -1,0 +1,28 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cel/.style={sotetdoboz=88mm, minimum height=12mm, font=\small\bfseries},
+  ker/.style={doboz=40mm, minimum height=13mm, font=\footnotesize},
+  mut/.style={zolddoboz=27mm, minimum height=11mm, font=\scriptsize}]
+\node[cel] (c) at (0,0) {CÉL: a felvételi kommunikáció javítása\\a középiskolások szempontjából};
+\node[ker] (k1) at (-5,-2.4) {\textbf{K1} Eljutnak-e az üzenetek\\a célcsoporthoz?};
+\node[ker] (k2) at (0,-2.4) {\textbf{K2} Megértik és hasznosnak\\tartják-e?};
+\node[ker] (k3) at (5,-2.4) {\textbf{K3} Cselekszenek-e?};
+\foreach \k in {k1,k2,k3} \draw[nyil] (c) -- (\k);
+\node[mut] (m1) at (-7.6,-4.8) {elérés a 16--19\\évesek körében};
+\node[mut] (m2) at (-4.55,-4.8) {megjelenések\\száma csatornánként};
+\node[mut] (m3) at (-1.5,-4.8) {olvasási idő a\\nyílt napi oldalon};
+\node[mut] (m4) at (1.55,-4.8) {chatbotkérdések\\témái};
+\node[mut] (m5) at (4.6,-4.8) {nyílt napi\\regisztrációk};
+\node[mut] (m6) at (7.65,-4.8) {jelentkezések\\(önbevallás: honnan)};
+\draw[nyilv] (k1) -- (m1); \draw[nyilv] (k1) -- (m2);
+\draw[nyilv] (k2) -- (m3); \draw[nyilv] (k2) -- (m4);
+\draw[nyilv] (k3) -- (m5); \draw[nyilv] (k3) -- (m6);
+\node[font=\cimbetu\small, text=peSotet, anchor=east] at (-9.3,0) {cél};
+\node[font=\cimbetu\small, text=peKek, anchor=east] at (-9.3,-2.4) {kérdések};
+\node[font=\cimbetu\small, text=peZold, anchor=east] at (-9.3,-4.8) {mutatók};
+\node[pirosdoboz=34mm, minimum height=9mm, font=\scriptsize] (x) at (10.6,-2.4) {lájkok száma\\-- melyik kérdést szolgálja?};
+\draw[pePiros, line width=1pt] ([xshift=-1.5mm,yshift=-1.5mm]x.north west) -- ([xshift=1.5mm,yshift=1.5mm]x.south east);
+\end{tikzpicture}
+\end{document}

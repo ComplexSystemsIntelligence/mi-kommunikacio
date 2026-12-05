@@ -227,3 +227,59 @@ E: Melyik CRISP-DM-szakaszban dől el, hogy az eredmény valóban választ ad-e 
 - a modellezésben
 - az adatok megértésében
 = Ha nem, a folyamat visszatér a megértés szakaszához.
+
+@ sec-informacioigeny
+E: Mi volt a RAND 2024-es vizsgálata szerint az MI-projektek kudarcának első és leggyakoribb oka?
++ A megbízók félreértik vagy rosszul kommunikálják, milyen problémát kell megoldani.
+- A számítógépek túl lassúak.
+- A nyelvi modellek túl drágák.
+- A felhasználók elutasítják az MI-t.
+= A szakirodalmi becslések szerint az MI-projektek több mint 80%-a nem éri el a célját; az első ok nem technikai.
+
+E: Mi volt a Facebook videós mutatójának 2016-ban feltárt hibája?
++ Az átlagos nézési időt csak a legalább három másodperces megtekintésekből számolta, ezért túlbecsülte.
+- A nézők számát kétszer számolta.
+- Csak a mobilos nézéseket vette figyelembe.
+- A hirdetések hosszát mérte a nézési idő helyett.
+= A mutató 60–80%-kal magasabbnak mutatta az átlagot; sok szervezet erre építve fordult a videó felé.
+
+@ sec-informacioigeny-taylor
+P: Párosítsd Taylor információigény-szintjeit a példákkal!
+~ zsigeri :: „valami nem stimmel a jelentkezőkkel”
+~ tudatos :: „mintha kevesebben érdeklődnének irántunk”
+~ formalizált :: „csökkent-e a nyílt napra regisztrálók száma két év alatt, és melyik megyében?”
+~ kompromisszumos :: egy prompt vagy egy adatbázis-lekérdezés
+= A kérdés a szinteken egyre pontosabb, de egyre inkább a rendszerhez igazodik.
+
+I+: Taylor modelljében a nyelvi modellnek írt prompt a kompromisszumos szintnek felel meg.
+= A prompt a kérdés rendszerhez igazított formája; ha a formalizálás kimarad, a gép jó választ adhat egy rossz kérdésre.
+
+@ sec-informacioigeny-gqm
+E: Mi a cél–kérdés–mutató (GQM) módszer lényege?
++ A célból kérdéseket, a kérdésekből mutatókat vezetünk le, és csak azt mérjük, ami egy célhoz kapcsolódik.
+- Minden elérhető mutatót összegyűjtünk, és utólag keresünk hozzá célt.
+- A mutatókat a platform alapértelmezett riportjából vesszük át.
+- A kérdéseket a mutatók után fogalmazzuk meg.
+= A módszert Basili és munkatársai dolgozták ki a szoftverminőség mérésére, de bármely szervezeti mérésre alkalmazható.
+
+E: Melyik mérési hibát segít kivédeni a GQM-fa?
++ a kényelmes mutató uralmát és a mutatók céltalan halmozását
+- a mintavételi hibát
+- a kérdőív kérdéseinek rossz sorrendjét
+- a túl kevés adatot
+= Ami nem illeszkedik a fába, azt nem érdemes mérni.
+
+@ sec-crispdm
+E: Mit jelent az OASIS betűszó a brit kormányzati kommunikációban?
++ célok, közönség és belátás, stratégia és ötletek, megvalósítás, értékelés
+- operatív, analitikus, stratégiai, innovatív, szolgáltató
+- online, auditív, szöveges, interaktív, szociális
+- cél, adat, modell, értékelés, bevezetés
+= Az OASIS minden brit kormányzati kampányban kötelező; a célok és az értékelés a két legfontosabb eleme.
+
+E: Hogyan egészíti ki egymást az OASIS és a CRISP-DM?
++ Az OASIS a kommunikációs kampányt, a CRISP-DM az azt kiszolgáló adatelemzést szervezi.
+- A kettő ugyanazt írja le más szavakkal.
+- Az OASIS a CRISP-DM egyik szakasza.
+- A CRISP-DM csak a kampány után használható.
+= A kampány céljai adják az elemzés kérdését, a közönségbelátás és az értékelés adatprojektként valósul meg.

@@ -2,19 +2,26 @@
 
 ![](../abrak/gen/terkep-04.svg){width=100%}
 
-A legtöbb MI-képzés az eszközökkel kezd: melyik chatbot mire jó, hogyan kell képet generálni, melyik elemzőplatform a legolcsóbb. Ez a könyv az ellenkező irányból indul. Először azt kérdezi meg, mit akar tudni a kommunikátor, és milyen döntéshez van szüksége erre a tudásra. Az eszköz csak ezután jön. Ennek oka egyszerű: az MI-projektek jelentős része nem azért nem hoz eredményt, mert az eszköz rossz, hanem mert senki nem fogalmazta meg pontosan, milyen kérdésre kellene választ adnia. Ez a fejezet azt mutatja meg, hogyan lehet egy kommunikációs szervezet információigényét feltárni, kérdésekké alakítani, és egy bevált adatelemzési folyamatmodell, a CRISP-DM mentén projektté szervezni.
+::: {.tortenet title="Három másodperc, amely átírta a médiapiacot"}
+2016 szeptemberében a *Wall Street Journal* megírta, hogy a Facebook két éven át jelentősen túlbecsülte, mennyi ideig nézik a felhasználók a videós hirdetéseket. A platform az átlagos nézési időt úgy számolta, hogy csak azokat a megtekintéseket vette figyelembe, amelyek legalább három másodpercig tartottak; a rövidebbek kimaradtak a nevezőből. Az átlag így 60–80%-kal magasabbnak látszott a valóságosnál. Egy későbbi hirdetői per még ennél is súlyosabb, 150–900%-os torzítást állított; a Facebook a vádakat vitatta, de 2019-ben pénzügyi megállapodással lezárta az ügyet [@fortune2018fbvideo].
+
+A hiba nem maradt a hirdetési piacon belül. Ezekben az években több nagy online médium és kiadó jelentette be, hogy „a videó felé fordul”: írott tartalmat és szerkesztőket építettek le, videós stábokat vettek fel, mert a platform adatai szerint a közönség a videót akarta. Utólag sokan feltették a kérdést, mennyiben épült ez a stratégiai fordulat egy hibás mutatóra [@niemanlab2018pivot]. A pontos arányt ma sem lehet megmondani, a tanulság viszont világos. A szervezetek nem tették fel maguknak azt a kérdést, *mit akarunk valójában tudni*, és azt sem, *honnan származik az adat, amelyből erre következtetünk*. Egy kényelmesen elérhető, de rosszul értett mutató vette át a kérdés helyét.
+:::
+
+A legtöbb MI-képzés az eszközökkel kezd: melyik chatbot mire jó, hogyan kell képet generálni, melyik elemzőplatform a legolcsóbb. Ez a könyv az ellenkező irányból indul. Először azt kérdezi meg, mit akar tudni a kommunikátor, és milyen döntéshez van szüksége erre a tudásra. Az eszköz csak ezután jön. Ennek oka egyszerű, és a kutatások is alátámasztják. A RAND Corporation 2024-ben hatvanöt tapasztalt adattudóst és mérnököt kérdezett meg arról, miért buknak el az MI-projektek; a szakirodalom becslései szerint a projektek több mint 80%-a nem éri el a célját. Az első és leggyakoribb ok nem technikai volt: a megbízók gyakran félreértik vagy rosszul kommunikálják, milyen problémát kellene megoldani [@ryseff2024rand]. Ez a fejezet azt mutatja meg, hogyan lehet egy kommunikációs szervezet információigényét feltárni, kérdésekké és mérhető mutatókká alakítani, és egy bevált adatelemzési folyamatmodell, a CRISP-DM mentén projektté szervezni.
 
 ::: {.cel}
 A fejezet végére képes leszel
 
-- megkülönböztetni a kommunikációs szervezet operatív és kutatási információigényét;
+- megkülönböztetni a kommunikációs szervezet operatív és kutatási információigényét, és Taylor modelljével leírni, hogyan válik a homályos igényből megfogalmazott kérdés;
 - a kommunikációs kérdéseket a leíró, magyarázó, előrejelző és javasló elemzés szintjeihez rendelni;
 - elkészíteni egy szervezet kommunikációs információigény-térképét a kérdésekkel, a hozzájuk tartozó döntésekkel és adatforrásokkal;
-- a CRISP-DM hat szakaszát kommunikációs projektre alkalmazni;
+- a cél–kérdés–mutató módszerrel a kommunikációs célokat mérhető mutatókká bontani;
+- a CRISP-DM hat szakaszát kommunikációs projektre alkalmazni, és összekapcsolni a kampánytervezés nemzetközi gyakorlatával;
 - felismerni, mikor nem MI vagy adattudomány kell egy kommunikációs kérdés megválaszolásához.
 :::
 
-A fejezet a kérdéstől halad az adat és a folyamat felé. Először azt tisztázzuk, milyen típusú információra van szüksége egy kommunikációs szervezetnek, mert ezen múlik, milyen elemzés és eszköz jöhet szóba. Ezután bemutatjuk az információigény-térképet, a fejezet fő gyakorlati eszközét. Végül a CRISP-DM folyamatmodellt alkalmazzuk kommunikációs projektekre, mert ez ad keretet az egész könyvben előforduló adatvezérelt munkának.
+A fejezet a kérdéstől halad az adat és a folyamat felé. Először azt tisztázzuk, milyen típusú információra van szüksége egy kommunikációs szervezetnek, és hogyan érlelődik a homályos igényből pontos kérdés, mert ezen múlik, milyen elemzés és eszköz jöhet szóba. Ezután két gyakorlati eszközt mutatunk be: az információigény-térképet és a cél–kérdés–mutató módszert. Végül a CRISP-DM folyamatmodellt alkalmazzuk kommunikációs projektekre, és összekötjük a brit kormányzati kommunikáció kampánytervezési gyakorlatával, mert ez ad keretet az egész könyvben előforduló adatvezérelt munkának.
 
 ## Operatív és kutatási információigény {#sec-informacioigeny-tipusok}
 
@@ -23,6 +30,19 @@ A kommunikációs **információigény** azoknak a kérdéseknek az összessége
 :::
 
 A két típus más ritmusban, más mélységben és más eszközökkel elégíthető ki. Az operatív kérdésekre gyors, ismétlődő, lehetőleg automatizált válasz kell: heti riport, médiafigyelés, kommentosztályozás. A kutatási kérdések ritkábbak, de mélyebb, módszertanilag megalapozott vizsgálatot igényelnek: kérdőívet, kísérletet, tartalomelemzést, interjúkat. A kommunikációs szervezetek gyakori hibája, hogy a kutatási kérdéseket operatív adatokkal próbálják megválaszolni. Például a lájkok számából következtetnek a márka megítélésére, holott a kettő között csak laza kapcsolat van ([-@sec-meres]. fejezet).
+
+### Hogyan érlelődik a kérdés? Taylor négy szintje {#sec-informacioigeny-taylor}
+
+Az információtudomány egyik legtöbbet idézett tanulmányában Robert S. Taylor azt vizsgálta, hogyan fogalmazzák meg kérdésüket a könyvtárak olvasói, és miért kell a könyvtárosnak sokszor „visszakérdeznie” [@taylor1968]. Arra jutott, hogy az információigény négy szinten létezik ([-@fig-taylor-szintek]. ábra):
+
+1. **Zsigeri szint:** egy kimondatlan, sokszor ki sem mondható hiányérzet („valami nem stimmel a jelentkezőkkel”).
+2. **Tudatos szint:** a hiány tudatos, de még homályos leírása („mintha kevesebben érdeklődnének irántunk”).
+3. **Formalizált szint:** a kérdés pontos, kimondott megfogalmazása („csökkent-e a nyílt napokra regisztrálók száma az előző két évhez képest, és melyik megyében?”).
+4. **Kompromisszumos szint:** a kérdés úgy, ahogyan a rendelkezésre álló rendszerhez igazítva feltesszük („a regisztrációs űrlap exportja, megyénként, 2024–2026”).
+
+![Taylor négy szintje kommunikációs példán. A homályos hiányérzettől a rendszerhez igazított kérdésig vezető úton a kérdés egyre pontosabb, de közben el is torzulhat; a prompt a legalsó, kompromisszumos szint.](../abrak/gen/taylor-szintek.svg){#fig-taylor-szintek width=100%}
+
+Taylor modellje ötven év után különös jelentőséget kap. Amikor egy nyelvi modellnek promptot írunk, a kérdésünket a negyedik, kompromisszumos szinten tesszük fel: úgy, ahogyan szerintünk a gép megérti. Ha közben átugrottuk a formalizálás lépését, a gép kiváló választ adhat egy rossz kérdésre. A Facebook-mutató története is erről szól: a szervezetek a kompromisszumos szinten („mit mutat a platform statisztikája?”) dolgoztak, és nem tértek vissza a formalizált kérdéshez („valóban nézi-e a közönségünk a videóinkat, és meddig?”). Az információigény feltárásának lényege éppen az, hogy a kérdést tudatosan végigvezessük a négy szinten, és a végén ellenőrizzük, hogy a kompromisszumos változat még mindig azt kérdezi-e, amit eredetileg tudni akartunk.
 
 ### Az elemzés négy szintje {#sec-informacioigeny-szintek}
 
@@ -64,6 +84,18 @@ Az egyetemi kommunikációs csapat műhelymunkán harminckét kérdést gyűjt �
 A fesztivál kis stábja nem harminc, csak nyolc kérdést gyűjt. A legfontosabb: „Mennyi jegy fogy el, és mikor kell rátenni még egy hirdetési kört?” Ez előrejelző és javasló kérdés, amelynek adatforrása a jegyértékesítés napi adatsora és a korábbi évek görbéje. A második: „Mit mondanak rólunk a látogatók a fesztivál után?” Ez kutatási kérdés, amelynek adatforrása a kommentek, az értékelések és egy rövid kérdőív.
 :::
 
+### Célból kérdés, kérdésből mutató {#sec-informacioigeny-gqm}
+
+Az információigény-térkép kérdéseihez gyakran mérőszámot is kell rendelni: miből látjuk, hogy a válasz kedvező vagy kedvezőtlen? Erre ad bevált módszert a **cél–kérdés–mutató** (*goal–question–metric*, GQM) megközelítés, amelyet Victor Basili és munkatársai a szoftverminőség mérésére dolgoztak ki, de bármely szervezeti mérésre alkalmazható [@basili1994gqm]. A módszer felülről lefelé halad ([-@fig-gqm-fa]. ábra).
+
+1. **Cél:** mit akar elérni a szervezet, kinek a szempontjából, milyen tárgyra vonatkozóan („a felvételi kommunikáció javítása a középiskolások szempontjából”).
+2. **Kérdések:** milyen kérdésekre kell választ kapni ahhoz, hogy eldönthessük, közelebb kerültünk-e a célhoz („eljutnak-e az üzeneteink a célcsoporthoz?”, „megértik-e?”, „cselekszenek-e?”).
+3. **Mutatók:** milyen adatokkal válaszolhatók meg a kérdések (elérés a 16–19 évesek körében; a nyílt napi oldal átlagos olvasási ideje; regisztrációk száma).
+
+![A cél–kérdés–mutató fa egy felvételi kommunikációs célra. Minden mutató egy kérdést szolgál, minden kérdés a célt; ami nem illeszkedik a fába, azt nem érdemes mérni.](../abrak/gen/gqm-fa.svg){#fig-gqm-fa width=100%}
+
+A GQM legfontosabb erénye a fegyelem: csak azt mérjük, ami egy kérdéshez és azon keresztül egy célhoz kapcsolódik. Ezzel kivédhető a kommunikációs mérés két gyakori hibája. Az egyik a kényelmes mutató uralma (azt mérjük, amit a platform magától kiad), a másik a mutatók halmozása (minden mérhetőt mérünk, és a lényeg elvész). A mérésről részletesen a [-@sec-meres]. fejezet szól; ott a GQM-fa a mutatórendszer tervezésének kiindulópontja lesz.
+
 ### Mikor nem kell MI? {#sec-informacioigeny-nem-kell}
 
 Az információigény-térkép egyik legfontosabb haszna, hogy megmutatja: sok kérdéshez nem kell MI, sőt adattudomány sem. Néha egy telefonhívás, egy rövid kérdőív, egy kollégával folytatott beszélgetés vagy a platform beépített riportja is elég. Az MI akkor ad valódi értéket, ha a feladat **nagy mennyiségű, strukturálatlan adat** feldolgozását igényli (kommentek, cikkek, átiratok), ha **ismétlődő**, sok változatban végzendő munkáról van szó (csatornaváltozatok, fordítások, összefoglalók), vagy ha **mintázatokat** kell felismerni olyan adatban, amelyet ember nem tud átlátni. Ahol egyik sem áll fenn, ott az MI-projekt drága kerülőút.
@@ -90,6 +122,12 @@ A kommunikációs adatprojektekhez jól használható keretet ad a CRISP-DM (*Cr
 6. **Bevezetés:** havi ütemezett elemzés és egyoldalas riport a heti szerkesztőségi ülésre.
 :::
 
+::: {.jogyakorlat title="Kampánytervezés közös keretben (brit kormányzati kommunikáció, OASIS)"}
+Az Egyesült Királyság kormányzati kommunikációs szolgálata (Government Communication Service) minden kormányzati kampánynál kötelezővé teszi az OASIS-keret használatát, függetlenül a szakterülettől, a szervezettől és a kampány méretétől [@gcs2024oasis]. A betűszó öt lépést takar: célok (*Objectives*), közönség és belátás (*Audience/Insight*), stratégia és ötletek (*Strategy/Ideas*), megvalósítás (*Implementation*) és értékelés (*Scoring/Evaluation*). A célokat konkrét, mérhető, elérhető, releváns és határidőhöz kötött formában kell megfogalmazni, az értékelést pedig már a tervezéskor be kell építeni: a kampány közben és után az outputokat, a közönség reakcióit és a valódi eredményeket is mérni kell. Az útmutató hangsúlyozza, hogy a célok és az értékelés a keret két legfontosabb eleme, és hogy minden szakasz tanulságai visszacsatolódnak a következő kampány tervezésébe. Az OASIS és a CRISP-DM jól kiegészíti egymást ([-@fig-oasis-crispdm]. ábra): az OASIS a kommunikációs kampányt, a CRISP-DM az azt kiszolgáló adatelemzést szervezi.
+:::
+
+![Az OASIS kampánytervezési keret és a CRISP-DM adatelemzési folyamat kapcsolata. A kampány céljai adják az elemzés kérdését, a közönségbelátás és az értékelés pedig adatprojektként valósul meg.](../abrak/gen/oasis-crispdm.svg){#fig-oasis-crispdm width=100%}
+
 ### A CRISP-DM és az MI-asszisztens {#sec-crispdm-mi}
 
 A nagy nyelvi modellek a CRISP-DM minden szakaszában segíthetnek, de a felelősség megoszlása szakaszonként más. A megértés szakaszában jó beszélgetőtársak: segítenek pontosítani a kérdést, és felvetik a kimaradt szempontokat. Az adatok megértésében és előkészítésében gyorsíthatják a munkát (például oszlopokat értelmeznek, tisztítási lépéseket javasolnak, kódot írnak), de az eredményt ellenőrizni kell. A modellezésben az a jó gyakorlat, hogy a számolást a gép kódban végezze, ne „fejben”, mert a nyelvi modell számolási hibákat ejthet. Az értékelés és a bevezetés viszont alapvetően emberi feladat. A gép nem tudja megítélni, hogy egy eredmény elég jó-e egy kommunikációs döntéshez, és azt sem, hogy a szervezet kész-e a változásra.
@@ -111,22 +149,26 @@ A pékség tulajdonosa először azt szeretné, hogy „az MI mondja meg, mit po
 **Az információigény feltárásának módszere egy mondatban:** a kérdéssel kezdj, ne az eszközzel; minden kérdéshez rendelj döntést, szintet, adatforrást és felelőst, és csak ezután döntsd el, kell-e hozzá MI.
 
 1. **Gyűjtés:** műhelymunka, kérdések cetlikre.
-2. **Rendezés:** operatív vagy kutatási; leíró, magyarázó, előrejelző vagy javasló.
-3. **Rangsorolás:** melyik kérdés mögött áll valódi döntés?
-4. **Térkép:** kérdés, döntés, típus és szint, adatforrás, módszer és eszköz, gyakoriság és felelős.
-5. **Projekt:** a kiválasztott kérdést a CRISP-DM hat szakaszán viszed végig, a végén visszacsatolással.
+2. **Érlelés:** vezesd végig a kérdést Taylor négy szintjén, és ellenőrizd, hogy a végső (prompt- vagy lekérdezés-) változat még mindig azt kérdezi-e, amit tudni akarsz.
+3. **Rendezés:** operatív vagy kutatási; leíró, magyarázó, előrejelző vagy javasló.
+4. **Rangsorolás:** melyik kérdés mögött áll valódi döntés?
+5. **Térkép és mutatók:** kérdés, döntés, típus és szint, adatforrás, módszer és eszköz, gyakoriság és felelős; a mérőszámokat a cél–kérdés–mutató fa szerint rendeld hozzá.
+6. **Projekt:** a kiválasztott kérdést a CRISP-DM hat szakaszán viszed végig, a végén visszacsatolással.
 :::
 
 ::: {.vita}
 1. Ha egy kommunikációs vezető nem tudja megfogalmazni, mit akar tudni, segíthet-e a nyelvi modell, vagy csak elfedi a problémát?
 2. Mennyire alkalmas egy adatbányászati folyamatmodell a kommunikáció kreatív, nehezen mérhető munkájának leírására?
 3. Lehet-e túl sok adat egy kommunikációs szervezetben? Mikor gyengíti az adatvezérelt szemlélet a szakmai ítélőképességet?
+4. A „videó felé fordulás” idején a szervezetek egy platform által közölt mutatóra építettek stratégiát. Milyen kérdéseket kellett volna feltenniük az adatról, mielőtt döntenek?
+5. Ha a prompt Taylor kompromisszumos szintje, milyen veszéllyel jár, ha a kommunikátor rögtön a géppel kezdi a kérdés megfogalmazását?
 :::
 
 ::: {.kutatas}
 1. Milyen információigényeket fogalmaznak meg a magyar felsőoktatási és közintézményi kommunikációs vezetők, és ezek közül mennyit tudnak ténylegesen kielégíteni? *(Interjúk és dokumentumelemzés az információigény-térkép szerkezetében.)*
 2. Mennyire tudja egy nyelvi modell helyesen besorolni a kommunikációs kérdéseket az elemzés négy szintjébe? *(Szakértői címkézéssel összevetett osztályozási kísérlet.)*
 3. Hol akadnak el leggyakrabban a kommunikációs adatprojektek a CRISP-DM szakaszai közül? *(Esettanulmányok összehasonlító elemzése.)*
+4. Mennyire torzul a kommunikációs kérdés, amikor a szakemberek promptként fogalmazzák meg? *(Taylor szintjeinek empirikus vizsgálata: ugyanarról a problémáról írt formalizált kérdések és promptok összevetése.)*
 :::
 
 ::: {.onell}
@@ -134,18 +176,23 @@ A pékség tulajdonosa először azt szeretné, hogy „az MI mondja meg, mit po
 2. Melyik elemzési szintbe tartozik a kérdés: „Hány látogató várható a fesztiválon?”
 3. Miért fontos az információigény-térképen a „döntés” oszlop?
 4. Sorold fel a CRISP-DM hat szakaszát!
+5. Mi Taylor négy információigény-szintje, és melyiknek felel meg a prompt?
+6. Mi a cél–kérdés–mutató módszer lényege, és milyen mérési hibát segít elkerülni?
 
 ::: {.megoldas}
 1. Az operatív a napi és heti munkát szolgálja (például: melyik poszt működött a múlt héten), a kutatási stratégiai, hosszú távú kérdésekre vonatkozik (például: hogyan változik a márka megítélése egy célcsoportban).
 2. Az előrejelző szintbe.
 3. Mert megmutatja, melyik kérdés mögött áll valódi döntés; a döntéshez nem köthető kérdés érdekes lehet, de nem elsőbbségi.
 4. A kommunikációs helyzet (üzleti cél) megértése, az adatok megértése, az adatok előkészítése, modellezés, értékelés, bevezetés.
+5. Zsigeri, tudatos, formalizált és kompromisszumos szint; a prompt a kompromisszumos szint, vagyis a kérdés a rendszerhez igazított formája.
+6. A célból kérdéseket, a kérdésekből mutatókat vezet le, így csak azt mérjük, ami egy célhoz kapcsolódik; kivédi a kényelmes mutató uralmát és a mutatók céltalan halmozását.
 :::
 :::
 
 ::: {.forras}
 - Chapman és munkatársai [-@chapman2000crispdm] a CRISP-DM eredeti, ma is szabadon elérhető leírása.
-- Davenport és Bean [-@davenport2022allin] arról írnak, hogyan építik be a szervezetek az MI-t a döntéshozatalukba.
+- Davenport és Bean [-@davenport2022allin] arról írnak, hogyan építik be a szervezetek az MI-t a döntéshozatalukba; Ryseff és munkatársai [-@ryseff2024rand] az MI-projektek kudarcának okait elemzik.
+- Taylor [-@taylor1968] az információigény klasszikus modellje; Basili és munkatársai [-@basili1994gqm] a cél–kérdés–mutató módszer forrása; a brit kormányzati OASIS-útmutató [@gcs2024oasis] a kampánytervezés nemzetközi mintája.
 :::
 
 ::: {.labor}

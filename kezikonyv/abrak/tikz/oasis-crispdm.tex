@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  o/.style={rounded corners=3pt, line width=1pt, draw=peKek, fill=peHalvany, minimum height=13mm, text width=28mm, align=center, font=\footnotesize},
+  c/.style={rounded corners=3pt, line width=1pt, draw=peZold, fill=peZoldH, minimum height=12mm, text width=25mm, align=center, font=\footnotesize}]
+\node[font=\cimbetu\small, text=peKek, anchor=west] at (-1.6,1.4) {OASIS -- a kampány};
+\foreach \i/\t in {0/{\textbf{Célok}\\SMART},1/{\textbf{Közönség és}\\\textbf{belátás}},2/{\textbf{Stratégia}\\\textbf{és ötletek}},3/{\textbf{Megvalósítás}},4/{\textbf{Értékelés}\\output, reakció,\\eredmény}}{
+  \node[o] (o\i) at (\i*3.4,0) {\t};
+}
+\foreach \i in {0,...,3}{\pgfmathtruncatemacro{\j}{\i+1}\draw[nyil] (o\i) -- (o\j);}
+\draw[nyilv, line width=1pt] (o4.north) to[bend right=14] node[above, font=\scriptsize, text=peSzurke] {tanulságok a következő kampányba} (o0.north);
+\node[font=\cimbetu\small, text=peZold, anchor=west] at (-1.6,-5.0) {CRISP-DM -- az adatelemzés};
+\foreach \i/\t in {0/{helyzet\\megértése},1/{adatok\\megértése},2/{előkészítés},3/{modellezés},4/{értékelés},5/{bevezetés}}{
+  \node[c] (c\i) at (\i*2.72,-3.6) {\t};
+}
+\foreach \i in {0,...,4}{\pgfmathtruncatemacro{\j}{\i+1}\draw[nyilv] (c\i) -- (c\j);}
+\draw[nyil, peKiemel, densely dashed] (o0.south) -- node[right, font=\scriptsize, text=peKiemel!85!black, align=left]{a cél adja\\a kérdést} (c0.north);
+\draw[nyil, peKiemel, densely dashed] (o1.south) -- (c1.north);
+\draw[nyil, peKiemel, densely dashed] (o4.south) -- node[right, font=\scriptsize, text=peKiemel!85!black, align=left]{mérés\\adatprojektként} (c4.north);
+\end{tikzpicture}
+\end{document}
