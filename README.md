@@ -7,10 +7,12 @@
 
 # MI a kommunikációban
 
-**Kézikönyv és gyakorlati útmutató – az adattudomány és a mesterséges intelligencia mint kommunikációs technika**  
+**Kézikönyv és gyakorlati útmutató – az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze**  
 Abonyi János · Pannon Egyetem, Veszprém, 2026
 
-Nyílt hozzáférésű tankönyv kommunikációs szakembereknek és a kommunikáció- és médiatudomány mesterszak hallgatóinak. A kézikönyv a kortárs kutatások alapján mutatja be, hogyan alakítja át a mesterséges intelligencia a kommunikációt (MI-közvetített kommunikáció, a hang egységesedése, generatív keresés, szintetikus média, személyre szabás, ágensek), és hogyan építhető be felelősen, mérhetően és a saját hangunkat megőrizve a kommunikációs munkába. A gyakorlati útmutató programozási előismeret nélkül használható: böngészős alkalmazások, Colab-notebookok és promptból készített elemzések, vibe coding- és marketingútmutató, skillek, projektek.
+Egy hír ma ritkán jut el egyenesen az olvasóhoz: nyelvi modell segít megírni, kereső foglalja össze, ajánlórendszer dönti el, kinek mutatja meg, és chatbot válaszol rá a szervezet nevében. A könyv ezen az úton vezet végig – a kortárs kutatásoktól, a saját hang megőrzésétől és a jó kérdésektől a szöveg, a kép, a hang és a párbeszéd gépi segítséggel végzett alkotásán és a bevonáson át a felelős döntésekig és a mérésig. A gyakorlati útmutató mindezt kézbe adja: böngészős alkalmazások, Colab-notebookok és promptból készített elemzések, vibe coding- és marketingútmutató, skillek és projektek, programozási előismeret nélkül.
+
+Három szereplő kísér végig: a **Pannon Egyetem**, amelynek egyszerre kell megszólítania a felvételizőt, a szülőt, az ipari partnert és a saját munkatársait; a **Fényudvar Fesztivál**, egy kisvárosi nyári fesztivál, amelyet két nappal a nyitás előtt egy hamis videó próbál lemondatni; és a **Kovászház**, egy családi pékség, ahol a gépi posztok mögül eltűnik a sütőmester hangja, miközben egy MI-asszisztens váratlanul új vásárlókat küld.
 
 | Olvasás és gyakorlás | |
 |:--|:--|
@@ -133,7 +135,7 @@ A könyvek szövege, ábrái, a diasorok, a tesztek és a skillek: [CC BY-NC-SA 
 ```bibtex
 @book{abonyi2026mikommunikacio,
   author    = {Abonyi, János},
-  title     = {MI a kommunikációban -- kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint kommunikációs technika},
+  title     = {MI a kommunikációban -- kézikönyv és gyakorlati útmutató: az adattudomány és a mesterséges intelligencia mint a kommunikáció hatékony eszköze},
   publisher = {Pannon Egyetem},
   address   = {Veszprém},
   year      = {2026},
