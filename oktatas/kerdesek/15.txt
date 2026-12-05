@@ -216,3 +216,31 @@ E: Miért fontos a megismételhetőség a havi sajtóvisszhang-elemzésben?
 - Mert így kevesebb cikk kell.
 - Mert így gyorsabb a letöltés.
 = A promptolt modell változása az idősort torzíthatja.
+
+@ sec-szovegelemzes-alapelvek
+E: Mi volt Lazer és munkatársai szerint a Google Flu Trends kudarcának egyik fő oka?
++ az a feltevés, hogy a nagy adatmennyiség pótolja a gondos mérést és validálást
+- a túl kevés keresési adat
+- a hatósági adatok pontatlansága
+- a modell túlzottan egyszerű volt
+= A „big data gőgje” mellett az algoritmusok változása miatt a keresési kifejezések jelentése is elcsúszott.
+I+: A validálást időről időre meg kell ismételni, mert a szövegek jelentése és az eszközök is változnak.
+= A Google Flu Trends évekig jól működött, majd a változások miatt kétszeresen túlbecsülte az influenzás vizitek számát.
+
+@ sec-szovegelemzes-keretezes
+E: Entman szerint melyik a keret négy funkciója?
++ problémadefiníció, ok-okozati értelmezés, erkölcsi értékelés, javasolt megoldás
+- figyelem, interakció, részvétel, közösség
+- denotáció, stílus, konnotáció, ideológia
+- cél, kérdés, mutató, adat
+= A keretezés a valóság egyes vonatkozásainak kiválasztása és kiemelése egy adott értelmezés támogatására.
+E: Mit találtak Ziems és munkatársai a nyelvi modellek osztályozási teljesítményéről?
++ Példa nélkül nem múlják felül a legjobb finomhangolt modelleket, de az emberi kódolókkal elfogadható szinten egyeznek.
+- Minden feladatban felülmúlják az emberi kódolókat.
+- Társadalomtudományi szövegeken használhatatlanok.
+- Csak angol szövegen működnek.
+= A magyarázó, értelmező feladatokban viszont gyakran jobb szöveget adnak a tömeges kódolóknál.
+
+@ sec-szovegelemzes-mediafigyeles
+I+: A Media Cloud nyílt forráskódú és nyílt adatokra épülő platform a médiakörnyezet elemzésére.
+= A gyűjtési módszertan dokumentálása és a nyílt adat teszi lehetővé, hogy az elemzést más is megismételje.

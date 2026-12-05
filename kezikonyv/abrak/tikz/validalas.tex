@@ -1,0 +1,26 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  kerd/.style={diamond, aspect=2.2, draw=peSotet, fill=peSarga!18, line width=1pt, font=\footnotesize, align=center, inner sep=1pt, text width=26mm},
+  lep/.style={doboz=32mm, minimum height=12mm, font=\footnotesize}]
+\node[lep] (a) at (0,0) {\textbf{véletlen minta}\\pl. 100--200 szöveg};
+\node[lep] (b) at (4.2,0) {\textbf{két független kódoló}\\írásos útmutató szerint};
+\node[kerd] (c) at (8.8,0) {kódolók\\egyezése\\elfogadható?};
+\draw[nyil] (a) -- (b); \draw[nyil] (b) -- (c);
+\node[pirosdoboz=30mm, minimum height=11mm, font=\footnotesize] (cx) at (8.8,2.4) {útmutató pontosítása};
+\draw[nyil] (c) -- node[right, font=\scriptsize]{nem} (cx); \draw[nyil] (cx) -| (b);
+\node[zolddoboz=32mm, minimum height=12mm, font=\footnotesize] (d) at (13.2,0) {\textbf{kézi minta = mérce}};
+\draw[nyil] (c) -- node[above, font=\scriptsize]{igen} (d);
+\node[kiemeltdoboz=32mm, minimum height=12mm, font=\footnotesize] (e) at (13.2,-2.6) {\textbf{gépi besorolás}\\ugyanazon a mintán};
+\draw[nyil] (d) -- (e);
+\node[kerd] (f) at (8.8,-2.6) {egyezés\\(pontosság, F1)\\elég jó?};
+\draw[nyil] (e) -- (f);
+\node[zolddoboz=34mm, minimum height=12mm, font=\footnotesize] (g) at (4.2,-2.6) {\textbf{a teljes anyag}\\gépi elemzése};
+\draw[nyil] (f) -- node[above, font=\scriptsize]{igen} (g);
+\node[pirosdoboz=34mm, minimum height=11mm, font=\footnotesize] (h) at (8.8,-5.0) {más módszer vagy\\jobb prompt};
+\draw[nyil] (f) -- node[right, font=\scriptsize]{nem} (h); \draw[nyil] (h) -| (e);
+\node[szurkedoboz=34mm, minimum height=11mm, font=\footnotesize] (i) at (0,-2.6) {\textbf{ismételt validálás}\\időnként, változáskor};
+\draw[nyil] (g) -- (i); \draw[nyilv] (i) -- (a);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  fn/.style={sotetdoboz=34mm, minimum height=11mm, font=\footnotesize},
+  k1/.style={rounded corners=3pt, draw=peKek, fill=peKek!10, line width=0.8pt, text width=50mm, minimum height=11mm, align=left, font=\scriptsize, inner sep=4pt},
+  k2/.style={rounded corners=3pt, draw=peKiemel, fill=peKiemel!12, line width=0.8pt, text width=50mm, minimum height=11mm, align=left, font=\scriptsize, inner sep=4pt}]
+\node[szurkedoboz=120mm, minimum height=9mm, font=\footnotesize] at (5.4,1.4) {\textbf{tény:} csökken a mérnöki szakokra jelentkezők száma};
+\node[font=\cimbetu\small, text=peKek] at (5.4,0.4) {„oktatási válság” keret};
+\node[font=\cimbetu\small, text=peKiemel!80!black] at (11.2,0.4) {„munkaerőpiaci lehetőség” keret};
+\foreach \i/\f/\a/\b in {
+ 0/{problémadefiníció}/{a természettudományos oktatás gyengül}/{a cégek mérnökhiánnyal küzdenek},
+ 1/{ok}/{kevés matematikaóra a középiskolában}/{a fiatalok nem ismerik a pályát},
+ 2/{erkölcsi értékelés}/{az oktatáspolitika felelőssége}/{elszalasztott esély a régiónak},
+ 3/{javasolt megoldás}/{több és jobb matematikaoktatás}/{ösztöndíj, gyakornoki program, pályaorientáció}}{
+  \node[fn] at (0,-\i*1.45-0.5) {\f};
+  \node[k1] at (5.4,-\i*1.45-0.5) {\a};
+  \node[k2] at (11.2,-\i*1.45-0.5) {\b};
+}
+\end{tikzpicture}
+\end{document}

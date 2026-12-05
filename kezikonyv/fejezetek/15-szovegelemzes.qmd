@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-15.svg){width=100%}
 
+::: {.tortenet title="Az influenza, amely csak a keresőben járt"}
+2008-ban a Google bejelentette, hogy az emberek keresési szokásaiból valós időben meg tudja becsülni az influenzajárvány terjedését. Az ötlet egyszerű és meggyőző volt: aki beteg, az a tüneteire és a gyógymódokra keres rá. A Google Flu Trends a keresési kifejezések gyakoriságából az amerikai járványügyi hatóság adatainál hetekkel korábban jelezte, hány orvosi vizit várható influenzaszerű tünetek miatt. Évekig a „big data” korszak jelképe volt.
+
+Aztán a modell elromlott. A 2012–2013-as influenzaszezonban a Google Flu Trends több mint kétszer annyi influenzás orvosi vizitet jelzett előre, mint amennyit a hatóság valójában regisztrált. Lazer és munkatársai a *Science* folyóiratban elemezték a kudarcot [@lazer2014flu]. Az egyik ok a „big data gőgje” volt: az a feltevés, hogy a nagy mennyiségű adat pótolhatja a gondos mérést és a hagyományos adatokkal való összevetést. A másik az algoritmusok változása: a kereső maga is változott, például a felkínált keresési javaslatok miatt az emberek másképp kerestek, így ugyanaz a kifejezés idővel mást jelentett. A Google 2015-ben leállította a becslések nyilvános közzétételét.
+
+A tanulság minden szövegelemzésre érvényes: a szöveg nyom, nem maga a jelenség. Hogy egy szó, egy hangnem vagy egy téma gyakorisága mit mér valójában, azt minden alkalommal külön, független mércével kell ellenőrizni, és újra kell ellenőrizni, ha a világ vagy az eszköz megváltozik.
+:::
+
 A kommunikációs szakember szövegekkel dolgozik, és szövegekből tájékozódik: sajtócikkekből, kommentekből, értékelésekből, nyílt kérdőíves válaszokból, levelekből, interjúátiratokból. Ezek mennyisége gyakran meghaladja azt, amit ember el tud olvasni. A szövegelemzés módszerei lehetővé teszik, hogy ezekből a nagy szöveggyűjteményekből rendszerezett tudás legyen: milyen hangnemben írnak rólunk, milyen témák foglalkoztatják a közönséget, hogyan változik egy diskurzus. Ez a fejezet a VII. rész, az adattudomány kommunikációs eszköztárának első fejezete. Bemutatja a szövegelemzés fő módszereit a klasszikus eljárásoktól a nagy nyelvi modellekig, és központi kérdésként azt vizsgálja, mikor megbízható a kontrollált modell, és mikor a promptolt elemzés.
 
 ::: {.cel}
@@ -28,6 +36,10 @@ Grimmer és Stewart nagy hatású tanulmányukban négy alapelvet fogalmaztak me
 ::: {.fogalom title="Validálás"}
 A szövegelemzés **validálása** azt jelenti, hogy az automatikus elemzés eredményét összevetjük egy független, megbízható mércével, jellemzően egy véletlenszerűen kiválasztott, kézzel (lehetőleg két független kódoló által) címkézett mintával. A kézi kódolás megbízhatóságát a kódolók közötti egyezés méri (például a Krippendorff-féle alfa [@krippendorff2018]), az automatikus elemzés pontosságát pedig az egyezés a kézi mintával (pontosság, felidézés, F1-érték).
 :::
+
+A validálás folyamatát a [-@fig-validalas]. ábra foglalja össze. A lépések egyszerűek, de egyik sem hagyható ki: a minta legyen véletlenszerű (különben a könnyű eseteket választjuk), a kódolási útmutató legyen írásos (különben a két kódoló mást ért ugyanazon a kategórián), és a validálást időről időre meg kell ismételni, mert ahogy a Google Flu Trends esetében láttuk, a jelentés idővel elcsúszhat.
+
+![A szövegelemzés validálásának folyamata. A véletlen mintát két független kódoló sorolja be írásos útmutató szerint; ha az egyezésük elfogadható, a kézi minta lesz a mérce, amelyhez a gépi besorolást viszonyítjuk. A gépi módszer csak akkor használható, ha a kézi mintával elég jól egyezik; a validálást időnként meg kell ismételni.](../abrak/gen/validalas.svg){#fig-validalas width=100%}
 
 ## Hangulatelemzés {#sec-szovegelemzes-hangulat}
 
@@ -56,6 +68,14 @@ A **hangulatelemzés** (*sentiment analysis*) egy szöveg értékelő hangnemét
 A **témafeltárás** (*topic modeling*) azt vizsgálja, milyen témák fordulnak elő egy nagy szöveggyűjteményben, előre megadott kategóriák nélkül. A klasszikus módszer a látens Dirichlet-allokáció (LDA), amely a dokumentumokat témák keverékeként, a témákat pedig szavak eloszlásaként modellezi [@blei2003lda]. Az újabb, BERTopic típusú módszerek a szövegek jelentését kifejező vektoros ábrázolásokra (szövegbeágyazásokra) épülnek: a hasonló jelentésű szövegeket csoportosítják, és a csoportokat a jellemző szavaikkal írják le [@grootendorst2022]. A nagy nyelvi modellek pedig közvetlenül is felkérhetők arra, hogy egy szöveggyűjteményből témákat azonosítsanak és nevezzenek el.
 
 A témafeltárás legnagyobb nehézsége az **értelmezés**. A módszer szócsoportokat ad, a témák jelentését és elnevezését viszont az embernek kell megadnia, és ez szubjektív. Ugyanaz a szócsoport többféleképpen értelmezhető, és a témák száma is az elemző döntésén múlik. A témafeltárás ezért feltáró eszköz: kérdéseket vet fel és mintázatokat mutat meg, de az eredményt mindig a szövegek elolvasásával kell ellenőrizni.
+
+## Keretezés és diskurzus: mit mond, és hogyan mondja a sajtó? {#sec-szovegelemzes-keretezes}
+
+A hangulat és a téma azt mutatja meg, *miről* és *milyen hangon* írnak. A kommunikációs elemzés legérdekesebb kérdése azonban gyakran az, *hogyan* értelmezik a témát: milyen problémaként mutatják be, kit tesznek felelőssé, milyen megoldást sugallnak. Ezt vizsgálja a **keretezéselemzés**. Entman sokat idézett meghatározása szerint keretezni annyi, mint kiválasztani a valóság néhány vonatkozását, és kiemeltté tenni őket a szövegben úgy, hogy azok egy bizonyos **problémadefiníciót**, **ok-okozati értelmezést**, **erkölcsi értékelést** és **javasolt megoldást** támogassanak [@entman1993]. A [-@fig-keretfunkciok]. ábra ezt egy egyetemi hír két lehetséges keretezésén mutatja be.
+
+![A keret négy funkciója [@entman1993] egy egyetemi téma két lehetséges sajtókeretezésén. Ugyanaz a tény (a mérnöki szakokra jelentkezők számának csökkenése) két egészen eltérő problémadefinícióhoz, felelőshöz és megoldáshoz kapcsolható; a keretezéselemzés ezeket a különbségeket teszi mérhetővé.](../abrak/gen/keretfunkciok.svg){#fig-keretfunkciok width=100%}
+
+A keretek gépi azonosítása régóta kutatási kihívás, mert a keret ritkán jelenik meg egyetlen szóban. Card és munkatársai a **Media Frames Corpus** keretében több ezer amerikai újságcikket kódoltak kézzel tizenöt általános keretkategória szerint (például gazdasági, erkölcsi, jogi, biztonsági, egészségügyi keret), és ezzel olyan mércét hoztak létre, amelyhez a gépi módszereket viszonyítani lehet [@card2015mfc]. A nyelvi modellek ezen a téren is új lehetőséget adnak: a keretkategóriák leírását és néhány példát a promptba írva a modell cikkenként besorolja a szövegeket, és meg is indokolja a besorolást. A tapasztalatok azonban óvatosságra intenek. Ziems és munkatársai huszonnégy társadalomtudományi szövegelemzési feladaton tizenhárom nyelvi modellt vizsgáltak, és azt találták, hogy az osztályozási feladatokban a nyelvi modellek példa nélkül nem múlják felül a legjobb finomhangolt modelleket, bár az emberi kódolókkal elfogadható szinten egyeznek; az értelmező, magyarázó feladatokban viszont gyakran jobb szöveget adnak, mint a tömeges kódolók [@ziems2024css]. A keretezéselemzésben ezért a gép jó segítő az értelmezéshez és az első besoroláshoz, de a mérést itt is kézi mintán kell validálni.
 
 ## Kontrollált modell vagy promptolt elemzés? {#sec-szovegelemzes-ket-ut}
 
@@ -100,6 +120,16 @@ Kommentek: {{csatolva, sorszámozva, személyes adatok nélkül}}
 Az egyetem fél évnyi regionális sajtómegjelenését két úton elemzik ([-@sec-informacioigeny]. fejezet, CRISP-DM példa). A szerkesztőség két munkatársa 100 véletlenszerűen kiválasztott cikket kézzel kódol; az egyezésük Krippendorff-alfával mérve elfogadható. Ezután a teljes anyagot egy finomhangolt magyar modellel és egy promptolt nyelvi modellel is besorolják. A kézi mintán mindkét módszer jól teljesít. A promptolt modell az ironikus és a vegyes hangnemű cikkeknél pontosabb, a kontrollált modell viszont minden hónapban ugyanúgy működik, ezért a havi riporthoz ezt választják. A promptolt modellt arra használják, hogy a negatív cikkekből témákat és rövid indoklásokat gyűjtsenek a szerkesztőségi ülésre.
 :::
 
+::: {.jogyakorlat title="Media Cloud: nyílt platform a médiakörnyezet elemzésére"}
+A Harvard Egyetem Berkman Klein Központjában 2007-ben indult, később az MIT Media Labbal és más egyetemekkel közösen fejlesztett Media Cloud nyílt forráskódú, nyílt adatokra épülő platform a médiakörnyezet vizsgálatára [@roberts2021mediacloud]. 2008 óta több mint másfél milliárd online cikket gyűjtött a világ több mint egymillió hírforrásából, és ingyenes webes eszközökkel, valamint nyílt programozói felülettel teszi lehetővé, hogy kutatók, újságírók és civil szervezetek megvizsgálják, mely források mikor és milyen nyelvezettel írnak egy témáról, és hogyan terjednek a történetek egyik médiumtól a másikig. A platform leírása külön kitér arra, mit gyűjt és mit nem, milyen torzítások következnek a gyűjtési stratégiából, és miben különbözik a kereskedelmi médiafigyelő szolgáltatásoktól.
+
+**Mit vehet át egy kommunikációs csapat vagy egyetemi műhely?**
+
+- A médiafigyelés módszertanát dokumentálni kell: milyen források, milyen időszak, milyen kulcsszavak, mi marad ki.
+- A kereskedelmi szolgáltatás mellett érdemes nyílt eszközzel is összevetni az eredményt, mert így látható a gyűjtés torzítása.
+- A nyílt adat és kód lehetővé teszi, hogy az elemzést más is megismételje: ez a hitelesség alapja.
+:::
+
 ## Médiafigyelés {#sec-szovegelemzes-mediafigyeles}
 
 A médiafigyelés a szövegelemzés legelterjedtebb kommunikációs alkalmazása: a szervezet sajtó- és online megjelenéseinek folyamatos gyűjtése, osztályozása és értékelése. A kereskedelmi médiafigyelő szolgáltatások gyűjtik az adatokat, és gyakran beépített hangulat- és témaelemzést is kínálnak. Ezek módszertana azonban ritkán átlátható, és magyar nyelven a pontosságuk eltérhet az angol nyelvűtől. Érdemes ezért a beépített elemzést is validálni egy kézi mintán, mielőtt döntéseket alapozunk rá.
@@ -126,6 +156,7 @@ A pékség kétszáz online értékelését a tulajdonos promptolt elemzéssel s
 2. A kontrollált modell megismételhető, a promptolt elemzés rugalmas. Melyik fontosabb egy szervezet havi riportjában? És egy tudományos cikkben?
 3. Szabad-e egy szervezet közönségének kommentjeit gépi elemzésnek alávetni a közönség tudta nélkül?
 4. Mennyire mérhető a „hangulat”? Nem egyszerűsíti-e le túlságosan a közönség véleményét a pozitív–semleges–negatív skála?
+5. A Google Flu Trends kudarca után mennyire lehet bízni a kommentek vagy a keresések elemzésére épülő „közönségtérképekben”? Mit kell ellenőrizni, mielőtt döntést alapozunk rájuk?
 :::
 
 ::: {.kutatas}
@@ -140,12 +171,16 @@ A pékség kétszáz online értékelését a tulajdonos promptolt elemzéssel s
 2. Milyen előnyei vannak a lexikonalapú hangulatelemzésnek, és mi a fő hátránya?
 3. Mit mutattak ki Gilardi és munkatársai?
 4. Miért kell a százalékokat kódban számolni, és nem a nyelvi modelltől kérdezni?
+5. Mi Entman szerint a keret négy funkciója?
+6. Mi volt a Google Flu Trends kudarcának két fő oka Lazer és munkatársai szerint?
 
 ::: {.megoldas}
 1. Minden nyelvi modell hibás, de némelyik hasznos; a gép kiegészíti az embert, nem helyettesíti; nincs mindenre jó módszer; validálj, validálj, validálj.
 2. Átlátható, gyors, ingyenes és megismételhető; fő hátránya, hogy nem érti a szövegkörnyezetet és az iróniát, és nyelvfüggő.
 3. Hogy egy nyelvi modell példa nélküli szövegosztályozása több feladatban pontosabb volt a crowdsourcing-munkásokénál, a kódolásai jobban egyeztek, és sokkal olcsóbb volt.
 4. Mert a nyelvi modell nem feltétlenül számol, hanem becsülhet, és a becslés pontatlan lehet; a helyes eljárás az egyenkénti besorolás, majd a számolás kódban.
+5. Problémadefiníció, ok-okozati értelmezés, erkölcsi értékelés, javasolt megoldás.
+6. A „big data gőgje”, vagyis az a feltevés, hogy a nagy adatmennyiség pótolja a gondos mérést és validálást; és az algoritmusok változása, amely miatt a keresési kifejezések jelentése idővel elcsúszott.
 :::
 :::
 
@@ -154,6 +189,7 @@ A pékség kétszáz online értékelését a tulajdonos promptolt elemzéssel s
 - Gilardi, Alizadeh és Kubli [-@gilardi2023] a nyelvi modellek szövegannotációs képességéről.
 - Nemeskey [-@nemeskey2021hubert] a huBERT magyar nyelvi modellről; Grootendorst [-@grootendorst2022] a BERTopic módszerről.
 - Krippendorff [-@krippendorff2018] a tartalomelemzés és a kódolói megbízhatóság klasszikus kézikönyve.
+- Lazer és munkatársai [-@lazer2014flu] a Google Flu Trends kudarcáról; Entman [-@entman1993] a keretezés meghatározásáról; Ziems és munkatársai [-@ziems2024css] a nyelvi modellek társadalomtudományi szövegelemzési teljesítményéről.
 :::
 
 ::: {.labor}
