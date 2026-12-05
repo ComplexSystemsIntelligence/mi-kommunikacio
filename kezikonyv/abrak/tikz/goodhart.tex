@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[zolddoboz=34mm, minimum height=13mm, font=\footnotesize] (c) at (0,0) {\textbf{valódi cél}\\pl. több jó jelentkező};
+\node[doboz=34mm, minimum height=13mm, font=\footnotesize] (m) at (5.2,0) {\textbf{mutató}\\pl. megjelenések száma};
+\draw[nyil] (c) -- node[above, font=\scriptsize]{jelzi} (m);
+\node[kiemeltdoboz=36mm, minimum height=13mm, font=\footnotesize] (t) at (10.6,0) {\textbf{a mutató céllá válik}\\teljesítményértékelés};
+\draw[nyil] (m) -- (t);
+\node[pirosdoboz=40mm, minimum height=13mm, font=\footnotesize] (o) at (10.6,-2.8) {\textbf{a mutatót optimalizálják}\\több, gyengébb közlemény;\\gépi tartalomtömeg};
+\draw[nyil] (t) -- (o);
+\node[pirosdoboz=38mm, minimum height=13mm, font=\footnotesize] (e) at (5.2,-2.8) {\textbf{a mutató nő,}\\\textbf{a cél nem közeledik}};
+\draw[nyil] (o) -- (e); \draw[nyil, pePiros, dashed] (e) -- node[left, font=\scriptsize, text=pePiros]{elszakad} (c);
+\node[sotetdoboz=46mm, minimum height=13mm, font=\footnotesize] (v) at (0,-5.4) {\textbf{ellenszer:} egymást ellensúlyozó\\mutatók, kimenet és hatás,\\rendszeres felülvizsgálat};
+\draw[nyilv] (v) -- (c);
+\end{tikzpicture}
+\end{document}

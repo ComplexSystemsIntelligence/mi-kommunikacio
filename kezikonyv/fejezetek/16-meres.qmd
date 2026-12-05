@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-16.svg){width=100%}
 
+::: {.tortenet title="Az ötlet, amely hónapokig várt a sorára"}
+2012-ben a Microsoft Bing keresőjének egyik mérnöke apró ötlettel állt elő: a találati oldalon megjelenő hirdetések címsorát meg kellene hosszabbítani, a cím alatti első sor szövegével összevonva. Az átalakítás néhány napnyi munkát igényelt volna, de a csapat vezetői nem tartották ígéretesnek, és a javaslat hónapokig várakozott a több száz másik ötlet között. Végül a mérnök, látva, milyen kevés munka kell hozzá, egyszerűen elindított egy kontrollált online kísérletet: a felhasználók egy véletlenszerűen kiválasztott része a régi, másik része az új megjelenítést látta.
+
+Néhány órán belül riasztás érkezett: a bevétel olyan mértékben nőtt, hogy a rendszer hibára gyanakodott. Nem hiba volt. A változtatás 12 százalékkal növelte a kereső hirdetési bevételét, ami akkor évente több mint százmillió dollárt jelentett csak az Egyesült Államokban, anélkül hogy a felhasználói élményt mérő mutatók érdemben romlottak volna. A kísérletet hosszabb időn át többször megismételték, és az eredmény megállt. Az ötlet a kereső történetének legjövedelmezőbb ötletévé vált [@kohavi2017hbr; @kohavi2020].
+
+A történet két tanulsága a kommunikációs mérés alapja. Az egyik: a szakértők megérzése, hogy mi fog működni, gyakran téved, és egy gondosan megtervezett kísérlet olcsóbb, mint a tévedés. A másik kevésbé feltűnő: a Bingnél a bevétel önmagában nem volt elég mérce, mert a hirdetések elszaporítása rövid távon növelné, hosszú távon rombolná a szolgáltatást. Ezért a döntést olyan összetett mércéhez kötötték, amely a bevételt a felhasználói élménnyel együtt méri. A jó mérés tehát nemcsak azt kérdezi, mi nőtt, hanem azt is, milyen áron.
+:::
+
 A kommunikáció eredményességét régóta nehéz mérni, és még nehezebb bizonyítani. Könnyű megszámolni a megjelenéseket, a kattintásokat és a lájkokat, de ezek ritkán mutatják meg, hogy a kommunikáció elérte-e a célját: megváltozott-e a közönség tudása, véleménye, viselkedése, és ennek lett-e haszna a szervezet számára. A mérési pillér szándékosan a könyv végén áll. Értelmes mutatót csak az tud felállítani és értelmezni, aki érti a mögöttes folyamatokat: az információigényt, a közönséget, az alkotást, a bevonást. Ez a fejezet a kommunikációs mérés nemzetközi kereteit, a KPI-rendszer felépítését, az A/B-tesztet, az egyszerű előrejelzést és a dashboardot mutatja be. Emellett azt is megmutatja, hogyan lehet promptokkal riportot és elemzést készíttetni úgy, hogy a számok megbízhatók maradjanak.
 
 ::: {.cel}
@@ -29,6 +37,14 @@ A kommunikációs mérés nemzetközi szakmai szervezete, az AMEC (*Internationa
 7. a mérésnek tisztességesnek, átláthatónak és megbízhatónak kell lennie.
 
 Az ötödik elv külön figyelmet érdemel. A **hirdetésiérték-egyenérték** (*advertising value equivalent*, AVE) azt számolja ki, mennyibe került volna, ha egy sajtómegjelenésért hirdetési díjat fizettünk volna. Ez a mutató sokáig elterjedt volt, de a szakma ma egyöntetűen elutasítja, mert nem mond semmit arról, hogy a megjelenés elérte-e a kommunikációs célt. Macnamara a nyilvános kommunikáció értékelésének kézikönyvében részletesen bemutatja, miért félrevezetőek az ilyen egyszerűsítő mutatók, és milyen modellek lépnek a helyükbe [@macnamara2018].
+
+### Goodhart törvénye: amikor a mérőszám céllá válik {#sec-meres-goodhart}
+
+A mérés legrégebbi csapdáját két néven is ismerjük. Donald Campbell társadalomtudós 1979-ben azt írta, hogy minél inkább egy mennyiségi mutatóra épülnek a társadalmi döntések, annál inkább ki van téve a torzító nyomásnak, és annál inkább eltorzítja azokat a folyamatokat, amelyeket figyelnie kellene [@campbell1979]. Charles Goodhart közgazdász hasonló megfigyelését Marilyn Strathern antropológus fogalmazta meg úgy, ahogy ma idézni szokták: **ha egy mérőszám céllá válik, megszűnik jó mérőszámnak lenni** [@strathern1997].
+
+A kommunikációban ez naponta megfigyelhető ([-@fig-goodhart]. ábra). Ha a csapat teljesítményét a megjelenések számán mérik, sokkal több, de kevésbé fontos sajtóközlemény születik. Ha a lájkok száma a cél, a tartalom a kattintásvadászat felé tolódik. Ha a chatbot sikerét a visszatartási arányon mérik, a rendszert úgy hangolják, hogy nehezebb legyen emberhez jutni ([-@sec-chatbotok]. fejezet). A nyelvi modellek ezt a veszélyt felerősítik, mert a mutató „feltornászása” (több tartalom, több poszt, több változat) soha nem volt ilyen olcsó. A védekezés három eszköze: több, egymást ellensúlyozó mutató egyszerre (ahogy a Bing a bevételt a felhasználói élménnyel); a kimeneti és hatásszintű mutatók előnyben részesítése; és a mutatók rendszeres felülvizsgálata, mielőtt a csapat „megtanulja” őket.
+
+![Goodhart törvénye a kommunikációban. Amikor egy kimenetet jelző mutatóból teljesítménycél lesz, a csapat (és a gép) a mutatót kezdi optimalizálni, nem a célt; a mutató nő, miközben a valódi cél nem közeledik. Az ellenszer az egymást ellensúlyozó mutatók rendszere.](../abrak/gen/goodhart.svg){#fig-goodhart width=100%}
 
 ## A KPI-rendszer {#sec-meres-kpi}
 
@@ -62,7 +78,9 @@ Az egyetem beiskolázási kampányának KPI-rendszere minden szinten tartalmaz m
 
 Az **A/B-teszt** (kontrollált online kísérlet) a kommunikáció egyik legerősebb mérési eszköze, mert oksági következtetést tesz lehetővé. A közönséget véletlenszerűen két (vagy több) csoportra osztjuk. Az egyik az A változatot látja (például egy hírlevél egyik tárgysorát), a másik a B változatot, és összevetjük, melyik változat ér el jobb eredményt egy előre meghatározott mutatón (például a megnyitási arányon). Mivel a csoportok véletlenszerűen alakultak, a különbség a változatoknak tulajdonítható. Kohavi, Tang és Xu kézikönyve az online kontrollált kísérletek tervezésének és értelmezésének alapműve [@kohavi2020].
 
-A jó A/B-teszt lépései:
+A jó A/B-teszt lépései ([-@fig-ab-folyamat]. ábra):
+
+![Az A/B-teszt folyamata. A hipotézist, a fő mutatót és a mintanagyságot a teszt előtt rögzítjük; a futtatás alatt nem kukucskálunk; a kiértékelés a különbség nagyságát és bizonytalanságát is megmutatja, a döntés pedig a gyakorlati jelentőségen is múlik.](../abrak/gen/ab-folyamat.svg){#fig-ab-folyamat width=100%}
 
 1. **Hipotézis és mutató:** mit várunk, melyik egyetlen fő mutatón mérjük? (Például: „A kérdés formájú tárgysor növeli a megnyitási arányt.”)
 2. **Mintanagyság:** elég nagy-e a közönség ahhoz, hogy egy reális különbség kimutatható legyen? A kis különbségek kimutatásához nagy minta kell.
@@ -77,6 +95,17 @@ A Kovászház hírlevelének két tárgysorát teszteli, 2000–2000 véletlensz
 
 ::: {.hiba title="Több teszt, több hamis találat"}
 Ha egyszerre sok változatot vagy sok mutatót tesztelünk, a véletlen miatt nagy valószínűséggel lesz köztük „szignifikáns” eredmény, még akkor is, ha valójában nincs különbség. Húsz független tesztből átlagosan egy 5%-os szinten „szignifikáns” lesz pusztán a véletlen miatt. Ezért kell előre rögzíteni a fő mutatót, és óvatosan kezelni a sok összehasonlításból kiemelt eredményeket.
+:::
+
+::: {.jogyakorlat title="A levél, amely egy mondattól lett hatásosabb"}
+Az A/B-teszt nemcsak a digitális platformok eszköze. Az Egyesült Királyság adóhatósága és a kormány viselkedéstudományi csoportja (Behavioural Insights Team) több mint kétszázezer adózó bevonásával két nagy terepkísérletben vizsgálta, hogyan lehet a késedelmes adófizetőknek küldött emlékeztető leveleket hatásosabbá tenni [@hallsworth2017]. A levelek csak egy-két mondatban különböztek: az egyik változat például azt közölte, hogy az Egyesült Királyságban tízből kilenc ember időben fizeti be az adóját, egy másik a befizetett adóból finanszírozott közszolgáltatásokra utalt. A társadalmi normára hivatkozó és a közszolgáltatásokat említő üzenetek érdemben növelték a befizetési arányt; a leíró norma („a legtöbben így tesznek”) hatásosabb volt az előíró normánál („ezt kell tenni”). A beavatkozás gyakorlatilag költség nélkül gyorsította fel az adóbevételek beérkezését.
+
+**Mit vehet át egy egyetemi vagy közintézményi kommunikációs csapat?**
+
+- A rutinlevelek (emlékeztetők, határidők, beiratkozási teendők) a legjobb terepei az A/B-tesztnek: nagy a címzettek száma, és a viselkedés (befizetés, jelentkezés) közvetlenül mérhető.
+- Egy mondat is számíthat; a változatokat a viselkedéstudományi irodalomra érdemes építeni, nem ötletszerűen.
+- A mérés a viselkedés legyen (befizetett, jelentkezett), ne a megnyitás vagy a kattintás.
+- Közintézményben a tesztet és az eredményt is érdemes nyilvánossá tenni: ez a bizalmat erősíti.
 :::
 
 ## Előrejelzés {#sec-meres-elorejelzes}
@@ -127,6 +156,7 @@ A csatolt platformexportokból ({{felsorolás}}) készíts kétheti kommunikáci
 2. Etikus-e A/B-tesztet végezni a közönségen a tudta nélkül? Hol a határ?
 3. Mennyire lehet megbízni egy nyelvi modell által írt riportértelmezésben? Ki a felelős, ha félrevezető?
 4. Mennyit ér egy szervezetnek a hírnév? Mérhető-e egyáltalán?
+5. Melyik kommunikációs mutató a leginkább kitéve Goodhart törvényének egy egyetemen? Milyen ellensúlyozó mutatót párosítanál mellé?
 :::
 
 ::: {.kutatas}
@@ -141,19 +171,25 @@ A csatolt platformexportokból ({{felsorolás}}) készíts kétheti kommunikáci
 2. Sorold fel a kommunikációs mérés szintjeit!
 3. Miért ad oksági következtetést az A/B-teszt?
 4. Miért nem szabad egy A/B-tesztet idő előtt leállítani, amint „szignifikánsnak” látszik?
+5. Mit mond ki Goodhart törvénye, és mi ellene a legfontosabb védekezés?
+6. Mit mutatott ki a brit adóhatóság levélkísérlete?
 
 ::: {.megoldas}
 1. Mert csak azt mutatja meg, mennyibe került volna a megjelenés hirdetésként, de semmit nem mond arról, hogy a kommunikáció elérte-e a célját.
 2. Input, output, átvétel (outtake), kimenet (outcome), hatás (impact).
 3. Mert a közönséget véletlenszerűen osztjuk csoportokra, így a csoportok között más szisztematikus különbség nincs, és az eredmény eltérése a változatoknak tulajdonítható.
 4. Mert a folyamatos kukucskálás és a korai leállítás megnöveli a hamis pozitív eredmények valószínűségét.
+5. Ha egy mérőszám céllá válik, megszűnik jó mérőszámnak lenni. Védekezés: egymást ellensúlyozó mutatók, a kimeneti és hatásszintű mutatók előnyben részesítése és a mutatók rendszeres felülvizsgálata.
+6. Hogy a társadalmi normára (tízből kilenc ember időben fizet) és a közszolgáltatásokra hivatkozó egy-két mondat érdemben növelte a befizetési arányt, és a leíró norma hatásosabb volt az előíró normánál.
 :::
 :::
 
 ::: {.forras}
 - A Barcelonai Elvek 3.0 [@amec2020barcelona] a kommunikációs mérés nemzetközi szakmai alapelvei.
 - Macnamara [-@macnamara2018] a nyilvános kommunikáció értékelésének átfogó kézikönyve.
-- Kohavi, Tang és Xu [-@kohavi2020] az online kontrollált kísérletek alapműve.
+- Kohavi, Tang és Xu [-@kohavi2020] az online kontrollált kísérletek alapműve; Kohavi és Thomke [-@kohavi2017hbr] közérthető összefoglalója a vezetők számára.
+- Campbell [-@campbell1979] és Strathern [-@strathern1997] a mutatók torzító hatásáról.
+- Hallsworth és munkatársai [-@hallsworth2017] a közszolgálati levelek kísérleti fejlesztéséről.
 :::
 
 ::: {.labor}

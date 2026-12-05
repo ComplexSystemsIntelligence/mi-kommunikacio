@@ -215,3 +215,27 @@ E: Melyik KPI-szinthez tartozik a „szakoldalak látogatottsága és a letölt�
 - output
 - hatás
 = Az átvétel azt méri, mit fogadott be a közönség.
+
+@ sec-meres-goodhart
+E: Mit mond ki Goodhart törvénye Strathern megfogalmazásában?
++ Ha egy mérőszám céllá válik, megszűnik jó mérőszámnak lenni.
+- Amit nem mérünk, azt nem tudjuk fejleszteni.
+- A több adat mindig pontosabb mérést ad.
+- A mutatók idővel maguktól javulnak.
+= A mutató optimalizálása elszakadhat a valódi céltól; ellenszer az egymást ellensúlyozó mutatók rendszere.
+I+: A Bing a döntéseit nem a bevételhez, hanem a bevételt a felhasználói élménnyel együtt mérő összetett mércéhez kötötte.
+= A bevétel önmagában Goodhart-csapda lett volna: a hirdetések elszaporítása rövid távon növelné, hosszú távon rombolná a szolgáltatást.
+
+@ sec-meres-ab
+E: Mekkora bevételnövekedést hozott a Bing hirdetéscím-kísérlete?
++ kb. 12 százalékot, ami akkor évi több mint százmillió dollár volt az USA-ban
+- kb. 1 százalékot
+- kb. 50 százalékot
+- semmilyet, a kísérlet hibás volt
+= Az ötlet hónapokig várt a sorára; a kontrollált kísérlet mutatta meg az értékét, és többszöri megismétlés is megerősítette.
+E: Mit mutatott ki a brit adóhatóság levélkísérlete?
++ A társadalmi normára hivatkozó mondat érdemben növelte a befizetési arányt.
+- A fenyegető hangnem volt a leghatásosabb.
+- A levelek szövege nem befolyásolta a befizetést.
+- Csak a személyes telefonhívás hatott.
+= Több mint kétszázezer adózó bevonásával; a leíró norma hatásosabb volt az előíró normánál.

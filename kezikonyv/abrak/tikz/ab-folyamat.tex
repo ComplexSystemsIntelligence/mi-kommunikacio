@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={doboz=28mm, minimum height=14mm, font=\footnotesize},
+  kerd/.style={diamond, aspect=2.0, draw=peSotet, fill=peSarga!18, line width=1pt, font=\footnotesize, align=center, inner sep=1pt, text width=24mm}]
+\node[lep] (a) at (0,0) {\textbf{1. hipotézis}\\és egyetlen\\fő mutató};
+\node[lep] (b) at (3.4,0) {\textbf{2. mintanagyság}\\és időtartam\\előre rögzítve};
+\node[lep] (c) at (6.8,0) {\textbf{3. véletlen}\\besorolás,\\egyidejű futás};
+\node[kiemeltdoboz=28mm, minimum height=14mm, font=\footnotesize] (d) at (10.2,0) {\textbf{4. futtatás}\\kukucskálás\\nélkül};
+\node[lep] (e) at (13.6,0) {\textbf{5. kiértékelés}\\különbség és\\bizonytalanság};
+\draw[nyil] (a) -- (b); \draw[nyil] (b) -- (c); \draw[nyil] (c) -- (d); \draw[nyil] (d) -- (e);
+\node[kerd] (q) at (13.6,-3.0) {gyakorlatilag\\is jelentős?};
+\draw[nyil] (e) -- (q);
+\node[zolddoboz=30mm, minimum height=12mm, font=\footnotesize] (i) at (9.4,-3.0) {\textbf{bevezetés}\\és dokumentálás};
+\node[szurkedoboz=30mm, minimum height=12mm, font=\footnotesize] (n) at (13.6,-5.6) {\textbf{tanulság rögzítése}\\új hipotézis};
+\draw[nyil] (q) -- node[above, font=\scriptsize]{igen} (i);
+\draw[nyil] (q) -- node[right, font=\scriptsize]{nem} (n);
+\draw[nyil] (n) -| (a);
+\draw[nyil] (i) -| ([xshift=6mm]a.south);
+\end{tikzpicture}
+\end{document}
