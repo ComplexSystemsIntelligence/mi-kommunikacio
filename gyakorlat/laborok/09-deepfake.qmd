@@ -34,11 +34,13 @@ A napló nem tartalmaz képeket: a mintákat egy nyilvános, oktatási célú fo
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Felismerés.** Az oktató által kiadott (vagy nyilvános oktatási gyűjteményből választott) legalább húsz mintáról döntsd el, valódi vagy szintetikus, és add meg, mennyire vagy biztos benne (1–5). Az alkalmazás az összes válasz után mutatja az eredményt.
 2. **Önismeret.** Mennyivel tértél el a véletlen szinttől (50%)? Összefügg-e a magabiztosságod a helyes válaszokkal?
 3. **Ellenőrzés.** Válassz két mintát, amelyekben bizonytalan voltál, és próbáld ki rajtuk az ellenőrzési eljárásokat: fordított képkeresés, forrás és első megjelenés, eredetadatok (C2PA-adatok, ha vannak), hivatalos csatorna. Melyik vezetett eredményre?
 4. **Válságeljárás.** Készíts egyoldalas eljárást a Fényudvar Fesztivál (B eset) számára arra az esetre, ha hamis videó terjed az igazgató nevében. Kövesd a kézikönyv hat lépését: észlelés, ellenőrzés, döntés, válasz, jogi és platformlépések, tanulás. Minden lépéshez rendelj felelőst, időkeretet és előre megírt szövegsablont.
 5. **Saját használat.** Írd le, milyen feltételekkel használná a fesztivál *maga* a szintetikus hangot (például többnyelvű programbemondás): hozzájárulás, célhoz kötöttség, jelölés. A `szintetikus-media-jeloles` skill segít a jelölési döntésben.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

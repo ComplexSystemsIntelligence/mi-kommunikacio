@@ -32,11 +32,13 @@ A chatbot a szervezet hangja: amit mond, azt a szervezet mondja. A 2024-es *Moff
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Valódi kérdések.** Gyűjts legalább harminc valódi kérdést egy szervezettől (e-mailek, kommentek, GYIK, ügyfélszolgálati jegyzetek – személyes adatok nélkül). Ha nincs hozzáférésed, használd a Pannon Egyetem (A eset) felvételi GYIK-oldalát és a közösségi oldalain nyilvánosan feltett kérdéseket.
 2. **Szándékok.** Csoportosítsd a kérdéseket legfeljebb tíz szándékba, és rangsorold őket gyakoriság szerint. Vidd fel őket a tervezőbe: forrásdokumentum, válaszvázlat, következő lépés, átvételi feltétel.
 3. **Kényes esetek.** Töltsd ki a kényes esetek tábláját mind a hat típusra. Mit mond a chatbot, és kinek adja át a beszélgetést? A `kozossegkezeles` skill válaszadási rendje mintát ad a továbbításra.
 4. **Első üzenet.** Írd meg a chatbot bemutatkozását: jelezze, hogy gép; mire képes és mire nem; hogyan lehet emberhez fordulni.
 5. **Tesztelés.** Írj tizenöt tesztkérdést, köztük öt „trükköset” (kétértelmű, provokatív, a hatókörön kívüli). Ha van hozzáférésed egy nyelvi modellhez, add meg neki rendszerpromptként a forgatókönyvet, és teszteld. A `chatbot-forgatokonyv` skill segít a rendszerprompt összeállításában.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok
 

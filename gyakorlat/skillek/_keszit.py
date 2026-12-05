@@ -333,6 +333,76 @@ skill("arculat-ellenorzes", "Vizuális és szintetikus média",
  {"akadalymentesseg.md": "# Akadálymentességi alapkövetelmények (WCAG 2.2)\n\n- Minden informatív képnek szöveges alternatívája van (1.1.1); díszítő képnél üres alt.\n- Előre rögzített videóhoz felirat (1.2.2).\n- Szöveg és háttér kontrasztja legalább 4,5:1 (1.4.3).\n- A linkszöveg önmagában értelmes (2.4.4).\n- Szöveget ne tegyünk képbe, ha elkerülhető (1.4.5).\n- Közösségi médiában: felirat minden videón, hashtag szavanként nagybetűvel (CamelCase), emoji mértékkel.\n",
   "arculati-alapszabalyok.md": "# Arculati alapszabályok (KITÖLTENDŐ)\n\nA szervezet arculati kézikönyvéből kivonatolt kötelező szabályok: logóváltozatok, védőzóna, minimális méret, színkódok, betűtípusok, egységmegnevezések, profilkép és borító szabályai, sablonok helye. A kivonatot az arculatért felelős személy hagyja jóvá.\n"})
 
+skill("arculati-kartya", "Vizuális és szintetikus média",
+ "Jóváhagyott témakártyából a szervezet arculati elemeivel (színek, betűk, szóvédjegy, elrendezés, kötelező feliratok) közösségi képkártyát készít SVG-ben, alt szöveggel és ellenőrző listával. Példa arra, hogyan épülnek be az arculati elemek egy skillbe. Használd közösségi kártya, posztkép, „arculatos grafika”, eseménykártya kéréseknél.",
+ """
+ # Arculati kártya
+
+ ## Lépések
+ 1. Olvasd be a references/arculat.md fájlt: színek (hexkód), betűk, szóvédjegy, védőzóna, tiltások.
+    Ha a fájl KITÖLTENDŐ állapotú, állj meg, és kérd a szervezet jóváhagyott arculati kivonatát.
+ 2. Olvasd be a references/elrendezesek.md fájlt, és válaszd ki a csatornához illő formátumot
+    (például 1080 × 1350 Instagram-bejegyzés, 1080 × 1920 történet, 1200 × 630 megosztási kép).
+ 3. A témakártyából legfeljebb három szövegelem: főcím (legfeljebb 6 szó), alcím vagy dátum,
+    cselekvésre hívás. Szöveget csak a témakártyából vegyél.
+ 4. Készítsd el az SVG-t kizárólag az arculati színekkel és betűkkel; a szóvédjegyet a védőzónával
+    együtt a kijelölt helyre tedd. Fotót vagy gépi képet csak akkor használj, ha a felhasználó adja,
+    és ilyenkor tedd ki a kötelező jelölést (references/arculat.md).
+ 5. Ellenőrizd: minden szöveg-háttér pár kontrasztja legalább 4,5:1 (nagy címnél 3:1); a betűméret
+    a csatorna minimuma felett van; nincs tiltott elem.
+ 6. Kimenet: az SVG kód; alt szöveg (legfeljebb 125 karakter); ellenőrző lista (szín, betű,
+    szóvédjegy, kontraszt, jelölés: rendben / eltérés).
+
+ ## Szabályok
+ - Új arculati elemet (színt, betűt, logóváltozatot) nem találsz ki; ami nincs a referenciában, az nem kerül a képre.
+ - A szervezet hivatalos logóját nem rajzolod újra: ha a referencia logófájlt jelöl meg, helyőrzőt teszel a helyére.
+ - A kártya vázlat; közzététel előtt az `arculat-ellenorzes` skill és ember ellenőrzi.
+ """,
+ {"arculat.md": """# Arculati kivonat – MINTA: Fényudvar Fesztivál (kitalált szervezet)
+
+Ez a fájl példa: így néz ki egy kitöltött arculati kivonat. Saját szervezetnél cseréld a szervezet
+arculati kézikönyvéből kivonatolt, jóváhagyott adatokra.
+
+## Színek
+| Név | Hexkód | Használat |
+|:--|:--|:--|
+| éjkék | #1F2A55 | fő háttér, szöveg világos háttéren |
+| fénysárga | #F6C445 | kiemelés, cselekvésre hívás háttere |
+| korall | #E8604C | másodlagos kiemelés, legfeljebb a felület 15%-a |
+| krém | #FFF6E5 | világos háttér, szöveg éjkék háttéren |
+
+Engedélyezett szöveg–háttér párok: krém az éjkéken; éjkék a krémen; éjkék a fénysárgán.
+Tilos: korall szöveg éjkék háttéren (kontraszt túl kicsi), fénysárga szöveg krém háttéren.
+
+## Betűk
+- Cím: Raleway ExtraBold (800), csupa kisbetű nem megengedett; legalább 64 px egy 1080 px széles kártyán.
+- Szöveg: IBM Plex Sans Regular és SemiBold, legalább 32 px.
+
+## Szóvédjegy
+- A „FÉNYUDVAR” felirat Raleway Black (900), betűköz +8%, mindig a bal felső sarokban.
+- Védőzóna: a felirat magasságának fele minden irányban. Minimális szélesség: 280 px.
+- Tilos: torzítás, árnyék, színátmenet, elforgatás.
+
+## Grafikai elem
+- „Fénycsík”: egyetlen, 12°-ban emelkedő fénysárga sáv a kártya alsó harmadában.
+
+## Kötelező feliratok
+- Gépi segítséggel készült kép esetén a kép alsó sarkában: „Illusztráció – gépi segítséggel”.
+- Esemény esetén mindig: dátum és helyszín.
+
+## Tiltások
+- Fotórealisztikus gépi ember- vagy tömegkép (a közönség valódi fotónak hihetné).
+- Valós fellépő gépi úton készített képe.
+""",
+  "elrendezesek.md": """# Elrendezések
+
+| Formátum | Méret (px) | Margó | Szóvédjegy | Főcím | Cselekvésre hívás |
+|:--|:--|:--|:--|:--|:--|
+| Instagram-bejegyzés | 1080 × 1350 | 72 | bal felső | középen balra zárva | alul, fénysárga sávban |
+| Instagram-történet | 1080 × 1920 | 96 | bal felső | felső harmad | alsó harmad, a felületi elemek fölött |
+| Megosztási kép (honlap, Facebook) | 1200 × 630 | 60 | bal felső | bal oldali kétharmad | jobb alsó sarok |
+"""})
+
 skill("vizualis-kritika", "Vizuális és szintetikus média",
  "Gépi vagy gépi segítséggel készült képet értékel öt szempont szerint (minőség és hibák, arculat, hitelesség, jogi kockázat, akadálymentesség és sokszínűség), és javaslatot tesz a jelölésre és az alt szövegre. Használd képkritika, generált kép ellenőrzése, „mehet-e ki ez a kép” kéréseknél.",
  """
@@ -472,6 +542,39 @@ skill("etikai-audit", "Felelősség",
  """)
 
 # ---------------------------------------------------------------- 8. Mérés és elemzés
+skill("mediafigyeles", "Mérés és elemzés",
+ "Egy szervezet adott időszakának (jellemzően az előző hétnek) sajtó- és online megjelenéseit gyűjti a megadott forrásokból, szűri, értékeli (hangvétel, relevancia, stratégiai illeszkedés, kockázat), és a szervezet sablonja szerint heti médiafigyelő összefoglalót készít. Használd médiafigyelés, heti sajtófigyelő, „mi jelent meg rólunk”, sajtóvisszhang heti összesítése kéréseknél.",
+ """
+ # Heti médiafigyelés
+
+ ## Lépések
+ 1. Időszak: ha nincs megadva, az előző hét hétfő 00:00-tól vasárnap 24:00-ig.
+ 2. Gyűjtés a references/forrasok.md szerint: hírkereső a kulcsszavakkal, majd a felsorolt regionális
+    és szakmai oldalak. Minden tételt a forrásoldalon nyiss meg és ellenőrizz; korábbi vagy más
+    által készített médiaszemléből tételt nem veszel át.
+ 3. Szűrés a references/szuresi-szabalyok.md szerint (érdemi szereplés a cikk törzsében; névegyezés;
+    korábbi affiliáció; aggregátor-átvétel; fizetett megjelenés külön).
+ 4. Értékelés tételenként a references/ertekeles.md skáláival: hangvétel (−2…+2), relevancia (1–5),
+    illeszkedés a stratégiai pillérekhez (references/pillerek.md), kockázat (valószínűség × hatás),
+    egy mondatos megjegyzés a kommunikációs teendőről.
+ 5. Saját csatornák visszhangja: a szervezet saját híreinek listájából jelöld, melyiknek nem volt
+    sajtóvisszhangja; gyűjtsd ki a következő két-négy hét közelgő alkalmait.
+ 6. Kimenet a references/sablon.md szerkezetében, a references/dokumentum-arculat.md szerint formázva.
+    Az összesítő számokat (tételszám, átlagos hangvétel) kódban számold.
+
+ ## Szabályok
+ - A szöveg saját összefoglaló: idézet forrásonként legfeljebb egy, 15 szónál rövidebb.
+ - Ha egy forrás nem érhető el (fizetőfal, robotellenőrzés), nem kerülöd meg: a módszertani
+   megjegyzésben jelzed a korlátot.
+ - Személyről csak a szervezettel összefüggő szerepében írsz.
+ """,
+ {"forrasok.md": "# Források és kulcsszavak (KITÖLTENDŐ)\n\nKulcsszavak: a szervezet neve minden ragozott és idegen nyelvű alakban; vezetők és ismert szakértők neve (csak nyilvános szerepükben); fő programok neve.\nHírkereső: például Bing Hírek az időszakra szűrve.\nRegionális és szakmai oldalak listája, mindegyiknél: cím, a cikklista oldala, megjegyzés (például archívum, oldaltérkép).\nA szervezet saját hírei: a hírek oldalának címe.\n",
+  "szuresi-szabalyok.md": "# Szűrési szabályok\n\n- Csak az a tétel kerül be, ahol a szervezet vagy jelenlegi szerepében szereplő munkatársa a cikk törzsében érdemben szerepel.\n- Kimarad: oldalsávban, ajánlóban megjelenő említés; névegyezés más szervezettel; olyan személy, aki ma már más szerepben nyilatkozik.\n- Aggregátor-átvétel nem külön tétel: az eredetinél „átvette: …” megjegyzés.\n- Fizetett (PR, hirdetés) megjelenés külön szakaszba kerül.\n",
+  "ertekeles.md": "# Értékelési skálák\n\nHangvétel a szervezet szempontjából: −2 erősen negatív, −1 negatív, 0 semleges, +1 pozitív, +2 erősen pozitív.\nRelevancia: 5 a szervezet a fő téma; 4 a szervezet programja áll a középpontban; 3 érdemi szereplő több közül; 2 a szervezethez kötődő személy, megnevezett szereppel; 1 futólagos említés.\nKockázat: valószínűség 1–3 × hatás 1–3; típus: reputációs, szabályozási, információs pontosság, egyéb. 1–2 alacsony, 3–4 közepes, 6–9 magas. Ha nincs: „Nem azonosítható kockázat.”\n",
+  "pillerek.md": "# Stratégiai pillérek (KITÖLTENDŐ)\n\nA szervezet jóváhagyott stratégiájának 4–7 pillére, mindegyikhez egy mondatos leírás. Az illeszkedés fokozata: erős, közepes, gyenge.\n",
+  "sablon.md": "# A heti médiafigyelő szerkezete\n\n1. Fejléc: cím, időszak, készítés dátuma.\n2. Összegzés: tételszám, átlagos hangvétel, 4–5 fő megállapítás, 3–5 javasolt lépés.\n3. Megjelenések szakaszonként (a szervezet hírei; munkatársak és szakértők; hallgatói, közösségi élet; fizetett megjelenés). Tételenként: forrás, dátum, elérés típusa, cím, rövid saját összefoglaló, hangvétel, relevancia, pillér, kockázat, megjegyzés, link.\n4. Saját hírek sajtóvisszhang nélkül.\n5. Közelgő alkalmak.\n6. Módszertani megjegyzés: források, korlátok.\n",
+  "dokumentum-arculat.md": "# A dokumentum arculata (KITÖLTENDŐ)\n\nBetűk, színek, fejléc és lábléc, logó helye (fájlra hivatkozva), táblázatstílus. Ha a szervezetnek van jóváhagyott dokumentumsablonja (.docx), a skill azt tölti ki, és nem formáz kézzel.\n"})
+
 skill("sajtovisszhang-elemzes", "Mérés és elemzés",
  "Sajtómegjelenésekből hangvétel- és témaelemzést végez kódolási útmutató alapján, egyenkénti besorolással, a számolást kódban, és a kézi mintán mért egyezéssel (Cohen-féle kappa) együtt riportot készít. Használd sajtóvisszhang, médiaelemzés, hangulatelemzés, médiajelentés kéréseknél.",
  """

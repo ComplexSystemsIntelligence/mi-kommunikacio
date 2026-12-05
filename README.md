@@ -104,7 +104,7 @@ gyakorlat/                 a gyakorlati útmutató
   laborok/, muhely/, utmutatok/, projektek/
   alkalmazasok/src/        a böngészős alkalmazások forrása (az epit.py fűzi önálló HTML-fájllá)
   notebookok/              a Colab-notebookok (a _keszit.py állítja elő és futtatja le)
-  skillek/                 a 27 skill forrása és ZIP-csomagjai (a _keszit.py állítja elő)
+  skillek/                 a 29 skill forrása és ZIP-csomagjai (a _keszit.py állítja elő)
 oktatas/                   órai anyagok: kérdésbankok, tesztek, diasor-generátor, PE-diasablon
 _shared/                   közös arculat (LaTeX, SCSS, EPUB), szűrők, szkriptek, betűk, irodalomjegyzék
 landing/index.html         a webhely nyitóoldala

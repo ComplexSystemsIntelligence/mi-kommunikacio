@@ -11,7 +11,7 @@ A fejezet végére képes leszel
 
 A gyakorlatok önmagukban is elvégezhetők, de akkor adnak igazán valódi tapasztalatot, ha egy működő szerkesztőség munkájaként végezzük őket. Ez a fejezet egy **képzelt gyakorló szerkesztőséget** ír le, amelyben a hallgatók a félév során dolgoznak. A szerkesztőség három megbízónak dolgozik: a könyv három futó esetének szervezeteinek. A Pannon Egyetem (A) kommunikációját itt csak nyilvánosan is látható jellemzői alapján modellezzük; a valódi egyetemi médiaszerkesztőség munkáját a [nyílt esettanulmány](projektek/esettanulmany.qmd) mutatja be. A Fényudvar Fesztivál (B) és a Kovászház (C) kitalált szervezet.
 
-A fejezet először a szerepeket és a csatornákat írja le, utána a heti ritmust és egy megbízás útját, végül azt, hogy a tizenhat gyakorlat melyik megbízáshoz tartozik, és hol kerül sorra a skillkönyvtár mind a huszonhét skillje.
+A fejezet először a szerepeket és a csatornákat írja le, utána a heti ritmust, a heti médiafigyelést és egy megbízás útját. Megmutatja, hogyan épül be egy szervezet arculata egy skillbe, végigkövet egy kidolgozott megbízást, végül azt, hogy a tizenhat gyakorlat melyik megbízáshoz tartozik, és hol kerül sorra a skillkönyvtár mind a huszonkilenc skillje.
 
 ## Szerepek
 
@@ -84,7 +84,7 @@ A szerkesztőség hetente egyszer ül össze, a tanórán. Az ülést gépi elő
 
 | Ülésrész | Kérdés | Gépi előkészítés |
 |:--|:--|:--|
-| Visszanézés | Mi jelent meg, mi működött? | `ketheti-riport`, `kampanyriport` |
+| Visszanézés | Mi jelent meg, mi működött? Mit írt rólunk a sajtó? | `mediafigyeles`, `ketheti-riport`, `kampanyriport` |
 | Beérkezett témák | Mi a lényeg, kinek szól? | `temakartya`, `orszagos-szog` |
 | Csatornák | Melyik csatornán, milyen formában? | `csatornara-szabas`, `youtube-metaadat` |
 | Gyártás | Ki készíti, mire van szükség? | `gyartasi-brief` |
@@ -101,6 +101,41 @@ Csatolva: az elmúlt hét közzétett tartalmainak listája csatornánként; a b
 Készíts egyoldalas előkészítő anyagot a hat ülésrész szerint. Minden megbízónál jelöld: mi jelent meg, mi maradt el, mely témából hiányzik témakártya, melyik csatornán nincs tartalom a következő két hétben, és van-e jelölést vagy jogi egyeztetést igénylő tétel. Ne javasolj közzétételt; ahol adat hiányzik: [HIÁNYZIK: …].
 :::
 
+## Heti médiafigyelés
+
+A heti ülés visszanézése a médiafigyeléssel kezdődik: mit írt a sajtó és az online média a megbízókról az elmúlt héten? A médiafigyelés nem kattintásszámlálás, hanem a szervezet nyilvános képének heti mérése, ezért ugyanazokkal a skálákkal és ugyanabban a szerkezetben kell készülnie minden héten ([-@fig-mediafigyeles]. ábra). A `mediafigyeles` skill egy valódi egyetemi heti médiafigyelő munkamódszerének általánosított változata: forrásokat, szűrési szabályokat, értékelési skálákat és a kimenet sablonját a `references/` mappa rögzíti, így a szerkesztőség bármelyik tagja ugyanazt a minőséget állítja elő.
+
+![A heti médiafigyelés folyamata. Minden tétel a forrásoldalon ellenőrzött; a szűrés kiszórja a névegyezéseket és az átvételeket; az értékelés skálái hétről hétre azonosak. A sajtóvisszhang nélkül maradt saját hírek a következő heti ülésen új sajtóajánlathoz vezethetnek.](abrak/gen/mediafigyeles.svg){#fig-mediafigyeles width=100%}
+
+A médiafigyelés három ponton kapcsolódik a szerkesztőség munkájához. A visszanézésen a mérésfelelős bemutatja a hét legfontosabb megjelenéseit és a közepes vagy magas kockázatú tételeket. A „saját hírek visszhang nélkül” lista a beérkezett témák közé kerül: ezekből az `orszagos-szog` skill sajtóajánlatot készíthet. Negyedévente pedig a heti tételekből validált sajtóvisszhang-elemzés készül ([15. gyakorlat](laborok/15-sajtovisszhang.qmd)), kézzel kódolt mintával.
+
+::: {.prompt title="Mintaprompt: heti médiafigyelő"}
+Használd a mediafigyeles skillt. Szervezet: Pannon Egyetem. Időszak: az előző hét hétfőtől vasárnapig. A források és kulcsszavak a references/forrasok.md fájlban vannak. Minden tételt a forrásoldalon ellenőrizz, a szűrési szabályokat alkalmazd, és a sablon szerint készítsd el az összefoglalót. Ha egy forrás nem érhető el, ne kerüld meg: írd a módszertani megjegyzésbe. A számokat kódban számold.
+:::
+
+## Arculat a skillben
+
+A skillek akkor adnak egységes eredményt, ha a szervezet jóváhagyott anyagaira épülnek. Ennek legkézzelfoghatóbb példája az arculat. Ha a színek hexkódja, a betűk, a szóvédjegy helye és védőzónája, a kötelező feliratok és a tiltások egy `references/arculat.md` fájlban vannak, akkor a gép nem „találja ki” az arculatot, hanem alkalmazza, és a kimenetet ugyanezen szabályok szerint ellenőrizni is lehet ([-@fig-arculati-kartya]. ábra).
+
+![Arculati elemek egy skillben. A kitöltött arculati kivonat (itt a kitalált Fényudvar Fesztiválé) színeket, betűket, szóvédjegyet és kötelező feliratokat rögzít; az `arculati-kartya` skill ezekből és a témakártyából készít közösségi képkártyát, alt szöveggel és ellenőrző listával. Az ellenőrzést az `arculat-ellenorzes` skill és ember végzi.](abrak/gen/arculati-kartya.svg){#fig-arculati-kartya width=100%}
+
+Három tanulság érvényes minden szervezetre:
+
+- **Az arculati kivonat jóváhagyott dokumentum.** A skillbe kerülő színeket és szabályokat az arculatért felelős személy hagyja jóvá; a skill gazdája csak a jóváhagyott változatot teszi be.
+- **A tiltás ugyanolyan fontos, mint a szabály.** Az engedélyezett és tiltott szöveg–háttér párok (például a korall szöveg az éjkék háttéren 4,1:1 kontraszttal nem megengedett) teszik ellenőrizhetővé a kimenetet.
+- **Ugyanaz a kivonat több skillt táplál.** Az `arculati-kartya` létrehoz, az `arculat-ellenorzes` ellenőriz, a `mediafigyeles` és a `ketheti-riport` a dokumentum arculatát használja. Ha az arculat változik, egy helyen kell frissíteni.
+
+## Egy kidolgozott megbízás: a fesztivál nyári bejelentése
+
+Hogyan néz ki mindez egyetlen megbízásban? A Fényudvar Fesztivál (B) kapcsolattartója a heti ülésen jelzi: a fesztivál két hónap múlva kezdődik, a fellépők listája végleges, a jegyértékesítés indul.
+
+1. **Témakártya.** A kapcsolattartó a megbízó levelezéséből a `temakartya` skillel kitölti a kártyát; a nyitott kérdéseket (pontos kezdési időpont, akadálymentes bejárat) visszaküldi a megbízónak.
+2. **Döntés az ülésen.** A főszerkesztő jóváhagyja a témát. A csatornafelelős a csatornatérkép alapján három csatornát választ: Instagram, Facebook-esemény, hírlevél.
+3. **Gyártás.** Az `arculati-kartya` skill elkészíti az Instagram-kártyát, a `csatornara-szabas` skill a három szövegváltozatot. A fellépők fotói a megbízótól érkeznek; gépi emberkép a tiltások miatt nem készül.
+4. **Ellenőrzés.** Az `arculat-ellenorzes` skill eltéréslistát ad (a hírlevél fejlécében rossz a szóvédjegy helye), az etikai felelős ellenőrzi, kell-e jelölés, a `perszona-proba` skill a helyi család perszóna szemével olvassa a szöveget.
+5. **Jóváhagyás és közzététel.** A megbízó jóváhagyja; a csatornafelelős ütemezi a közzétételt.
+6. **Mérés.** Két hét múlva a `ketheti-riport` a jegyeladást és a hírlevél-kattintást mutatja; a `mediafigyeles` a helyi sajtó átvételét. A tanulság (a hírlevélből több jegy fogyott, mint az Instagramról) a következő heti ülésre kerül.
+
 ## A gyakorlatok mint megbízások
 
 Minden gyakorlat elején egy **szerkesztőségi megbízás** áll: megbízó, csatorna, leadandó és a használt skillek. A táblázat a teljes félévet mutatja.
@@ -113,7 +148,7 @@ Minden gyakorlat elején egy **szerkesztőségi megbízás** áll: megbízó, cs
 | [4.](laborok/04-informacioigeny.qmd) Információigény | B | Facebook-esemény, jegyoldal | információigény-térkép | `informacioigeny-terkep` |
 | [5.](laborok/05-mi-erettseg.qmd) MI-érettség | C | minden csatorna | érettségi diagnózis, felületaudit | `mi-erettseg-diagnozis`, `media-audit` |
 | [6.](laborok/06-perszonak.qmd) Perszónák | A | Instagram, TikTok, Facebook | perszóna-kártya, perszóna-próba | `perszona-karbantartas`, `perszona-proba` |
-| [7.](laborok/07-vizualis.qmd) Vizuális alkotás | B | plakát, Instagram | képkritika, arculati ellenőrzés, gyártási brief | `vizualis-kritika`, `arculat-ellenorzes`, `gyartasi-brief` |
+| [7.](laborok/07-vizualis.qmd) Vizuális alkotás | B | plakát, Instagram | képkritika, arculati kártya, arculati ellenőrzés, gyártási brief | `vizualis-kritika`, `arculati-kartya`, `arculat-ellenorzes`, `gyartasi-brief` |
 | [8.](laborok/08-promptepites.qmd) Promptépítés | A, B, C | több csatorna | három változat, csatornaváltozatok | `prompt-epito`, `temakartya`, `csatornara-szabas` |
 | [9.](laborok/09-deepfake.qmd) Deepfake | B, A | sajtó, YouTube | válságeljárás, jelölési döntés, videó-metaadat | `szintetikus-media-jeloles`, `youtube-metaadat` |
 | [10.](laborok/10-chatbot.qmd) Chatbot | A, C | chatbot, cégprofil | forgatókönyv, válaszjavaslatok | `chatbot-forgatokonyv`, `kozossegkezeles` |
@@ -121,12 +156,12 @@ Minden gyakorlat elején egy **szerkesztőségi megbízás** áll: megbízó, cs
 | [12.](laborok/12-bevonas.qmd) Bevonás | B, A | önkéntes csoport, munkatársi hírlevél | bevonódási terv, hírlevélszám | `bevonodasi-terv`, `munkatarsi-hirlevel` |
 | [13.](laborok/13-agensek.qmd) Ágensek | A | a szerkesztőség maga | átadási terv, felügyeleti feljegyzés | `agens-atadasi-terv` |
 | [14.](laborok/14-etikai-audit.qmd) Etikai audit | B | programajánló | audit-jelentés | `etikai-audit` |
-| [15.](laborok/15-sajtovisszhang.qmd) Sajtóvisszhang | A | sajtó | sajtóvisszhang-riport, sajtóajánlat | `sajtovisszhang-elemzes`, `orszagos-szog` |
+| [15.](laborok/15-sajtovisszhang.qmd) Sajtóvisszhang és médiafigyelés | A | sajtó | heti médiafigyelő, sajtóvisszhang-riport, sajtóajánlat | `mediafigyeles`, `sajtovisszhang-elemzes`, `orszagos-szog` |
 | [16.](laborok/16-kpi-ab-teszt.qmd) KPI és A/B-teszt | C, B | hírlevél, jegyoldal | KPI-rendszer, tesztkiértékelés, riport | `kampanyriport`, `ketheti-riport` |
 
 : A gyakorlatok mint szerkesztőségi megbízások {#tbl-megbizasok}
 
-Így a félév végére **a skillkönyvtár mind a huszonhét skillje legalább egyszer sorra kerül**, mindegyik valódi megbízásban, ellenőrizhető leadandóval. A záróprojektben ([záróprojekt](projektek/zaroprojekt.qmd)) a csapat egy választott szervezetnek maga állítja össze a szerkesztőség csatornatérképét, heti ritmusát és skillkészletét.
+Így a félév végére **a skillkönyvtár mind a huszonkilenc skillje legalább egyszer sorra kerül**, mindegyik valódi megbízásban, ellenőrizhető leadandóval. A záróprojektben ([záróprojekt](projektek/zaroprojekt.qmd)) a csapat egy választott szervezetnek maga állítja össze a szerkesztőség csatornatérképét, heti ritmusát és skillkészletét.
 
 ::: {.hiba title="A szerkesztőség, amely csak gyárt"}
 A gépi segítséggel könnyű sok tartalmat előállítani, és egy gyakorló szerkesztőség könnyen „posztgyárrá” válik. Ezt a heti visszanézés akadályozza meg: minden ülés azzal kezdődik, hogy mi működött és mi nem, és a mérésfelelős legalább egy kimeneti mutatót is bemutat (jelentkezés, jegyvásárlás, előrendelés), nem csak elérést. Amit nem tudunk mérni, arról azt mondjuk ki, hogy nem tudjuk.

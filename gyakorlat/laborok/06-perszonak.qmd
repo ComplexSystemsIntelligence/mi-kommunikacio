@@ -32,6 +32,7 @@ A nagy nyelvi modellek meggyőzően tudnak „perszónaként” beszélni. A kut
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Adatok.** Gyűjts adatot egy célcsoportról: nyilvános statisztika, kérdőív, a szervezet saját adatai, három-négy rövid interjú. Ha nincs saját adatod, használd a Pannon Egyetem (A eset) nyilvános felvételi adatait és egy rövid, csoporttársakkal felvett kérdőívet a továbbtanulási döntésről. Személyes adat nem kerülhet a gépbe.
 2. **Gépi javaslat.** Add át az anonimizált adatokat egy nyelvi modellnek, és kérj szegmens- és jellemzőjavaslatot, minden állításhoz forrásmegjelöléssel (lásd az első mintapromptot).
 3. **Kártya.** Töltsd ki a perszóna-kártyát az alkalmazásban. Minden mezőhöz adj forrást; amit az adat nem támaszt alá, az a „nyitott kérdések” közé kerül. Az alkalmazás figyelmeztet a forrás nélküli sorokra.
@@ -41,6 +42,7 @@ A nagy nyelvi modellek meggyőzően tudnak „perszónaként” beszélni. A kut
 ::: {.hiba title="A szintetikus válaszadó mint bizonyíték"}
 A perszónaként „megkérdezett” nyelvi modell válasza hipotézis, nem adat. Nem idézhető kutatási eredményként, és nem helyettesíti a valódi célcsoport megkérdezését – különösen kisebb, a tanítóadatokban alulreprezentált csoportoknál.
 :::
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

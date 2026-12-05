@@ -32,6 +32,7 @@ Egyre több ember nem a találati listát olvassa, hanem egy generatív kereső 
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Kérdéssor.** Válassz egy szervezetet (a Pannon Egyetem – A eset – vagy egy általad ismert intézmény, cég, egyesület). Írj nyolc kérdést, amelyet a célközönsége valószínűleg feltesz (például „Milyen mesterszakok vannak a Pannon Egyetemen?”, „Mennyibe kerül a kollégium?”, „Ki a rektor?”). Legyen köztük legalább két tényszerű, két összehasonlító és egy friss eseményre vonatkozó kérdés.
 2. **Felvétel.** Tedd fel a kérdéseket legalább két generatív asszisztensnek, lehetőleg kétszer, külön beszélgetésben. Minden választ rögzíts a naplóban: pontosság, teljesség, frissesség, forrásmegjelölés, hangnem.
 3. **Összesítés.** Az alkalmazás asszisztensenként összesít. Hol a legtöbb hiba? Van-e elavult adat, összekevert intézmény, kitalált tény?
@@ -41,6 +42,7 @@ Egyre több ember nem a találati listát olvassa, hanem egy generatív kereső 
 ::: {.hiba title="Egyszeri kérdezés"}
 A generatív válaszok kérdésenként, időpontonként és felhasználónként változnak. Egyetlen kérdés egyetlen válaszából nem lehet következtetni. Kérdezz többször, több asszisztenst, és dátumozd a felvételt – a napló értéke az ismétlésben van.
 :::
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok
 

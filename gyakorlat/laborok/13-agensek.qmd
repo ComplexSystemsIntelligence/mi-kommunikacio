@@ -32,11 +32,13 @@ Az ágens nemcsak szöveget ír, hanem cselekszik: keres, fájlt ment, e-mailt f
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Folyamat.** Válassz egy ismétlődő kommunikációs folyamatot, például a heti médiafigyelést, a havi hírlevél összeállítását, a rendezvény utáni beszámolót vagy a közösségi kommentek kezelését. Bontsd legalább nyolc lépésre.
 2. **Térkép.** Minden lépést értékelj kockázat (mi történik, ha hibázik a gép) és szabályozottság (mennyire egyértelmű, mit kell tenni) szerint, és helyezd el a térképen. Az alkalmazás javaslatot tesz a felügyeleti szintre.
 3. **Felülbírálás.** Hol nem értesz egyet a javaslattal? Indokold. Különösen figyelj azokra a lépésekre, amelyek a nyilvánosság felé irányulnak vagy személyes adatot érintenek.
 4. **Jogosultságok.** Írd le, milyen eszközökhöz és adatokhoz fér hozzá az ágens, és miért éppen ezekhez (a legkisebb szükséges jogosultság elve). Mit tilos megtennie?
 5. **Felügyeleti feljegyzés.** Az alkalmazás vázlatából készíts egyoldalas feljegyzést: cél, eszközök és jogosultságok, felügyeleti szintek, kockázatok, naplózás, leállítás és felülvizsgálat. Az `agens-atadasi-terv` skill ugyanezt a szerkezetet követi. A PE Médiaszerkesztőség [nyílt esettanulmánya](../projektek/esettanulmany.qmd) mutat egy működő példát ütemezett, emberi jóváhagyással záruló feladatokra.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok
 

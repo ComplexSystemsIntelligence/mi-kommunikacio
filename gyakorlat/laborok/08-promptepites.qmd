@@ -34,12 +34,14 @@ A promptépítő az összetevőkből összeállítja a promptot, a Grice-ellenő
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Téma.** Válassz egy valós kommunikációs feladatot: például a Pannon Egyetem (A eset) egy kutatási eredményéről szóló hír, a Kovászház (C eset) válasza egy panaszra, vagy a Fényudvar (B eset) programváltozásának bejelentése. Gyűjtsd össze a tényanyagot.
 2. **Első változat: önálló.** Írd meg a szöveget gép nélkül, legfeljebb 30 perc alatt.
 3. **Második változat: gépi szerkesztés.** Add át a saját szövegedet egy nyelvi modellnek egyszerű kéréssel („javítsd”, „tedd gördülékenyebbé”), és fogadd el a javaslatait.
 4. **Harmadik változat: promptmérnöki.** Építs a promptépítővel teljes promptot (szerep, feladat, közönség, háttéranyag, minta, forma, korlátozások, hiányjelzés, önellenőrzés), és készíts vele új változatot, legalább egy iterációval.
 5. **Összevetés.** Hasonlítsd össze a három változatot a négy ellenőrzési réteg szerint (tény, hang, cél, kockázat). Melyik szövegben van tévedés vagy kitalált részlet? Melyik őrizte meg leginkább a hangodat (használd a [hangösszevetőt](02-hangorzes.qmd))? Mennyi idő ment el összesen, az ellenőrzéssel együtt?
 6. **Csatornára szabás.** A legjobb változatot alakítsd át két másik csatornára (például Instagram-felirat és hírlevélblokk). A `csatornara-szabas` skill csatornaszabályok szerint dolgozik.
+7. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

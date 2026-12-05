@@ -32,11 +32,13 @@ Az MI-projektek többsége nem az algoritmuson bukik el, hanem azon, hogy nem vi
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Gyűjtés.** Válassz szervezetet: a Fényudvar Fesztivált (B eset), a Kovászházat (C eset) vagy egy valódi szervezetet. Gyűjts össze legalább tizenkét kérdést, amelyre a kommunikációs csapatnak választ kellene kapnia (például „Melyik csatornáról érkeznek a jegyvásárlók?”, „Miért esett vissza a hírlevél megnyitási aránya?”). Ha csoportban dolgoztok, mindenki külön írjon, és csak utána vessétek össze.
 2. **Rendezés.** Vidd fel a kérdéseket a térképre. Mindegyiknél add meg a típust (operatív vagy kutatási) és a szintet (leíró, magyarázó, előrejelző, javasló).
 3. **Döntéshez kötés.** Minden kérdéshez írd oda, milyen döntés függ tőle. Amelyik mögött nincs döntés, azt jelöld – ezek az „érdekes, de nem fontos” kérdések. Az alkalmazás ellenőrző panele figyelmeztet a hiányos sorokra.
 4. **Adat és módszer.** Rendelj adatforrást, módszert és eszközt a kérdésekhez. Hol elég egy táblázat, és hol indokolt gépi tanulás vagy nyelvi modell?
 5. **CRISP-DM.** A legfontosabb kérdést vidd végig a hat szakaszon (üzleti megértés, adatmegértés, adatelőkészítés, modellezés, értékelés, bevezetés). Szakaszonként egy-két mondat elég, de legyen benne a siker mérőszáma és a visszacsatolás.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

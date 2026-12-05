@@ -1,0 +1,34 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\definecolor{fEj}{HTML}{1F2A55}\definecolor{fSarga}{HTML}{F6C445}
+\definecolor{fKorall}{HTML}{E8604C}\definecolor{fKrem}{HTML}{FFF6E5}
+\newfontfamily\fuBlack{Raleway Black}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% 1. arculati kivonat
+\node[font=\cimbetu\small, text=peSotet, anchor=west] at (0,5.4) {1. arculati kivonat};
+\node[font=\ttfamily\scriptsize, text=peSzurke, anchor=west] at (0,5.0) {references/arculat.md};
+\draw[peSzurke, rounded corners=3pt, line width=0.8pt] (0,-1.6) rectangle (4.6,4.7);
+\foreach \i/\c/\n/\h in {0/fEj/éjkék/1F2A55,1/fSarga/fénysárga/F6C445,2/fKorall/korall/E8604C,3/fKrem/krém/FFF6E5}{
+  \fill[\c, draw=peSzurke!60] (0.3,4.1-\i*0.75) rectangle (0.95,3.6-\i*0.75);
+  \node[font=\scriptsize, anchor=west] at (1.1,3.85-\i*0.75) {\n\ \texttt{\#\h}};}
+\node[font=\scriptsize, anchor=west, align=left, text width=42mm] at (0.25,0.2) {betű: Raleway 800 / IBM Plex Sans\\szóvédjegy: bal felső sarok,\\védőzóna: fél betűmagasság\\fénycsík: 12°, alsó harmad\\kontraszt: legalább 4,5:1\\gépi képnél kötelező felirat};
+% 2. skill
+\node[font=\cimbetu\small, text=peSotet, anchor=west] at (5.6,5.4) {2. skill};
+\node[kiemeltdoboz=36mm, minimum height=30mm, font=\footnotesize] (s) at (7.5,1.6) {\textbf{arculati-kartya}\\[3pt]témakártya $\rightarrow$\\csak engedélyezett\\színek és betűk $\rightarrow$\\SVG + alt szöveg +\\ellenőrző lista};
+\draw[nyil, line width=1.3pt] (4.7,1.6) -- (s.west);
+% 3. kártya (1080x1350 arány: 4.0 x 5.0)
+\node[font=\cimbetu\small, text=peSotet, anchor=west] at (10.6,5.4) {3. kártya (Instagram, 1080 × 1350)};
+\begin{scope}[shift={(10.8,-0.4)}]
+\fill[fEj] (0,0) rectangle (4,5);
+\fill[fSarga] (0,0.55) -- (4,1.40) -- (4,1.95) -- (0,1.10) -- cycle;
+\node[font=\fuBlack\footnotesize, text=fKrem, anchor=north west] at (0.3,4.75) {F\,É\,N\,Y\,U\,D\,V\,A\,R};
+\node[font=\cimbetu\Large, text=fKrem, anchor=west, align=left] at (0.3,3.25) {Két nap\\fény és zene};
+\node[font=\sffamily\scriptsize, text=fKrem, anchor=west, align=left] at (0.3,2.2) {július 17–18. · Várkert};
+\fill[fSarga] (0.3,0.15) rectangle (2.6,0.5);
+\node[font=\sffamily\bfseries\scriptsize, text=fEj] at (1.45,0.33) {jegyek a honlapon};
+\end{scope}
+\draw[nyil, line width=1.3pt] (s.east) -- (10.7,1.6);
+\node[font=\scriptsize, text=peSotet, anchor=north west, text width=52mm, align=left] at (10.8,-0.55) {alt: „A Fényudvar Fesztivál kártyája: Két nap fény és zene, július 17–18., Várkert.”\\ellenőrzés: szín, betű, szóvédjegy, kontraszt 12,9:1 és 8,5:1 – rendben};
+\end{tikzpicture}
+\end{document}

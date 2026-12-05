@@ -34,11 +34,13 @@ Az alkalmazás a munkádat a böngésző helyi tárolójában megőrzi; az eredm
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Mintalánc.** Töltsd be a beépített példát (a Pannon Egyetem kutatási híre), és nézd meg a lánc képét. Hány lépésben van jelen gép? Hol szerkeszt, hol ír társszerzőként, hol szűr vagy foglal össze, és hol lép fel önálló szereplőként?
 2. **Saját lánc.** Válassz egy üzenetet, amellyel az elmúlt héten találkoztál, vagy amelyet te küldtél (hírlevél, poszt, egy hivatal e-mailje, egy chatbot válasza). Rögzítsd az alkalmazásban legalább hat lépését. Minden lépésnél add meg: ki vagy mi végzi, milyen szerepben, mi változik az üzeneten.
 3. **Kockázati pontok.** Jelöld meg azt a két lépést, ahol a gépi közreműködés a legnagyobb eséllyel torzíthatja az üzenetet (tartalom, hangnem, címzettkör). Az alkalmazás összegzése figyelmeztet a lánc tipikus gyenge pontjaira; vesd össze a saját ítéleteddel.
 4. **Beavatkozás.** Fogalmazz meg minden kockázati pontra egy konkrét beavatkozást (emberi ellenőrzés, jelölés, forrásmegjelölés, más eszköz), és írd le, mibe kerül.
 5. **Láthatatlan lépések.** Melyik lépésről nem tudhatja a címzett, hogy gép közreműködött benne? Mit jelent ez a bizalomra nézve? (A kézikönyv 1. fejezete szerint már a gépi közreműködés *gyanúja* is ronthatja a feladó megítélését.)
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

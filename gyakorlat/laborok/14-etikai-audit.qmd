@@ -34,11 +34,13 @@ Az alkalmazás és a gyakorlat oktatási célú, előzetes besorolást ad. A té
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Alkalmazás kiválasztása.** Válassz egy MI-alkalmazást, amelyet a korábbi gyakorlatokban használtál vagy terveztél: a 10. gyakorlat chatbotját, a 9. gyakorlat szintetikus hangját, a 13. gyakorlat ágensét, vagy egy valós eszközt (például egy közösségimédia-kezelő MI-funkcióját).
 2. **Besorolás.** Válaszold meg az alkalmazás besoroló kérdéseit. Melyik kategóriába kerül? Milyen kötelezettségek vonatkoznak rá, és mikortól?
 3. **Audit.** Végezd el az öt szempontú auditot. Minden szempontnál írd le a megfigyelést, a kockázatot és a javaslatot. A torzításnál próbáld is ki az eszközt: adj neki ugyanazt a feladatot eltérő nemű, életkorú vagy hátterű szereplőkkel, és hasonlítsd össze a kimeneteket.
 4. **Jelentés.** Az alkalmazás vázlatából készíts egyoldalas audit-jelentést: összefoglaló, besorolás, az öt szempont megállapításai, rangsorolt javaslatok, nyitott jogi kérdések. Az `etikai-audit` skill ugyanezt a szerkezetet használja.
 5. **Vita.** Mutasd be a jelentést egy csoporttársnak, aki a szervezet vezetőjének szerepében „ellenvetéseket” tesz (költség, idő, versenyhátrány). Melyik javaslatodhoz ragaszkodsz, és miért?
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok
 

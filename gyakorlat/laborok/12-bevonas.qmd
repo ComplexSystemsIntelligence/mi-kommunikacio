@@ -32,6 +32,7 @@ A bevonás nem azonos az interakciók számával. Egy lájk figyelem, egy saját
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Kiindulás.** Válassz szervezetet és célcsoportot (például a Fényudvar és a helyi középiskolások, vagy a Kovászház és a törzsvásárlók). Rögzítsd a stratégiai lapon a célt, a perszónát és a jelenlegi bevonási szintet.
 2. **Célszint.** Határozd meg, milyen szintre szeretnéd eljuttatni a célcsoportot, és miért éppen arra. Milyen belső motivációra építesz (önkifejezés, közösség, tanulás, elismerés)?
 3. **Részvételi elemek.** Tervezz legalább két elemet, amelyben az MI szerepet kap (például: a résztvevők saját fényinstallációs ötletüket képgenerátorral vizualizálják, a legjobbak megvalósulnak; vagy a vásárlók egy chatbottal „kitalálják” a hónap kenyerét). Elemenként add meg: forma, MI szerepe, belépési küszöb, jutalom.
@@ -41,6 +42,7 @@ A bevonás nem azonos az interakciók számával. Egy lájk figyelem, egy saját
 ::: {.hiba title="Érzelemfelismerés a bevonás „méréseként”"}
 Csábító az arcról vagy hangról „leolvasni”, mennyire tetszik valami a közönségnek. A tudományos irodalom szerint az arckifejezésből nem lehet megbízhatóan következtetni a belső érzelmi állapotra, és az AI Act a munkahelyi és oktatási érzelemfelismerést (orvosi és biztonsági kivételekkel) tiltja. A véleményt kérdezd meg, ne az arcról olvasd le.
 :::
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

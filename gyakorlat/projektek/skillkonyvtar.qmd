@@ -14,7 +14,7 @@ A **skill** egy ismétlődő munka leírt módszere: egy mappa, benne egy `SKILL
 
 ## A könyvtár
 
-A könyvtár 27 skillt tartalmaz. Tizenhárom a Pannon Egyetem Médiaszerkesztősége számára készült minta-skillek általánosított változata ([esettanulmány](esettanulmany.qmd)): a szervezetspecifikus tartalmak helyén **KITÖLTENDŐ** jelölésű referenciafájlok állnak. Tizennégy a gyakorlatokhoz készült új skill. Mindegyik ugyanazokat a közös szabályokat követi: forrásból dolgozik, a hiányt jelzi, nem publikál, személyes adatot nem kezel, és jelöli a bizonytalanságot.
+A könyvtár 29 skillt tartalmaz. Tizennégy a Pannon Egyetem Médiaszerkesztősége és médiafigyelője számára készült minta-skillek általánosított változata ([esettanulmány](esettanulmany.qmd)): a szervezetspecifikus tartalmak helyén **KITÖLTENDŐ** jelölésű referenciafájlok állnak. Tizenöt a gyakorlatokhoz készült új skill; ezek egyike, az `arculati-kartya`, kitöltött mintát is tartalmaz arra, hogyan épül be egy szervezet arculata a skillbe (a kitalált Fényudvar Fesztivál arculati kivonatával). Mindegyik ugyanazokat a közös szabályokat követi: forrásból dolgozik, a hiányt jelzi, nem publikál, személyes adatot nem kezel, és jelöli a bizonytalanságot.
 
 **Az összes skill egy csomagban:** [mi-kommunikacio-skillek.zip](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/skillek/zip/mi-kommunikacio-skillek.zip) · **Forrás:** [a tároló `gyakorlat/skillek` mappája](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/gyakorlat/skillek)
 
@@ -24,7 +24,7 @@ A könyvtár 27 skillt tartalmaz. Tizenhárom a Pannon Egyetem Médiaszerkesztő
 
 ## Hol gyakoroljuk az egyes skilleket?
 
-Mind a huszonhét skill legalább egy gyakorlatban, valódi szerkesztőségi megbízásban kerül sorra, mintapromptokkal és ellenőrizhető leadandóval. A teljes hozzárendelést [a gyakorló szerkesztőség](../szerkesztoseg.qmd) megbízási táblázata mutatja; egy megbízás útján a [-@fig-megbizas]. ábra jelöli, melyik munkafázist melyik skill gyorsítja.
+Mind a huszonkilenc skill legalább egy gyakorlatban, valódi szerkesztőségi megbízásban kerül sorra, mintapromptokkal és ellenőrizhető leadandóval. A teljes hozzárendelést [a gyakorló szerkesztőség](../szerkesztoseg.qmd) megbízási táblázata mutatja; egy megbízás útján a [-@fig-megbizas]. ábra jelöli, melyik munkafázist melyik skill gyorsítja.
 
 ## Telepítés
 

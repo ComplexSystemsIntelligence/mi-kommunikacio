@@ -34,11 +34,13 @@ Az alkalmazás a hét dimenziót (stratégia és cél; szervezet és felelőssé
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Mintaprofil.** Töltsd be a beépített példát (a Kovászház háromfős marketingcsapata, C eset). Melyik dimenzió lóg ki a profilból? Mi lehet a következménye?
 2. **Saját felmérés.** Válassz egy valódi csapatot (munkahely, diákszervezet, egyesület, egyetemi kommunikációs egység). Ha lehet, két-három taggal együtt töltsétek ki, mindenki előbb külön, azután közösen. Minden pontszámhoz írjatok bizonyítékot (dokumentum, gyakorlat, példa).
 3. **Eltérések.** Hol tértek el egymástól leginkább az egyéni értékelések? Mit mutat ez a csapat közös képéről?
 4. **Kiegyensúlyozatlanság.** Nevezd meg a profil két leggyengébb dimenzióját, és írd le, milyen kockázatot hordoz, ha az erős dimenziók tovább fejlődnek, a gyengék nem.
 5. **Következő lépések.** Fogalmazz meg legfeljebb három fejlesztési lépést. Mindegyik kapcsolódjon egy kommunikációs célhoz, legyen kicsi és érezhető, és legyen hozzá felelős és ellenőrzési mód. A `mi-erettseg-diagnozis` skill a profil alapján segít a javaslatok megfogalmazásában.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
 

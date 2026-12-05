@@ -13,8 +13,8 @@ A gyakorlat végére képes leszel
 
 ::: {.projekt title="Szerkesztőségi megbízás"}
 **Megbízó:** A – Pannon Egyetem · **Csatorna:** regionális és országos sajtó\
-**Leadandó:** validált sajtóvisszhang-riport és két sajtóajánlat-váz országos szöggel\
-**Szerepek:** adat- és mérésfelelős, megbízói kapcsolattartó · **Skill:** `sajtovisszhang-elemzes`, `orszagos-szog`\
+**Leadandó:** heti médiafigyelő, validált sajtóvisszhang-riport és két sajtóajánlat-váz országos szöggel\
+**Szerepek:** adat- és mérésfelelős, megbízói kapcsolattartó · **Skill:** `mediafigyeles`, `sajtovisszhang-elemzes`, `orszagos-szog`\
 **Nemzetközi minta a kézikönyvben:** [a Media Cloud nyílt médiaelemző platform](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html)
 
 A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
@@ -34,13 +34,21 @@ Az alkalmazás egy egyszerű magyar szótárral előzetes besorolást ad, elkés
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Korpusz.** Gyűjts 40–60 sajtómegjelenést vagy cikkrészletet egy szervezetről egy meghatározott időszakból (a Pannon Egyetemről nyilvános online hírportálokon bőven találsz). Rögzítsd a forrást és a dátumot; a szövegekből csak a szervezetre vonatkozó egy-két mondatot vedd át, és távolítsd el a magánszemélyek nevét.
 2. **Kódolási útmutató.** Írj fél oldalas útmutatót: mit jelent a pozitív, a negatív és a semleges hangvétel *a szervezetre nézve*; hogyan kezeled a vegyes és az idézett véleményeket. Adj mindegyikhez két példát.
 3. **Kézi kódolás.** Egy csoporttárssal függetlenül kódoljátok a korpusz felét. Számoljátok ki az egyezést az alkalmazásban; ahol eltértek, beszéljétek meg, és pontosítsátok az útmutatót.
 4. **Két gépi út.** Futtasd a szótáralapú besorolást, majd a kódolási útmutatóból készült promptot egy nyelvi modellben, és illeszd vissza a címkéket. Hasonlítsd össze mindkét gépi eredményt a kézi kódolással.
 5. **Riport.** Készíts egyoldalas riportot: időszak, források, módszer, a hangvétel megoszlása, a legfontosabb témák, a validálás eredménye, korlátok. A `sajtovisszhang-elemzes` skill ugyanezt a szerkezetet követi.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
+
+**`mediafigyeles`.** Mielőtt a hosszabb időszak sajtóvisszhangját elemeznéd, készíts egy heti médiafigyelőt a `mediafigyeles` skillel az egyetemről. Töltsd ki előbb a `references/forrasok.md` fájlt (kulcsszavak, regionális és szakmai oldalak), és ellenőrizd a tételek felét a forrásoldalon: mindegyik valóban az adott héten jelent meg, és a szervezet a cikk törzsében érdemben szerepel? Hány tételt kellett a szűrési szabályok szerint kiszórni, és miért? A heti médiafigyelő a gyakorló szerkesztőség visszanézésének első napirendi pontja.
+
+::: {.prompt title="Mintaprompt: mediafigyeles"}
+Használd a mediafigyeles skillt. Szervezet: Pannon Egyetem. Időszak: az előző hét hétfőtől vasárnapig. Forrásokat a references/forrasok.md szerint használj, minden tételt a forrásoldalon ellenőrizz, a szűrési szabályokat alkalmazd. Az összefoglaló a references/sablon.md szerkezetét kövesse; a tételszámot és az átlagos hangvételt kódban számold. Ha egy forrás nem érhető el, a módszertani megjegyzésben jelezd.
+:::
 
 **`orszagos-szog`.** A sajtóvisszhang-elemzés megmutatja, milyen témák jutnak el az országos sajtóig. Válassz ki öt friss egyetemi témát, és engedd át őket az orszagos-szog skill öt kérdéses hírérték-szűrőjén. A legerősebb kettőhöz készíts sajtóajánlat-vázat, és vesd össze az elemzés eredményével: azok a témák kerültek-e eddig a sajtóba, amelyek a szűrőn is átmennek?
 

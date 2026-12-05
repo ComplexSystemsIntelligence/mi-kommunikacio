@@ -60,7 +60,7 @@ A fejezetek önállóan is olvashatók. Néhány javasolt útvonal:
 
 ## A gyakorlati útmutató
 
-A kézikönyvhöz külön kötet tartozik: a [*Gyakorlati útmutató*](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/). Ebben minden fejezethez lépésenként vezetett feladat, böngészőben futó alkalmazás és mintapromptok tartoznak. Az útmutatóban található még adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutató a „vibe codinghoz” (programozás természetes nyelvű utasításokkal) és a marketinghez, projektbank, ötlettár, egy egyetemi médiaszerkesztőség esettanulmánya, valamint egy 27 skillből álló könyvtár. A kézikönyv szövegében a **Gyakorlat** feliratú dobozok jelzik, melyik feladat kapcsolódik az adott részhez. A fejezetekhez órai diasorok és önellenőrző tesztek is készültek; ezek a könyv webhelyének *Órai anyagok* oldalán érhetők el.
+A kézikönyvhöz külön kötet tartozik: a [*Gyakorlati útmutató*](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/). Ebben minden fejezethez lépésenként vezetett feladat, böngészőben futó alkalmazás és mintapromptok tartoznak. Az útmutatóban található még adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutató a „vibe codinghoz” (programozás természetes nyelvű utasításokkal) és a marketinghez, projektbank, ötlettár, egy egyetemi médiaszerkesztőség esettanulmánya, valamint egy 29 skillből álló könyvtár. A kézikönyv szövegében a **Gyakorlat** feliratú dobozok jelzik, melyik feladat kapcsolódik az adott részhez. A fejezetekhez órai diasorok és önellenőrző tesztek is készültek; ezek a könyv webhelyének *Órai anyagok* oldalán érhetők el.
 
 ## Jelölések és szóhasználat
 

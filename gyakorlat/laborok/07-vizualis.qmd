@@ -14,7 +14,7 @@ A gyakorlat végére képes leszel
 ::: {.projekt title="Szerkesztőségi megbízás"}
 **Megbízó:** B – Fényudvar Fesztivál · **Csatorna:** plakát, Instagram\
 **Leadandó:** gépi kulcsvizuál kritikája, arculati és akadálymentességi ellenőrzés, gyártási brief a végleges anyaghoz\
-**Szerepek:** csatornafelelős, etikai és jogi felelős · **Skill:** `vizualis-kritika`, `arculat-ellenorzes`, `gyartasi-brief`\
+**Szerepek:** csatornafelelős, etikai és jogi felelős · **Skill:** `vizualis-kritika`, `arculati-kartya`, `arculat-ellenorzes`, `gyartasi-brief`\
 **Nemzetközi minta a kézikönyvben:** [a Dove vállalása a gépi képek kerüléséről](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html)
 
 A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
@@ -32,13 +32,21 @@ A gépi kép valószínű kép, nem dokumentáció: azt mutatja, ami egy leírá
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Feladat kiválasztása.** Válassz egy valós vizuális feladatot: a Fényudvar Fesztivál (B eset) gyermekprogramjainak közösségi képe, a Kovászház (C eset) új kenyerének bejelentése, vagy egy egyetemi rendezvény meghívója.
 2. **Három változat.** (a) Készíts egy változatot saját fotóval vagy grafikával, egy sablonból. (b) Készíts egyet egy sablonalapú tervezőeszköz MI-funkciójával. (c) Készíts egyet képgenerátorral, a lenti promptsablon alapján; legalább két iterációval, és jegyezd fel a promptokat.
 3. **Értékelés.** Pontozd mindhárom változatot az összevető lapon (1–5) az öt szempont szerint, és minden pontszámhoz írj egy mondatos indoklást. Kérj meg egy csoporttársat is, hogy függetlenül pontozzon.
 4. **Arculat.** Ellenőrizd a legjobbnak ítélt változatot a szervezet arculati szabályai szerint (az `arculat-ellenorzes` skill segít): színek, betűk, logóhasználat, kontraszt.
 5. **Jelölés és alt szöveg.** Döntsd el, kell-e jelölni a gépi közreműködést, és írd meg a kép alternatív szövegét úgy, hogy a kép *szerepét* adja vissza az adott posztban, ne csak a tartalmát.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban
+
+**`arculati-kartya`.** A kritika és a brief mellett gyakorold azt is, hogyan épül be az arculat egy skillbe. Nézd meg az `arculati-kartya` skill `references/arculat.md` fájlját: a Fényudvar Fesztivál kitöltött arculati kivonata (színek hexkóddal, betűk, szóvédjegy, tiltások, kötelező feliratok). Készíttesd el vele a nyári bejelentés Instagram-kártyáját, majd ellenőriztesd az `arculat-ellenorzes` skillel. Utána módosíts egy szabályt a kivonatban (például tiltsd meg a korall színt szövegben), futtasd újra, és figyeld meg, hogyan változik a kimenet és az ellenőrző lista. Végül írd le, milyen arculati szabályt kellene még rögzíteni, hogy a kártya ne térhessen el a fesztivál megjelenésétől ([a gyakorló szerkesztőség: Arculat a skillben](../szerkesztoseg.qmd)).
+
+::: {.prompt title="Mintaprompt: arculati-kartya"}
+Használd az arculati-kartya skillt. Témakártya: [a fesztivál nyári bejelentésének témakártyája: főcím, dátum, helyszín, cselekvésre hívás]. Formátum: Instagram-bejegyzés, 1080 × 1350. Csak a references/arculat.md színeit és betűit használd; gépi emberképet ne tegyél a kártyára. Kimenet: SVG, alt szöveg, ellenőrző lista (szín, betű, szóvédjegy, kontraszt, jelölés).
+:::
 
 **`vizualis-kritika`.** A fesztivál kulcsvizuáljának gépi változatát értékeltesd a vizualis-kritika skillel az öt szempont szerint, és vesd össze a saját értékeléseddel az alkalmazásban. Figyelj külön a sztereotípiákra (kik szerepelnek a képen, kik nem) és arra, hogy a kép nem mutat-e valós helyszínt hamisan.
 

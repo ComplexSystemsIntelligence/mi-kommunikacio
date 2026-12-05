@@ -32,11 +32,13 @@ A Barcelonai Elvek 3.0 [@amec2020barcelona] szerint a mérés a célból indul, 
 
 ## Feladatok
 
+0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
 1. **Cél.** Válassz kampányt: a Fényudvar Fesztivál jegyértékesítési kampánya (B eset), a Kovászház új termékének bevezetése (C eset), vagy a Pannon Egyetem (A eset) egy nyílt napja. Fogalmazd meg a kampány üzleti vagy intézményi célját egy mondatban.
 2. **KPI-rendszer.** Vegyél fel szintenként legalább egy mutatót a KPI-piramisba, kiinduló értékkel, céllal és adatforrással. Az alkalmazás jelzi, ha egy szint üres, vagy ha csak output-mutatóid vannak.
 3. **A/B-teszt terve.** Tervezz egy A/B-tesztet a kampány egy elemére (hírlevél-tárgysor, hirdetéskép, cselekvésre hívó szöveg). Írd le a hipotézist, a fő mutatót, és a mintanagyság-becslővel határozd meg, hány fő kell csoportonként.
 4. **Kiértékelés.** Értékeld ki a beépített példát (A: 2000-ből 440, B: 2000-ből 520 megnyitás), majd egy saját vagy kitalált eredményt. Fogalmazd meg két mondatban egy nem statisztikus vezetőnek.
 5. **Riport promptból.** A [műhely 3. oldala](../muhely/03-riport-dashboard.qmd) alapján készíttess riportot egy nyelvi modellel a kampány exportjaiból, és minden számát ellenőrizd. A `kampanyriport` és a `ketheti-riport` skill kódban számoltatja a mutatókat.
+6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok
 

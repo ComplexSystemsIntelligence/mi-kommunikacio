@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=26mm, minimum height=15mm, font=\scriptsize}]
+\node[b] (a) at (0,0) {\textbf{1. gyűjtés}\\hírkereső, regionális\\és szakmai oldalak};
+\node[b] (b) at (3.2,0) {\textbf{2. ellenőrzés}\\minden tétel\\a forrásoldalon};
+\node[b] (c) at (6.4,0) {\textbf{3. szűrés}\\névegyezés, affiliáció,\\átvétel, fizetett};
+\node[kiemeltdoboz=26mm, minimum height=15mm, font=\scriptsize] (d) at (9.6,0) {\textbf{4. értékelés}\\hangvétel, relevancia,\\pillér, kockázat};
+\node[b] (e) at (12.8,0) {\textbf{5. összefoglaló}\\a szervezet sablonja\\és arculata szerint};
+\node[zolddoboz=26mm, minimum height=15mm, font=\scriptsize] (f) at (16.0,0) {\textbf{6. heti ülés}\\visszanézés,\\teendők};
+\foreach \x/\y in {a/b,b/c,c/d,d/e,e/f} \draw[nyil] (\x)--(\y);
+\node[szurkedoboz=44mm, minimum height=11mm, font=\scriptsize] (g) at (6.4,-2.4) {saját hírek sajtóvisszhang nélkül\\$\rightarrow$ országos szög, új sajtóajánlat};
+\node[szurkedoboz=40mm, minimum height=11mm, font=\scriptsize] (h) at (12.8,-2.4) {számok kódban: tételszám,\\átlagos hangvétel};
+\draw[nyilv] (c) -- (g); \draw[nyilv] (h) -- (e);
+\node[font=\ttfamily\scriptsize, text=peSotet] at (8.0,1.3) {skill: mediafigyeles \quad kapcsolódik: orszagos-szog, sajtovisszhang-elemzes};
+\end{tikzpicture}
+\end{document}
