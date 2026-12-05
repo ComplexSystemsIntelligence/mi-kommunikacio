@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  szint/.style={rounded corners=3pt, line width=1pt, minimum height=15mm, text width=38mm, align=left, inner sep=5pt, font=\footnotesize},
+  kerd/.style={font=\footnotesize, text width=50mm, align=left},
+  gep/.style={font=\footnotesize, text width=52mm, align=left, text=pePiros}]
+\node[font=\cimbetu\small, text=peSotet] at (2,1.2) {szint};
+\node[font=\cimbetu\small, text=peSotet, anchor=west] at (4.5,1.2) {kérdés};
+\node[font=\cimbetu\small, text=pePiros, anchor=west] at (10.2,1.2) {a gépi kép tipikus hibája};
+\foreach \i/\c/\n/\k/\g in {
+ 0/peKek/{\textbf{1. Denotatív}\\mit ábrázol?}/{Kik, mi, hol? Létezik-e, amit mutat?}/{nem létező helyszín, díszlet, termék},
+ 1/peKozep/{\textbf{2. Stilisztikai}\\hogyan ábrázolja?}/{nézőpont, távolság, kompozíció, színek}/{gyakori, sablonos kompozíció; arculatidegen stílus},
+ 2/peKiemel/{\textbf{3. Konnotatív}\\mit sugall?}/{érzések, utalások, kulturális jelentések}/{túlzott ígéret: „varázslat”, „luxus”},
+ 3/peLila/{\textbf{4. Ideológiai}\\milyen világképet erősít?}/{kiket mutat, kiket nem; kinek az érdekét szolgálja?}/{sztereotípia: ki a „professzor”, ki a „segítő”}}{
+  \node[szint, draw=\c, fill=\c!12, anchor=west] (s\i) at (0,-\i*1.85) {\n};
+  \node[kerd, anchor=west] at (4.5,-\i*1.85) {\k};
+  \node[gep, anchor=west] at (10.2,-\i*1.85) {\g};
+}
+\draw[nyil, line width=1.3pt] (-0.5,0.3) -- (-0.5,-6.0) node[pos=0.5, left, font=\scriptsize, align=right, text=peSzurke] {egyre\\nehezebben\\észrevehető};
+\end{tikzpicture}
+\end{document}

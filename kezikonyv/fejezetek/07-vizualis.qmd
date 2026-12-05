@@ -2,19 +2,28 @@
 
 ![](../abrak/gen/terkep-07.svg){width=100%}
 
-A kommunikáció egyre inkább vizuális: a közösségi média, a honlap, a plakát és a hírlevél is képekkel, grafikákkal, rövid videókkal szólítja meg a közönséget. A generatív képalkotó modellek néhány év alatt jutottak el a furcsa, eltorzult kezeket rajzoló kísérletektől a fotórealisztikus, a valóditól megkülönböztethetetlen képekig. A multimodális modellek pedig nemcsak képet készítenek, hanem képet is „olvasnak”: leírják, elemzik, ellenőrzik. Ez a fejezet azt mutatja be, hogyan működnek ezek a modellek, mire használhatók a kommunikációs munkában, és milyen minőségi, arculati, jogi és etikai kérdéseket vetnek fel.
+::: {.tortenet title="A csokoládégyár, amely csak a képeken létezett"}
+2024 februárjának végén több száz glasgow-i család vásárolt fejenként harmincöt font körüli jegyet egy gyerekeknek szóló, „magával ragadó” csokoládéélményre. A rendezvény honlapján és hirdetésein álomszerű képek ígértek óriási nyalókákat, csokoládéfolyókat, színes, varázslatos díszleteket. A képeket mesterséges intelligencia generálta, és ez a figyelmes nézőnek látszott is rajtuk: a feliratokban értelmetlen, kitalált szavak szerepeltek.
+
+A helyszínen egy szinte üres raktárcsarnok fogadta a családokat, néhány kellékkel, a falra tűzött, kinyomtatott gépi háttérképpel és egy kis felfújható játékkal. Csokoládé nem volt; a gyerekek a beszámolók szerint egy-két gumicukrot és egy kis pohár italt kaptak. A felháborodott szülők visszakövetelték a pénzüket, a helyszínre rendőrök is kiérkeztek, a rendezvényt még aznap félbeszakították, a szervező pedig bocsánatot kért és a jegyárak visszatérítését ígérte [@bbc2024wonka]. Néhány nap alatt a történet a világsajtót is bejárta.
+
+Az esetben a technológia csak eszköz volt; a hiba kommunikációs volt. A gépi kép olyan ígéretet tett, amelyet a valóság nem tudott beváltani. A vizuális kommunikációban mindig is érvényes szabály, hogy *a kép ígéret*. A generatív MI ennek az ígéretnek a költségét a nullához közelítette: ma bárki percek alatt készíthet lenyűgöző képet bármiről, ami nem létezik. Ezért nő meg a kommunikátor felelőssége abban, hogy a kép, amit közzétesz, igaz legyen arra, amit képvisel.
+:::
+
+A kommunikáció egyre inkább vizuális: a közösségi média, a honlap, a plakát és a hírlevél is képekkel, grafikákkal, rövid videókkal szólítja meg a közönséget. A generatív képalkotó modellek néhány év alatt jutottak el a furcsa, eltorzult kezeket rajzoló kísérletektől a fotórealisztikus, a valóditól megkülönböztethetetlen képekig. A multimodális modellek pedig nemcsak képet készítenek, hanem képet is „olvasnak”: leírják, elemzik, ellenőrzik. Ez a fejezet azt mutatja be, hogyan működnek ezek a modellek, hogyan hatnak a képek, mire használhatók a kommunikációs munkában, és milyen minőségi, arculati, jogi és etikai kérdéseket vetnek fel.
 
 ::: {.cel}
 A fejezet végére képes leszel
 
 - közérthetően elmagyarázni a diffúziós képalkotó modellek működési elvét;
+- a vizuális keretezés négy szintjével elemezni, mit közöl egy kép, és miért ígéret minden kommunikációs kép;
 - felsorolni a generatív és az elemző (képet olvasó) MI kommunikációs alkalmazásait;
 - kritikusan értékelni egy gépi képet minőség, arculati illeszkedés, felhasználhatóság és jogi kockázat szempontjából;
 - jó képpromptot írni, és tudni, mikor nem érdemes gépi képet használni;
 - alkalmazni a hitelesség, a jelölés és az akadálymentesség alapszabályait.
 :::
 
-Először a technológiát nézzük meg, mert a modellek korlátai a működésükből következnek. Utána a kommunikációs felhasználási módokat vesszük sorra, a képgenerálástól a képelemzésig. Végül a kritikai értékelés szempontjait tárgyaljuk: a minőséget, az arculatot, a jogi kérdéseket, a hitelességet és az akadálymentességet.
+Először a technológiát nézzük meg, mert a modellek korlátai a működésükből következnek. Utána azt, hogyan hat a kép a nézőre, mert enélkül nem lehet felelősen dönteni a gépi kép használatáról. Ezt követően a kommunikációs felhasználási módokat vesszük sorra, a képgenerálástól a képelemzésig. Végül a kritikai értékelés szempontjait tárgyaljuk: a minőséget, az arculatot, a jogi kérdéseket, a hitelességet és az akadálymentességet.
 
 ## Hogyan működik a képalkotó modell? {#sec-vizualis-mukodes}
 
@@ -27,6 +36,19 @@ A működésből több, a kommunikációs munka szempontjából fontos következ
 - **A modell nem „rajzol”, hanem valószínű képet állít elő.** Amit a tanítóképekben gyakran látott, azt jól, amit ritkán, azt rosszul vagy sztereotip módon jeleníti meg. Ebből erednek a jellegzetes hibák is: a szöveg a képen, a kéz és az ujjak, a pontos márkajelek, a valós helyszínek.
 - **A modell a tanítóadatok mintázatait ismétli.** Ha a „professzor” szóra a tanítóképeken főleg idős, fehér férfiak szerepeltek, a modell is ilyet generál, hacsak a prompt mást nem kér. A vizuális sztereotípiák így felerősödhetnek.
 - **A valóságot nem ismeri.** Egy konkrét épület, egy valódi személy vagy egy adott esemény gépi képe nem dokumentáció, hanem kitalált kép, akkor is, ha valószerű.
+
+## Hogyan hat a kép? A vizuális keretezés {#sec-vizualis-keretezes}
+
+A képek a szövegnél gyorsabban hatnak, és gyakran kevésbé tudatosan. A keretezéselmélet, amely azt vizsgálja, hogyan emel ki egy közlés bizonyos szempontokat és hallgat el másokat, sokáig elsősorban szövegeket elemzett. Rodriguez és Dimitrova azt javasolta, hogy a képeket is négy, egymásra épülő szinten elemezzük [@rodriguez2011framing] ([-@fig-vizualis-keretezes]. ábra):
+
+1. **Denotatív szint:** mit ábrázol a kép szó szerint? Kik, mi, hol, mikor?
+2. **Stilisztikai-szemiotikai szint:** hogyan ábrázolja? Kompozíció, nézőpont, távolság, színek, fények.
+3. **Konnotatív szint:** milyen jelentéseket, érzéseket, kulturális utalásokat hív elő?
+4. **Ideológiai szint:** milyen értékeket, világképet erősít meg vagy kérdőjelez meg? Kiknek az érdekét szolgálja?
+
+![A vizuális keretezés négy szintje egy gépi plakátkép példáján. A gépi kép minden szinten hordozhat a szándékolttól eltérő vagy a valóságnak nem megfelelő üzenetet, és a hibák a felsőbb szinteken a legnehezebben észrevehetők.](../abrak/gen/vizualis-keretezes.svg){#fig-vizualis-keretezes width=100%}
+
+A modell nem tud a szintekről, mégis mindegyiken dönt helyettünk. A denotatív szinten azt ábrázolja, ami a tanítóadatokban valószínű (a valóságot nem ismeri); a stilisztikai szinten a gyakori kompozíciókat ismétli; a konnotatív és az ideológiai szinten pedig a tanítóadatok kulturális mintázatait viszi tovább, sztereotípiákkal együtt. A glasgow-i eset a denotatív szinten bukott el: a kép olyat mutatott, ami nem létezett. A kommunikátor feladata, hogy a gépi képet mind a négy szinten ellenőrizze, és különösen a felső kettőn, ahol a hibák a legnehezebben vehetők észre.
 
 ## Mire jó a vizuális MI a kommunikációban? {#sec-vizualis-felhasznalas}
 
@@ -73,6 +95,14 @@ Kompozíció: fekvő, 16:9, a kép bal harmada üres a címnek.
 Kizárás: ne legyen a képen szöveg, logó vagy felismerhető helyszín.
 :::
 
+### Vizuális sztereotípiák: amikor a gép felnagyítja az előítéletet {#sec-vizualis-sztereotipiak}
+
+A tanítóadatok mintázatainak ismétlése nem elméleti veszély. Bianchi és munkatársai kimutatták, hogy a széles körben elérhető képgenerátorok hétköznapi, semleges promptokra is sztereotip képeket adnak: a vonásokat, foglalkozásokat vagy tárgyakat említő kérések a fehérséget tüntetik fel eszményinek, felerősítik a foglalkozások faji és nemi egyenlőtlenségeit, és a tárgyakat amerikai normák szerint ábrázolják [@bianchi2023stereotypes]. A sztereotípiák akkor is megjelentek, ha a prompt nem említett semmilyen demográfiai jellemzőt, és a kézenfekvő ellenszerek (például ellenkező irányú kérés a promptban) sem szüntették meg őket.
+
+A Bloomberg adatújságírói 2023-ban több mint ötezer képet generáltak egy elterjedt modellel tizennégy foglalkozásra és néhány bűnügyi kulcsszóra, és az eredményt az amerikai munkaerő-statisztikákkal vetették össze [@bloomberg2023bias]. A jól fizető munkakörökben (vezérigazgató, jogász, bíró, politikus) a világos bőrű férfiak voltak többségben, az alacsony bérű munkakörökben pedig a sötétebb bőrű emberek és a nők voltak felülreprezentálva, a valóságos aránynál jóval erősebben. A modell tehát nem tükrözte a valóságot, hanem *eltúlozta* annak egyenlőtlenségeit.
+
+Egy kommunikációs szervezet számára ennek közvetlen következménye van: ha egy egyetemi plakát „professzort”, „mérnököt” vagy „hallgatót” kér a géptől, és a kimenetet ellenőrzés nélkül használja, akaratlanul is olyan képet közvetíthet magáról, amely ellentmond a saját értékeinek és a valóságos közösségének. A sokszínűséget ezért nem a géptől kell várni, hanem tudatosan kell megtervezni és ellenőrizni.
+
 ## A gépi kép kritikai értékelése {#sec-vizualis-ertekeles}
 
 Egy gépi képet közzététel előtt öt szempont szerint érdemes értékelni.
@@ -85,17 +115,27 @@ Egy gépi képet közzététel előtt öt szempont szerint érdemes értékelni.
 
 ### Hitelesség: amikor a gépi kép valódinak hat {#sec-vizualis-hitelesseg}
 
-Nightingale és Farid kísérletében a résztvevők nem tudták megkülönböztetni a gép által generált arcokat a valódiaktól: a találati arány a véletlen szintjén volt. A gépi arcokat ráadásul kissé megbízhatóbbnak is ítélték, mint a valódiakat [@nightingale2022]. A szerzők arra figyelmeztettek, hogy ez visszaélésekre ad lehetőséget. A kommunikációs szervezetnek ebből az következik, hogy a fotórealisztikus gépi képet, különösen ha emberek szerepelnek rajta, nem szabad valódinak feltüntetni. Ilyen kép nem jelenhet meg „ügyfélként”, „hallgatóként” vagy „munkatársként” egy olyan kontextusban, amelyben a néző valódi embert lát benne.
+Nightingale és Farid kísérletében a résztvevők nem tudták megkülönböztetni a gép által generált arcokat a valódiaktól: a találati arány a véletlen szintjén volt. A gépi arcokat ráadásul kissé megbízhatóbbnak is ítélték, mint a valódiakat [@nightingale2022]. A szerzők arra figyelmeztettek, hogy ez visszaélésekre ad lehetőséget. Miller és munkatársai egy lépéssel tovább mentek: kísérletükben a gép által generált fehér arcokat a résztvevők *gyakrabban* tartották embernek, mint a valódi emberi arcokat [@miller2023hyperrealism]. A jelenséget **MI-hiperrealizmusnak** nevezték. A hatás a nem fehér arcoknál nem jelentkezett, mert a modellt túlnyomórészt fehér arcokon tanították. Nyugtalanító részlet, hogy azok voltak a legmagabiztosabbak a döntésükben, akik a legtöbbet tévedtek. A kommunikációs szervezetnek ebből az következik, hogy a fotórealisztikus gépi képet, különösen ha emberek szerepelnek rajta, nem szabad valódinak feltüntetni. Ilyen kép nem jelenhet meg „ügyfélként”, „hallgatóként” vagy „munkatársként” egy olyan kontextusban, amelyben a néző valódi embert lát benne.
 
 A tartalom eredetének igazolására nemzetközi szabvány is készül. A C2PA (*Coalition for Content Provenance and Authenticity*) specifikációja lehetővé teszi, hogy egy képfájl ellenőrizhető módon magában hordozza készítésének és módosításainak adatait, köztük azt is, hogy MI-vel készült-e [@c2pa2024]. Egyre több kamera, szerkesztőprogram és képgenerátor támogatja. A jogszabályi oldalon az EU MI-rendelete 2026 augusztusától átláthatósági kötelezettségeket ír elő a szintetikus tartalmakra ([-@sec-generativ-media]. és [-@sec-etika]. fejezet).
 
 ### Szerzői jog {#sec-vizualis-szerzoi-jog}
 
-A gépi képek szerzői jogi helyzete országonként eltér, és gyorsan változik. Két kérdést érdemes elkülöníteni. Az első: **védett-e a gépi kép?** A legtöbb jogrendszer, köztük a magyar is, a szerzői jogi védelmet emberi alkotó szellemi tevékenységéhez köti. Az Egyesült Államok Szerzői Jogi Hivatala 2025-ös jelentésében arra jutott, hogy a pusztán prompttal létrehozott tartalom nem élvez szerzői jogi védelmet; az emberi alkotói hozzájárulást (például a kiválasztást, az elrendezést, az érdemi átdolgozást) viszont védelem illetheti [@usco2025part2]. A második kérdés: **sért-e a gépi kép mások jogát?** Ez akkor fordulhat elő, ha a kép felismerhetően átvesz egy védett művet, karaktert, márkát vagy valós személy képmását. A kommunikációs gyakorlatban mindkét kérdés miatt óvatosnak kell lenni: a gépi képet nem tekinthetjük kizárólagos saját alkotásunknak, és kerülni kell a felismerhető védett elemeket.
+A gépi képek szerzői jogi helyzete országonként eltér, és gyorsan változik. Két kérdést érdemes elkülöníteni. Az első: **védett-e a gépi kép?** A legtöbb jogrendszer, köztük a magyar is, a szerzői jogi védelmet emberi alkotó szellemi tevékenységéhez köti. Az Egyesült Államok Szerzői Jogi Hivatala 2025-ös jelentésében arra jutott, hogy a pusztán prompttal létrehozott tartalom nem élvez szerzői jogi védelmet; az emberi alkotói hozzájárulást (például a kiválasztást, az elrendezést, az érdemi átdolgozást) viszont védelem illetheti [@usco2025part2]. A második kérdés: **sért-e a gépi kép mások jogát?** Ez akkor fordulhat elő, ha a kép felismerhetően átvesz egy védett művet, karaktert, márkát vagy valós személy képmását. Az amerikai szövetségi fellebbviteli bíróság 2025 márciusában a Thaler-ügyben egyhangúlag megerősítette, hogy a szerzői jogi törvény emberi szerzőt kíván, ezért a kizárólag gép által létrehozott mű nem lajstromozható [@thaler2025]. A tanítóadatok kérdésében az első nagy angol ítélet, a Getty Images és a Stability AI közötti per 2025 novemberében született meg: a bíróság elutasította azt az érvet, hogy maga a képalkotó modell jogsértő másolat lenne, a képügynökség csak a vízjelét utánzó generált képek miatt nyert egy szűkebb védjegyjogi kérdésben, a tanítás jogszerűségét pedig a bíróság területi okokból nem bírálta el [@getty2025stability]. A jogi helyzet tehát továbbra sem lezárt.
+
+A kommunikációs gyakorlatban mindkét kérdés miatt óvatosnak kell lenni: a gépi képet nem tekinthetjük kizárólagos saját alkotásunknak, és kerülni kell a felismerhető védett elemeket.
 
 ::: {.hiba title="„Csináld olyan stílusban, mint…”"}
 Gyakori, hogy a képpromptban egy ismert művész, illusztrátor vagy márka stílusára hivatkoznak. Ez jogi és etikai szempontból is kockázatos. Élő alkotók stílusát utánozni a munkájuk kisajátítása, egy márka vizuális elemeit felidézni pedig védjegyjogi problémát okozhat. A stílust inkább általános jellemzőkkel írd le (például „lapos vektoros illusztráció, élénk színek, vastag kontúr”), ne nevekkel.
 :::
+
+::: {.jogyakorlat title="Ahol a valóság maga a márka (Dove)"}
+A Dove szépségápolási márka 2004 óta építi kommunikációját arra, hogy valódi nőket mutat, retusálás és irreális szépségideálok nélkül. 2024 áprilisában, a kampány huszadik évfordulóján a márka nyilvánosan vállalta, hogy reklámjaiban soha nem használ MI-vel generált vagy torzított képet valódi nők ábrázolására [@dove2024pledge]. A vállalást kutatásra alapozta: saját nemzetközi felmérése szerint sok nő akkor is nyomást érez a külseje megváltoztatására, ha tudja, hogy a látott képek hamisak vagy gépiek. A márka emellett nyilvános útmutatót adott ki arról, hogyan lehet a képgenerátorokkal sokszínűbb, valóságosabb képeket készíteni. A gyakorlat tanulsága egy kommunikációs szervezet számára az, hogy a gépi képről nem eseti alapon, hanem *elvi szinten* érdemes dönteni: ahol a hitelesség a márka lényege (egy egyetem hallgatói, egy pékség sütőmestere), ott a valódi kép nem helyettesíthető, és ezt ki is lehet mondani.
+:::
+
+A [-@fig-kephasznalat]. ábra azt foglalja össze, milyen kérdéseken keresztül érdemes eljutni a gépi kép használatáig vagy elvetéséig.
+
+![A gépi kép használatának folyamata. A legfontosabb kérdés az első: ábrázol-e a kép valós embert, helyet, terméket vagy eseményt, amelyet a néző valóságnak hihet? Ha igen, valódi fotó kell; ha nem, a jogi, arculati és akadálymentességi ellenőrzés után a gépi illusztráció jelölve használható.](../abrak/gen/kephasznalat.svg){#fig-kephasznalat width=100%}
 
 ### Akadálymentesség {#sec-vizualis-akadalymentesseg}
 
@@ -119,6 +159,8 @@ Az egyetemi szerkesztőség minden közzététel előtt egy skill segítségéve
 1. Ha egy egyetem a honlapján gépi képet használ „hallgatók a könyvtárban” felirattal, megtévesztés-e ez, ha a kép valószerű, de nem valódi hallgatókat mutat?
 2. Mi lesz a grafikusok és fotósok szerepe egy kommunikációs csapatban, ha a képek egy része gépi úton készül?
 3. A gépi képek olcsóbbá teszik a vizuális kommunikációt. Növeli ez a kis szervezetek esélyeit, vagy még egyformábbá teszi a vizuális nyilvánosságot?
+4. A glasgow-i rendezvény hirdetése jogilag is kifogásolható volt. Hol húzódik a határ a hangulatot ábrázoló illusztráció és a megtévesztő vizuális ígéret között?
+5. A Dove vállalása elvi döntés volt. Milyen elvi döntést hozna egy egyetem vagy egy kulturális fesztivál a gépi képekről?
 :::
 
 ::: {.kutatas}
@@ -132,18 +174,23 @@ Az egyetemi szerkesztőség minden közzététel előtt egy skill segítségéve
 2. Miért ismétel sztereotípiákat a képgenerátor?
 3. Mit mutatott ki Nightingale és Farid kísérlete?
 4. Milyen öt szempont szerint érdemes értékelni egy gépi képet?
+5. Mi a vizuális keretezés négy szintje?
+6. Mit jelent az MI-hiperrealizmus?
 
 ::: {.megoldas}
 1. A tanítás során a képekhez fokozatosan zajt adnak, a modell a visszafelé lépést tanulja meg; generáláskor tiszta zajból, a szöveges leírás irányításával lépésről lépésre állít elő képet.
 2. Mert a tanítóképek mintázatait reprodukálja: ami ott gyakori volt, azt jeleníti meg valószínűként.
 3. A résztvevők nem tudták megkülönböztetni a gépi arcokat a valódiaktól, és a gépi arcokat kissé megbízhatóbbnak is ítélték.
 4. Minőség és hibák; arculati illeszkedés; hitelesség és félrevezetés; jogi kockázat; akadálymentesség és sokszínűség.
+5. Denotatív, stilisztikai-szemiotikai, konnotatív és ideológiai szint.
+6. Miller és munkatársai kísérletében a gép által generált fehér arcokat gyakrabban tartották embernek, mint a valódi emberi arcokat; a legtöbbet tévedők voltak a legmagabiztosabbak.
 :::
 :::
 
 ::: {.forras}
 - Ho, Jain és Abbeel [-@ho2020ddpm], valamint Rombach és munkatársai [-@rombach2022] a diffúziós modellek két alapcikke.
-- Nightingale és Farid [-@nightingale2022] a gépi arcok megkülönböztethetetlenségéről.
+- Nightingale és Farid [-@nightingale2022], valamint Miller és munkatársai [-@miller2023hyperrealism] a gépi arcok megkülönböztethetetlenségéről és a hiperrealizmusról.
+- Rodriguez és Dimitrova [-@rodriguez2011framing] a vizuális keretezés négyszintű modelljéről; Bianchi és munkatársai [-@bianchi2023stereotypes] a képgenerátorok sztereotípiáiról.
 - A C2PA specifikáció [@c2pa2024] a tartalom eredetének igazolásáról; a WCAG 2.2 [@wcag22] az akadálymentesség nemzetközi irányelve.
 :::
 

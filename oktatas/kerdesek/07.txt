@@ -221,3 +221,37 @@ E: Melyik értékelési szemponthoz tartozik a kérdés: „Mutat-e a kép olyas
 - jogi kockázat
 - minőség és hibák
 = Ez a fotórealisztikus gépi képek fő kockázata.
+
+@ sec-vizualis-keretezes
+E: Rodriguez és Dimitrova modelljében melyik szinten vizsgáljuk, milyen világképet erősít egy kép?
++ ideológiai
+- denotatív
+- stilisztikai
+- konnotatív
+= A negyedik, ideológiai szint azt kérdezi, kiket mutat és kiket nem a kép, és kinek az érdekét szolgálja.
+I+: A vizuális keretezés felsőbb szintjein megjelenő hibák a legnehezebben észrevehetők.
+= A denotatív hibát (nem létező helyszín) könnyű észrevenni, a sugallt világképet sokkal nehezebb.
+I-: A keretezéselmélet csak szövegek elemzésére alkalmas.
+= Rodriguez és Dimitrova éppen a képekre dolgozott ki négyszintű keretezési modellt.
+
+@ sec-vizualis-sztereotipiak
+E: Mit mutatott ki a Bloomberg 2023-as elemzése a képgenerátor foglalkozásábrázolásairól?
++ A modell a valós munkaerő-statisztikáknál erősebben torzította a nemi és bőrszín szerinti arányokat.
+- A modell pontosan visszaadta a munkaerő-statisztikák arányait.
+- A modell csak bűnügyi kulcsszavaknál mutatott torzítást.
+- A torzítás a prompt átfogalmazásával teljesen megszűnt.
+= Több mint ötezer kép elemzése szerint a modell nem tükrözte, hanem eltúlozta a valós egyenlőtlenségeket.
+I+: Bianchi és munkatársai szerint a demográfiai jellemzőt nem említő promptok is sztereotip képeket adhatnak.
+= A sztereotípia a tanítóadatokból jön, nem a prompt szövegéből, ezért a semleges kérés sem véd ellene.
+
+@ sec-vizualis-hitelesseg
+E: Melyik esetben kell a gépi kép helyett valódi fotót használni?
++ Ha a kép valós eseményt ábrázol, amelyet a néző valóságnak hihet.
+- Ha a kép elvont fogalmat illusztrál.
+- Ha a kép jelölt, stilizált illusztráció.
+- Ha a kép egy belső vázlat része.
+= A gépi kép valós eseményt sosem dokumentálhat: ez a hitelesség legfontosabb határa.
+
+@ sec-vizualis-szerzoi-jog
+I+: Az amerikai bíróság a Thaler-ügyben 2025-ben megerősítette, hogy emberi szerző nélkül nem keletkezik szerzői jog.
+= A szövetségi fellebbviteli bíróság szerint a szerzői jog emberi szerzőt feltételez.

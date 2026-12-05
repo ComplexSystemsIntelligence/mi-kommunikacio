@@ -1,0 +1,23 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  kerd/.style={diamond, aspect=2.4, draw=peSotet, fill=peSarga!18, line width=1pt, font=\footnotesize, align=center, inner sep=1pt, text width=34mm},
+  ok/.style={zolddoboz=38mm, minimum height=12mm, font=\footnotesize},
+  nem/.style={pirosdoboz=38mm, minimum height=12mm, font=\footnotesize},
+  lep/.style={doboz=38mm, minimum height=12mm, font=\footnotesize}]
+\node[kerd] (q1) at (0,0) {valós embert, helyet, terméket\\vagy eseményt ábrázol,\\amelyet a néző valóságnak hihet?};
+\node[nem] (f) at (6.8,0) {\textbf{valódi fotó kell}\\(vagy a kép elhagyása)};
+\draw[nyil] (q1) -- node[above, font=\scriptsize]{igen} (f);
+\node[kerd] (q2) at (0,-3.1) {felismerhető védett mű,\\márka, stílus vagy\\valós személy van rajta?};
+\draw[nyil] (q1) -- node[right, font=\scriptsize]{nem} (q2);
+\node[nem] (j) at (6.8,-3.1) {\textbf{új generálás}\\általános stílusleírással};
+\draw[nyil] (q2) -- node[above, font=\scriptsize]{igen} (j);
+\node[lep] (a) at (0,-5.7) {\textbf{arculati és keretezési}\\\textbf{ellenőrzés}\\négy szinten};
+\draw[nyil] (q2) -- node[right, font=\scriptsize]{nem} (a);
+\node[lep] (b) at (0,-7.7) {\textbf{akadálymentesség}\\alt szöveg, kontraszt};
+\draw[nyil] (a) -- (b);
+\node[ok] (k) at (6.8,-7.7) {\textbf{közzététel jelölve}\\gépi illusztrációként};
+\draw[nyil] (b) -- (k);
+\end{tikzpicture}
+\end{document}
