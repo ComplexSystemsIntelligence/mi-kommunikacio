@@ -215,3 +215,37 @@ E: Miért kombinálják a gyakorlatban a szabályalapú és a generatív megköz
 - Hogy a chatbot gyorsabban válaszoljon.
 - Hogy a chatbot ne igényeljen tudásbázist.
 = A RAG a kombináció kulcsa.
+
+@ sec-chatbotok-elmelet
+E: Mit nevezünk ELIZA-hatásnak?
++ Azt, hogy az emberek megértést és szándékot tulajdonítanak egy beszélgető programnak.
+- Azt, hogy a chatbotok idővel egyre pontosabban válaszolnak.
+- Azt, hogy a felhasználók elkerülik a gépi ügyfélszolgálatot.
+- Azt, hogy a szabályalapú chatbot gyorsabb a nyelvimodell-alapúnál.
+= Weizenbaum 1966-os programja egyszerű mintaillesztéssel dolgozott, a felhasználók mégis megértést tulajdonítottak neki.
+I+: A társalgáselemzés szerint a félreértés a beszélgetés természetes része, és a javítás mechanizmusai folyamatosan működnek.
+= Schegloff, Jefferson és Sacks klasszikus tanulmánya szerint a beszélgetés önjavító rendszer; a chatbotnak is meg kell terveznie a javítást.
+E: Melyik a javítási lépcső helyes sorrendje?
++ pontosító kérdés → választási lehetőségek → mit értettem? → átadás embernek
+- átadás embernek → pontosító kérdés → választási lehetőségek → mit értettem?
+- választási lehetőségek → átadás embernek → mit értettem? → pontosító kérdés
+- mit értettem? → pontosító kérdés → átadás embernek → választási lehetőségek
+= A lépcső a legkisebb beavatkozástól halad az emberi átadásig; a felhasználó közben bármikor kérhet embert.
+
+@ sec-chatbotok-ertekeles
+E: Miért félrevezető önmagában a visszatartási arány (containment rate)?
++ Mert a beszélgetés úgy is lezárulhat emberi átadás nélkül, hogy a felhasználó feladja.
+- Mert nem lehet pontosan mérni.
+- Mert a jogszabály tiltja a használatát.
+- Mert csak szabályalapú chatbotoknál értelmezhető.
+= A helyességet, a forráshűséget, a helyes átadást és a tényleges megoldást is mérni kell.
+I+: A vörös csapatos tesztelés során valaki szándékosan megpróbálja rossz viselkedésre bírni a rendszert a bevezetés előtt.
+= A DPD-esethez hasonló szerepből kiléptetési kísérleteket így előre fel lehet tárni.
+
+@ sec-chatbotok-felelosseg
+E: Mit mutatott ki Page és Gehlbach a Georgia State University Pounce chatbotjáról?
++ A chatbot üzeneteit kapók 3,3 százalékponttal nagyobb arányban iratkoztak be időben.
+- A chatbot csökkentette a hallgatói elégedettséget.
+- A chatbot teljesen kiváltotta a tanulmányi osztályt.
+- A chatbotnak nem volt mérhető hatása.
+= A véletlen besorolású terepkísérlet szerint a célzott, proaktív üzenetek csökkentették a „nyári olvadást”.

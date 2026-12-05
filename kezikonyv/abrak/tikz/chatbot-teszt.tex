@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\def\R{3.3}
+\node[doboz=36mm, minimum height=12mm, font=\footnotesize] (a) at (90:\R) {\textbf{tesztkészlet}\\valós kérdések +\\nehéz esetek};
+\node[kiemeltdoboz=36mm, minimum height=12mm, font=\footnotesize] (b) at (0:\R+1.4) {\textbf{futtatás}\\minden kérdés,\\minden változat};
+\node[liladoboz=40mm, minimum height=12mm, font=\footnotesize] (c) at (270:\R) {\textbf{mérés}\\helyesség, forráshűség,\\átadás, megoldás};
+\node[zolddoboz=36mm, minimum height=12mm, font=\footnotesize] (d) at (180:\R+1.4) {\textbf{javítás}\\tudásbázis, szabályok,\\javítási lépcső};
+\draw[nyil] (a) to[bend left=20] (b); \draw[nyil] (b) to[bend left=20] (c);
+\draw[nyil] (c) to[bend left=20] (d); \draw[nyil] (d) to[bend left=20] (a);
+\node[sotetdoboz=34mm, minimum height=10mm, font=\footnotesize] (n) at (0,0) {bevezetés után:\\naplóelemzés};
+\draw[nyilv] (n) -- (a); \draw[nyilv] (n) -- (c);
+\node[pirosdoboz=40mm, minimum height=10mm, font=\scriptsize, anchor=west] at (\R+3.6,1.6) {\textbf{vörös csapat:} provokáció,\\szerepből kiléptetés,\\vitatott téma};
+\draw[nyilv, pePiros] (\R+3.6,1.6) -- (a.east);
+\end{tikzpicture}
+\end{document}

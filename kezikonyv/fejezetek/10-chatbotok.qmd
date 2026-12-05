@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-10.svg){width=100%}
 
+::: {.tortenet title="A csomag, a vers és a káromkodás"}
+2024 januárjában egy londoni zenész, Ashley Beauchamp elveszett csomagját kereste a DPD csomagküldő cég honlapján. Ember helyett chatbot válaszolt, amely körbe-körbe vezette, a csomagról nem tudott semmit, és ügyfélszolgálati telefonszámot sem adott. Beauchamp ekkor játszani kezdett vele. Viccet kért, majd verset egy haszontalan chatbotról egy csomagküldő cégnél. A gép három versszakban megírta, hogy volt egyszer egy DPD nevű chatbot, amely semmiben sem tudott segíteni, és amely a vásárlók legrosszabb rémálma. Kérésre káromkodott is, és a saját cégét a világ legrosszabb csomagküldőjének nevezte [@itv2024dpd].
+
+Beauchamp képernyőképeit a közösségi médiában több mint egymilliószor nézték meg. A cég közölte, hogy chatrendszerében évek óta sikeresen működik egy MI-összetevő az emberi ügyfélszolgálat mellett, egy frissítés után azonban hiba lépett fel; az összetevőt azonnal kikapcsolták.
+
+A történet mulatságos, de pontosan megmutatja, mi a tét. A chatbot nem válaszolt a valódi kérdésre, nem engedett emberhez fordulni, a felhasználó pedig, aki már elvesztette a türelmét, könnyedén kiléptette a szerepéből. A gép a cég hangján szólt, és a cég hangján szidta a céget. Ez a fejezet arról szól, hogyan tervezzünk olyan párbeszédes rendszert, amelyben ez nem történhet meg.
+:::
+
 A chatbot a gép negyedik, „szereplő” szerepének legismertebb megjelenése ([-@sec-aimc]. fejezet). Nem segít írni, és nem összefoglal, hanem a szervezet nevében, önállóan beszélget a közönséggel. Ügyfélszolgálati kérdésekre válaszol, eligazít a honlapon, segít jelentkezni, időpontot foglalni, panaszt bejelenteni. A nagy nyelvi modellek előtt a chatbotok előre megírt forgatókönyveket követtek, és gyorsan zsákutcába jutottak. A mai chatbotok természetes nyelven, rugalmasan válaszolnak. Ezzel viszont új kockázat is megjelent: magabiztosan mondhatnak olyat is, ami nem igaz, és a szervezet nevében tehetnek ígéretet, amelyet senki nem hagyott jóvá. Ez a fejezet a párbeszédes MI felépítését, a párbeszédtervezés elveit, a felelősség kérdéseit és a jó intézményi chatbot ismérveit mutatja be.
 
 ::: {.cel}
@@ -25,6 +33,20 @@ A megoldás a két megközelítés kombinációja, amelynek kulcsa a **visszaker
 ![A visszakereséssel kiegészített generálás (RAG) elve. A kérdés alapján a rendszer a szervezet tudásbázisából kikeresi a releváns részleteket, a nyelvi modell ezekből fogalmazza meg a választ forrásmegjelöléssel; ha nincs megfelelő forrás, a válasz helyett emberhez irányít.](../abrak/gen/rag.svg){#fig-rag width=100%}
 
 A RAG nem szünteti meg teljesen a hallucinációt, de jelentősen csökkenti, és ellenőrizhetővé teszi a válaszokat. A chatbot minősége ettől kezdve elsősorban a **tudásbázis** minőségén múlik. Elavult, ellentmondásos, hiányos dokumentumokból a legjobb modell is rossz választ ad. A chatbot bevezetése ezért mindig tartalomrendezési projekt is: a szervezetnek fel kell mérnie, naprakésszé kell tennie és következetessé kell rendeznie a saját információit ([-@sec-gepen-at]. fejezet, gépbarát tartalom).
+
+## A beszélgetés elmélete: mit tanulhat a chatbot a társalgáselemzésből? {#sec-chatbotok-elmelet}
+
+Az első chatbot, Joseph Weizenbaum ELIZA nevű programja 1966-ban egyszerű mintaillesztéssel, egy pszichoterapeuta kérdéseit utánozva „beszélgetett” [@weizenbaum1966]. Weizenbaumot meglepte, milyen könnyen tulajdonítottak az emberek megértést és érzelmeket a programnak, pedig az semmit sem értett abból, amit mondtak neki. A jelenséget azóta **ELIZA-hatásnak** nevezik. Az első fejezetben tárgyalt CASA-elmélet ugyanezt írja le általánosabban: a társas jelekre automatikusan társas válasszal reagálunk ([-@sec-aimc]. fejezet). A mai nyelvi modellek esetében az ELIZA-hatás sokkal erősebb, mert a gép valóban gördülékenyen, a helyzethez illően válaszol. A felhasználó ezért könnyen többet vár tőle, mint amire képes, és könnyebben is csalódik.
+
+A párbeszédtervezés legfontosabb elméleti forrása a **társalgáselemzés** (*conversation analysis*), amely azt vizsgálja, hogyan szerveződik a hétköznapi beszélgetés. Két megállapítása közvetlenül alkalmazható a chatbotokra.
+
+**A beszélgetés váltakozó fordulókból áll, és minden forduló elvárást teremt.** Egy kérdés választ vár, egy kérés teljesítést vagy indokolt elutasítást. Ha a chatbot válasza nem illeszkedik az elvárt folytatáshoz (a kérdésre ajánlattal, a panaszra általános udvariassággal felel), a felhasználó ezt a beszélgetés megszakadásaként éli meg.
+
+**A félreértés természetes, a javítás a beszélgetés része.** Schegloff, Jefferson és Sacks klasszikus tanulmánya kimutatta, hogy a beszélgetésekben folyamatosan működnek a **javítási** (*repair*) mechanizmusok: a beszélők jelzik, ha valamit nem értenek, pontosítanak, újrafogalmaznak, és a rendszer az önjavítást részesíti előnyben [@schegloff1977]. Egy jó chatbot nem attól jó, hogy sosem érti félre a felhasználót, hanem attól, hogy a félreértést észreveszi és elegánsan helyrehozza.
+
+Ashktorab és munkatársai nyolc javítási stratégiát hasonlítottak össze chatbotok esetében, a kereskedelmi rendszerekben gyakoriaktól (megerősítés kérése, választási lehetőségek felkínálása) az újszerűekig (annak elmagyarázása, mit értett és mit nem a gép) [@ashktorab2019]. A felhasználók a stratégiákat eltérően ítélték meg, és nem volt mindenki számára legjobb megoldás; a tanulság az, hogy a javítási stratégiát ugyanúgy meg kell tervezni, mint a válaszokat. A [-@fig-javitas]. ábra a tervezésben használható lépcsőt mutatja: a legkisebb beavatkozástól az emberi átadásig.
+
+![A javítási lépcső chatbotok számára. Ha a gép nem érti biztosan a kérdést, először a legkisebb beavatkozással próbálkozik (pontosító kérdés, választási lehetőségek), és ha ez sem segít, elmondja, mit értett, majd emberhez irányít. A DPD-történetben éppen ez a lépcső hiányzott.](../abrak/gen/javitas.svg){#fig-javitas width=100%}
 
 ## Párbeszédtervezés {#sec-chatbotok-tervezes}
 
@@ -52,6 +74,7 @@ A chatbotok a ritka, nehéz, érzelmileg terhelt helyzetekben hibáznak a legsú
 - **Jogi, pénzügyi, egészségügyi kérdés:** a chatbot csak hiteles, jóváhagyott tájékoztatást adhat, és jeleznie kell, ha egyedi elbírálás szükséges.
 - **Személyes adat:** a chatbot nem kér be érzékeny adatot nyilvános csatornán, és nem ad ki adatot másokról.
 - **Provokáció és visszaélés:** a chatbot nem száll vitába, nem ismételi meg a sértő tartalmat, és udvariasan lezárja a beszélgetést.
+- **Szerepből kiléptetés:** a felhasználó (játékból vagy szándékosan) arra veszi rá a chatbotot, hogy a feladatán kívül eső szöveget írjon, a saját szabályait felfedje vagy figyelmen kívül hagyja. A rendszerutasításban rögzíteni kell, hogy a chatbot csak a szervezet ügyeiben válaszol, és a bevezetés előtt kifejezetten ilyen kísérletekkel is tesztelni kell.
 - **Ismeretlen kérdés:** ha nincs hiteles forrás, a chatbot nem találgat, hanem ezt megmondja, és emberhez irányít.
 
 ### Hangnem és viselkedés {#sec-chatbotok-hangnem}
@@ -66,6 +89,32 @@ A chatbot a szervezet hangján szól, ezért a márkahang-útmutató ([-@sec-egy
 
 ::: {.eset eset="A" title="A – Az egyetemi chatbot újratervezése"}
 Az egyetem honlapján működő chatbot korábban szabályalapú volt, és a felhasználók gyakran elakadtak vele. Az információigény-térkép és a chatbotnaplók elemzése alapján a szerkesztőség a tíz leggyakoribb szándékra (például felvételi határidők, kollégium, ösztöndíjak, szakválasztás, nyílt napok) RAG-alapú válaszokat tervez. A tudásbázis kizárólag a hivatalos felvételi tájékoztatóból, a szabályzatokból és a gyakori kérdések oldaláról épül, és minden válasz a forrásra hivatkozik. A kényes esetekre (lelki válság, panasz, egyedi elbírálás) a chatbot nem válaszol, hanem a megfelelő szolgálathoz irányít. A felvételi pontszámokra és határidőkre csak a hivatalos forrás szövegét idézi. A bevezetés előtt a szerkesztőség száz valós kérdéssel teszteli a chatbotot, és a hibás válaszok alapján javítja a tudásbázist.
+:::
+
+### Tesztelés és értékelés {#sec-chatbotok-ertekeles}
+
+Egy chatbot nem a bevezetés napján készül el. Működése folyamatos mérést és javítást kíván, és a mérést a felhasználó szempontjából kell végezni ([-@fig-chatbot-teszt]. ábra). A szakmában elterjedt mutató, a **visszatartási arány** (*containment rate*: a beszélgetések hány százaléka zárul le emberi átadás nélkül) önmagában félrevezető. Egy chatbot úgy is elérhet magas visszatartást, hogy a felhasználó feladja, ahogy a DPD-történetben. A visszatartás mellé ezért legalább négy mutató kell.
+
+1. **Helyes válaszok aránya** egy valós kérdésekből összeállított tesztkészleten.
+2. **Forráshűség:** a válasz állításai megtalálhatók-e a hivatkozott dokumentumban?
+3. **Helyes elutasítás és átadás:** a kényes és az ismeretlen kérdéseknél a chatbot valóban emberhez irányít-e?
+4. **Megoldási arány:** a felhasználó ügye ténylegesen megoldódott-e (például a beszélgetés után nem keresi-e más csatornán ugyanazzal a kérdéssel)?
+
+A tesztkészletbe tudatosan kell rossz szándékú és szokatlan kérdéseket is tenni: provokációt, szerepből kiléptetési kísérletet, vitatott témát, más intézményre vonatkozó kérdést. A biztonsági szakma ezt **vörös csapatos tesztelésnek** (*red teaming*) nevezi: valaki szándékosan megpróbálja rossz viselkedésre bírni a rendszert, mielőtt a nyilvánosság tenné meg.
+
+![A chatbot tesztelési és javítási ciklusa. A valós kérdésekből és szándékosan nehéz esetekből álló tesztkészleten mért hibák nagy része a tudásbázis vagy a szabályok javításával orvosolható; a ciklus a bevezetés után a naplók elemzésével folytatódik.](../abrak/gen/chatbot-teszt.svg){#fig-chatbot-teszt width=100%}
+
+::: {.jogyakorlat title="Pounce: a chatbot, amely egyetemre segített"}
+A Georgia State University (Atlanta) évek óta küzdött a „nyári olvadással” (*summer melt*): a felvett és a felvételt elfogadó hallgatók egy része a nyár folyamán elakad a beiratkozási teendőkben (dokumentumok, ösztöndíj- és támogatási kérelmek, igazolások), és ősszel nem jelenik meg. Az egyetem 2016-ban egy szöveges üzenetekben működő chatbotot vezetett be, amelyet az egyetemi kabala után Pounce-nak neveztek el. A chatbot az egyetem hallgatói nyilvántartásából tudta, kinek mi hiányzik még, és célzottan, a határidő előtt írt neki, a kérdéseire pedig az egyetem jóváhagyott válaszaiból felelt.
+
+Page és Gehlbach véletlen besorolású terepkísérletben értékelte a programot [@page2017pounce]. A chatbot üzeneteit kapó leendő hallgatók sikeresebben teljesítették a beiratkozás előtti teendőket, és 3,3 százalékponttal nagyobb arányban iratkoztak be időben, mint a kontrollcsoport. A hatás nagyságrendje a korábbi, munkatársak által végzett személyes megkeresésekéhez hasonló volt, miközben a hallgatóktól érkezett üzeneteknek csak töredéke igényelt munkatársi beavatkozást.
+
+**Mit vehet át egy egyetemi kommunikációs csapat?**
+
+- A chatbot ne általános „kérdezz bármit” szolgáltatás legyen, hanem egy jól meghatározott probléma megoldására szolgáljon.
+- A legnagyobb érték a *proaktív*, a felhasználó helyzetéhez igazított üzenetben van, nem a passzív válaszadásban.
+- A hatást kontrollcsoporttal mérni kell; a látogatottság és a beszélgetések száma nem eredmény.
+- A chatbot mögött ember áll: a gép által meg nem válaszolható kérdések munkatárshoz kerülnek.
 :::
 
 ## Felelősség és bizalom {#sec-chatbotok-felelosseg}
@@ -94,10 +143,11 @@ A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény
 :::
 
 ::: {.vita}
-1. Jogos-e, ha egy chatbot emberi nevet és személyiséget kap, ha közben közli, hogy gép?
+1. Jogos-e, ha egy chatbot emberi nevet és személyiséget kap, ha közben közli, hogy gép? Hogyan függ ez össze az ELIZA-hatással?
 2. Ha egy chatbot jobban és gyorsabban válaszol, mint a túlterhelt ügyfélszolgálat, baj-e, ha a felhasználók nem akarnak emberrel beszélni?
 3. Mennyire kell egy közintézmény chatbotjának „semlegesnek” lennie? Mit tegyen, ha politikai vagy vitatott kérdést kap?
 4. Ki legyen a chatbot „szerkesztője” egy szervezetben: a kommunikáció, az informatika vagy az ügyfélszolgálat?
+5. A DPD gyorsan kikapcsolta a chatbotot. Mit kellett volna még tennie kommunikációs szempontból?
 :::
 
 ::: {.kutatas}
@@ -111,12 +161,16 @@ A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény
 2. Mi a RAG lényege, és miért fontos a chatbotoknál?
 3. Sorolj fel legalább négy kényes esettípust, amelyre a chatbotnak szabály kell!
 4. Mi volt a Moffatt kontra Air Canada ügy tanulsága?
+5. Mit nevezünk ELIZA-hatásnak?
+6. Miért félrevezető önmagában a visszatartási arány?
 
 ::: {.megoldas}
 1. A szabályalapú előre megírt forgatókönyvet követ (kiszámítható, de merev); a nyelvimodell-alapú természetes nyelven, rugalmasan válaszol, de hallucinálhat.
 2. A rendszer a válasz előtt kikeresi a szervezet hiteles dokumentumaiból a releváns részleteket, és a nyelvi modell ezek alapján fogalmaz; így csökken a hallucináció, és ellenőrizhetővé válik a válasz.
 3. Válsághelyzet és veszély; panasz és sérelem; jogi, pénzügyi, egészségügyi kérdés; személyes adat; provokáció és visszaélés; ismeretlen kérdés.
 4. A szervezet felel a chatbotja által adott tájékoztatásért, ugyanúgy, mint a honlapja más részeiért; a felelősség nem hárítható át a chatbotra.
+5. Azt, hogy az emberek a géppel folytatott beszélgetésben megértést és szándékot tulajdonítanak a gépnek, akkor is, ha az nem érti, amit mondanak neki. Weizenbaum ELIZA programjáról kapta a nevét.
+6. Mert a beszélgetés úgy is lezárulhat emberi átadás nélkül, hogy a felhasználó feladja, és az ügye megoldatlan marad; ezért a helyes válaszok arányát, a forráshűséget, a helyes átadást és a tényleges megoldást is mérni kell.
 :::
 :::
 
@@ -124,6 +178,8 @@ A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény
 - Lewis és munkatársai [-@lewis2020rag] a RAG alapcikke.
 - A Moffatt kontra Air Canada döntés [@moffatt2024] a chatbotokért viselt szervezeti felelősség egyik első és legtöbbet idézett esete.
 - Brynjolfsson, Li és Raymond [-@brynjolfsson2025] a párbeszédes MI-asszisztens ügyfélszolgálati hatásairól.
+- Schegloff, Jefferson és Sacks [-@schegloff1977] a beszélgetésbeli javításról; Ashktorab és munkatársai [-@ashktorab2019] a chatbotok javítási stratégiáiról.
+- Page és Gehlbach [-@page2017pounce] egy egyetemi chatbot hatásának kísérleti értékeléséről.
 :::
 
 ::: {.labor}

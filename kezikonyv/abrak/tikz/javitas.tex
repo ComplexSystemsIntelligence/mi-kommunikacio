@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={rounded corners=3pt, line width=1pt, minimum height=13mm, text width=34mm, align=center, font=\footnotesize}]
+\node[pirosdoboz=34mm, minimum height=13mm, font=\footnotesize] (h) at (-1.2,-1.6) {\textbf{félreértés}\\a gép nem biztos\\a szándékban};
+\foreach \i/\c/\t/\p in {
+  0/peKek/{1. pontosító kérdés}/{„A felvételi határidőre vagy a pótfelvételire gondolsz?”},
+  1/peKozep/{2. választási lehetőségek}/{három valószínű téma gombként},
+  2/peLila/{3. mit értettem?}/{„Úgy értettem, a kollégiumról kérdezel. Jól értem?”},
+  3/peZold/{4. átadás embernek}/{munkatárs, elérhetőség, nyitott ügy átadva}}{
+  \node[lep, draw=\c, fill=\c!12, anchor=south west] (l\i) at (2.2+\i*3.9,-2.6+\i*1.15) {\textbf{\t}};
+  \node[font=\scriptsize, text width=34mm, align=center, anchor=north, text=peSotet] at (l\i.south) {\p};
+}
+\draw[nyil] (h.east) -- (l0.west);
+\draw[nyil] (l0.east) -- (l1.west); \draw[nyil] (l1.east) -- (l2.west); \draw[nyil] (l2.east) -- (l3.west);
+\draw[nyil, peSzurke, line width=1.5pt] (2.2,2.9) -- (17.7,2.9) node[pos=0.5, above, font=\scriptsize, text=peSzurke] {növekvő beavatkozás — a felhasználó mindig kérhet embert};
+\end{tikzpicture}
+\end{document}
