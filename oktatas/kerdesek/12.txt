@@ -215,3 +215,35 @@ E: Ki alapozta meg az affektív számítástechnika területét 1997-es könyvé
 - Lisa Feldman Barrett
 - Sebastian Deterding
 = Picard könyve óta számos alkalmazás született.
+
+@ sec-bevonas-szintek
+E: Arnstein részvételi létráján melyik fokok alkotják a „látszatrészvételt” (tokenism)?
++ tájékoztatás, konzultáció, megbékítés
+- manipuláció és „terápia”
+- partnerség, átruházott hatáskör, közösségi kontroll
+- konzultáció és partnerség
+= Ezeken a fokokon a résztvevők meghallgatást kapnak, de nincs valódi befolyásuk a döntésre.
+I+: A Boaty McBoatface-ügy azt mutatja, hogy a bevonás előtt tisztázni kell, miről dönt valójában a közönség.
+= A NERC kompromisszumot kötött: a hajó Attenborough nevét kapta, a tréfás nevet egy tengeralattjáró.
+
+@ sec-bevonas-jatekositas
+E: Az önmeghatározás-elmélet szerint melyik három alapszükséglet táplálja a tartós belső motivációt?
++ autonómia, kompetencia, kapcsolódás
+- pontok, jelvények, ranglista
+- figyelem, interakció, részvétel
+- jutalom, büntetés, versengés
+= Ryan és Deci szerint a külső jutalom csak akkor segít, ha ezeket szolgálja; kontrollként megélve gyengítheti a belső motivációt.
+I-: A pontok és jelvények önmagukban garantálják a tartós bevonódást.
+= A hatás az újdonság múlásával gyengülhet; a belső motiváció a három alapszükségletből fakad.
+
+@ sec-bevonas-reszvetel
+E: Mi volt a Rijksstudio újítása?
++ A múzeum gyűjteményének nagy felbontású képeit ingyen, szabad felhasználásra kínálta, és bátorította a közönség alkotását.
+- Fizetős virtuális tárlatvezetést indított.
+- Érzelemfelismerővel mérte a látogatók reakcióit.
+- A közönség szavazhatott a kiállítások témájáról.
+= A közös alkotás tartós lehetőségként, nem egyszeri kampányként működött.
+
+@ sec-bevonas-barrett
+I+: A HireVue 2021-ben bejelentette, hogy eltávolította az arcizommozgások elemzését az állásinterjú-értékeléséből.
+= A cég szerint a vizuális elemzés keveset tett hozzá, és nem érte meg a kiváltott aggodalmat.

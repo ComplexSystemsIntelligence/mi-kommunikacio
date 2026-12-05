@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[zolddoboz=40mm, minimum height=16mm, font=\footnotesize] (z) at (0,0) {\textbf{tartós, belső}\\\textbf{motiváció}\\bevonódás};
+\node[doboz=40mm, minimum height=15mm, font=\footnotesize] (a) at (-5.2,2.6) {\textbf{autonómia}\\választás, saját út\\\textit{MI: többféle út, saját téma}};
+\node[kiemeltdoboz=40mm, minimum height=15mm, font=\footnotesize] (k) at (5.2,2.6) {\textbf{kompetencia}\\fejlődés, sikerélmény\\\textit{MI: alkalmazkodó nehézség}};
+\node[liladoboz=40mm, minimum height=15mm, font=\footnotesize] (c) at (0,-3.4) {\textbf{kapcsolódás}\\közösség, egymás segítése\\\textit{MI: közös kihívás, párosítás}};
+\draw[nyil, line width=1.3pt] (a) -- (z); \draw[nyil, line width=1.3pt] (k) -- (z); \draw[nyil, line width=1.3pt] (c) -- (z);
+\node[szurkedoboz=44mm, minimum height=12mm, font=\scriptsize] (p) at (6.0,-2.4) {\textbf{pontok, jelvények, rangsor}\\csak akkor segít, ha a három\\szükségletet szolgálja};
+\draw[nyilv] (p) -- (z);
+\node[pirosdoboz=44mm, minimum height=12mm, font=\scriptsize] (r) at (-6.0,-2.4) {\textbf{kontrollként megélt jutalom}\\gyengítheti a belső motivációt};
+\draw[nyilv, pePiros] (r) -- (z);
+\end{tikzpicture}
+\end{document}

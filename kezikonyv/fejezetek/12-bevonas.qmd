@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-12.svg){width=100%}
 
+::: {.tortenet title="Boaty McBoatface"}
+2016 tavaszán a brit Természettudományi Kutatási Tanács (NERC) kedves ötlettel állt elő: a közönség javasoljon nevet a készülő, kétszázmillió fontos sarkkutató hajónak. Az internetes szavazásra beérkező javaslatok között hamar feltűnt egy volt rádiós tréfás ötlete, a *Boaty McBoatface*, nagyjából „Csónaki McCsónakarc”. A javaslat futótűzként terjedt, és több mint százhuszonnégyezer szavazattal, toronymagasan nyert.
+
+A kutatási tanács ekkor nehéz helyzetbe került. Ha a hajó a tréfás nevet kapja, a komoly kutatóintézmény nevetségessé válik; ha figyelmen kívül hagyja a szavazást, a közönség becsapva érzi magát. A végső döntés kompromisszum lett: a hajó Sir David Attenborough nevét kapta, a *Boaty McBoatface* nevet pedig a hajó egyik távirányítású tengeralattjárója viselte [@bbc2016boaty]. A tengeralattjáró később valódi kutatóutakon vett részt az Antarktisz körüli vizeken.
+
+A történet a bevonás alapdilemmáját mutatja meg. Ha a közönséget valódi döntésbe vonjuk be, a döntés kicsúszhat a kezünkből; ha csak látszólag vonjuk be, azt előbb-utóbb észreveszik. A jó bevonás ezért előre tisztázza, miről dönt valójában a közönség, és mit tart meg magának a szervezet. Az MI ezt a dilemmát nem oldja meg, hanem felerősíti: soha nem volt még ilyen könnyű tömegesen részvételt szervezni, és soha nem volt ilyen könnyű a részvételt csak imitálni.
+:::
+
 A kommunikáció nem egyirányú üzenetküldés. A közönség nemcsak befogadja az üzenetet, hanem reagál rá, továbbadja, átírja, kiegészíti, és jó esetben maga is alkotóvá válik. A részvételi kommunikáció, az élménytervezés és a játékosítás régóta a kommunikációs eszköztár része. Az MI ezeket több irányból bővíti: lehetővé teszi a közönség tömeges, személyre szabott bevonását, interaktív élményeket, és olyan technológiákat is, amelyek a közönség érzelmi állapotát próbálják felismerni. Ez utóbbi tudományosan és jogilag is a legvitatottabb terület. Ez a fejezet a bevonás elméleti kereteit, az MI-vel támogatott bevonási formákat és az érzelmi MI lehetőségeit és határait mutatja be.
 
 ::: {.cel}
@@ -28,6 +36,10 @@ A „bevonódás” (*engagement*) a kommunikációs gyakorlatban gyakran egysze
 4. **Közös alkotás:** a szervezettel együtt hoz létre tartalmat, terméket, eseményt.
 5. **Közösség:** tartósan kötődik, maga is képviseli a szervezetet, segít másoknak.
 
+A bevonás szintjeinek legrégebbi és máig sokat idézett modellje Sherry Arnstein **részvételi létrája**, amelyet a városfejlesztési döntésekbe való állampolgári bevonás elemzésére dolgozott ki [@arnstein1969]. Arnstein nyolc fokot különböztetett meg, és három csoportba sorolta őket ([-@fig-arnstein]. ábra). Az alsó fokokon (manipuláció, „terápia”) a résztvevőket nem bevonják, hanem kezelik. A középső fokokon (tájékoztatás, konzultáció, megbékítés) a résztvevők meghallgatást kapnak, de nincs valódi befolyásuk: ezt Arnstein **látszatrészvételnek** (*tokenism*) nevezte. Csak a felső fokokon (partnerség, átruházott hatáskör, közösségi kontroll) osztoznak a résztvevők a döntésben. A létra fél évszázad után is éles kérdést tesz fel minden bevonási kampánynak: valóban számít-e, amit a közönség mond, vagy csak a részvétel látszatát kelti? A Boaty McBoatface-szavazás a konzultáció és a partnerség határán ingadozott, és éppen ez okozta a bonyodalmat.
+
+![Arnstein részvételi létrája [@arnstein1969] a szervezeti kommunikációra alkalmazva. Az alsó fokokon nincs valódi részvétel, a középsőkön a közönség meghallgatást kap, de nincs befolyása (látszatrészvétel); csak a felső fokokon osztozik a döntésben. Az MI bármelyik fokon használható, és a látszatrészvételt is olcsóbbá teszi.](../abrak/gen/arnstein.svg){#fig-arnstein width=100%}
+
 Henry Jenkins a **részvételi kultúra** fogalmával írta le azt a médiakörnyezetet, amelyben a közönség nemcsak fogyaszt, hanem aktívan alkot, terjeszt és újraértelmez tartalmakat [@jenkins2006]. A kommunikációs szervezet számára ez azt jelenti, hogy a közönség nem célpont, hanem partner. A legerősebb kommunikáció gyakran az, amelyet a közönség maga készít és ad tovább.
 
 ## MI-vel támogatott bevonás {#sec-bevonas-mi}
@@ -42,11 +54,26 @@ Az MI csökkenti a részvétel „belépési küszöbét”: olyanok is alkothat
 A **játékosítás** (*gamification*) játékokból ismert tervezési elemek (pontok, jelvények, ranglisták, kihívások, szintek, történet) alkalmazása nem játékos környezetben [@deterding2011].
 :::
 
-A játékosítás népszerű bevonási eszköz, de hatása nem automatikus. Hamari, Koivisto és Sarsa empirikus tanulmányokra épülő áttekintése szerint a játékosítás összességében pozitív hatással lehet, de ez erősen függ a környezettől és a felhasználóktól, és a hatás egy része az újdonság múlásával elhalványulhat [@hamari2014]. A jó játékosítás a belső motivációra épít (kíváncsiság, kompetencia, közösség), nem csak a külső jutalmakra. Az MI ebben a személyre szabott kihívásokkal, a dinamikusan alkalmazkodó nehézséggel és az interaktív történetekkel segíthet.
+A játékosítás népszerű bevonási eszköz, de hatása nem automatikus. Hamari, Koivisto és Sarsa empirikus tanulmányokra épülő áttekintése szerint a játékosítás összességében pozitív hatással lehet, de ez erősen függ a környezettől és a felhasználóktól, és a hatás egy része az újdonság múlásával elhalványulhat [@hamari2014].
+
+Hogy miért, azt Ryan és Deci **önmeghatározás-elmélete** (*self-determination theory*) magyarázza [@ryan2000sdt]. Az elmélet szerint a tartós, belülről fakadó motivációnak három alapfeltétele van: az **autonómia** (én döntök arról, mit csinálok), a **kompetencia** (érzem, hogy fejlődöm és boldogulok) és a **kapcsolódás** (mások is fontosak nekem, és én is nekik). A külső jutalmak (pontok, jelvények, nyeremények) rövid távon növelhetik a részvételt, de ha a résztvevő kontrollként éli meg őket, a belső motivációt akár gyengíthetik is. A jó játékosítás ezért nem a pontgyűjtésre, hanem a három alapszükségletre épít ([-@fig-onmeghatarozas]. ábra). Az MI ebben a személyre szabott kihívásokkal, a dinamikusan alkalmazkodó nehézséggel (kompetencia), a választási lehetőségekkel (autonómia) és a közösségi feladatokkal (kapcsolódás) segíthet.
+
+![A játékosítás az önmeghatározás-elmélet [@ryan2000sdt] szemszögéből. A tartós bevonódás az autonómia, a kompetencia és a kapcsolódás élményéből fakad; a pontok, jelvények és ranglisták csak akkor segítenek, ha ezeket szolgálják, és nem kontrollként hatnak.](../abrak/gen/onmeghatarozas.svg){#fig-onmeghatarozas width=100%}
 
 ### Immerzív és interaktív élmények {#sec-bevonas-immerziv}
 
 A kiterjesztett valóság (AR), a virtuális valóság (VR) és az interaktív, beszélgetős élmények (például egy kiállítás „beszélő” tárlatvezetője, egy múzeumi tárgy chatbotja) új bevonási formákat kínálnak. A generatív MI ezek előállítását olcsóbbá teszi. A kommunikációs kérdés itt is az, hogy az élmény a közönség céljait és a szervezet üzenetét szolgálja-e, vagy csak technológiai látványosság. Az élmény akkor hatásos, ha valódi kérdésre felel, vagy olyan tapasztalatot ad, amelyet más módon nem lehetne megszerezni.
+
+::: {.jogyakorlat title="Rijksstudio: a gyűjtemény a közönség kezében"}
+Az amszterdami Rijksmuseum 2012-ben, a felújítás miatti hosszú bezárás vége felé elindította a Rijksstudio nevű online felületét, amelyen gyűjteményének 125 ezer darabját nagy felbontásban, ingyenesen és szerzői jogi korlát nélkül tette elérhetővé. A múzeum nemcsak megengedte, hanem kifejezetten bátorította, hogy a látogatók letöltsék, kivágják, átalakítsák a képeket, saját gyűjteményeket állítsanak össze belőlük, pólót, tapétát, plakátot tervezzenek velük. A múzeum vezetője azzal érvelt, hogy inkább kerüljön a nagyközönséghez Vermeer *Tejesasszony*ának jó minőségű képe, mint egy rossz reprodukció. A múzeum maga is tervezőket hívott meg, hogy a gyűjteményből termékeket alkossanak, és ezzel mintát adott a közönségnek. A felület az évek során folyamatosan bővült, és 2024-ben egy átfogó online gyűjteményi platform része lett, amely már mintegy nyolcszázezer műtárgy nagy felbontású képét kínálja [@rijks2024online].
+
+**Mit vehet át egy egyetem vagy kulturális intézmény?**
+
+- A közös alkotás nem kampány, hanem tartós lehetőség: a szervezet erőforrást nyit meg, és a közönség maga dönti el, mit kezd vele.
+- A legnagyobb akadály gyakran nem a technika, hanem a jogi és szervezeti óvatosság; ennek feloldása vezetői döntés.
+- A szervezet mutasson példát: a saját alkotásaival inspirálja a közönséget.
+- A generatív MI ugyanezt a lehetőséget szélesíti ki: aki eddig nem tudott tervezni, most a gyűjtemény képeiből gépi segítséggel is alkothat.
+:::
 
 ::: {.eset eset="B" title="B – Fényudvar: „Írd meg a te fesztiválodat!”"}
 A fesztivál a nyár előtt bevonási kampányt indít. A látogatók egy egyszerű online felületen, gépi segítséggel megírhatják, milyen lenne számukra a tökéletes fesztiválnap, és egy illusztrációt is kérhetnek hozzá. A legjobb történetek a fesztivál közösségi oldalán jelennek meg, a szerzők pedig belépőt nyernek. A stáb előre szabályokat rögzít: a gépi illusztrációk jelölve vannak, valós személy nem szerepelhet rajtuk, a beküldött szövegeket moderálják. A kampány adatai a programtervezést is segítik. A történetekből kiderül, hogy sok látogató több csendes, pihenős helyet és több családi programot szeretne, és a stáb ezt be is építi a következő évi tervekbe. A bevonás így nemcsak kommunikációs, hanem tervezési eszköz is lett.
@@ -63,6 +90,8 @@ Rosalind Picard 1997-es könyve alapozta meg a területet [@picard1997], és az�
 ### Mit mond a tudomány az arckifejezésekről? {#sec-bevonas-barrett}
 
 Az arckifejezés alapú érzelemfelismerés azon a feltevésen alapul, hogy az érzelmek egyértelműen és egyetemesen leolvashatók az arcról: a mosoly örömet, a szemöldökráncolás haragot jelez. Barrett és munkatársai a terület kutatásainak átfogó áttekintésében arra jutottak, hogy ez a feltevés nem tartható [@barrett2019]. Az emberek ugyanazt az érzelmet helyzettől, kultúrától és személytől függően sokféle arckifejezéssel mutatják, és ugyanaz az arckifejezés sokféle érzelmet jelezhet. Az arckifejezésekből tehát nem lehet megbízhatóan következtetni a belső érzelmi állapotra. A szerzők szerint a technológiai alkalmazások gyakran olyan következtetéseket vonnak le, amelyeket a tudomány nem támaszt alá.
+
+A tudományos kritika a piacon is nyomot hagyott. A HireVue, a videós állásinterjúk egyik legnagyobb gépi értékelő szolgáltatója, korábban a jelöltek arcizommozgásait (szemöldökráncolás, mosoly) is elemezte. 2021 januárjában bejelentette, hogy ezt az összetevőt eltávolította az értékelésből. Vezetője szerint a vizuális elemzés egyre kevesebbet tett hozzá az eredményhez, és nem érte meg azt a nyilvános aggodalmat, amelyet kiváltott [@shrm2021hirevue].
 
 A kommunikátor számára ebből az következik, hogy az érzelemfelismerő rendszerek eredményeit nagy óvatossággal kell kezelni. Egy arckifejezés-elemző eszköz azt mérheti, hogyan mozognak az arcizmok. Azt viszont nem tudja megmondani, mit érez az illető. A szöveges hangulatelemzés más eset: ott a közönség maga fogalmazza meg a véleményét, és a gép ennek a hangnemét osztályozza ([-@sec-szovegelemzes]. fejezet). Ez is pontatlan lehet, de nem a belső állapotra következtet egy testi jelből.
 
@@ -105,6 +134,7 @@ Az egyetem a beiskolázási kommunikációban egyre inkább hallgatói nagyköve
 2. Lehet-e a játékosítás manipuláció? Hol a határ a motiválás és a viselkedés kihasználása között?
 3. Ha az érzelemfelismerés tudományosan megalapozatlan, miért terjed mégis? Mit mond ez a technológiai ígéretek kommunikációjáról?
 4. Mennyire kell egy közintézménynek „szórakoztatónak” lennie, hogy bevonja a közönségét?
+5. Helyesen döntött-e a NERC a Boaty McBoatface-ügyben? Arnstein létráján hol helyezkedett el a szavazás, és hol kellett volna?
 :::
 
 ::: {.kutatas}
@@ -118,12 +148,16 @@ Az egyetem a beiskolázási kommunikációban egyre inkább hallgatói nagyköve
 2. Mi a játékosítás, és mitől függ a hatása?
 3. Mit állapítottak meg Barrett és munkatársai az arckifejezések és az érzelmek kapcsolatáról?
 4. Hol tilos az EU MI-rendelete szerint az érzelemfelismerő rendszerek alkalmazása?
+5. Mit nevezett Arnstein látszatrészvételnek?
+6. Melyik három alapszükségletre épít az önmeghatározás-elmélet?
 
 ::: {.megoldas}
 1. Figyelem, interakció, részvétel, közös alkotás, közösség.
 2. Játékokból ismert tervezési elemek alkalmazása nem játékos környezetben; a hatása erősen függ a környezettől és a felhasználóktól, és az újdonság múlásával gyengülhet.
 3. Az emberek ugyanazt az érzelmet sokféle arckifejezéssel mutatják, és ugyanaz az arckifejezés sokféle érzelmet jelezhet, ezért az arckifejezésből nem lehet megbízhatóan következtetni a belső érzelmi állapotra.
 4. A munkahelyeken és az oktatási intézményekben, az egészségügyi vagy biztonsági célú alkalmazások kivételével.
+5. A létra középső fokait (tájékoztatás, konzultáció, megbékítés), ahol a résztvevők meghallgatást kapnak, de nincs valódi befolyásuk a döntésre.
+6. Az autonómiára, a kompetenciára és a kapcsolódásra.
 :::
 :::
 
@@ -131,6 +165,7 @@ Az egyetem a beiskolázási kommunikációban egyre inkább hallgatói nagyköve
 - Jenkins [-@jenkins2006] a részvételi kultúra alapműve.
 - Deterding és munkatársai [-@deterding2011] a játékosítás fogalmi meghatározása; Hamari, Koivisto és Sarsa [-@hamari2014] a hatásáról szóló bizonyítékok áttekintése.
 - Picard [-@picard1997] az affektív számítástechnika alapműve; Barrett és munkatársai [-@barrett2019] az érzelemfelismerés tudományos korlátairól.
+- Arnstein [-@arnstein1969] a részvételi létráról; Ryan és Deci [-@ryan2000sdt] az önmeghatározás-elméletről.
 :::
 
 ::: {.labor}

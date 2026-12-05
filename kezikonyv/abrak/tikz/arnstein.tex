@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  fok/.style={rounded corners=2pt, line width=0.8pt, minimum height=8mm, text width=40mm, align=left, inner sep=4pt, font=\footnotesize, anchor=west},
+  pl/.style={font=\scriptsize, text width=62mm, align=left, anchor=west, text=peSotet}]
+\foreach \i/\c/\n/\p in {
+ 1/pePiros/{1. manipuláció}/{„részvételi” kampány, amelynek eredménye előre eldőlt},
+ 2/pePiros/{2. „terápia”}/{a közönség „megnyugtatása” párbeszéd helyett},
+ 3/peKiemel/{3. tájékoztatás}/{egyirányú közlés, kérdezni nem lehet},
+ 4/peKiemel/{4. konzultáció}/{kérdőív, szavazás, de nem világos, mire használják},
+ 5/peKiemel/{5. megbékítés}/{néhány képviselő meghívása, döntési jog nélkül},
+ 6/peZold/{6. partnerség}/{közösen rögzített szabályok és közös döntés},
+ 7/peZold/{7. átruházott hatáskör}/{a közönség dönt egy meghatározott kérdésben},
+ 8/peZold/{8. közösségi kontroll}/{a közösség maga szervezi és irányítja}}{
+  \node[fok, draw=\c, fill=\c!14] at (0,\i*1.0) {\textbf{\n}};
+  \node[pl] at (4.6,\i*1.0) {\p};
+}
+\draw[decorate, decoration={brace, amplitude=6pt}, line width=1pt, pePiros] (11.2,2.4) -- (11.2,0.6) node[midway, right=8pt, font=\footnotesize, text=pePiros, align=left] {nincs\\részvétel};
+\draw[decorate, decoration={brace, amplitude=6pt}, line width=1pt, peKiemel] (11.2,5.4) -- (11.2,2.6) node[midway, right=8pt, font=\footnotesize, text=peKiemel!80!black, align=left] {látszat-\\részvétel};
+\draw[decorate, decoration={brace, amplitude=6pt}, line width=1pt, peZold] (11.2,8.4) -- (11.2,5.6) node[midway, right=8pt, font=\footnotesize, text=peZold!80!black, align=left] {valódi\\részvétel};
+\draw[nyil, line width=1.3pt] (-0.5,0.5) -- (-0.5,8.6) node[midway, left, font=\scriptsize, align=right, text=peSzurke] {növekvő\\befolyás};
+\end{tikzpicture}
+\end{document}
