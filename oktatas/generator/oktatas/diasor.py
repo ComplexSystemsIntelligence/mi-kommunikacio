@@ -76,7 +76,18 @@ def mondatokra(szk):
             darab[0] = (darab[0][0].lstrip(), darab[0][1])
             darab[-1] = (darab[-1][0].rstrip(), darab[-1][1])
             out.append([d for d in darab if d[0]])
-    return [o for o in out if o]
+    out = [o for o in out if o]
+    # a nagyon rövid „mondatokat” (félkövér címke, sorszám) a következőhöz fűzzük
+    egyesitett = []
+    i = 0
+    while i < len(out):
+        o = out[i]
+        while len("".join(t for t, _ in o)) < 40 and i + 1 < len(out):
+            i += 1
+            o = o + [(" ", {})] + out[i]
+        egyesitett.append(o)
+        i += 1
+    return egyesitett
 
 
 def lapos(szk):
@@ -340,6 +351,10 @@ class Diasor:
 
     def dia_nyito(self, f):
         k = self.k
+        tort = next((b for b in f.bevezeto if b.tipus == "doboz" and b.adat["fajta"] == "tortenet"), None)
+        if tort:
+            self.dia_tortenet(tort, nyito=True)
+            return
         kartya = next((b for b in f.bevezeto if b.tipus == "kartya"), None)
         if kartya:
             self._kartya_dia(kartya, nyito=True)
@@ -387,6 +402,98 @@ class Diasor:
         else:
             cel = next((b for b in f.bevezeto if b.tipus == "doboz" and b.adat["fajta"] == "vterkep"), None)
         jegyzet(s, "BEVEZETÉS\n\n" + blokk_szoveg([b for b in f.bevezeto if b.tipus in ("para", "lista", "szamlista")], k, mely=False))
+
+    def dia_tortenet(self, b, nyito=False):
+        """Történet-dia: nagy, olvasható elbeszélés, a tanulság külön dián, kérdéssel a teremnek."""
+        k = self.k
+        a = b.adat
+        paras = [x for x in a["blokkok"] if x.tipus == "para"]
+        if not paras:
+            return
+        tanulsag = paras[-1] if len(paras) >= 3 else None
+        torzs = paras[:-1] if tanulsag is not None else paras
+        # a történet diái: mondatonként töltjük, hogy a betű legalább 19 pontos maradjon
+        y0 = TARTALOM_FENT + 0.5
+        w, h = JOBB - BAL - 0.35, ALSO - y0
+        egysegek = []      # (bekezdés-index, mondat)
+        for pi, x in enumerate(torzs):
+            for m in mondatokra(szak(x.adat["inl"], k)):
+                egysegek.append((pi, m))
+        diak = []
+        aktualis = []
+        def parokka(lst):
+            ps, utolso = [], None
+            for pi, m in lst:
+                if pi != utolso:
+                    ps.append(par(list(m), elotte=10 if ps else 0)); utolso = pi
+                else:
+                    ps[-1]["szak"] = ps[-1]["szak"] + [(" ", {})] + list(m)
+            return ps
+        for e in egysegek:
+            probalt = aktualis + [e]
+            if aktualis and illeszt(parokka(probalt), w - 0.2, h, 24, 19) is None:
+                diak.append(aktualis); aktualis = [e]
+            else:
+                aktualis = probalt
+        if aktualis:
+            diak.append(aktualis)
+        for di, lst in enumerate(diak):
+            s = self.b.uj()
+            cim(s, a["cim"] or "Történet")
+            felirat = ("Nyitótörténet" if nyito else "Történet") + (f" · {di + 1}/{len(diak)}" if len(diak) > 1 else "")
+            cimke(s, BAL, TARTALOM_FENT - 0.02, felirat, kitoltes=NARANCS)
+            panel(s, (BAL, y0, 0.09, h), NARANCS, sarok=0.0)
+            szovegdoboz(s, (BAL + 0.3, y0, w, h), parokka(lst), max_pt=24, min_pt=17, szin=SOTET)
+            jegyzet(s, "TÖRTÉNET: " + (a["cim"] or "") + "\n\n" + blokk_szoveg(a["blokkok"], k) +
+                    "\n\nTanítási javaslat: meséld el a történetet a saját szavaiddal, a dián lévő szöveg csak támasz. "
+                    "Mielőtt továbblépsz, kérdezd meg a teremtől: mi romlott el, és ki mit tett volna másképp?")
+        if tanulsag is None:
+            return
+        # 2. dia: a tanulság, kérdéssel
+        s = self.b.uj()
+        cim(s, "Mit tanulunk a történetből?")
+        ms = mondatokra(szak(tanulsag.adat["inl"], k))
+        kerdes = [m for m in ms if "".join(t for t, _ in m).rstrip().endswith("?")]
+        tobbi = [m for m in ms if m not in kerdes]
+        x2 = BAL + 4.3
+        kerd_par = [par("Kérdés a teremnek", meret=18, betu=CIMBETU, felkover=True, szin=FEHER, elotte=0)]
+        for m in (kerdes or ms[:1]):
+            kerd_par.append(par(m, szin=FEHER, elotte=10))
+        panel_szoveggel(s, (BAL, TARTALOM_FENT + 0.05, 4.05, ALSO - TARTALOM_FENT - 0.1), kerd_par, kitoltes=NARANCS, szin=FEHER,
+                        max_pt=24, min_pt=16, fuggoleges="m")
+        tp = [par(m, jel="•", elotte=12) for m in (tobbi if kerdes else ms[1:])][:5]
+        if tp:
+            panel_szoveggel(s, (x2, TARTALOM_FENT + 0.05, JOBB - x2, ALSO - TARTALOM_FENT - 0.1), tp, kitoltes=VILAGOS,
+                            max_pt=22, min_pt=15, fuggoleges="m")
+        jegyzet(s, "A TÖRTÉNET TANULSÁGA\n\n" + blokk_szoveg([tanulsag], k) +
+                "\n\nTanítási javaslat: hagyj két-három percet a válaszokra, mielőtt felfeded a jobb oldali gondolatokat.")
+
+    def dia_jogyakorlat(self, sz, b):
+        k = self.k
+        a = b.adat
+        s = self.b.uj()
+        cim(s, a["cim"] or "Nemzetközi jó gyakorlat")
+        cimke(s, BAL, TARTALOM_FENT - 0.02, "Nemzetközi jó gyakorlat", kitoltes=ZOLD)
+        y0 = TARTALOM_FENT + 0.5
+        paras = [x for x in a["blokkok"] if x.tipus == "para"]
+        ms = []
+        for x in paras:
+            ms += mondatokra(szak(x.adat["inl"], k))
+        # bal: a gyakorlat lényege; jobb: a tanulság (utolsó mondat) kiemelve
+        tanulsag = ms[-1] if ms else []
+        lenyeg = ms[:-1]
+        lp = [par(m, jel="•", elotte=10) for m in lenyeg]
+        while lp and illeszt(lp, 7.2 - 0.44, ALSO - y0 - 0.3, 20, 14) is None and len(lp) > 2:
+            lp = lp[:-1]
+        if lp:
+            panel_szoveggel(s, (BAL, y0, 7.4, ALSO - y0), lp, kitoltes=ZOLD_VIL, max_pt=20, min_pt=14)
+        x2 = BAL + 7.65
+        panel_szoveggel(s, (x2, y0, JOBB - x2, ALSO - y0),
+                        [par("A tanulság", meret=18, betu=CIMBETU, felkover=True, szin=FEHER, elotte=0), par(tanulsag, szin=FEHER, elotte=10)],
+                        kitoltes=ZOLD, szin=FEHER, max_pt=22, min_pt=14, fuggoleges="m")
+        jegyzet(s, "NEMZETKÖZI JÓ GYAKORLAT: " + (a["cim"] or "") + "\n\n" + blokk_szoveg(a["blokkok"], k) +
+                "\n\nTanítási javaslat: kérdezd meg, átvehető-e ez a gyakorlat a hallgatók saját szervezetében, és mit kellene hozzá megváltoztatni."
+                + f"\n\nTankönyv: {k.urls.get(sz.azon, self.f.url)}")
 
     def _kartya_dia(self, kartya, nyito=False):
         k = self.k
@@ -806,6 +913,12 @@ class Diasor:
         fajta = a["fajta"]
         if fajta in ("cel", "roadmap", "vterkep", "megoldas"):
             return
+        if fajta == "tortenet":
+            self.dia_tortenet(b)
+            return
+        if fajta == "jogyakorlat":
+            self.dia_jogyakorlat(sz, b)
+            return
         nev = DOBOZNEV.get(fajta, "")
         if fajta == "eset" and a.get("eset"):
             nev = {"A": "A eset", "B": "B eset", "C": "C eset", "uzleti": "Üzleti eset", "mernoki": "Mérnöki eset"}.get(a["eset"], f"Eset ({a['eset']})")
@@ -1107,7 +1220,7 @@ class Diasor:
         szovegdoboz(s, (x + ws + 0.1, y0 + ws + 0.15, ws + 0.2, 0.75), [par("Önellenőrző teszt", betu=CIMBETU, felkover=True, igazit="k", elotte=0),
                     par([(f"tesztek/{self.nn}.html", {"link": teszt_url})], igazit="k", meret=11, elotte=2)], pt=15, szin=KEK)
         jegyzet(s, "GYAKORLÁS\n\n" + blokk_szoveg(bl, k) + (f"\n\nGyakorlati oldal: {muh}" if muh else "") +
-                f"\n\nÖnellenőrző teszt (kérdésbankból sorsolt 12 kérdés, azonnali magyarázattal): {teszt_url}")
+                f"\n\nÖnellenőrző teszt (a kérdésbankból minden indításkor 20–30 kérdést sorsol, azonnali magyarázattal): {teszt_url}")
 
     def dia_forras(self, f):
         k = self.k

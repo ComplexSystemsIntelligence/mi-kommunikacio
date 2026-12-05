@@ -1,0 +1,36 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar shift=0pt, width=15cm, height=9.2cm, bar width=4.6mm,
+  xmin=-25, xmax=48, axis x line*=bottom, axis y line*=none,
+  ytick={0,1,2,3,4,5,6}, y dir=reverse,
+  yticklabels={
+    {Noy--Zhang: időráfordítás csökkenése},
+    {Noy--Zhang: minőség javulása},
+    {Brynjolfsson és mtsai: megoldott ügyek/óra},
+    {Dell'Acqua és mtsai: elvégzett feladatok},
+    {Dell'Acqua és mtsai: gyorsaság},
+    {Dell'Acqua és mtsai: minőség},
+    {Dell'Acqua és mtsai: helyes megoldás (határon kívül)}},
+  yticklabel style={font=\footnotesize, text width=62mm, align=right},
+  xlabel={változás a gépi segítség nélkül dolgozókhoz képest (\%, ill. százalékpont)},
+  xlabel style={font=\footnotesize, text=peSzurke},
+  ticklabel style={font=\footnotesize},
+  nodes near coords, nodes near coords style={font=\footnotesize\bfseries, text=peSotet},
+  every node near coord/.append style={anchor=west},
+  point meta=explicit symbolic,
+  xmajorgrids, grid style={peSzurke!25},
+  extra x ticks={0}, extra x tick style={grid style={peSotet, line width=1pt}},
+  enlarge y limits=0.08,
+  clip=false]
+\addplot[fill=peKek, draw=peSotet] coordinates {(40,0) [–40\,\%] (18,1) [+18\,\%]};
+\addplot[fill=peZold, draw=peZold!70!black] coordinates {(14,2) [+14\,\%]};
+\addplot[fill=peKiemel, draw=peKiemel!70!black] coordinates {(12.2,3) [+12,2\,\%] (25.1,4) [+25,1\,\%] (40,5) [kb. +40\,\%]};
+\addplot[fill=pePiros, draw=pePiros!70!black, every node near coord/.append style={anchor=west, text=white, font=\scriptsize\bfseries}] coordinates {(-19,6) [–19 sz.pont]};
+\end{axis}
+\node[felirat, anchor=west, text width=80mm, align=left, text=pePiros] at (5.0,0.5) {\textbf{a határon kívül} a gép rontott: meggyőzőbb, de gyakrabban hibás válaszok};
+
+\end{tikzpicture}
+\end{document}

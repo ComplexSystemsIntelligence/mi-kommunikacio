@@ -1,0 +1,27 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  pont/.style={circle, fill=#1, draw=white, line width=1pt, minimum size=3.4mm, inner sep=0pt},
+  pcimke/.style={font=\scriptsize, align=left, text=peSzoveg}]
+\fill[peZoldH] (0,0) rectangle (6,4.5);
+\fill[peSargaH] (0,4.5) rectangle (6,9);
+\fill[peKiemelH] (6,0) rectangle (12,4.5);
+\fill[pePirosH] (6,4.5) rectangle (12,9);
+\node[font=\cimbetu\small, text=peZold, anchor=north west, align=left] at (0.2,4.3) {gépre bízható,\\szúrópróbával};
+\node[font=\cimbetu\small, text=peSarga!70!black, anchor=north west, align=left] at (0.2,8.8) {gépi vázlat,\\szigorú tényellenőrzés};
+\node[font=\cimbetu\small, text=peKiemel!85!black, anchor=north east, align=right] at (11.8,4.3) {emberi hang,\\a gép csak javít};
+\node[font=\cimbetu\small, text=pePiros, anchor=north east, align=right] at (11.8,8.8) {ember írja és vállalja,\\vezetői jóváhagyással};
+\draw[nyil, line width=1.3pt] (0,0) -- (12.5,0) node[below left, font=\footnotesize\bfseries, text=peSotet] {érzelmi tét: mennyire vár a címzett személyes törődést};
+\draw[nyil, line width=1.3pt] (0,0) -- (0,9.5) node[above right, font=\footnotesize\bfseries, text=peSotet] {ténybeli kockázat: mekkora kárt okoz egy hiba};
+% példák
+\node[pont=peZold] (p1) at (1.4,1.2) {}; \node[pcimke, right] at (p1.east) {hírlevél-tárgysor változatai};
+\node[pont=peZold] (p2) at (2.4,2.6) {}; \node[pcimke, right] at (p2.east) {közösségi poszt rendezvényről};
+\node[pont=peSarga] (p3) at (1.6,5.4) {}; \node[pcimke, right] at (p3.east) {programfüzet (dátumok, helyszínek)};
+\node[pont=peSarga] (p4) at (2.8,7.2) {}; \node[pcimke, right] at (p4.east) {chatbot jegyárakról, határidőkről};
+\node[pont=peKiemel] (p5) at (7.2,1.6) {}; \node[pcimke, right] at (p5.east) {köszönőlevél fellépőknek};
+\node[pont=peKiemel] (p6) at (8.0,3.3) {}; \node[pcimke, right] at (p6.east) {rajongói levél (\textit{Dear Sydney})};
+\node[pont=pePiros] (p7) at (7.3,5.7) {}; \node[pcimke, right] at (p7.east) {részvétnyilvánítás (Vanderbilt)};
+\node[pont=pePiros] (p8) at (7.8,7.3) {}; \node[pcimke, right] at (p8.east) {válságközlemény, bocsánatkérés};
+\end{tikzpicture}
+\end{document}

@@ -70,12 +70,15 @@
 \colorlet{dobozF-vita}{peSarga!85!black}\colorlet{dobozH-vita}{peSarga!9}
 \colorlet{dobozF-kutatas}{peKozep}  \colorlet{dobozH-kutatas}{peKozep!7}
 \colorlet{dobozF-orai}{peKek}       \colorlet{dobozH-orai}{peKek!5}
+\colorlet{dobozF-tortenet}{peKiemel!85!black}\colorlet{dobozH-tortenet}{peKiemel!6}
+\colorlet{dobozF-jogyakorlat}{peZold}\colorlet{dobozH-jogyakorlat}{peZold!6}
 \newtcolorbox{pedoboz}[2]{enhanced, breakable, sharp corners,
   boxrule=0pt, leftrule=2.6pt, toprule=0pt, rightrule=0pt, bottomrule=0pt,
   colframe=dobozF-#1, colback=dobozH-#1, colbacktitle=dobozH-#1, coltitle=dobozF-#1,
   title={#2}, fonttitle=\ralewayextra\small, titlerule=0pt,
   toptitle=1.6mm, bottomtitle=-0.4mm, left=3.2mm, right=3.2mm, top=1mm, bottom=1.8mm,
-  before skip=3.5mm, after skip=3.5mm, fontupper=\small}
+  before skip=3.5mm, after skip=3.5mm, fontupper=\small,
+  before upper={\setlength{\parskip}{2.5pt plus 1pt}}}
 \newenvironment{pemegoldas}{\par\smallskip\noindent\begingroup\footnotesize
   {\sffamily\bfseries\color{peZold}Megoldás.}\ }{\par\endgroup}
 

@@ -77,6 +77,10 @@ figcaption .abraszam, .table-caption .abraszam { font-weight: 700; color: $pe-ke
 .doboz-vita { --szin: #A87C0F; --hatter: rgba(217,165,32,.10); }
 .doboz-kutatas { --szin: #4F7FAD; --hatter: rgba(79,127,173,.08); }
 .doboz-orai { --szin: #{$pe-kek}; --hatter: #{rgba($pe-kek, .05)}; }
+.doboz-tortenet { --szin: #B85E22; --hatter: rgba(224,123,57,.07); }
+.doboz-tortenet .doboz-tartalom { font-family: "IBM Plex Serif", Georgia, serif; font-size: 1.02rem; line-height: 1.62; }
+.doboz-tortenet .doboz-tartalom > p:first-child::first-letter { font-family: "Raleway", sans-serif; font-weight: 900; float: left; font-size: 3.1rem; line-height: .9; padding: .25rem .45rem 0 0; color: #B85E22; }
+.doboz-jogyakorlat { --szin: #{$pe-zold}; --hatter: #{rgba($pe-zold, .07)}; }
 .doboz-prompt, .doboz-forras { --szin: #{$pe-szurke}; --hatter: #{rgba($pe-szurke, .07)}; }
 .doboz-prompt .doboz-tartalom { font-family: "IBM Plex Mono", monospace; font-size: .86rem; }
 details.megoldas { margin-top: .6rem; border-top: 1px dashed rgba($pe-zold, .5); padding-top: .4rem; }

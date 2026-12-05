@@ -29,3 +29,7 @@ td, th { padding: .2em .45em; }
 
 .doboz-orai { border-left-color: #285780; background: #F2F6FA; }
 .doboz-orai .doboz-cim { color: #285780; }
+.doboz-tortenet { border-left-color: #B85E22; background: #FDF3EC; font-family: serif; }
+.doboz-tortenet .doboz-cim { color: #B85E22; }
+.doboz-jogyakorlat { border-left-color: #3E8E63; background: #EEF7F1; }
+.doboz-jogyakorlat .doboz-cim { color: #3E8E63; }

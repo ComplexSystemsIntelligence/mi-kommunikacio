@@ -196,7 +196,7 @@ E: Mi a kézikönyv szerint az MI-közvetített kommunikáció elemzésének els
 - Kiválasztani a legolcsóbb nyelvi modellt.
 - Jelölni minden üzenetet MI-vel készültként.
 - Megtiltani a gépi eszközök használatát.
-= A módszer: lánc, szerep, hatás, jelölés, felelős.
+= A módszer hat lépése: lánc, gépi pontok, műfaj és tét, nyereség és veszteség, jelölés, felelős.
 
 E: Mi az MI-közvetítés elemzésének utolsó lépése a kézikönyv módszer-összefoglalója szerint?
 + Rögzíteni a felelőst: ki felel az üzenetért, ha a gép hibázik.
@@ -204,3 +204,127 @@ E: Mi az MI-közvetítés elemzésének utolsó lépése a kézikönyv módszer-
 - Lefordítani az üzenetet angolra.
 - Megmérni az üzenet elérését.
 = A felelősség kérdése minden gépi beavatkozásnál emberi döntés marad.
+
+@ sec-aimc-tortenet
+E: Mi okozta a Vanderbilt Egyetem 2023-as részvétlevelének botrányát?
++ Egy bennmaradt lábjegyzetből kiderült, hogy a szöveget a ChatGPT fogalmazta meg.
+- A levél téves adatokat közölt az áldozatokról.
+- A levelet túl későn, hetekkel az esemény után küldték ki.
+- A levél politikai állásfoglalást tartalmazott.
+= A tartalom sablonos volt, de nem hibás; a gépi eredet felismerése semmisítette meg a törődés jelzését, amely a részvétnyilvánítás lényege.
+
+E: Melyik eszköz volt az első tömeges kísérlet arra, hogy egy algoritmus javaslatot tegyen a levélválaszokra?
++ A Google Smart Reply funkciója (2015)
+- A ChatGPT (2022)
+- A generatív keresőösszefoglalók (2024)
+- Az ágensek (2025)
+= A Smart Reply három rövid válaszjavaslatot kínált; a fejlesztők szerint a mobilos válaszok mintegy tizedénél segített.
+
+@ sec-aimc-casa
+E: Mit állít a gépi heurisztika (Sundar)?
++ Az emberek hajlamosak a gépet objektívebbnek és megbízhatóbbnak tartani az embernél.
+- Az emberek mindig felismerik a gép által írt szöveget.
+- A gépek pontosabbak minden emberi szakértőnél.
+- A gépi forrás mindig csökkenti a bizalmat.
+= A beidegződés kétélű: tárgyilagosságot váró műfajban növelheti, törődést váró műfajban gyengíti a hitelességet.
+
+I+: A CASA-paradigma szerint az emberek a számítógépekre is alkalmazzák a társas viselkedés szabályait, miközben tagadják, hogy embernek tekintenék őket.
+= Nass és Moon ezt esztelen (mindless) társas válasznak nevezte.
+
+@ sec-aimc-beavatkozas
+P: Párosítsd a beavatkozás fokozatát a példájával!
+~ javítás :: helyesírás- és nyelvhelyesség-ellenőrzés
+~ javaslat :: mondatfolytatás gépelés közben
+~ létrehozás :: rövid utasításból teljes levél
+~ önálló cselekvés :: jóváhagyás nélkül válaszoló chatbot
+= A gép befolyása a tartalomra a fokozatokkal nő.
+
+E: Miért a „létrehozás” fokozata a legkockázatosabb a fejezet szerint?
++ Mert a gép már a tartalmat írja, a címzett viszont jellemzően emberi szöveget feltételez.
+- Mert ebben a fokozatban a gép jogilag felelős az üzenetért.
+- Mert itt a legdrágább a technológia.
+- Mert ebben a fokozatban tilos a gépi eszközök használata.
+= A láthatóság itt a legkisebb: ha a gépi eredet kiderül, a bizalomvesztés annál nagyobb, minél személyesebb a műfaj.
+
+@ sec-aimc-bizalom
+E: Mit nevezett Jakesch és munkatársai replikánshatásnak?
++ Vegyes környezetben a gépinek jelölt vagy gyanított szerzőben kevésbé bíznak.
+- A gépi szöveget az emberek mindig hitelesebbnek tartják.
+- A chatbotok idővel emberi tulajdonságokat vesznek fel.
+- A gép által írt profilok több foglalást hoznak.
+= Ha minden profilt gép írt, a bizalom nem csökkent; a hatás a vegyes, átmeneti helyzetben jelentkezik.
+
+@ sec-aimc-jeloles
+E: Mi Altay és Gilardi kísérletének fő tanulsága az „MI által generált” címkéről?
++ A címke igaz és ember által írt hírcímek hihetőségét is csökkenti, mert az emberek teljes gépesítést feltételeznek mögötte.
+- A címke csak a hamis hírek hihetőségét csökkenti.
+- A címkének nincs mérhető hatása.
+- A címke növeli a megosztási hajlandóságot.
+= A hatás háromszor kisebb a „hamis” címkéénél, de mérhető; ezért érdemes a gépi és az emberi munka arányát is közölni.
+
+@ sec-aimc-felelosseg
+E: Mit jelent, hogy a gép „morális gyűrődési zóna”?
++ Kudarc esetén a résztvevők a felelősség egy részét a gépre hárítják, és kevésbé hibáztatják egymást.
+- A gép elnyeli a hibás adatokat, mielőtt a címzetthez érnének.
+- A gép automatikusan bocsánatot kér a felhasználótól.
+- A gépet jogilag felelőssé lehet tenni a hibáért.
+= Hohenstein és Jung kísérlete szerint a gép elnyeli az ütközés erejét; a Moffatt-ügy szerint a szervezet ettől még felel a gépéért.
+
+@ sec-aimc-szerzoseg
+I-: Draxler és munkatársai szerint aki nyelvi modellel ír szöveget, sajátjának érzi és nyíltan feltünteti a gépi közreműködést.
+= Éppen fordítva: nem érzik sajátjuknak, mégis szerzőként írják alá, és nem tüntetik fel a gépet (MI-szellemíró hatás).
+
+@ sec-aimc-kreativitas
+E: Mit mutatott ki Doshi és Hauser kísérlete a gépi ötletekkel írt novellákról?
++ Egyenként kreatívabbak lettek, de egymáshoz jobban hasonlítottak.
+- Minden szempontból rosszabbak lettek.
+- Csak a profi írók szövegei javultak.
+- Semmilyen különbség nem volt kimutatható.
+= Az egyén jobban jár, a közösség szűkebb skálájú újdonságot hoz létre: ez társadalmi dilemma.
+
+@ sec-aimc-termelekenyseg
+E: Mi történt Dell'Acqua és munkatársai kísérletében a modell képességein kívül eső feladatban?
++ A modellt használók 19 százalékponttal ritkábban jutottak helyes megoldásra.
+- A modellt használók kétszer gyorsabban végeztek, hibátlanul.
+- Nem volt különbség a csoportok között.
+- A modellt használók megtagadták a feladatot.
+= Ez az egyenetlen technológiai határ: a rossz válaszok ráadásul meggyőzőbbek és jobban megírtak voltak.
+
+E: Hány tanácsadó vett részt a Boston Consulting Grouppal végzett „egyenetlen határ” kísérletben?
++ 758
+- 58
+- 5000
+- 12 000
+= A határon belüli feladatokban 12,2%-kal több feladat, 25,1%-kal gyorsabb munka és mintegy 40%-kal jobb minőség jelentkezett.
+
+@ sec-aimc-kozonseg
+E: A Reuters Intézet 2026-os jelentése szerint a válaszadók mekkora része használ hetente MI-chatbotot hírek követésére?
++ 10%
+- 1%
+- 34%
+- 51%
+= Egy év alatt 7%-ról nőtt 10%-ra, a 35 év alattiak körében 16%; elsődleges hírforrásnak csak 1% tekinti.
+
+@ sec-aimc-modszer
+E: Melyik műfajban kíván a fejezet műfaji térképe szerint emberi írást és vállalást, vezetői jóváhagyással?
++ válságközlemény, bocsánatkérés
+- hírlevél tárgysorának változatai
+- közösségi poszt egy rendezvényről
+- programfüzet dátumai
+= Ott magas az érzelmi tét és a ténybeli kockázat is.
+
+@ sec-aimc-jogyakorlat
+E: Mi az Associated Press 2023-as szabályzatának központi gondolata?
++ A gépi eszköz minden kimenetét ellenőrizetlen forrásanyagként kell kezelni.
+- A gépi szöveget szerkesztés nélkül közölni lehet, ha jelölik.
+- A munkatársak semmilyen formában nem próbálhatják ki az eszközöket.
+- A fényképeket gépi eszközzel szabad javítani.
+= A megközelítés a szakma bevált ellenőrzési kultúráját terjeszti ki a gépre.
+
+E: Mi a Klarna-eset fő tanulsága a fejezet szerint?
++ Az egyszerű, ismétlődő kérdések és az összetett, érzelmileg terhelt helyzetek más megoldást kívánnak, és mindig kell emberi út.
+- Az MI-asszisztens teljesen kudarcot vallott, ezért leállították.
+- Az automatizálás mindig olcsóbb és jobb minőségű.
+- Az ügyfelek nem vették észre, hogy géppel beszélnek.
+= A gépi asszisztens megmaradt, de a vállalat ismét embereket vett fel, mert a költség túl meghatározó szempont volt.
+

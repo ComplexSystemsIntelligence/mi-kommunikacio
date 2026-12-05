@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  hag/.style={rounded corners=4pt, line width=1pt, align=left, text width=58mm, inner sep=6pt, font=\footnotesize, minimum height=27mm},
+  cimke/.style={font=\cimbetu\small, anchor=north west}]
+\node[hag, draw=peKek, fill=peHalvany] (a) at (-4.9,2.3) {};
+\node[cimke, text=peKek] at ([xshift=6pt,yshift=-5pt]a.north west) {1949 · Shannon--Weaver};
+\node[font=\footnotesize, text width=56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]a.north west) {\textit{Hogyan jut el az üzenet, és hol torzul?}\\[2pt] A gép: új kódoló és dekódoló a lánc két végén.};
+\node[hag, draw=peZold, fill=peZoldH] (b) at (4.9,2.3) {};
+\node[cimke, text=peZold] at ([xshift=6pt,yshift=-5pt]b.north west) {1996 · CMC, hiperperszonális modell};
+\node[font=\footnotesize, text width=56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]b.north west) {\textit{Hogyan alakítja a csatorna a jelentést?}\\[2pt] A gép: író-szerkesztő csatorna, amely optimalizálja az önbemutatást.};
+\node[hag, draw=peKiemel, fill=peKiemelH] (c) at (-4.9,-2.3) {};
+\node[cimke, text=peKiemel!85!black] at ([xshift=6pt,yshift=-5pt]c.north west) {2000 · CASA · 2008 · MAIN};
+\node[font=\footnotesize, text width=56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]c.north west) {\textit{Hogyan reagálunk a gépre?}\\[2pt] A gép: társas szereplő; a gépi heurisztika szerint „objektív” forrás.};
+\node[hag, draw=peLila, fill=peLilaH] (d) at (4.9,-2.3) {};
+\node[cimke, text=peLila] at ([xshift=6pt,yshift=-5pt]d.north west) {2020 · ember--gép kommunikáció};
+\node[font=\footnotesize, text width=56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]d.north west) {\textit{Mikor kommunikál maga a gép?}\\[2pt] A gép: beszélgetőtárs, a szervezet hangja.};
+\node[circle, draw=peSotet, fill=peKek, line width=1.4pt, text=white, minimum size=31mm, align=center, font=\cimbetu\normalsize] (k) at (0,0) {MI-közvetített\\kommunikáció\\[-1pt]{\sffamily\footnotesize Hancock és mtsai, 2020}};
+\foreach \n in {a,b,c,d} \draw[nyil, line width=1.3pt] (\n) -- (k);
+\end{tikzpicture}
+\end{document}

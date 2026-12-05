@@ -1,0 +1,36 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  ev/.style={circle, fill=#1, draw=white, line width=1.2pt, minimum size=4.2mm, inner sep=0pt},
+  esemeny/.style={font=\footnotesize, align=center, text width=27mm, inner sep=2pt},
+  evszam/.style={font=\cimbetu\small, text=peSotet}]
+% sávok: a gép szerepe
+\fill[peHalvany] (0,0.55) rectangle (4.6,1.0); \node[font=\scriptsize\bfseries, text=peKek] at (2.3,0.775) {javaslat};
+\fill[peKozep!25] (4.6,0.55) rectangle (9.3,1.0); \node[font=\scriptsize\bfseries, text=peSotet] at (6.95,0.775) {társszerzés, létrehozás};
+\fill[peKiemelH] (9.3,0.55) rectangle (12.4,1.0); \node[font=\scriptsize\bfseries, text=peKiemel!80!black] at (10.85,0.775) {szűrés, összefoglalás};
+\fill[peLilaH] (12.4,0.55) rectangle (15.6,1.0); \node[font=\scriptsize\bfseries, text=peLila] at (14.0,0.775) {önálló cselekvés};
+\node[felirat, anchor=east] at (-0.15,0.775) {a gép szerepe};
+% tengely
+\draw[line width=2.4pt, peSotet, -{Stealth[length=3.5mm]}] (0,0) -- (16.2,0);
+\foreach \x/\ev/\c in {0.6/2015/peKek, 2.6/2016/peKek, 4.6/2018/peKozep, 6.6/2020/peKozep, 8.3/2022/peKiemel, 10.0/2023/peKozep, 11.7/2024/peKiemel, 13.4/2025/peLila, 15.1/2026/peLila}{
+  \node[ev=\c] at (\x,0) {};
+  \node[evszam] at (\x,-0.45) {\ev};
+}
+% események felül és alul váltakozva
+\node[esemeny, anchor=south] at (0.6,1.2) {\textbf{Smart Reply}\\három gépi válasz-\\javaslat a levélben};
+\node[esemeny, anchor=north] at (2.6,-0.85) {a mobilos válaszok\\\textbf{mintegy tizede}\\gépi javaslatból};
+\node[esemeny, anchor=south] at (4.6,1.2) {\textbf{Smart Compose}\\mondatkiegészítés\\gépelés közben};
+\node[esemeny, anchor=north] at (6.6,-0.85) {\textbf{GPT-3}\\rövid utasításból\\folyó szöveg};
+\node[esemeny, anchor=south, text width=30mm] at (8.3,1.2) {\textbf{ChatGPT}\\a nyelvi modell\\mindenki kezében};
+\node[esemeny, anchor=north] at (10.0,-0.85) {írássegédek az\\\textbf{irodai programokban}};
+\node[esemeny, anchor=south] at (11.7,1.2) {\textbf{generatív össze-}\\\textbf{foglalók} a keresőkben};
+\node[esemeny, anchor=north] at (13.4,-0.85) {\textbf{ágensek}: levelet\\írnak, küldenek,\\egyeztetnek};
+\node[esemeny, anchor=south, text width=29mm] at (15.1,1.2) {a közönség \textbf{10\%-a}\\hetente chatbottól\\tájékozódik};
+% oldalcímkék
+\node[felirat, anchor=west, text=peSotet] at (0,-2.55) {\textbf{feladó oldal:} a gép egyre többet ír};
+\node[felirat, anchor=east, text=peLila] at (16.2,-2.55) {\textbf{címzett oldal:} a gép egyre többet olvas};
+\draw[nyilv, peSotet] (5.6,-2.55) -- (9.0,-2.55);
+\draw[nyilv, peLila] (11.2,-2.55) -- (9.6,-2.55);
+\end{tikzpicture}
+\end{document}

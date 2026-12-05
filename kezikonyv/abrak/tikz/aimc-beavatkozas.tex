@@ -1,0 +1,28 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lepcso/.style={rounded corners=3pt, line width=0.9pt, align=center, text width=33mm, inner sep=5pt, font=\footnotesize, anchor=south west}]
+% lépcsők
+\node[lepcso, draw=peKek, fill=peHalvany, minimum height=16mm] (j) at (0,0) {\textbf{1. Javítás}\\helyesírás, nyelvhelyesség,\\tördelés};
+\node[lepcso, draw=peKozep, fill=peKozep!18, minimum height=24mm] (s) at (3.9,0) {\textbf{2. Javaslat}\\válaszjavaslat, mondat-\\folytatás, címváltozatok};
+\node[lepcso, draw=peKiemel, fill=peKiemelH, minimum height=32mm] (l) at (7.8,0) {\textbf{3. Létrehozás}\\utasításból teljes szöveg,\\emberi jóváhagyással};
+\node[lepcso, draw=peLila, fill=peLilaH, minimum height=40mm] (o) at (11.7,0) {\textbf{4. Önálló cselekvés}\\chatbot, ágens, valós\\időben, jóváhagyás nélkül};
+% példák
+\node[felirat, text width=33mm, anchor=north] at (j.south) [yshift=-2pt] {nyelvhelyességi ellenőrző};
+\node[felirat, text width=33mm, anchor=north] at (s.south) [yshift=-2pt] {Smart Reply, Smart Compose};
+\node[felirat, text width=33mm, anchor=north] at (l.south) [yshift=-2pt] {Vanderbilt-levél, \textit{Dear Sydney}};
+\node[felirat, text width=33mm, anchor=north] at (o.south) [yshift=-2pt] {Air Canada, Klarna};
+% befolyás nyíl
+\draw[nyil, line width=1.6pt, peSotet] (0,4.9) -- (15.6,4.9) node[pos=0.5, above, font=\footnotesize\bfseries, text=peSotet] {a gép befolyása a tartalomra és a felelősség súlya nő};
+% láthatóság sáv
+\shade[left color=peZold!55, right color=pePiros!55, middle color=peSarga!45] (0,-1.55) rectangle (6.75,-1.15);
+\shade[left color=pePiros!55, right color=peZold!55] (6.75,-1.55) rectangle (15.6,-1.15);
+\node[font=\scriptsize\bfseries, anchor=west, text=white] at (0.1,-1.35) {látható};
+\node[font=\scriptsize\bfseries, text=white] at (9.7,-1.35) {legkevésbé látható};
+\node[font=\scriptsize\bfseries, anchor=east, text=white] at (15.5,-1.35) {látható};
+\node[felirat, anchor=north] at (7.8,-1.65) {mennyire tudja a címzett, hogy gép is részt vett? A legnagyobb kockázat ott van, ahol a gép már ír, de ez nem látszik.};
+\draw[pePiros, line width=1.2pt, rounded corners=4pt, szaggatott] (7.65,-1.7) rectangle (11.55,3.35);
+\node[font=\scriptsize\bfseries, text=pePiros, fill=white, inner sep=1pt] at (9.6,3.35) {kockázati zóna};
+\end{tikzpicture}
+\end{document}

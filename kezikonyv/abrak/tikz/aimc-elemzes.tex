@@ -1,0 +1,23 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={doboz=34mm, minimum height=19mm, font=\footnotesize},
+  szam/.style={circle, fill=peKiemel, text=white, font=\cimbetu\small, minimum size=7mm, inner sep=0pt}]
+\node[lep] (l1) at (0,0) {\textbf{A lánc feltérképezése}\\a szándéktól a címzett\\reakciójáig};
+\node[lep] (l2) at (4.6,0) {\textbf{Gépi pontok}\\szerep és fokozat\\minden lépésnél};
+\node[lep] (l3) at (9.2,0) {\textbf{Műfaj és tét}\\érzelmi tét,\\ténybeli kockázat};
+\node[lep] (l4) at (9.2,-3.6) {\textbf{Nyereség és veszteség}\\az egyenetlen határ\\figyelembevételével};
+\node[lep] (l5) at (4.6,-3.6) {\textbf{Jelölés}\\kell-e, és mit mond el\\a gépi és emberi munkáról};
+\node[lep] (l6) at (0,-3.6) {\textbf{Felelős}\\név szerint, előre;\\emberi út a címzettnek};
+\foreach \n/\k in {l1/1,l2/2,l3/3,l4/4,l5/5,l6/6} \node[szam] at (\n.north west) {\k};
+\draw[nyil] (l1) -- (l2); \draw[nyil] (l2) -- (l3); \draw[nyil] (l3) -- (l4);
+\draw[nyil] (l4) -- (l5); \draw[nyil] (l5) -- (l6);
+\node[zolddoboz=40mm, minimum height=13mm, font=\footnotesize] (nap) at (14.0,-1.8) {\textbf{Közvetítési napló}\\lépés · szerep · fokozat ·\\kockázat · ellenőrzés ·\\jelölés · felelős};
+\draw[nyilv, peZold, line width=0.9pt] (l3.east) -| (nap.north);
+\draw[nyilv, peZold, line width=0.9pt] (l4.east) -| (nap.south);
+\node[kiemeltdoboz=34mm, minimum height=11mm, font=\footnotesize] (v) at (14.0,1.9) {\textbf{Ha a műfaj emberi hangot kíván:}\\a gép legfeljebb javít};
+\draw[nyilv, peKiemel, line width=0.9pt] (l3.north) |- (v.west);
+\draw[nyilv, szaggatott] (l6.south) |- node[pos=0.75, below, font=\scriptsize, text=peSzurke]{felülvizsgálat, ha a folyamat vagy az eszköz változik} (14.0,-5.2) -- (nap.south);
+\end{tikzpicture}
+\end{document}
