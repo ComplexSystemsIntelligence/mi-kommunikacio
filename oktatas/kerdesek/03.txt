@@ -213,3 +213,60 @@ E: Milyen gyakran javasolja a kézikönyv a láthatósági napló felvételét?
 - óránként
 - csak válsághelyzetben
 = Az időbeli összevetés mutatja meg a változást és a beavatkozások hatását.
+
+@ sec-gepen-at-felepites
+P: Párosítsd a prompt elemét a Grice-elvvel, amelyet elsősorban szolgál!
+~ háttéranyag és közönség :: mennyiség
+~ korlátozások (ne találj ki adatot) :: minőség
+~ egyetlen, világos feladat :: relevancia
+~ minta és forma :: mód
+= A hételemes váz a kooperatív kommunikáció elveinek gyakorlati megvalósítása.
+
+@ sec-gepen-at-torzulas
+E: Mit talált a Tow Központ 2025-ös vizsgálata a generatív keresők forrásmegjelöléséről?
++ Együttesen a kérdések több mint 60%-ára téves választ adtak, gyakran hibás vagy átvett forrásra hivatkozva.
+- Minden kereső hibátlanul megjelölte az eredeti kiadót.
+- Csak egyetlen kereső hibázott.
+- A keresők mindig jelezték, ha bizonytalanok.
+= A gép nemcsak rosszul foglalhat össze, hanem rossz helyre is irányíthatja a hitelt.
+
+E: Honnan származott a Google AI Overview 2024-es „ragasztós pizza” tanácsa?
++ Egy tizenegy éves, tréfának szánt Reddit-hozzászólásból.
+- Egy szakácskönyvből.
+- Egy élelmiszer-biztonsági hatóság honlapjáról.
+- A gép saját kitalációjából, forrás nélkül.
+= A gép hűségesen továbbadta a szöveget, de elveszítette a tréfa jelzését.
+
+@ sec-gepen-at-tallozas
+E: A Pew Research Center 2025-ös elemzése szerint a látogatások hány százalékában kattintottak a felhasználók találatra, ha megjelent a gépi összefoglaló?
++ 8%
+- 15%
+- 1%
+- 45%
+= Összefoglaló nélkül 15%; az összefoglalóban hivatkozott forrásokra csak 1%.
+
+E: Melyik elmélet magyarázza, miért kattintanak ritkábban a felhasználók, ha a válasz már a képernyőn van?
++ az információkeresési táplálkozás elmélete (Pirolli és Card)
+- a hiperperszonális modell
+- a CASA-paradigma
+- a gépi heurisztika
+= A felhasználó racionálisan mérlegeli a további keresés költségét és várható hasznát; az információs szaglás erre ad jeleket.
+
+@ sec-gepen-at-mukodes
+E: A generatív válasz melyik lépésében keletkeznek a legsúlyosabb tartalmi torzulások?
++ a szintézisben, amikor a nyelvi modell a részletekből választ ír
+- a kérdésértelmezésben
+- a keresőkifejezések megjelenítésében
+- a képernyő betöltésében
+= A modell összevonhat ellentmondó forrásokat, kitölthet hiányokat, és elveszítheti a hangnemet.
+
+I+: A gépbarát nyitóbekezdés első két mondata önmagában is pontos összefoglaló legyen név, dátum, hely és a lényeges tények megadásával.
+= Így a gép szó szerint átveheti, és nem kényszerül máshonnan pótolni a hiányzó adatokat.
+
+@ sec-gepen-at-elvek
+E: Mit javasol az EBU és a BBC eszköztára a médiumoknak?
++ Rendszeresen és módszeresen teszteljék, hogyan adják tovább a gépek a tartalmaikat, és dokumentálják a hibákat.
+- Tiltsák meg a közönségnek az MI-asszisztensek használatát.
+- Ne tegyenek közzé több tartalmat a weben.
+- Hagyatkozzanak a technológiai cégek önellenőrzésére.
+= Kisebb szervezetek a saját láthatósági naplójukkal ugyanezt kicsiben elvégezhetik.

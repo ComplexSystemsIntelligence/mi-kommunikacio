@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={rounded corners=3pt, line width=1pt, text width=31mm, minimum height=19mm, align=center, font=\footnotesize, inner sep=4pt},
+  tipp/.style={font=\scriptsize, text width=31mm, align=center, text=peSotet, fill=white, draw=peSzurke!50, rounded corners=2pt, inner sep=3pt}]
+\node[sotetdoboz=22mm, minimum height=19mm] (q) at (-2.6,0) {kérdés};
+\node[lep, draw=peKek, fill=peHalvany] (a) at (1.2,0) {\textbf{1. Kérdés-}\\\textbf{értelmezés}\\keresőkifejezések};
+\node[lep, draw=peZold, fill=peZoldH] (b) at (5.2,0) {\textbf{2. Keresés és}\\\textbf{rangsorolás}\\a legjobb \emph{részletek}};
+\node[lep, draw=peKiemel, fill=peKiemelH] (c) at (9.2,0) {\textbf{3. Szintézis}\\a nyelvi modell\\választ ír};
+\node[lep, draw=peLila, fill=peLilaH] (d) at (13.2,0) {\textbf{4. Forrás-}\\\textbf{megjelölés}\\hivatkozások};
+\foreach \x/\y in {q/a,a/b,b/c,c/d} \draw[nyil, line width=1.2pt] (\x) -- (\y);
+\node[tipp, below=7mm of a] (ta) {a közönség szavaival\\írt kérdések és válaszok};
+\node[tipp, below=7mm of b] (tb) {önmagában érthető\\bekezdések, egyértelmű cím};
+\node[tipp, below=7mm of c] (tc) {ellenőrizhető tények;\\nincs ellentmondás};
+\node[tipp, below=7mm of d] (td) {következetes név,\\dátum, eredeti forrás};
+\foreach \x in {a,b,c,d} \draw[nyilv] (\x) -- (t\x);
+\node[font=\scriptsize\bfseries, text=pePiros] at (9.2,1.35) {itt keletkezik a legtöbb torzulás};
+\node[font=\scriptsize\bfseries, text=pePiros] at (13.2,1.35) {a leggyengébb láncszem};
+\node[felirat, anchor=east] at (-1.4,-1.75) {mit tehet a szerző?};
+\end{tikzpicture}
+\end{document}

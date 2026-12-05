@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cs/.style={font=\footnotesize, rounded corners=2pt, inner sep=3pt, minimum height=7mm, text width=44mm, align=left}]
+\node[draw=peSzurke, fill=white, line width=1pt, rounded corners=3pt, text width=46mm, minimum height=42mm, align=left, font=\scriptsize] (sz) at (0,0) {\textbf{\cimbetu A szöveg}\\[3pt] „Különleges estére készülünk: idén is ragyogni fog a belváros! ... A fesztivál 2026. október 16--18. között, 18--23 óra között ... a belépés ingyenes ... (forrás: a szervező)”};
+\node[font=\cimbetu\small, text=peZold] at (-6.4,2.55) {emberi olvasó};
+\node[font=\cimbetu\small, text=peKiemel!85!black] at (6.4,2.55) {gépi olvasó};
+\foreach \y/\t in {1.6/hangulat és lelkesedés, 0.7/irónia és tréfa, -0.2/a szervezet személyisége, -1.1/kontextus és utalások, -2.0/a forrás hitele}{
+  \node[cs, fill=peZoldH, draw=peZold] (h) at (-6.4,\y) {\t};
+  \draw[nyilv, peZold] (sz.west |- 0,\y) -- (h.east);
+}
+\foreach \y/\t in {1.6/kimondott állítások, 0.7/{nevek, dátumok, számok}, -0.2/{szerkezet: cím, alcím, lista}, -1.1/források és hivatkozások, -2.0/ellentmondások más oldalakkal}{
+  \node[cs, fill=peKiemelH, draw=peKiemel] (g) at (6.4,\y) {\t};
+  \draw[nyilv, peKiemel] (sz.east |- 0,\y) -- (g.west);
+}
+\node[felirat, text width=15cm] at (0,-3.1) {A gépi olvasó nem a hangulatot, hanem a kimondott, ellenőrizhető elemeket dolgozza fel; amit a szöveg nem mond ki, azt máshonnan pótolja.};
+\end{tikzpicture}
+\end{document}

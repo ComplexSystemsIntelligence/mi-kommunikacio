@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  el/.style={rounded corners=3pt, line width=1pt, minimum height=13mm, text width=#1, align=left, inner sep=5pt, font=\footnotesize},
+  grice/.style={font=\scriptsize\bfseries, rounded corners=2pt, inner sep=2.5pt, text=white}]
+\node[el=33mm, draw=peKek, fill=peHalvany] (sz) at (0,0) {\textbf{1. Szerep}\\kinek a nevében,\\milyen szakértelemmel};
+\node[el=33mm, draw=peKek, fill=peHalvany, right=3mm of sz] (f) {\textbf{2. Feladat}\\egyetlen cél,\\igével kezdve};
+\node[el=33mm, draw=peZold, fill=peZoldH, right=3mm of f] (k) {\textbf{3. Közönség}\\kinek szól, mit tud,\\mit vár};
+\node[el=33mm, draw=peZold, fill=peZoldH, right=3mm of k] (h) {\textbf{4. Háttéranyag}\\tények, adatok, idézetek\\-- csak ezekből};
+\node[el=33mm, draw=peKiemel, fill=peKiemelH, below=9mm of f.south east, anchor=north east, xshift=-17mm] (m) {\textbf{5. Minta}\\egy-két példa a hangra\\és a formára};
+\node[el=33mm, draw=peKiemel, fill=peKiemelH, right=3mm of m] (fo) {\textbf{6. Forma}\\hossz, szerkezet,\\csatorna};
+\node[el=33mm, draw=pePiros, fill=pePirosH, right=3mm of fo] (kor) {\textbf{7. Korlátozások}\\ne találj ki adatot;\\jelezd a hiányt};
+\node[grice, fill=peKek] at ([yshift=4mm]$(sz.north)!0.5!(f.north)$) {keret · relevancia};
+\node[grice, fill=peZold] at ([yshift=4mm]$(k.north)!0.5!(h.north)$) {tartalom · mennyiség};
+\node[grice, fill=peKiemel] at ([yshift=-4mm]$(m.south)!0.5!(fo.south)$) {alak · mód};
+\node[grice, fill=pePiros] at ([yshift=-4mm]kor.south) {biztonsági háló · minőség};
+\node[sotetdoboz=26mm, minimum height=13mm] (p) at ([xshift=-36mm]m.west) {A PROMPT};
+\draw[nyilv, line width=0.9pt] (p.north) |- (sz.west);
+\draw[nyilv, line width=0.9pt] (p.east) -- (m.west);
+\end{tikzpicture}
+\end{document}

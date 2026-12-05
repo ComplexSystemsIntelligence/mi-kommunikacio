@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xbar, bar shift=0pt, width=15cm, height=8.4cm, bar width=5mm, xmin=0, xmax=75,
+  ytick={0,...,5}, y dir=reverse, axis x line*=bottom, axis y line*=none,
+  yticklabels={
+   {EBU--BBC (2025): legalább egy jelentős probléma},
+   {EBU--BBC (2025): komoly forrásmegjelölési hiba},
+   {EBU--BBC (2025): súlyos pontatlanság},
+   {Tow Központ (2025): téves válasz a forrásra},
+   {Pew (2025): kattintás találatra, összefoglaló nélkül},
+   {Pew (2025): kattintás találatra, összefoglalóval}},
+  yticklabel style={font=\footnotesize, text width=72mm, align=right},
+  xlabel={a válaszok, illetve a látogatások aránya (\%)}, xlabel style={font=\footnotesize, text=peSzurke},
+  ticklabel style={font=\footnotesize}, xmajorgrids, grid style={peSzurke!25},
+  nodes near coords, point meta=explicit symbolic, every node near coord/.append style={font=\footnotesize\bfseries, anchor=west, text=peSotet},
+  enlarge y limits=0.1]
+\addplot[fill=pePiros!80, draw=pePiros] coordinates {(45,0) [45\,\%] (31,1) [31\,\%] (20,2) [20\,\%]};
+\addplot[fill=peKiemel, draw=peKiemel!70!black] coordinates {(60,3) [több mint 60\,\%]};
+\addplot[fill=peKek, draw=peSotet] coordinates {(15,4) [15\,\%] (8,5) [8\,\%]};
+\end{axis}
+\end{tikzpicture}
+\end{document}

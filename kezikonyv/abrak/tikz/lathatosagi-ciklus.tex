@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={circle, draw=#1, fill=#1!12, line width=1.2pt, minimum size=27mm, align=center, font=\footnotesize, text width=24mm}]
+\def\R{4.1}
+\foreach \i/\c/\t in {0/peKek/{\textbf{1. Kérdéssor}\\általános és\\szervezeti kérdések},
+                     1/peKozep/{\textbf{2. Kérdezés}\\több asszisztens,\\többször},
+                     2/peZold/{\textbf{3. Naplózás}\\válasz, forrás,\\pontosság},
+                     3/peSarga/{\textbf{4. Elemzés}\\hiányok, hibák,\\téves források},
+                     4/peKiemel/{\textbf{5. Javítás}\\honlap, adatlapok,\\harmadik felek},
+                     5/peLila/{\textbf{6. Újramérés}\\ugyanaz a\\kérdéssor}}{
+  \node[lep=\c] (n\i) at ({90-\i*60}:\R) {\t};
+}
+\foreach \i in {0,...,5}{
+  \pgfmathtruncatemacro{\j}{mod(\i+1,6)}
+  \draw[nyil, line width=1.3pt] (n\i) to[bend left=18] (n\j);
+}
+\node[font=\cimbetu\normalsize, text=peSotet, align=center] at (0,0) {negyedévente\\vagy változás után};
+\end{tikzpicture}
+\end{document}
