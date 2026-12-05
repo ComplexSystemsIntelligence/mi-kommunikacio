@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-08.svg){width=100%}
 
+::: {.tortenet title="Hetvenhét cikk"}
+2023 januárjában egy keresőoptimalizálással foglalkozó szakember furcsaságra figyelt fel: a CNET, az egyik legismertebb amerikai technológiai hírportál, hónapok óta közölt rövid, pénzügyi alapfogalmakat magyarázó cikkeket „CNET Money Staff” szerzői néven. Hogy a szerző valójában egy belső fejlesztésű szöveggeneráló rendszer volt, azt csak az tudhatta meg, aki az egérrel a szerző neve fölé állt. A Futurism újságírói elővették az egyik cikket, amely a kamatos kamatot magyarázta, és a legelső példában hibát találtak: a szöveg szerint aki tízezer dollárt tesz be három százalékos kamatra, az egy év múlva 10 300 dollárt *keres*, holott valójában háromszázat.
+
+A szerkesztőség ezután minden gépi cikket átnézett. A hetvenhét cikkből negyvenegyben kellett javítani: néhányban érdemben, a többiben hiányos cégnevek, felcserélt számok, pontatlan megfogalmazás miatt. Néhány javítási megjegyzés arról szólt, hogy „nem teljesen eredeti” mondatokat cseréltek le [@verge2023cnet]. A portál felfüggesztette a kísérletet.
+
+A tanulság nem az, hogy a gép rosszul ír. A cikkek gördülékenyek, jól szerkesztettek és hihetők voltak; éppen ettől lettek veszélyesek. A hibák ott csúsztak át, ahol a munkafolyamat feltételezte, hogy a gördülékeny szöveg helyes szöveg is, és ahol az olvasó nem tudta, kinek a munkáját olvassa. Ez a fejezet arról szól, hogyan lehet a gépi szövegírás hasznát úgy learatni, hogy a tények, a felelősség és a hang ember kezében maradjon.
+:::
+
 A szövegírás a kommunikációs munka gerince, és egyben az a terület, amelyet a nagy nyelvi modellek a leggyorsabban és a legmélyebben alakítottak át. Sajtóközlemény, poszt, hírlevél, beszéd, válaszlevél, összefoglaló, pályázati szöveg: a gép mindegyikhez tud vázlatot írni, néhány másodperc alatt. Az előző fejezetekben azt láttuk, hogy ez nem semleges segítség: a gép egységesíti a hangot, elmozdíthatja a véleményt, és a közönség gyanakodva fogadhatja. Ez a fejezet a gyakorlati oldalra összpontosít. Bemutatja, hogyan működik egy nyelvi modell, milyen korlátai vannak, hogyan lehet jól promptolni, milyen szintjei vannak az ember és a gép együttműködésének, és mikor kell jelölni a gépi közreműködést.
 
 ::: {.cel}
@@ -14,7 +22,7 @@ A fejezet végére képes leszel
 - dönteni az MI-közreműködés jelöléséről a műfaj és a kontextus alapján.
 :::
 
-A fejezet a működéssel kezd, mert a korlátok megértése nélkül a promptolás csak trükkök gyűjteménye marad. Ezután a promptolás technikáit tárgyaljuk, majd az együttműködés szintjeit és a munkafolyamatot. Végül a jelölés és az etika kérdéseire térünk.
+A fejezet a működéssel kezd, mert a korlátok megértése nélkül a promptolás csak trükkök gyűjteménye marad. Ezután az írás folyamatának klasszikus modelljén megmutatjuk, hol segít és hol nem a gép, és áttekintjük, mit mondanak erről a kísérletek. A promptolás technikái után az együttműködés szintjeit és a munkafolyamatot tárgyaljuk, végül a jelölés és az etika kérdéseire térünk.
 
 ## Hogyan működik a nagy nyelvi modell? {#sec-szovegiras-mukodes}
 
@@ -35,6 +43,30 @@ A puszta előtanítás után a modelleket további lépésekben finomhangolják:
 ::: {.hiba title="A forrásmegjelölés vakon elfogadása"}
 A nyelvi modellek kérésre hivatkozásokat is adnak, és ezek gyakran teljesen valószerűek: létező folyóirat, ismert szerző, hihető cím. Ennek ellenére lehetnek kitaláltak. Kommunikációs anyagba, sajtóközleménybe vagy tanulmányba soha ne kerüljön olyan hivatkozás, adat vagy idézet, amelyet ember nem ellenőrzött az eredeti forrásban. Ez a könyv minden hivatkozását így ellenőriztük.
 :::
+
+## Az írás mint folyamat: hol segít a gép? {#sec-szovegiras-folyamat}
+
+Az írást a kognitív pszichológia nem egyetlen tevékenységnek, hanem egymásba fonódó részfolyamatok rendszerének tekinti. Flower és Hayes nagy hatású modellje szerint az író három fő folyamatot váltogat [@hayes1981]. A **tervezés** során célokat tűz ki, gondolatokat gyűjt a hosszú távú emlékezetéből és a forrásokból, és elrendezi őket. A **megfogalmazás** (az eredeti szóhasználattal *translating*) a gondolatokat mondatokká alakítja. Az **átnézés** során az író újraolvassa és javítja a szöveget. A három folyamatot egy belső **felügyelő** (*monitor*) irányítja, amely eldönti, mikor melyikre van szükség; a folyamatok nem egymás után, hanem ismételten, egymásba ágyazva futnak. A modell két további összetevője a **feladatkörnyezet** (a megbízás, a közönség és a már megírt szöveg) és az író **hosszú távú emlékezete** (a témáról, a közönségről és a műfajról szerzett tudás).
+
+A modell azért hasznos ma is, mert pontosan megmutatja, hol más a gép és az ember hozzájárulása ([-@fig-iras-folyamat]. ábra). A nyelvi modell a megfogalmazásban a legerősebb: gyorsan, gördülékenyen és a műfaji normákat követve alakít gondolatot szöveggé. A tervezés egyes részeiben (ötletgyűjtés, szerkezeti javaslat) és az átnézés felszíni rétegeiben (nyelvhelyesség, rövidítés, érthetőség) is jól segít. Ami viszont hiányzik belőle, az a modell két „külső” összetevője: a gép nem ismeri a feladatkörnyezetet (mit akar elérni a szervezet, mi történt valójában, ki a közönség), és nincs saját tudása a szervezet valóságáról. A CNET esetében pontosan ez a két összetevő maradt ki: a megfogalmazás kiváló volt, a tények ellenőrzése, vagyis az átnézés mély rétege, és a felügyelet nem működött.
+
+![Az írás kognitív folyamatmodellje [@hayes1981] és a gép hozzájárulása. A nyelvi modell a megfogalmazásban erős, a tervezésben és a felszíni átnézésben segít; a feladatkörnyezet ismerete, a szervezet tudása, a tényellenőrzés és a felügyelet ember feladata marad.](../abrak/gen/iras-folyamat.svg){#fig-iras-folyamat width=100%}
+
+### Mit mutatnak a kísérletek? {#sec-szovegiras-bizonyitekok}
+
+A gépi szövegírás hatásáról ma már kontrollált kísérletek is szólnak. Noy és Zhang előre regisztrált kísérletében 453 diplomás szakember (marketinges, pályázatíró, tanácsadó, adatelemző, HR-es) írt foglalkozására jellemző, 20–30 perces szöveges feladatokat; a résztvevők fele hozzáférést kapott egy csevegőrobothoz [@noy2023]. A gépet használók átlagosan 40 százalékkal rövidebb idő alatt végeztek, és független értékelők 18 százalékkal jobbnak ítélték a szövegeiket. A különbségek a résztvevők között csökkentek: a gyengébb írók javultak a legtöbbet. A szerzők maguk is jelezték a korlátot: a feladatok nem kívántak pontos ténybeli tudást, sem a szervezet céljainak és közönségének ismeretét. Éppen azt a két összetevőt hagyták ki, amelyet a kognitív modell szerint a gép nem tud pótolni.
+
+Lee, Liang és Yang a CoAuthor-adatbázisban több mint ezer írási folyamatot rögzítettek billentyűleütésenként, amelyekben írók egy nyelvi modell javaslatait fogadhatták el, módosíthatták vagy vethették el [@lee2022coauthor]. Az adatok azt mutatják, hogy az együttírás nem egyszerűen gyorsítás: a gép javaslatai alakítják, merre halad a szöveg, és az írók jelentős része el is fogadja ezeket. Az első fejezetben láttuk, hogy ennek ára is van: a gépi segítséggel írt szövegek egyenként jobbak, együtt viszont hasonlóbbak lehetnek [@doshi2024], és a szerzők kevésbé érzik a magukénak a szöveget, miközben sokszor mégis saját nevükön közlik [@draxler2024ghostwriter] ([-@sec-aimc]. fejezet).
+
+| Kérdés | Mit tudunk? | Forrás |
+|---|---|---|
+| Gyorsít-e a gép? | Igen, jól körülhatárolt írási feladatoknál jelentősen | @noy2023 |
+| Javul-e a minőség? | A felszíni minőség igen, főleg a gyengébb íróknál | @noy2023 |
+| Ki irányítja a szöveget? | A gép javaslatai érdemben alakítják a szöveg irányát | @lee2022coauthor |
+| Mi történik együtt? | Az egyes szövegek jobbak, de egymáshoz hasonlóbbak | @doshi2024 |
+| Kié a szöveg? | A szerzők kevésbé érzik sajátjuknak, de saját nevükön közlik | @draxler2024ghostwriter |
+
+: A gépi szövegírásról szóló kísérleti eredmények összefoglalása. {#tbl-szovegiras-bizonyitekok}
 
 ## A promptolás technikái {#sec-szovegiras-promptolas}
 
@@ -81,7 +113,10 @@ Egy vásárló a Google-értékelésben panaszkodik, hogy a kovászos kenyér be
 
 ### A munkafolyamat és az ellenőrzés {#sec-szovegiras-ellenorzes}
 
-A gépi segítséggel írt szöveg ellenőrzése nem egyszerű korrektúra. Négy rétegből áll.
+A gépi segítséggel írt szöveg ellenőrzése nem egyszerű korrektúra, és nem a folyamat végére tett utolsó lépés. A [-@fig-szovegiras-munkafolyamat]. ábra azt a munkafolyamatot mutatja, amelyben az ember a folyamat elején (tényanyag, szint, prompt) és végén (ellenőrzés, jelölés, jóváhagyás) is jelen van, a gép pedig középen dolgozik. Az ellenőrzés négy rétegből áll.
+
+![A gépi segítséggel írt szöveg munkafolyamata. A tényanyagot és az együttműködési szintet ember határozza meg; a vázlat a négy ellenőrzési rétegen megy át, és bármelyik rétegen elakadva visszakerül átdolgozásra. A közzétételt a jelölésről hozott döntés és az emberi jóváhagyás előzi meg.](../abrak/gen/szovegiras-munkafolyamat.svg){#fig-szovegiras-munkafolyamat width=100%}
+
 
 1. **Tényellenőrzés:** minden név, szám, dátum, idézet és állítás egyezik-e a forrással?
 2. **Hangellenőrzés:** a szervezet hangján szól-e a szöveg, nincs-e benne gépies fordulat ([-@sec-egyediseg]. fejezet)?
@@ -89,6 +124,18 @@ A gépi segítséggel írt szöveg ellenőrzése nem egyszerű korrektúra. Nég
 4. **Kockázatellenőrzés:** sérthet-e valakit, félrevezethet-e, van-e benne jogi vagy etikai probléma?
 
 A kutatások szerint a gépi segítség a kevésbé tapasztalt szerzők munkáját javítja a leginkább [@noy2023; @brynjolfsson2025]. Ez lehetőség a kommunikációs csapatok számára: a kezdők gyorsabban érhetnek el elfogadható minőséget. Ugyanakkor kockázatot is hordoz. Ha a kezdő munkatárs nem tanulja meg a szakma alapjait, nem tudja megítélni, mikor ír rosszul a gép. Pavlik már a nyelvi modellek tömeges elterjedésének kezdetén arra figyelmeztetett, hogy az újságírás- és médiaoktatásnak tudatosan kell beépítenie ezeket az eszközöket. Nem tiltással, hanem a kritikus használat tanításával [@pavlik2023].
+
+::: {.jogyakorlat title="Ember – gép – ember: a hírügynökségek szabálya"}
+A hírszerkesztőségek voltak az elsők, amelyek nyilvános szabályzatban rögzítették, hogyan használhatók a nyelvi modellek. Cools és Diakopoulos 2023-ban több tucat ilyen szabályzatot hasonlított össze, és szinte mindegyikben megtalálták ugyanazt az elvet: értelmes emberi felügyeletet a közzététel előtt [@cools2023guidelines]. A legtömörebb megfogalmazást a holland nemzeti hírügynökség, az ANP adta: a gép a szerkesztés támogatására használható, ha utána ember végzi a végső ellenőrzést. A munkafolyamatot így írják le: **ember > gép > ember**. Az ember dönt a feladatról és adja az anyagot, a gép dolgozik, az ember ellenőriz és vállalja a felelősséget.
+
+A The Guardian 2023-as elvei három pontban foglalják össze ugyanezt: a generatív MI csak emberi felügyelettel, csak ott használható, ahol a munka minőségét és a lap küldetését szolgálja, és ha egy írásba jelentős gépi tartalom kerül, azt egy vezető szerkesztő engedélyezi és az olvasó elől nem titkolják [@guardian2023ai].
+
+**Mit vehet át egy egyetemi vagy vállalati kommunikációs csapat?**
+
+- A szabályzat ne tiltson és ne engedjen általánosságban, hanem írja le a munkafolyamatot: ki adja az anyagot, ki ellenőriz, ki hagy jóvá.
+- Az emberi ellenőrzés legyen nevesített felelősség, ne „valaki majd átnézi”.
+- A jelölés szabálya legyen előre rögzítve, ne esetenként kelljen dönteni róla.
+:::
 
 ## Jelölés és etika {#sec-szovegiras-jeloles}
 
@@ -113,8 +160,9 @@ Hohenstein és munkatársai kísérlete szerint a közönség negatívabban ít�
 ::: {.vita}
 1. Ha egy vezető beszédét a kommunikációs csapat gép segítségével írja, és a vezető elmondja, kinek a beszéde ez? Más-e a helyzet, mint a hagyományos beszédíró esetében?
 2. A kutatások szerint a kezdők profitálnak legtöbbet a gépi segítségből. Ha ez így van, hogyan tanulják meg a kezdők a szakmát?
-3. Megtévesztés-e, ha egy szervezet nem jelöli a gépi közreműködést egy olyan szövegben, amelyet ember gondosan átdolgozott?
-4. Van-e olyan kommunikációs műfaj, amelyben a gépi szövegírást elvből el kellene vetni?
+3. A CNET cikkei hibátlanul gördülékenyek voltak, a hibák mégis átcsúsztak. Miért nehezebb hibát észrevenni egy jól megírt szövegben, mint egy rosszul megírtban?
+4. Megtévesztés-e, ha egy szervezet nem jelöli a gépi közreműködést egy olyan szövegben, amelyet ember gondosan átdolgozott?
+5. Van-e olyan kommunikációs műfaj, amelyben a gépi szövegírást elvből el kellene vetni?
 :::
 
 ::: {.kutatas}
@@ -129,12 +177,16 @@ Hohenstein és munkatársai kísérlete szerint a közönség negatívabban ít�
 2. Mi a hallucináció, és miért fordul elő?
 3. Milyen technikát nevezünk *few-shot* promptolásnak?
 4. Melyik együttműködési szintet javasolnád egy válsághelyzeti nyilatkozathoz, és miért?
+5. Flower és Hayes modelljének mely összetevőit nem tudja pótolni a nyelvi modell?
+6. Mit jelent az „ember > gép > ember” munkafolyamat?
 
 ::: {.megoldas}
 1. A token szó vagy szórészlet; a modell a szövegkörnyezet alapján a következő token valószínűségi eloszlását számítja ki, és ebből választ.
 2. A modell magabiztosan állít valótlant (kitalált adatot, forrást, idézetet). Azért fordul elő, mert a modell valószínű szöveget állít elő, nem tényeket keres ki, és egy hihetően hangzó, de hamis állítás is lehet valószínű.
 3. Amikor a promptban néhány példát adunk a kívánt kimenetre, és a modell ezekből érti meg a feladatot.
 4. Az 1. vagy a 2. szintet (ember ír, gép javít; vagy ember vázol, gép kifejt), mert a válsághelyzetben a közönség valódi emberi felelősséget és gondolatot vár, és a pontosság, a hangnem, a jogi következmények kockázata magas.
+5. A feladatkörnyezet ismeretét (cél, közönség, mi történt valójában), a szervezetről szóló tudást, a tényellenőrzést mint az átnézés mély rétegét, és a folyamatot irányító felügyeletet.
+6. Az ember határozza meg a feladatot és adja az anyagot, a gép dolgozik, majd az ember ellenőriz és vállalja a felelősséget a közzétételért.
 :::
 :::
 
@@ -143,6 +195,8 @@ Hohenstein és munkatársai kísérlete szerint a közönség negatívabban ít�
 - Ji és munkatársai [-@ji2023hallucination] a hallucináció jelenségének átfogó áttekintése.
 - Bender és munkatársai [-@bender2021] a nagy nyelvi modellek kockázatairól szóló, sokat idézett kritikai tanulmány.
 - Pavlik [-@pavlik2023] a generatív MI és a média- és újságíróoktatás kapcsolatáról.
+- Flower és Hayes [-@hayes1981] az írás kognitív folyamatmodelljéről; Noy és Zhang [-@noy2023] és Lee és munkatársai [-@lee2022coauthor] a gépi szövegírás kísérleti vizsgálatáról.
+- Cools és Diakopoulos [-@cools2023guidelines] a szerkesztőségi MI-szabályzatok összehasonlításáról.
 :::
 
 ::: {.labor}

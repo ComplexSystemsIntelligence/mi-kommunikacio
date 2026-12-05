@@ -218,3 +218,33 @@ E: Melyik szinten rögzíti az ember a lényeget, a szerkezetet és a tényeket,
 - a 3. szinten (gép vázol, ember átír)
 - a 4. szinten (gép ír, ember jóváhagy)
 = A gondolatmenet itt ember kezében marad.
+
+@ sec-szovegiras-folyamat
+E: Flower és Hayes írásmodelljében melyik folyamatban a legerősebb a nyelvi modell?
++ megfogalmazás
+- feladatkörnyezet megismerése
+- felügyelet
+- tényellenőrzés
+= A gép gyorsan és gördülékenyen alakítja a gondolatot szöveggé; a feladatkörnyezetet és a szervezet valóságát nem ismeri.
+I-: Flower és Hayes modelljében az írás három folyamata szigorúan egymás után, egyszer fut le.
+= A tervezés, a megfogalmazás és az átnézés ismételten, egymásba ágyazva fut, a felügyelő irányításával.
+I+: A CNET esetében a megfogalmazás jó volt, a hibák a tényellenőrzés és a felügyelet hiánya miatt csúsztak át.
+= A gördülékeny szöveget a munkafolyamat helyesnek feltételezte.
+
+@ sec-szovegiras-bizonyitekok
+E: Mit talált Noy és Zhang kísérlete a csevegőrobotot használó szakemberek írási feladatainál?
++ kb. 40%-kal rövidebb időt és 18%-kal jobbnak ítélt szöveget
+- kb. 18%-kal rövidebb időt és 40%-kal jobb szöveget
+- gyorsulást, de romló minőséget
+- érdemi különbséget nem
+= A kísérlet feladatai nem kívántak pontos ténytudást és szervezeti kontextust, ezért az eredmény ezekre nem általánosítható.
+I+: Noy és Zhang kísérletében a gyengébb írók javultak a legtöbbet.
+= A gépi segítség csökkentette a résztvevők közötti különbségeket.
+
+@ sec-szovegiras-ellenorzes
+E: Melyik az „ember > gép > ember” munkafolyamat lényege?
++ Az ember adja a feladatot és az anyagot, a gép dolgozik, az ember ellenőriz és felel.
+- A gép ír, az ember csak a végén jelöli a szöveget.
+- Az ember ír, a gép jóváhagyja.
+- Két ember ellenőrzi egymás gépi szövegét.
+= A holland ANP hírügynökség fogalmazta meg így a szerkesztőségi szabályzatokban általános emberi felügyelet elvét.

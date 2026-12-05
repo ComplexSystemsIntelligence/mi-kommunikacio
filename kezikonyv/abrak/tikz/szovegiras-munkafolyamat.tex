@@ -1,0 +1,27 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  em/.style={doboz=30mm, minimum height=12mm, font=\footnotesize},
+  gp/.style={kiemeltdoboz=30mm, minimum height=12mm, font=\footnotesize},
+  ell/.style={liladoboz=26mm, minimum height=10mm, font=\footnotesize}]
+\node[em] (a) at (0,0) {\textbf{tényanyag}\\idézetek, adatok};
+\node[em] (b) at (0,-1.8) {\textbf{szint választása}\\műfaj, kockázat};
+\node[em] (c) at (0,-3.6) {\textbf{prompt}\\szerep, minta, szabály};
+\node[gp] (d) at (4.2,-3.6) {\textbf{gépi vázlat}\\hiányjelzéssel};
+\draw[nyil] (a) -- (b); \draw[nyil] (b) -- (c); \draw[nyil] (c) -- (d);
+\node[ell] (e1) at (8.4,0) {1. tény};
+\node[ell] (e2) at (8.4,-1.5) {2. hang};
+\node[ell] (e3) at (8.4,-3.0) {3. cél};
+\node[ell] (e4) at (8.4,-4.5) {4. kockázat};
+\draw[nyil] (d.east) -- ++(0.6,0) |- (e1.west);
+\draw[nyil] (e1) -- (e2); \draw[nyil] (e2) -- (e3); \draw[nyil] (e3) -- (e4);
+\node[em] (j) at (8.4,-6.4) {\textbf{jelölés}\\kell-e, hogyan?};
+\node[zolddoboz=30mm, minimum height=12mm, font=\footnotesize] (k) at (4.2,-6.4) {\textbf{emberi jóváhagyás}\\és közzététel};
+\draw[nyil] (e4) -- (j); \draw[nyil] (j) -- (k);
+\foreach \e in {e1,e2,e3,e4}{\draw[pePiros, dashed, line width=1pt] (\e.east) -- (10.0,0 |- \e.east);}
+\draw[nyil, pePiros, dashed] (10.0,-4.5) -- (10.0,0.55) -| (d.north) node[pos=0.25, above, font=\scriptsize, text=pePiros] {bármely rétegen elakad: átdolgozás};
+\node[font=\cimbetu\scriptsize, text=peKek] at (0,1.0) {ember};
+\node[font=\cimbetu\scriptsize, text=peKiemel] at (4.2,-2.6) {gép};
+\end{tikzpicture}
+\end{document}

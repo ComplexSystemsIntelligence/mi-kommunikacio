@@ -1,0 +1,30 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  fo/.style={rounded corners=3pt, line width=1pt, minimum height=13mm, text width=30mm, align=center, font=\footnotesize},
+  gep/.style={font=\scriptsize, text width=30mm, align=center},
+  sav/.style={rounded corners=2pt, minimum height=4.5mm, minimum width=30mm, font=\scriptsize\bfseries, text=white}]
+% külső összetevők
+\node[szurkedoboz=58mm, minimum height=12mm, font=\footnotesize] (fk) at (-1.5,3.2) {\textbf{feladatkörnyezet}\\cél, közönség, mi történt valójában};
+\node[szurkedoboz=58mm, minimum height=12mm, font=\footnotesize] (em) at (5.5,3.2) {\textbf{hosszú távú emlékezet}\\tudás a szervezetről, műfajról};
+% író keret
+\draw[peSotet, line width=1pt, rounded corners=6pt, dashed] (-4.6,-3.4) rectangle (9.0,1.9);
+\node[font=\cimbetu\small, text=peSotet, anchor=north west] at (-4.5,1.85) {az író};
+\node[fo, draw=peKek, fill=peKek!12] (t) at (-2.6,0) {\textbf{tervezés}\\célok, ötletek, szerkezet};
+\node[fo, draw=peKiemel, fill=peKiemel!15] (m) at (2.2,0) {\textbf{megfogalmazás}\\gondolatból mondat};
+\node[fo, draw=peLila, fill=peLila!12] (a) at (7.0,0) {\textbf{átnézés}\\felszíni és mély réteg};
+\draw[nyil] (t) -- (m); \draw[nyil] (m) -- (a);
+\draw[nyil] (a.north) to[bend right=25] (t.north);
+\node[sotetdoboz=60mm, minimum height=9mm, font=\footnotesize] (f) at (2.2,-2.6) {\textbf{felügyelő}: mikor melyik folyamat?};
+\draw[nyil] (fk.south) -- (-1.5,1.9); \draw[nyil] (em.south) -- (5.5,1.9);
+% gép sávok
+\node[sav, fill=peZold] (bt) at (-2.6,-1.05) {gép: segít};
+\node[sav, fill=peZold!70!black] (bm) at (2.2,-1.05) {gép: erős};
+\node[sav, fill=peZold] (ba) at (7.0,-1.05) {gép: csak felszínen};
+\foreach \x in {bt,bm,ba}{\draw[nyilv] (f) -- (\x);}
+\node[gep, text=pePiros] at (-1.5,4.25) {gépnek nem ismert};
+\node[gep, text=pePiros] at (5.5,4.25) {gépnek nem ismert};
+\node[gep, text=pePiros, anchor=west] at (5.4,-2.6) {ember feladata};
+\end{tikzpicture}
+\end{document}
