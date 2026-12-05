@@ -159,3 +159,7 @@ A pékség kétszáz online értékelését a tulajdonos promptolt elemzéssel s
 ::: {.labor}
 A [Gyakorlati útmutató 15. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/15-sajtovisszhang.html) a hangulatelemző gyakorlóval egy sajtóvisszhangot elemzel két módszerrel. Az [adattudományi műhely Colab-notebookja](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/02-szovegelemzes-colab.html) a lexikonalapú, a huBERT-alapú és a promptolt elemzést egymás mellett mutatja be. A `sajtovisszhang-elemzes` skill segít.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/15.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

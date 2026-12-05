@@ -29,10 +29,11 @@ local alapcim = {
   baleset = "Esettanulmány",
   vita = "Elgondolkodtató kérdések",
   kutatas = "Kutatási kérdések",
+  orai = "Órai anyagok",
 }
 
 local sorrend = { "cel", "fogalom", "eset", "pelda", "kitekintes", "hiba", "onell",
-  "projekt", "prompt", "osszefoglalo", "forras", "labor", "baleset", "vita", "kutatas" }
+  "projekt", "prompt", "osszefoglalo", "forras", "labor", "baleset", "vita", "kutatas", "orai" }
 
 local function latex_escape(s)
   s = s:gsub("\\", "\\textbackslash{}")

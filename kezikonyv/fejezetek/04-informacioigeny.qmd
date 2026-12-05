@@ -151,3 +151,7 @@ A pékség tulajdonosa először azt szeretné, hogy „az MI mondja meg, mit po
 ::: {.labor}
 A [Gyakorlati útmutató 4. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/04-informacioigeny.html) az információigény-térkép alkalmazással elkészíted egy választott szervezet térképét, és a legfontosabb kérdést a CRISP-DM szakaszain viszed végig.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/04.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

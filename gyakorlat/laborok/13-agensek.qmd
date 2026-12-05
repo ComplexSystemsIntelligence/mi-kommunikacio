@@ -39,6 +39,10 @@ Bontsd lépésekre a következő kommunikációs folyamatot: [folyamat]. Lépés
 Olvasd el az alábbi felügyeleti feljegyzést egy kommunikációs MI-ágens bevezetéséről. Keress benne hiányosságot: van-e olyan lépés, ahol az ágens jóváhagyás nélkül nyilvános vagy vissza nem vonható műveletet végezhet; túl széles-e valamelyik jogosultság; meg van-e határozva a leállítás és a naplók átnézése? Pontokba szedve válaszolj.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/13-agensek.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/13-agensek.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/13.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A folyamat lépései konkrétak, bemenettel és kimenettel?

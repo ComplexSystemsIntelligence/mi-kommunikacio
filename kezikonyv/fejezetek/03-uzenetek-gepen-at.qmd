@@ -147,3 +147,7 @@ A módszernek vannak korlátai. A generatív válaszok ugyanarra a kérdésre is
 ::: {.labor}
 A [Gyakorlati útmutató 3. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/03-geo-lathatosag.html) láthatósági naplót készítesz egy választott szervezetről, és a `geo-lathatosag` skill segítségével javaslatot teszel a tartalmai pontosítására.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/03.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

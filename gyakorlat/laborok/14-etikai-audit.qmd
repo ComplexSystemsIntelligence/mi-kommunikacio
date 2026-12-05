@@ -43,6 +43,10 @@ A kapott szövegeket ezután te vesd össze (melléknevek, a teljesítmény és 
 Olvasd el ezt az etikai audit-jelentést egy kommunikációs MI-alkalmazásról. Jelöld, ha valamelyik megállapítás nincs alátámasztva, ha egy javaslat nem megvalósítható, vagy ha hiányzik valamelyik szempont (adatvédelem, torzítás, átláthatóság, emberi felügyelet, jogi megfelelés). Jogszabályhelyet csak akkor nevezz meg, ha biztos vagy benne; egyébként írd: „jogi ellenőrzés szükséges”.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/14.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A besorolás indokolt, és a kötelezettségek alkalmazási időpontja helyes?

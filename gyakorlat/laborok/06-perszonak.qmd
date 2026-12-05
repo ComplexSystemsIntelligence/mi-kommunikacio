@@ -45,6 +45,10 @@ Az alábbi perszóna-kártya szemével vizsgáld meg ezt a kampányüzenetet. Ha
 [kártya] — [üzenet]
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/06.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A kártya minden állítása forrásolt, és van nyitott kérdések mező?

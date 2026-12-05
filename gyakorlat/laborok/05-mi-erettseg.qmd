@@ -41,6 +41,10 @@ Egy kommunikációs csapat MI-érettségi profilja (1–5): [dimenziók és pont
 Írj dimenziónként két-két beszélgetésindító kérdést egy kommunikációs csapat MI-érettségi műhelyéhez! A kérdések konkrét gyakorlatra kérdezzenek rá („Mikor használtad utoljára…, és ki nézte át?”), ne véleményre („Mennyire tartod fontosnak…”).
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/05.html).
+:::
+
 ## Ellenőrző szempontok
 
 - Minden pontszámhoz tartozik bizonyíték?

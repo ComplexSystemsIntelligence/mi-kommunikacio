@@ -41,6 +41,10 @@ Egyhetes ajánlási naplót vezettem (lent). Elemezd: hogyan változott a témá
 Foglald össze a szűrőbuborék-hipotézis mellett és ellen szóló legfontosabb empirikus eredményeket, szerzőkkel és évszámmal! Csak olyan tanulmányt említs, amelyről biztosan tudod, hogy létezik; ha bizonytalan vagy, jelezd. Külön írd le, mit mondanak a kutatások a felhasználói döntés és az algoritmus szerepének arányáról.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/11.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A szimuláció eredményét a mechanizmus szintjén értelmezted, nem a valóságra általánosítva?

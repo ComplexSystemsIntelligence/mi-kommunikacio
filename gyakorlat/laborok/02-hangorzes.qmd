@@ -53,6 +53,10 @@ Hasonlítsd össze az alábbi két szöveget hangnem, mondatszerkezet, szókincs
 A: [szöveg] — B: [szöveg]
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/02.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A saját szöveg valóban gép nélkül készült, és a két szöveg témája, terjedelme összevethető?

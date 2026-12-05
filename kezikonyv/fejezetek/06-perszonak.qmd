@@ -152,3 +152,7 @@ A fesztivál stábja két perszónát használ: a „helyi családot” és a �
 ::: {.labor}
 A [Gyakorlati útmutató 6. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/06-perszonak.html) adatból perszóna-kártyát készítesz, majd egy kampányüzenetet perszóna-próbával előtesztelsz a `perszona-karbantartas` és a `perszona-proba` skillek segítségével.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/06.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

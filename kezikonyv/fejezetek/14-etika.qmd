@@ -166,3 +166,7 @@ A fesztivál stábja a személyre szabott programajánlót ([-@sec-szemelyre-sza
 ::: {.labor}
 A [Gyakorlati útmutató 14. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/14-etikai-audit.html) az AI Act-besorolóval és az etikai audit lappal megvizsgálsz egy, a korábbi gyakorlatokban használt MI-eszközt, és egyoldalas audit-jelentést készítesz az `etikai-audit` skill segítségével.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/14.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

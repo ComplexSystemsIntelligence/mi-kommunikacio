@@ -41,6 +41,10 @@ Az alábbi kérdéseket egy [szervezet] kommunikációs csapata gyűjtötte. Sor
 A kérdés: [kérdés]. A döntés: [döntés]. A rendelkezésre álló adatok: [adatok]. Vázold a CRISP-DM hat szakaszát erre a projektre, szakaszonként legfeljebb három mondatban! Az értékelési szakaszban nevezz meg egy mérhető sikerkritériumot. Ha az adatokból a kérdés nem válaszolható meg, ezt mondd ki az elején.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/04.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A kérdések a szervezet valódi helyzetéből indulnak, nem az eszközök kínálatából?

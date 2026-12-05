@@ -124,3 +124,7 @@ Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet 
 ::: {.labor}
 A [Gyakorlati útmutató 11. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/11-ajanlorendszer.html) az ajánlórendszer-szimulátorral kipróbálod, hogyan szűkíti a látókört a visszacsatolási hurok, és egyhetes ajánlási naplót vezetsz egy választott platformon. Az [adattudományi műhely](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/05-ajanlorendszer-colab.html) Colab-notebookja az ajánlás működését is bemutatja.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/11.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

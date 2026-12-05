@@ -45,6 +45,10 @@ Sokszínűség: különböző korú és összetételű családok.
 Ez a kép egy [csatorna] posztban jelenik meg, amelynek célja: [cél]. A kép tartalma: [leírás]. Írj legfeljebb 125 karakteres alternatív szöveget, amely a képnek a posztban betöltött szerepét adja vissza. Ne kezdd azzal, hogy „Kép, amelyen”, és ne ismételd meg a poszt szövegét.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/07-vizualis.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/07-vizualis.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/07.html).
+:::
+
 ## Ellenőrző szempontok
 
 - Mindhárom út ugyanarra a feladatra készült, összevethető feltételekkel?

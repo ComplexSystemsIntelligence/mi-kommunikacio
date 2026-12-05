@@ -39,6 +39,10 @@ Az alábbiak egy [szervezet] felé érkezett valódi kérdések (anonimizálva).
 Te a(z) [szervezet] tájékoztató asszisztense vagy. Csak a csatolt dokumentumokból válaszolj; ha a válasz nincs bennük, mondd: „Erre nem tudok biztos választ adni”, és ajánld fel az emberi kapcsolatot: [elérhetőség]. Nem teszel ígéretet, nem adsz jogi vagy egészségügyi tanácsot, nem kérsz személyes adatot. Panasz, válsághelyzet vagy sürgős ügy esetén azonnal ajánld fel az emberi átvételt. Az első üzenetedben jelezd, hogy gép vagy.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/10.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A szándékok valódi kérdésekből születtek, és gyakoriság szerint rangsoroltak?

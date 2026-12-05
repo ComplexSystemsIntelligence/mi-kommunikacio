@@ -159,3 +159,7 @@ A csatolt platformexportokból ({{felsorolás}}) készíts kétheti kommunikáci
 ::: {.labor}
 A [Gyakorlati útmutató 16. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/16-kpi-ab-teszt.html) a KPI-piramis és az A/B-teszt kiértékelő alkalmazással mérési rendszert tervezel egy kampányhoz. Az adattudományi műhely [riportot és dashboardot](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/03-riport-dashboard.html) készíttet promptból, és megmutatja, hogyan ellenőrizd a számokat. A `kampanyriport` és a `ketheti-riport` skillek segítenek.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/16.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

@@ -39,6 +39,10 @@ Kampány: [leírás]. Cél: [cél]. Javasolj öt szintű mérési rendszert (inp
 A/B-teszt: A változat [n_A]-ból [x_A], B változat [n_B]-ből [x_B] konverzió. Számold ki a különbséget, a 95%-os konfidenciaintervallumot és a p-értéket, mutasd meg a képleteket, és futtasd le kódban. Ezután két mondatban írd le az eredményt egy vezetőnek úgy, hogy a bizonytalanság is érthető legyen.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/16.html).
+:::
+
 ## Ellenőrző szempontok
 
 - Minden szinten van mutató, kiinduló értékkel, céllal és adatforrással?

@@ -41,6 +41,10 @@ Egy [szervezet] nevében hamis videó terjedhet, amelyben a vezető [hamis áll�
 Szintetikus hangot szeretnénk használni [cél] céljára, [kinek a] hangjának mintájával, [csatorna] csatornán. Sorold fel, milyen kérdéseket kell tisztázni (hozzájárulás, célhoz kötöttség, jelölés módja, eredetadatok), és milyen átláthatósági kötelezettség merülhet fel az AI Act 50. cikke alapján. Ahol a szabály alkalmazása értelmezést igényel, jelezd, hogy jogi ellenőrzés szükséges.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/09.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A felismerési eredményt a magabiztossággal együtt értelmezted?

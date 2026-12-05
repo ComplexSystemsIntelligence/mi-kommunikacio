@@ -129,3 +129,7 @@ A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény
 ::: {.labor}
 A [Gyakorlati útmutató 10. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/10-chatbot.html) a párbeszédfolyam-tervezővel egy szervezet chatbotjának forgatókönyvét készíted el a kényes esetekkel és az emberi átvétel feltételeivel. A `chatbot-forgatokonyv` és a `kozossegkezeles` skillek segítenek.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/10.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

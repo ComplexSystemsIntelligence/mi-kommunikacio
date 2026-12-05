@@ -150,3 +150,7 @@ Az egyetemi szerkesztőség minden közzététel előtt egy skill segítségéve
 ::: {.labor}
 A [Gyakorlati útmutató 7. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/07-vizualis.html) ugyanarra a vizuális feladatra három utat próbálsz ki, és a vizuális összevető lappal, a `vizualis-kritika` és az `arculat-ellenorzes` skillek segítségével értékeled őket.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/07-vizualis.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/07-vizualis.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/07.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

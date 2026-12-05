@@ -151,3 +151,7 @@ Egy {{létszám}} fős kommunikációs csapat MI-érettségi felmérését kész
 ::: {.labor}
 A [Gyakorlati útmutató 5. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/05-mi-erettseg.html) az érettségi önértékelő alkalmazással felveszed egy szervezet profilját, és a `mi-erettseg-diagnozis` skill segítségével megfogalmazod a következő lépéseket.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/05.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

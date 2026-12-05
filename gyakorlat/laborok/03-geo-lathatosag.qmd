@@ -43,6 +43,10 @@ Egy [szervezet típusa] célközönségei: [célcsoportok]. Írj célcsoportonk�
 Csatoltam egy láthatósági naplót (CSV): kérdések, asszisztensek válaszai és az értékelésük. Azonosítsd a három leggyakoribb hibatípust, és mindegyikhez javasolj konkrét tartalmi módosítást a szervezet honlapján (milyen oldal, milyen szerkezet, milyen adat). Ne állíts semmit a keresők belső működéséről, amit nem tudsz alátámasztani; ahol feltételezel, jelöld.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/03.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A kérdések a célközönség valódi kérdéseit tükrözik?

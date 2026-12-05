@@ -148,3 +148,7 @@ Hohenstein és munkatársai kísérlete szerint a közönség negatívabban ít�
 ::: {.labor}
 A [Gyakorlati útmutató 8. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/08-promptepites.html) a promptépítő alkalmazással ugyanarról a témáról három változatot készítesz (önálló, gépi segítséggel szerkesztett, promptmérnöki), és kritikailag összeveted őket. A `prompt-epito` és a `csatornara-szabas` skillek segítenek.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/08-szovegiras.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/08-szovegiras.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/08.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

@@ -43,6 +43,10 @@ Szervezet: [szervezet]. Célcsoport: [perszóna]. Jelenlegi szint: [szint], cél
 Írj közérthető, legfeljebb tíz pontos részvételi szabályzatot egy alkotói pályázathoz, amelyben a résztvevők MI-eszközt is használhatnak. Térj ki: a gépi közreműködés jelölésére, a felhasználási jogokra, a moderálásra és a személyes adatok kezelésére. Jogi szöveget ne találj ki; ahol jogászra van szükség, jelezd.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/12-bevonas.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/12-bevonas.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/12.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A célszint indokolt, és illeszkedik a perszóna motivációjához?

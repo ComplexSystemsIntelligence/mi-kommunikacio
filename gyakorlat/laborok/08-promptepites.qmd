@@ -50,6 +50,10 @@ Hiányjelzés: ha a tényanyagból hiányzik valami, ami a szöveghez kell, írd
 A második bekezdés túl hosszú és túl hivatalos. Rövidítsd két mondatra, tegeződő hangnemben, és a „kiemelkedő” szót cseréld konkrét adatra a tényanyagból. A többi részen ne változtass.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/08-szovegiras.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/08-szovegiras.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/08.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A három változat ugyanarról a tényanyagról készült?

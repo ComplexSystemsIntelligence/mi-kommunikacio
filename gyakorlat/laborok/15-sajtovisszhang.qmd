@@ -45,6 +45,10 @@ Részletek: [számozott lista]
 Az alábbi 50 sajtórészletből azonosíts legfeljebb hat visszatérő témát. Témánként adj rövid nevet, egy mondatos leírást, és sorold fel azoknak a részleteknek a sorszámát, amelyek a témához tartoznak. Olyan témát ne nevezz meg, amelyhez nem tudsz legalább három részletet rendelni.
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/15.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A korpusz forrásolt, datált, és magánszemélyek adatait nem tartalmazza?

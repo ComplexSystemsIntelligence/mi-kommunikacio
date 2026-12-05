@@ -43,6 +43,10 @@ Elkészítettem egy kommunikációs üzenet közvetítési láncát (lent). Olva
 [a letöltött Markdown-összegzés]
 :::
 
+::: {.orai}
+A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/01-mi-kozvetitett-kommunikacio.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/01-mi-kozvetitett-kommunikacio.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/01.html).
+:::
+
 ## Ellenőrző szempontok
 
 - A lánc a keletkezéstől a befogadásig tart, legalább hat lépésben?

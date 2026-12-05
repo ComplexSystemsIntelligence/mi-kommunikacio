@@ -26,3 +26,6 @@ td, th { padding: .2em .45em; }
 .doboz-vita .doboz-cim { color: #A87C0F; }
 .doboz-kutatas { border-left-color: #4F7FAD; background: #EEF3F9; }
 .doboz-kutatas .doboz-cim { color: #4F7FAD; }
+
+.doboz-orai { border-left-color: #285780; background: #F2F6FA; }
+.doboz-orai .doboz-cim { color: #285780; }

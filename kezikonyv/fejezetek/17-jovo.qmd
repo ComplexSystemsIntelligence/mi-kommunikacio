@@ -114,3 +114,7 @@ A projekt lépéseit, a mintapromptokat és az ellenőrző szempontokat a [Gyako
 ::: {.labor}
 A [Gyakorlati útmutató záróprojekt-fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/zaroprojekt.html) lépésről lépésre, mintapromptokkal vezet végig a záróprojekten. A [projektbank](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/projektbank.html) további projektötleteket kínál.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/17-jovo.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/17-jovo.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/17.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

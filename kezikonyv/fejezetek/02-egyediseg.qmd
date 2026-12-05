@@ -171,3 +171,7 @@ Egy egyetemnek nem egy hangja van. A felvételizőknek szóló TikTok-videó, a 
 ::: {.labor}
 A [Gyakorlati útmutató 2. gyakorlatában](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/02-hangorzes.html) a hangösszevetővel összehasonlítasz egy saját és egy gépi szöveget, márkahang-útmutatót készítesz egy választott szervezetnek, és kipróbálod a `hangorzo` skillt.
 :::
+
+::: {.orai}
+A fejezethez két 45 perces órára szánt, előadói jegyzetekkel ellátott diasor és önellenőrző teszt tartozik: [diasor (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pptx) · [diasor (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pdf) · [önellenőrző teszt](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/02.html) (minden indításkor 20–30 kérdés). Az összes órai anyag: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::
