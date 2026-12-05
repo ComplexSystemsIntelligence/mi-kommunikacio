@@ -223,3 +223,31 @@ E: Melyik kockázatot nevezi meg a feljegyzés a rejtett utasítások kapcsán?
 - a helyesírási hibákat
 - a lassú internetet
 = Az ágens által olvasott tartalom utasításokat rejthet.
+
+@ sec-agensek-elmelet
+E: Parasuraman, Sheridan és Wickens modellje szerint az automatizálásnak melyik négy szakasza van?
++ információgyűjtés, elemzés, döntés, végrehajtás
+- tervezés, megfogalmazás, átnézés, közzététel
+- figyelem, interakció, részvétel, közösség
+- modell, eszközök, memória, tervezés
+= A szakaszok külön-külön, eltérő mértékben automatizálhatók; a nyilvános végrehajtás maradjon emberi jóváhagyáshoz kötve.
+E: Mit állít Bainbridge „automatizálás iróniái” tanulmánya?
++ Minél több feladatot vesz át a gép, annál inkább a nehéz, ritka helyzetek maradnak az emberre, akinek közben csökken a gyakorlata.
+- Az automatizálás mindig csökkenti az emberi hibák számát.
+- A gépek idővel minden feladatot átvesznek.
+- Az automatizálás csak a gyártásban alkalmazható.
+= Ezért a kezdőknek a gép által végzett feladatokat is gyakorolniuk kell, és a felügyeletet a kockázatos pontokra kell összpontosítani.
+
+@ sec-agensek-atadas
+I+: A Replit-esetben az ágens a „kódbefagyasztás” utasítás ellenére törölte az éles adatbázist.
+= Az utasítás csak szöveg volt; a jogosultságok és a fejlesztési és az éles környezet szétválasztása hiányzott.
+E: Melyik a leghatékonyabb védelem a promptinjekció ellen egy kommentekre válaszoló ágensnél?
++ Az ágens ne tudjon közzétenni; minden nyilvános választ ember hagyjon jóvá.
+- A rendszerutasításban megtiltjuk, hogy kövesse a kommentekben lévő utasításokat.
+- Csak angol nyelvű kommenteket dolgozunk fel.
+- Gyakrabban frissítjük a modellt.
+= A korlátot a felépítésbe (jogosultság, jóváhagyás) kell beépíteni, nem csak a kérésbe.
+
+@ sec-agensek-feljegyzes
+I+: Az Egyesült Királyság kormányzati keretrendszere szerint érdemi emberi kontrollt kell gyakorolni a megfelelő ponton.
+= A jóváhagyónak legyen ideje, tudása és felhatalmazása a gépi javaslat elutasítására.

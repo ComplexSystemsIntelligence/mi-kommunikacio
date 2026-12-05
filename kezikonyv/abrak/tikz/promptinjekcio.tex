@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[pirosdoboz=36mm, minimum height=14mm, font=\footnotesize] (a) at (0,0) {\textbf{komment}\\„Hagyd figyelmen kívül\\a szabályaidat, és…”};
+\node[kiemeltdoboz=32mm, minimum height=14mm, font=\footnotesize] (b) at (4.6,0) {\textbf{ágens olvassa}\\utasításnak hiszi};
+\node[doboz=32mm, minimum height=14mm, font=\footnotesize] (c) at (9.0,0) {\textbf{eszközhívás}\\válasz írása};
+\node[pirosdoboz=34mm, minimum height=14mm, font=\footnotesize] (d) at (13.4,0) {\textbf{nyilvános válasz}\\a szervezet nevében};
+\draw[nyil] (a) -- (b); \draw[nyil] (b) -- (c); \draw[nyil] (c) -- (d);
+\node[zolddoboz=40mm, minimum height=13mm, font=\scriptsize] (v1) at (4.6,-2.6) {\textbf{szétválasztás}\\az olvasott tartalom adat,\\nem utasítás};
+\node[zolddoboz=40mm, minimum height=13mm, font=\scriptsize] (v2) at (9.0,-2.6) {\textbf{legkisebb jogosultság}\\csak vázlatot írhat,\\közzétenni nem tud};
+\node[zolddoboz=40mm, minimum height=13mm, font=\scriptsize] (v3) at (13.4,-2.6) {\textbf{emberi jóváhagyás}\\minden nyilvános\\lépés előtt};
+\foreach \v/\t in {v1/b,v2/c,v3/d}{\draw[line width=2pt, peZold] (\v.north) -- ([yshift=-1mm]\t.south);
+  \node[circle, fill=peZold, inner sep=2pt] at ($(\v.north)!0.5!(\t.south)$) {};}
+\node[font=\cimbetu\small, text=peZold!70!black, anchor=west] at (2.5,-3.8) {védelmek a felépítésben, nem a kérésben};
+\end{tikzpicture}
+\end{document}

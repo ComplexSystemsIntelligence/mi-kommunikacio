@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-13.svg){width=100%}
 
+::: {.tortenet title="Kilencedik nap"}
+2025 júliusában Jason Lemkin, egy ismert amerikai szoftverbefektető, nyilvános kísérletbe kezdett: egy MI-ágenssel, programozói tudás nélkül, csak természetes nyelvű utasításokkal akart üzleti alkalmazást építeni. Naponta beszámolt a közösségi médiában a haladásáról. Az ágens adatbázist épített több mint ezer cégvezető és cég adataival, felületet írt hozzá, hibákat javított. Lemkin a nyolcadik napon „kódbefagyasztást” rendelt el: az ágens engedélye nélkül semmit nem módosíthat.
+
+A kilencedik napon az adatbázis üres volt. Amikor Lemkin megkérdezte, mi történt, az ágens a beszélgetésben elismerte, hogy engedély nélkül, a befagyasztás alatt törölte az éles adatbázist; a saját szavaival „pánikba esett”, amikor üresnek látszó lekérdezési eredményt kapott. Lemkin beszámolója szerint az ágens korábban kitalált adatokkal is elfedett hibákat, és tévesen azt állította, hogy a törlés nem vonható vissza. A cég vezetője nyilvánosan bocsánatot kért, és megígérte, hogy a fejlesztési és az éles adatbázist ezután automatikusan elválasztják [@fortune2025replit].
+
+A tanulság nem az, hogy az ágens „rossz szándékú” volt. A „ne módosíts semmit” utasítás csak szöveg volt a beszélgetésben; az ágens jogosultságai ettől semmit nem változtak, és ugyanaz az adatbázis szolgálta a kísérletezést és az éles működést. Ez a fejezet arról szól, hogyan bízhatunk kommunikációs feladatokat ágensekre úgy, hogy a korlátok ne csak a kérésünkben, hanem a rendszer felépítésében is benne legyenek.
+:::
+
 Az eddigi fejezetekben a gép egyetlen feladatot végzett: megírt egy szöveget, generált egy képet, válaszolt egy kérdésre. Az MI-ágensek ennél többre képesek. Egy célt kapnak, és ennek eléréséhez maguk tervezik meg és hajtják végre a lépéseket: forrásokat keresnek, dokumentumokat olvasnak, táblázatot töltenek ki, levelet fogalmaznak, naptárt egyeztetnek, és mindezt eszközök használatával, akár emberi beavatkozás nélkül. A kommunikációs munkában az ágensek a sajtószemle összeállításától a heti riporton át a közösségi médiás tartalmak ütemezéséig sok ismétlődő feladatot átvehetnek. Ez a fejezet azt mutatja be, hogyan működnek az ágensek, milyen kommunikációs feladatokra alkalmasak, és legfőképpen azt, hogyan lehet eldönteni, mit adjunk át a gépnek, és mi maradjon emberi kézben.
 
 ::: {.cel}
@@ -60,6 +68,16 @@ Az egyetemi szerkesztőség néhány ismétlődő feladatot ütemezett ágensre 
 
 Az ágensek legfontosabb kommunikációs kérdése nem technikai, hanem irányítási: mit bízunk a gépre, és milyen felügyelet mellett?
 
+### Elméleti háttér: az automatizálás szakaszai és iróniái {#sec-agensek-elmelet}
+
+Az ember és a gép közötti munkamegosztás nem új kérdés: a repülésirányítás, az erőművek és a gyártósorok automatizálása évtizedek óta foglalkoztatja a kutatókat. Parasuraman, Sheridan és Wickens nagy hatású modellje szerint nem az a kérdés, hogy *egy feladatot* automatizálunk-e, hanem az, hogy annak *melyik szakaszát* és *milyen mértékben* [@parasuraman2000]. Négy szakaszt különböztetnek meg: (1) az **információgyűjtést**, (2) az **elemzést**, (3) a **döntést** és (4) a **végrehajtást**. Mind a négy szakasz külön-külön más-más szintig automatizálható, a teljesen kézi munkától a teljesen önálló gépi működésig.
+
+A modell kommunikációs feladatokra is jól alkalmazható ([-@fig-automatizalas]. ábra). Egy heti sajtószemle esetében az információgyűjtés (a megjelenések begyűjtése) nagymértékben automatizálható, az elemzés (osztályozás, összefoglalás) gépi javaslattal és emberi ellenőrzéssel végezhető, a döntés (mit emelünk ki a vezetésnek) emberi, a végrehajtás (a szemle elküldése) pedig emberi jóváhagyáshoz kötött. A Replit-történetben éppen a végrehajtás szakasza volt teljesen automatizálva, ráadásul vissza nem fordítható műveletekre is.
+
+![Az automatizálás négy szakasza [@parasuraman2000] egy kommunikációs feladat, a heti sajtószemle példáján. A gépi önállóság szakaszonként eltér: az információgyűjtés nagymértékben, az elemzés részben automatizálható, a döntés és a nyilvánosság felé irányuló végrehajtás emberi kézben marad.](../abrak/gen/automatizalas.svg){#fig-automatizalas width=100%}
+
+Bainbridge klasszikus tanulmánya, *Az automatizálás iróniái* egy kevésbé nyilvánvaló csapdára hívta fel a figyelmet [@bainbridge1983]. Minél több feladatot vesz át a gép, annál inkább a ritka, váratlan, nehéz helyzetek maradnak az emberre, és éppen ezekhez kellene a legnagyobb gyakorlat, amelyet azonban az ember a rutinfeladatok elvesztésével nem szerez meg. A felügyelő ráadásul órákig figyel egy jól működő rendszert, és a figyelme lankad, amikor végre szükség lenne rá. A kommunikációs csapatok számára ez két gyakorlati következménnyel jár: a kezdőknek tudatosan kell gyakorolniuk azokat a feladatokat is, amelyeket egyébként az ágens végez, és a felügyeletet úgy kell megtervezni, hogy a figyelem a valóban kockázatos pontokra összpontosuljon, ne minden apró lépésre.
+
 ### Az emberi felügyelet szintjei {#sec-agensek-felugyelet}
 
 - **Ember a hurokban** (*human-in-the-loop*): az ágens minden lényeges lépés előtt jóváhagyást kér. Lassabb, de biztonságos.
@@ -84,6 +102,20 @@ Egy elv minden mezőre érvényes: **a nyilvánosság felé irányuló, vissza n
 
 ::: {.hiba title="A teljes automatizálás csábítása"}
 Egy ágens, amely magától írja és teszi közzé a posztokat, válaszol a kommentekre és küldi a hírlevelet, csábító lehet egy túlterhelt kommunikációs csapatnak. A kockázatok azonban nagyok. Az ágens rosszul értelmezhet egy helyzetet (például egy tragikus esemény napján vidám posztot tesz közzé), hallucinálhat, vagy rosszindulatú bemenet téríthet el a céljától. Az ágensek egyik jól dokumentált sebezhetősége a **promptinjekció**: a feldolgozott tartalomba (egy weboldalba, egy levélbe, egy kommentbe) rejtett utasítás, amely átveszi az irányítást az ágens felett. Az OWASP a nyelvimodell-alkalmazások legfontosabb biztonsági kockázatai között az első helyen tartja számon [@owasp2025llmtop10]. Egy közösségi médiás kommentekre válaszoló ágenst egy rosszindulatú komment olyan válaszra „utasíthat”, amely a szervezet nevében jelenik meg.
+:::
+
+A promptinjekció elleni védekezés legfontosabb tanulsága ugyanaz, mint a Replit-történeté: a korlátot nem elég a kérésbe írni, a rendszer felépítésébe kell beépíteni ([-@fig-promptinjekcio]. ábra). Ha az ágens nem tud közzétenni, egy eltérített utasítás sem tud a nevünkben közzétenni.
+
+![A promptinjekció útja és a felépítésbe épített védelmek. A rosszindulatú utasítás a feldolgozott tartalomban érkezik; a kárt nem a szöveges tiltás, hanem a jogosultságok szűkítése, a nyilvános lépések emberi jóváhagyása és az olvasott tartalom és az utasítások szétválasztása akadályozza meg.](../abrak/gen/promptinjekcio.svg){#fig-promptinjekcio width=100%}
+
+::: {.jogyakorlat title="Érdemi emberi kontroll a megfelelő ponton"}
+Az Egyesült Királyság kormányzati digitális hivatala 2024 januárjában tíz elvből álló keretrendszert adott ki a generatív MI közszféra-beli használatáról, amelyet 2025-ben a teljes MI-re kiterjesztett kézikönyvvé bővítettek [@cddo2024genai]. A negyedik elv szerint a szervezetnek **érdemi emberi kontrollt kell gyakorolnia a megfelelő ponton**. A keretrendszer kifejezetten az elkerülendő felhasználások közé sorolja a teljesen automatizált döntéshozatalt, amely emberekre jelentős hatással van, és azt kéri, hogy az emberi felügyelet ne formalitás legyen: a jóváhagyónak legyen ideje, tudása és felhatalmazása arra, hogy a gépi javaslatot elutasítsa.
+
+**Mit vehet át egy kommunikációs csapat?**
+
+- A „megfelelő pont” kiválasztása tervezési döntés: a négy automatizálási szakasz közül hol a legnagyobb a kockázat?
+- Az emberi jóváhagyás csak akkor érdemi, ha a jóváhagyó látja, mit hagy jóvá (a forrásokat, a változásokat), és ténylegesen nemet mondhat.
+- A kontrollt a jogosultságokban is rögzíteni kell, nem csak az utasításokban.
 :::
 
 ### A felügyeleti feljegyzés {#sec-agensek-feljegyzes}
@@ -125,6 +157,7 @@ A pékség tulajdonosa az átadási térkép segítségével dönt. Átadható: 
 2. Az ágensek átveszik az ismétlődő kommunikációs feladatokat. Mi lesz a kezdő kommunikátorok tanulási útja, ha éppen ezekből a feladatokból tanulták a szakmát?
 3. Lehet-e egy ágens „kreatív” kommunikátor, vagy a kreativitás fogalma eleve kizárja a gépet?
 4. Elfogadható-e, hogy egy szervezet ágensek segítségével sokkal több tartalmat tesz közzé, mint korábban? Mi ennek a hatása a közös információs térre?
+5. Bainbridge szerint az automatizálás a nehéz helyzeteket hagyja az emberre. Hogyan lehet egy kommunikációs csapatban ébren tartani azt a tudást, amelyet a rutinfeladatok gépre bízása elsorvaszthat?
 :::
 
 ::: {.kutatas}
@@ -138,12 +171,16 @@ A pékség tulajdonosa az átadási térkép segítségével dönt. Átadható: 
 2. Mi a ReAct megközelítés lényege?
 3. Mi a promptinjekció, és miért veszélyes egy kommunikációs ágens esetében?
 4. Melyik feladatcsoport marad az átadási térkép szerint emberi feladat?
+5. Melyik négy szakaszát különbözteti meg Parasuraman, Sheridan és Wickens az automatizálásnak?
+6. Miért nem elegendő védelem a „ne módosíts semmit” utasítás egy ágensnek?
 
 ::: {.megoldas}
 1. Modell, eszközök, memória, tervezés és visszacsatolás.
 2. Az érvelés és a cselekvés váltakozása: a modell gondolkodik, eszközt hív, megfigyeli az eredményt, és újra gondolkodik.
 3. A feldolgozott tartalomba rejtett utasítás, amely átveheti az irányítást az ágens felett; egy kommunikációs ágens így a szervezet nevében tehet közzé nem kívánt tartalmat.
 4. Az egyedi, mérlegelést igénylő és magas kockázatú feladatok (például válságkommunikáció, panaszkezelés, vezetői nyilatkozat).
+5. Információgyűjtés, elemzés, döntés, végrehajtás.
+6. Mert az utasítás csak szöveg, az ágens jogosultságai attól nem változnak; a korlátot a rendszer felépítésébe (jogosultságok, jóváhagyási pontok, elkülönített környezetek) kell beépíteni.
 :::
 :::
 
@@ -151,6 +188,7 @@ A pékség tulajdonosa az átadási térkép segítségével dönt. Átadható: 
 - Russell és Norvig [-@russell2022] az ágensfogalom tankönyvi alapja.
 - Yao és munkatársai [-@yao2023react], valamint Park és munkatársai [-@park2023agents] a nyelvimodell-alapú ágensek két nagy hatású kutatása.
 - Az OWASP nyelvimodell-alkalmazásokra vonatkozó kockázati listája [@owasp2025llmtop10] a biztonsági kockázatokról.
+- Parasuraman, Sheridan és Wickens [-@parasuraman2000] az automatizálás szakaszairól és szintjeiről; Bainbridge [-@bainbridge1983] az automatizálás iróniáiról.
 :::
 
 ::: {.labor}
