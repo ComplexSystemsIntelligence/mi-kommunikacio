@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-17.svg){width=100%}
 
+::: {.tortenet title="A bankpénztárosok rejtélye"}
+Amikor az 1970-es években megjelentek az első bankjegykiadó automaták, sokan a bankpénztárosi szakma végét jósolták: ha a gép kiadja a pénzt és átveszi a befizetést, minek az ember a pult mögött? Az Egyesült Államokban a következő évtizedekben több százezer automatát telepítettek. A pénztárosok száma azonban nem csökkent, hanem nőtt: az 1970-es nagyjából háromszázezerről 2010-re mintegy hatszázezerre.
+
+James Bessen közgazdász megfejtette a rejtélyt [@bessen2015]. Az automaták miatt egy városi bankfiók működtetéséhez 1988 és 2004 között húsz helyett tizenhárom pénztáros is elég volt. A fiók fenntartása így olcsóbb lett, és a bankok a piaci részesedésért versengve sokkal több fiókot nyitottak: a városi fiókok száma 43 százalékkal nőtt. Fiókonként kevesebb, összesen több pénztáros kellett. A munka tartalma is megváltozott: a pénz számolását átvette a gép, a pénztáros egyre inkább ügyféltanácsadó lett, aki termékeket mutat be és kapcsolatot ápol.
+
+A történet nem azt bizonyítja, hogy a technológia sosem szüntet meg munkahelyeket. A digitális bankolás terjedésével a fiókok és a pénztárosok száma később már csökkenni kezdett. Azt viszont megmutatja, hogy a gép nem *állásokat*, hanem *feladatokat* vesz át, és hogy a megmaradó emberi munka tartalma átalakul. A kommunikációs szakma előtt ma ugyanez a kérdés áll: mely feladatainkat veszi át a gép, és mivé válik az, ami a miénk marad?
+:::
+
 A könyv hét része a kommunikációs munka ívét követte: a változás megértésétől és a kérdések megfogalmazásától az alkotáson és a bevonáson át a felelős döntésig és a mérésig. Ez a záró fejezet a részleteket egységes képpé rendezi, és a következő évek felé tekint. Nem jóslatot ad, mert a terület változása ehhez túl gyors, és a jóslatok a technológia történetében ritkán váltak be. Inkább azokat az irányokat, feszültségeket és kompetenciákat foglalja össze, amelyekre a kommunikációs szakembernek a következő években szüksége lesz, bárhogyan alakul is a technológia.
 
 ::: {.cel}
@@ -39,6 +47,16 @@ A következő évek kommunikációját nem egyetlen trend, hanem néhány tartó
 
 **Gyorsaság és szabályozás.** A technológia gyorsabban változik, mint a szabályozás és a szervezeti gyakorlat. Az EU MI-rendelete keretet ad [@aiact2024], de a kommunikációs szakma etikai ítélőképességét nem pótolja.
 
+## Feladatok, nem állások: a munka átalakulásának elmélete {#sec-jovo-feladatok}
+
+A munkaerőpiaci kutatás az elmúlt két évtizedben a technológia hatását nem a foglalkozások, hanem a **feladatok** szintjén vizsgálja. Autor, Levy és Murnane nagy hatású tanulmánya szerint a számítógépek elsősorban a **rutinfeladatokat** veszik át, vagyis azokat, amelyek egyértelmű szabályokkal leírhatók; a nem rutinszerű elemző és a nem rutinszerű személyközi feladatokban viszont inkább kiegészítik az embert [@autor2003]. A nagy nyelvi modellek ezt a képet részben átrajzolják, mert olyan feladatokat is el tudnak végezni, amelyek eddig nem rutinszerűnek számítottak: írást, összefoglalást, fordítást, elemzést.
+
+Eloundou és munkatársai a feladatalapú szemlélettel becsülték meg, mennyire érintik a nyelvi modellek az amerikai munkaerőpiacot [@eloundou2024]. Eredményeik szerint a munkavállalók mintegy 80 százalékának legalább a feladatai tizedét érinti a technológia, és nagyjából 19 százalékuknál a feladatok legalább felét. Az írásra és a programozásra épülő foglalkozások kitettsége kiemelkedően magas, a tudományos és kritikai gondolkodásra épülőké alacsonyabb. A kommunikációs szakma ebben a képben a leginkább érintettek közé tartozik.
+
+Az érintettség azonban nem azonos a megszűnéssel. A [-@fig-feladatok]. ábra egy kommunikációs szakember jellemző feladatait két szempont szerint helyezi el: mennyire képes a gép elvégezni őket, és mennyire épülnek emberi kapcsolatra, ítéletre és felelősségre. A jobb alsó sarok feladatai (átírás, változatkészítés, adatgyűjtés) várhatóan nagyrészt gépre kerülnek; a bal felső sarok feladatai (kapcsolatépítés, válságkezelés, a hang és az értékek képviselete) emberiek maradnak; a köztes feladatokban a gép és az ember együtt dolgozik. A pénztárosok története azt sugallja, hogy a kérdés nem az, hány kommunikátor kell majd, hanem az, hogy a felszabaduló idő melyik sarokba vándorol.
+
+![Egy kommunikációs szakember feladatai a gépi kitettség és az emberi kapcsolat, ítélet és felelősség igénye szerint. Az elhelyezés szemléltető; a feladatalapú szemlélet [@autor2003; @eloundou2024] szerint a technológia feladatokat vesz át, és a megmaradó munka tartalma a bal felső sarok felé tolódik.](../abrak/gen/feladatok.svg){#fig-feladatok width=100%}
+
 ## A kommunikátor szerepe {#sec-jovo-szerep}
 
 A kommunikátor szerepe nem tűnik el, hanem átalakul. A tartalom előállításának egy része a géphez kerül, a kommunikátor munkája pedig a következő területek felé tolódik:
@@ -54,6 +72,24 @@ Ezek a szerepek a tantárgy és a könyv célkitűzésével összhangban egy met
 
 ::: {.eset eset="A" title="A – Az egyetemi szerkesztőség öt év múlva"}
 Képzeljük el az egyetemi szerkesztőséget öt év múlva. A rutinfeladatok egy részét (metaadatok, csatornaváltozatok, médiafigyelés, riportok adatgyűjtése) ágensek végzik, emberi jóváhagyással. A munkatársak ideje felszabadult. Többet vannak a kampuszon, több történetet gyűjtenek, több hallgatói és oktatói arcot mutatnak meg, és többet beszélgetnek a közönséggel. A szerkesztőség legértékesebb eszköze nem a legújabb modell, hanem a jól karbantartott közös tudásbázis: a márkahang, a perszónák, a bizonyíték-tár, a skillek. És természetesen az a szakmai ítélőképesség, amely eldönti, mi kerülhet a nyilvánosság elé. Ez a jövőkép nem jóslat, hanem lehetőség, amelyet a szerkesztőség a mai döntéseivel alakít.
+:::
+
+## Jövőképek helyett forgatókönyvek {#sec-jovo-forgatokonyvek}
+
+Ha a jövő nem jósolható meg, hogyan lehet rá felkészülni? A stratégiai tervezés erre a **forgatókönyv-módszert** dolgozta ki. Schoemaker klasszikus leírása szerint a forgatókönyvek nem előrejelzések, hanem egymástól lényegesen eltérő, de egyaránt hihető jövőképek, amelyek arra szolgálnak, hogy a szervezet a döntéseit több lehetséges jövőben is kipróbálja [@schoemaker1995]. A módszer lényege, hogy kiválasztjuk a két legfontosabb és legbizonytalanabb hajtóerőt, és ezek két-két lehetséges kimenetelét összekombinálva négy forgatókönyvet kapunk.
+
+A [-@fig-forgatokonyvek]. ábra egy ilyen keretet mutat a kommunikáció MI-korszakbeli jövőjére. Az egyik tengely azt kérdezi, mennyire jut el a közönséghez a tartalom közvetlenül, és mennyire MI-asszisztensek közvetítésével ([-@sec-gepen-at]. fejezet). A másik azt, hogy a közönség bizalma a gépi közreműködéssel készült tartalmakban nő vagy csökken ([-@sec-aimc]. fejezet). A négy forgatókönyv más-más kommunikációs stratégiát kíván, de vannak olyan lépések, amelyek mindegyikben jól teljesítenek. Ezek a **robusztus stratégiák**, és a záróprojekt egyik legfontosabb kérdése, hogy egy szervezet számára melyek ezek.
+
+![Négy forgatókönyv a kommunikáció jövőjére két bizonytalan hajtóerő mentén. A forgatókönyvek nem jóslatok; arra szolgálnak, hogy a szervezet megtalálja azokat a lépéseket (hiteles forrás, gépbarát tartalom, saját hang, átlátható jelölés), amelyek mind a négy jövőben megállják a helyüket.](../abrak/gen/forgatokonyvek.svg){#fig-forgatokonyvek width=100%}
+
+::: {.jogyakorlat title="A jövőkutatás eszköztára a közszférában"}
+Az Egyesült Királyság kormányának tudományos hivatala (Government Office for Science) 2017-ben adta ki *Futures Toolkit* című kézikönyvét, amelyet 2024-ben átdolgozott kiadás követett [@goscience2017futures]. A kézikönyv tizenkét eszközt mutat be három kérdés köré rendezve: mi változik (például horizontpásztázás, a hajtóerők feltérképezése), mit jelent ez a jövőnkre (forgatókönyvek, jövőkép-alkotás), és mit tegyünk most (a szakpolitikák „stressztesztje” a forgatókönyveken, ütemterv visszafelé tervezéssel). Az eszközöket a minisztériumok műhelymunkákban alkalmazzák, sokféle nézőpont bevonásával.
+
+**Mit vehet át egy egyetemi kommunikációs csapat?**
+
+- A jövőkép-alkotás ne egy vezetői dokumentum legyen, hanem közös műhelymunka, amelyben a hallgatók, az oktatók és a partnerek nézőpontja is megjelenik.
+- A forgatókönyveken a meglévő stratégiát is „stresszteszteld”: mi működik minden jövőben, mi csak egyben?
+- A horizontpásztázás rendszeres feladat lehet, amelyben egy ágens előkészítő munkát is végezhet ([-@sec-agensek]. fejezet).
 :::
 
 ## A záróprojekt {#sec-jovo-zaroprojekt}
@@ -83,6 +119,7 @@ A projekt lépéseit, a mintapromptokat és az ellenőrző szempontokat a [Gyako
 2. Ha a gép egyre jobban ír, mi marad a kommunikációs szakma magja?
 3. Kinek a feladata, hogy a közös információs tér minősége ne romoljon a gépi tartalom tömegétől: a szakmáé, a platformoké, a szabályozóké vagy a közönségé?
 4. Milyen kompetenciát tanítana még ez a könyv, ha öt év múlva írnák újra?
+5. A kommunikációs munkád mely feladatai kerülnének a [-@fig-feladatok]. ábra jobb alsó sarkába? Mire fordítanád a felszabaduló időt?
 :::
 
 ::: {.kutatas}
@@ -96,18 +133,24 @@ A projekt lépéseit, a mintapromptokat és az ellenőrző szempontokat a [Gyako
 2. Nevezz meg legalább három tartós feszültséget, amely a következő évek kommunikációját alakítja!
 3. Milyen szerepek felé tolódik a kommunikátor munkája?
 4. Melyek a záróprojekt kötelező elemei?
+5. Mit mutatott ki Bessen a bankjegykiadó automaták és a pénztárosok kapcsolatáról?
+6. Mi a forgatókönyv-módszer lényege, és mit nevezünk robusztus stratégiának?
 
 ::: {.megoldas}
 1. Megérteni; kérdezni; alkotni és bevonni; felelősen dönteni és mérni.
 2. Hatékonyság és hitelesség; egyéni javulás és kollektív szegényedés; személyre szabás és közös nyilvánosság; automatizálás és felelősség; gyorsaság és szabályozás.
 3. A kérdések gazdája, a hang őrzője, a tények kapuőre, a rendszer tervezője, a kapcsolatok gondozója, az etikai lelkiismeret.
 4. MI-érettségi diagnózis; perszónák és közönségmodell; legalább két MI-eszköz integrált alkalmazása; mérési rendszer; etikai kockázatbecslés.
+5. Az automaták miatt fiókonként kevesebb pénztáros kellett, a fiókok olcsóbbak lettek, ezért sokkal több fiók nyílt, így a pénztárosok száma összességében nőtt, a munkájuk tartalma pedig a tanácsadás és a kapcsolatápolás felé tolódott.
+6. Két kulcsfontosságú, bizonytalan hajtóerő kimeneteleinek kombinálásából négy eltérő, de hihető jövőképet alkotunk, és a döntéseket mindegyikben kipróbáljuk; robusztus az a stratégia, amely mind a négy forgatókönyvben jól teljesít.
 :::
 :::
 
 ::: {.forras}
 - A Reuters Intézet éves jelentései [@newman2025dnr; @simon2025genai] a közönség és a média MI-vel kapcsolatos változásainak legmegbízhatóbb követői.
 - Davenport és Bean [-@davenport2022allin] a szervezeti MI-bevezetés vezetői szempontjairól.
+- Autor, Levy és Murnane [-@autor2003] és Eloundou és munkatársai [-@eloundou2024] a munka feladatalapú elemzéséről; Bessen [-@bessen2015] a technológia és a munka hosszú távú kapcsolatáról.
+- Schoemaker [-@schoemaker1995] a forgatókönyv-módszerről.
 - A könyv fejezeteinek kutatási kérdései együtt olvasva a terület nyitott kérdéseinek térképét adják.
 :::
 

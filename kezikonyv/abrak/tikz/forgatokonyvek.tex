@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  fk/.style={rounded corners=4pt, line width=1pt, minimum width=56mm, minimum height=30mm, text width=52mm, align=left, font=\scriptsize, inner sep=5pt}]
+\draw[nyil, line width=1.2pt] (-6.2,0) -- (6.4,0) node[right, font=\footnotesize, align=left] {MI-asszisztensek\\közvetítenek};
+\node[font=\footnotesize, align=right, anchor=east] at (-6.3,0) {közvetlen\\elérés};
+\draw[nyil, line width=1.2pt] (0,-3.6) -- (0,3.8) node[above, font=\footnotesize] {nő a bizalom a gépi tartalomban};
+\node[font=\footnotesize, anchor=north] at (0,-3.7) {csökken a bizalom};
+\node[fk, draw=peKek, fill=peKek!10] at (-3.1,1.85) {\textbf{1. Megerősített honlap}\\A közönség közvetlenül, de bizalommal fogadja a jelölt gépi tartalmat. Előny: gyorsaság, személyre szabás.};
+\node[fk, draw=peZold, fill=peZold!12] at (3.1,1.85) {\textbf{2. Asszisztensek világa}\\A legtöbben MI-asszisztensen át tájékozódnak, és megbíznak benne. Előny: gépbarát, hiteles forrásnak lenni.};
+\node[fk, draw=peKiemel, fill=peKiemel!12] at (-3.1,-1.85) {\textbf{3. Vissza az emberhez}\\A közönség kerüli a gépi tartalmat, a személyes és helyi csatornák felértékelődnek. Előny: emberi arc, közösség.};
+\node[fk, draw=pePiros, fill=pePiros!10] at (3.1,-1.85) {\textbf{4. Bizalmatlan közvetítés}\\Asszisztensen át tájékozódnak, de nem bíznak benne. Előny: ellenőrizhető forrás, eredetigazolás.};
+\node[sotetdoboz=120mm, minimum height=9mm, font=\scriptsize] at (0,-4.8) {\textbf{robusztus lépések minden forgatókönyvben:} hiteles, ellenőrizhető forrás $\cdot$ gépbarát tartalom $\cdot$ saját hang $\cdot$ átlátható jelölés};
+\end{tikzpicture}
+\end{document}

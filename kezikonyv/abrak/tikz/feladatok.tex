@@ -1,0 +1,30 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  f/.style={rounded corners=2pt, font=\scriptsize, align=center, inner sep=3pt, line width=0.8pt}]
+\fill[peZold!10] (0,4) rectangle (6,8); \fill[peKiemel!10] (6,0) rectangle (12,4);
+\fill[peKek!8] (6,4) rectangle (12,8); \fill[peSzurke!10] (0,0) rectangle (6,4);
+\draw[nyil, line width=1.2pt] (0,0) -- (12.3,0) node[below left, font=\footnotesize, text=peSotet] {mennyire tudja a gép elvégezni? $\rightarrow$};
+\draw[nyil, line width=1.2pt] (0,0) -- (0,8.3) node[above, font=\footnotesize, text=peSotet, align=center] {emberi kapcsolat, ítélet, felelősség igénye $\uparrow$};
+\node[font=\cimbetu\small, text=peZold!70!black] at (3,7.6) {emberi mag};
+\node[font=\cimbetu\small, text=peKek] at (9,7.6) {ember és gép együtt};
+\node[font=\cimbetu\small, text=peKiemel!80!black] at (9,0.4) {nagyrészt gépre kerül};
+\node[font=\cimbetu\small, text=peSzurke] at (3,0.4) {kevés, egyszerű feladat};
+\foreach \x/\y/\c/\t in {
+ 1.6/6.6/peZold/{kapcsolatépítés\\médiával, partnerekkel},
+ 3.9/5.6/peZold/{válságkommunikáció},
+ 2.2/4.7/peZold/{a hang és az értékek\\képviselete},
+ 7.6/6.6/peKek/{stratégia és\\kampánytervezés},
+ 10.2/5.6/peKek/{szövegírás\\a saját hangon},
+ 7.8/4.6/peKek/{elemzés és\\értelmezés},
+ 10.4/3.0/peKiemel/{csatornaváltozatok,\\átírás, fordítás},
+ 8.0/2.0/peKiemel/{adatgyűjtés,\\riportvázlat},
+ 10.6/1.4/peKiemel/{metaadatok,\\összefoglalók},
+ 3.2/2.2/peSzurke/{rendezvény-\\logisztika}}{
+  \node[f, draw=\c, fill=white] at (\x,\y) {\t};
+}
+\draw[nyil, peSotet, line width=1.5pt, dashed] (9.0,2.3) .. controls (6.6,2.6) and (6.0,3.4) .. (5.0,4.4);
+\node[font=\scriptsize, text=peSotet, align=left, anchor=west] at (6.2,3.1) {felszabaduló idő};
+\end{tikzpicture}
+\end{document}

@@ -220,3 +220,29 @@ E: Mit jelent a „hatékonyság és hitelesség” feszültség egy szervezet s
 @ sec-jovo-szerep
 I+: A kézikönyv szerint a felszabaduló időt azokra a munkákra érdemes fordítani, amelyek nem gyárthatók tömegesen: kapcsolatok, történetek, minőség.
 = Ez összhangban van a „bizalom felértékelődik” trenddel.
+
+@ sec-jovo-feladatok
+E: Mit mutatott ki Bessen a bankjegykiadó automaták hatásáról?
++ A pénztárosok száma összességében nőtt, mert olcsóbb lett a fiók, és több fiók nyílt; a munka tartalma átalakult.
+- A pénztárosi munkakör néhány év alatt megszűnt.
+- Az automaták nem változtattak a fiókok működésén.
+- A pénztárosok száma változatlan maradt, a munkájuk is.
+= A gép feladatokat vett át, nem állásokat; a pénztárosok munkája a tanácsadás és a kapcsolatápolás felé tolódott.
+E: Eloundou és munkatársai szerint nagyjából a munkavállalók hány százalékánál érinti a nyelvi modell a feladatok legalább felét?
++ kb. 19%
+- kb. 80%
+- kb. 3%
+- kb. 50%
+= A munkavállalók kb. 80%-ánál a feladatok legalább tizedét érinti; az írásra épülő foglalkozások kitettsége kiemelkedő.
+I+: Autor, Levy és Murnane szerint a számítógépek elsősorban a szabályokkal leírható rutinfeladatokat veszik át.
+= A nyelvi modellek ezt a képet részben átrajzolják, mert az írás és az elemzés egyes nem rutinszerű feladatait is el tudják végezni.
+
+@ sec-jovo-forgatokonyvek
+E: Mit nevezünk robusztus stratégiának a forgatókönyv-módszerben?
++ olyan lépést, amely mind a négy forgatókönyvben jól teljesít
+- a legvalószínűbb forgatókönyvre szabott stratégiát
+- a legolcsóbb stratégiát
+- a versenytársak stratégiájának másolását
+= A forgatókönyvek nem jóslatok; arra szolgálnak, hogy a döntéseket több lehetséges jövőben is kipróbáljuk.
+I-: A forgatókönyv-módszer célja a legvalószínűbb jövő pontos előrejelzése.
+= Schoemaker szerint a forgatókönyvek egymástól eltérő, egyaránt hihető jövőképek, nem előrejelzések.
