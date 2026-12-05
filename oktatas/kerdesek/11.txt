@@ -208,3 +208,31 @@ E: Mit kell mérni a személyre szabás hatásánál a rövid távú mutatók me
 - csak a költséget
 - semmit, a személyre szabás önmagában siker
 = A felelős gyakorlat hosszú távú hatással is számol.
+
+@ sec-szemelyre-szabas-elm
+E: Az elaborációs valószínűség modellje (ELM) szerint mi tereli a címzettet a centrális, mérlegelő út felé?
++ a mérlegelésre irányuló motiváció és képesség, például a személyes érintettség
+- a forrás vonzereje
+- az érvek puszta száma
+- a sürgetés
+= A személyes érintettség növeli a motivációt; a perifériás jelek (vonzerő, többség, sürgetés) a perifériás utat erősítik.
+I+: Susser, Roessler és Nissenbaum szerint a manipuláció rejtetten hat, és a döntéshozatali sebezhetőségeket használja ki.
+= Ugyanaz az adat és algoritmus szolgálhat tájékoztatást és manipulációt is; a különbség a nyíltságban és a mérlegelésre építésben van.
+
+@ sec-szemelyre-szabas-adat
+E: Melyik adatra épülő személyre szabás a legkockázatosabb?
++ a gép által kikövetkeztetett érzékeny jellemzőkre (pl. hangulat, anyagi helyzet)
+- a regisztrációkor megadott érdeklődési területre
+- a hírlevélre való feliratkozás témájára
+- a címzett által választott nyelvre
+= A kikövetkeztetett adat rejtett, tévedhet, és sebezhetőséget használhat ki.
+I+: Narayanan és Shmatikov kimutatta, hogy a „névtelen” Netflix-értékelések egy része nyilvános értékelésekkel összevetve azonosítható.
+= A filmes ízlés egyedi ujjlenyomatnak bizonyult; a Netflix ezután lefújta a második versenyt.
+
+@ sec-szemelyre-szabas-etika
+E: Mit tanulhat egy kulturális intézmény a BBC közszolgálati ajánlóiból?
++ Az ajánló célját a küldetésből kell levezetni, és a sokszínűséget is mérni kell.
+- Az ajánlót a kattintások maximalizálására kell hangolni.
+- Az ajánlót teljesen az adattudósokra kell bízni.
+- Az ajánló elveit üzleti titokként kell kezelni.
+= A közszolgálati értékekről szóló tudás a szerkesztőknél, az ajánlói szakértelem az adattudósoknál van; a kettőt össze kell kapcsolni.

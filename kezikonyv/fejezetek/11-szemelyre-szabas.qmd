@@ -2,6 +2,14 @@
 
 ![](../abrak/gen/terkep-11.svg){width=100%}
 
+::: {.tortenet title="Egymillió dollár egy jobb ajánlásért"}
+2006 októberében a Netflix, amely akkor még postán küldött DVD-ket kölcsönzött, nyilvános versenyt hirdetett: egymillió dollárt kap az a csapat, amely tíz százalékkal pontosabbá teszi a cég filmajánló algoritmusát. A versenyzők letölthették mintegy félmillió előfizető százmillió filmértékelését, név nélkül, az azonosítókat véletlen számokra cserélve. Világszerte több ezer csapat dolgozott a feladaton; a díjat 2009 szeptemberében egy nemzetközi csapat nyerte, több száz algoritmus kombinálásával.
+
+A verseny két váratlan tanulsággal zárult. Az első: a győztes megoldást a Netflix soha nem vezette be teljes egészében. A cég mérnökei szerint a további pontosságnövekedés nem érte meg az éles rendszerbe építés ráfordítását, ráadásul közben az üzlet is megváltozott: az előfizetők már nem kölcsönöztek, hanem online néztek filmeket, és ehhez másfajta ajánlás kellett [@netflix2012beyond]. A második: két texasi kutató, Narayanan és Shmatikov kimutatta, hogy a „névtelen” adatok egy részét egy nyilvános filmes oldal értékeléseivel összevetve az előfizetők azonosíthatók, néhány film értékeléséből és dátumából is [@narayanan2008]. A felhasználók filmes ízlése sokkal egyedibb ujjlenyomatnak bizonyult, mint gondolták. Egy előfizető pert indított, a Netflix 2010-ben megegyezett, és lefújta a tervezett második versenyt [@lohr2010netflix].
+
+A személyre szabás minden fontos kérdése benne van ebben a történetben: mit érdemes egyáltalán pontosabban megjósolni, ki dönti el, mi a jó ajánlás, és mit árul el rólunk az, amit kedvelünk.
+:::
+
 A tömegkommunikáció egy üzenetet küldött sokaknak. A digitális kommunikáció ígérete az volt, hogy mindenkinek a neki szóló üzenetet küldheti, a neki megfelelő időben és csatornán. Az ajánlórendszerek ma eldöntik, milyen bejegyzést, videót, hírt vagy terméket látunk. A nagy nyelvi modellek pedig lehetővé teszik, hogy az üzenet szövege is személyre szabott legyen, akár egyetlen emberre írva. A kommunikátor számára ez erős eszköz: relevánsabb üzenet, kevesebb pazarlás, jobb eredmény. Ugyanakkor itt húzódnak a kommunikációs etika legkényesebb határai is: hol ér véget a releváns tájékoztatás, és hol kezdődik a manipuláció? Ez a fejezet az ajánlórendszerek működését, a szűrőbuborék vitáját és a gépi meggyőzésről szóló legújabb kísérleti eredményeket mutatja be.
 
 ::: {.cel}
@@ -45,6 +53,18 @@ A fesztivál honlapján egy egyszerű programajánló működik. A látogató me
 
 ## A gépi meggyőzés kísérletei {#sec-szemelyre-szabas-meggyozes}
 
+### Elméleti háttér: miért hat a személyre szabott üzenet? {#sec-szemelyre-szabas-elm}
+
+A meggyőzéskutatás legnagyobb hatású modellje, Petty és Cacioppo **elaborációs valószínűség modellje** (*Elaboration Likelihood Model*, ELM) szerint a meggyőzés két úton működhet [@petty1986elm]. A **centrális úton** a címzett alaposan átgondolja az érveket; ha azok erősek, a véleményváltozás tartós és ellenálló lesz. A **perifériás úton** a címzett nem mérlegel, hanem egyszerű jelekre hagyatkozik: a forrás vonzerejére, az érvek számára, a többiek véleményére; az így kialakult vélemény gyengébb és múlékonyabb. Hogy melyik út érvényesül, az a címzett **motivációján** és **képességén** múlik. A motiváció legfontosabb forrása a **személyes érintettség**: ha az üzenet rólam szól, hajlandóbb vagyok végiggondolni.
+
+A modell megmagyarázza, miért hat a személyre szabás, és miért kétélű ([-@fig-elm]. ábra). A jó személyre szabás növeli az érintettséget, és ezzel a centrális út felé tereli a címzettet: ha az érvek erősek, ez a meggyőzés legtisztességesebb formája. A manipulatív személyre szabás ezzel szemben éppen a mérlegelést kerüli meg: sürget, a félelemre vagy a társas nyomásra épít, vagyis a perifériás jeleket erősíti, gyakran olyan címzetteknél, akiknek a mérlegelési képessége az adott helyzetben korlátozott.
+
+![Az elaborációs valószínűség modellje [@petty1986elm] és a személyre szabás két iránya. A releváns személyre szabás a személyes érintettségen keresztül a centrális, mérlegelő út felé terel; a manipulatív célzás a perifériás jeleket erősíti, és a mérlegelést kerüli meg.](../abrak/gen/elm.svg){#fig-elm width=100%}
+
+Susser, Roessler és Nissenbaum filozófiai elemzése ezt a különbséget fogalmilag is megragadja: **manipuláció** az a befolyásolás, amely *rejtetten* hat, és a címzett döntéshozatali gyengeségeit, sebezhetőségeit használja ki, ahelyett hogy a mérlegelő képességéhez szólna [@susser2019]. Ebből következik, hogy a manipuláció nem a technikában, hanem a viszonyban rejlik: ugyanaz az adat és ugyanaz az algoritmus szolgálhat tájékoztatást és manipulációt is, attól függően, nyíltan és a címzett mérlegelésére építve használjuk-e.
+
+### A kísérletek {#sec-szemelyre-szabas-kiserletek}
+
 A nagy nyelvi modellek új kérdést vetettek fel: mennyire meggyőzőek a gép által írt, személyre szabott üzenetek és párbeszédek? A kutatások eredményei részben ellentmondanak egymásnak, és éppen ez teszi őket érdekessé.
 
 **A pszichológiai célzás előzménye.** Matz és munkatársai még a nyelvi modellek előtt kimutatták, hogy a személyiségjegyekhez igazított hirdetések, amelyeknek alapja a közösségimédia-viselkedésből becsült személyiség volt, nagy mintán mérve több kattintást és vásárlást hoztak, mint a nem illeszkedő hirdetések [@matz2017]. A tanulmány a pszichológiai célzás hatékonyságát és egyben veszélyeit is megmutatta.
@@ -63,6 +83,14 @@ A személyre szabás nem eleve manipuláció. Ha egy egyetem a mérnöki szakokr
 
 ## Etika, adatvédelem és szabályozás {#sec-szemelyre-szabas-etika}
 
+### Milyen adatra épül a személyre szabás? {#sec-szemelyre-szabas-adat}
+
+A személyre szabás kockázata nagyrészt azon múlik, honnan származik az adat ([-@fig-adatlepcso]. ábra). A **megadott adat** az, amit a címzett maga közölt (érdeklődési terület egy regisztrációs űrlapon, feliratkozás egy hírlevél témájára). A **megfigyelt adat** a viselkedéséből származik (mire kattintott, mit olvasott, mennyi ideig). A **kikövetkeztetett adat** pedig a gép becslése róla (személyiség, élethelyzet, hangulat, egészségi állapot, anyagi helyzet). A Netflix-történet megmutatta, hogy már a megfigyelt adat is meglepően sokat árul el, a kikövetkeztetett adat pedig olyasmit is „tud” a címzettről, amit ő maga nem mondott el senkinek. Egy kommunikációs szervezetnek ezért az a biztonságos alapállás, hogy a személyre szabást a megadott adatra építi, a megfigyelt adatot csak átláthatóan és mérsékelten használja, a kikövetkeztetett érzékeny jellemzőket pedig kerüli.
+
+![Az adat eredete és a személyre szabás kockázata. A címzett által megadott adatra épülő személyre szabás a legkevésbé kockázatos és a legkönnyebben vállalható; a viselkedésből megfigyelt adat átláthatóságot kíván; a gép által kikövetkeztetett, érzékeny jellemzőkre épülő célzás a manipuláció és a jogsértés határán mozog.](../abrak/gen/adatlepcso.svg){#fig-adatlepcso width=100%}
+
+### Jog és felelős gyakorlat
+
 A személyre szabás adatokon alapul, ezért az adatvédelem szabályai alapvetően meghatározzák a kereteit. Az EU általános adatvédelmi rendelete (GDPR) szerint a személyes adatok kezeléséhez jogalap kell (például hozzájárulás vagy jogos érdek), a profilalkotásról az érintetteket tájékoztatni kell, és bizonyos automatizált döntésekkel szemben az érintettnek joga van emberi beavatkozást kérni. Az EU MI-rendelete a tiltott gyakorlatok közé sorolja azokat az MI-rendszereket, amelyek az emberek tudatán kívül ható technikákat, illetve szándékosan manipulatív vagy megtévesztő technikákat alkalmaznak, vagy egyes csoportok sebezhetőségét (például életkorukat, fogyatékosságukat, társadalmi-gazdasági helyzetüket) használják ki, és ezzel jelentős kárt okoznak vagy okozhatnak [@aiact2024]. Zuboff a „felügyeleti kapitalizmus” fogalmával arra hívta fel a figyelmet, hogy a viselkedési adatok gyűjtése és a viselkedés előrejelzése önálló gazdasági logikává vált, amely a személyes autonómiát is veszélyezteti [@zuboff2019].
 
 Egy kommunikációs szervezet felelős személyre szabási gyakorlatának elvei:
@@ -72,6 +100,17 @@ Egy kommunikációs szervezet felelős személyre szabási gyakorlatának elvei:
 3. **Választhatóság:** a személyre szabás kikapcsolható legyen.
 4. **Sebezhetőség tilalma:** soha ne célozz sebezhetőségre (szorongásra, függőségre, kiszolgáltatottságra).
 5. **Közérdek és küldetés:** a személyre szabás a közönség érdekét és a szervezet küldetését is szolgálja, ne csak a rövid távú mutatókat.
+
+::: {.jogyakorlat title="Ajánló, amely a küldetést is szolgálja: a BBC"}
+A közszolgálati médiaszolgáltatók számára az ajánlórendszer különleges dilemma. A kereskedelmi platformok mintájára épített ajánló a bevonódást optimalizálja, a közszolgálati küldetés viszont azt kívánja, hogy a közönség a tartalmak teljes szélességével találkozzon, a hírek sokszínűségével, a kevésbé népszerű, de értékes műsorokkal. A BBC ezért a hírek és a hangos tartalmak (BBC Sounds) ajánlóját saját fejlesztésben építette ki, és 2021-ben nyilvánosan közzétette a gépi tanulási rendszereire vonatkozó felelősségi elveit [@macgregor2021bbc]. Az Ada Lovelace Institute a BBC-vel együttműködésben készült elemzése szerint a közszolgálati ajánló legnagyobb kihívása nem technikai: a közszolgálati értékekről szóló tudás a szerkesztőknél van, az ajánlórendszerekhez értő szakértelem az adattudósoknál, és a kettőt össze kell kapcsolni; a sokszínűséget és a közszolgálati célokat mérhetővé kell tenni, mert ami nem mérhető, azt az algoritmus nem tudja figyelembe venni [@adalovelace2022psm].
+
+**Mit vehet át egy egyetemi vagy kulturális intézmény?**
+
+- Az ajánló célját a küldetésből kell levezetni, nem a kattintásból: mit akarunk, hogy a közönség felfedezzen?
+- A szerkesztők és az adattudósok közösen határozzák meg, mi a jó ajánlás.
+- A sokszínűséget és a felfedezést is mérni kell (például hány különböző téma, szerző, helyszín jut el a felhasználóhoz), nem csak a kattintást.
+- Az elveket nyilvánossá kell tenni: ez maga is bizalomépítő kommunikáció.
+:::
 
 ::: {.eset eset="A" title="A – Személyre szabott beiskolázási levelek"}
 Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet küld. A személyre szabás alapja kizárólag az, amit a jelentkező a regisztrációkor maga adott meg: az érdeklődési területe és a lakóhelye (a kollégiumi információhoz). A levél elején egy mondat jelzi: „A nyílt napi regisztrációd alapján küldjük ezeket az információkat.” A levelet nyelvi modell segítségével, a perszónák és a hiteles tájékoztató alapján írják ([-@sec-perszonak]. fejezet), és a leiratkozás minden levélben egy kattintással elérhető. A szerkesztőség kifejezetten kizárja, hogy a levelek nyomásgyakorló üzeneteket („csak most”, „ne maradj le”) tartalmazzanak, mert ez a döntés előtt álló középiskolások szorongására építene.
@@ -93,6 +132,7 @@ Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet 
 2. Felelős-e egy kommunikációs szervezet azért, hogy a tartalmai a platformok ajánlórendszerein keresztül kinek jutnak el?
 3. A szűrőbuborék-elmélet népszerűbb, mint amennyire a bizonyítékok alátámasztják. Miért lehet ilyen vonzó ez a magyarázat?
 4. Hol a határ a „releváns” és a „manipulatív” személyre szabás között, ha mindkettő ugyanazt az adatot használja?
+5. A Netflix nem vezette be a győztes algoritmust. Mit mond ez arról, mit érdemes egyáltalán optimalizálni egy ajánlórendszerben?
 :::
 
 ::: {.kutatas}
@@ -106,12 +146,16 @@ Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet 
 2. Mit mutatott Bakshy és munkatársai vizsgálata a szűrőbuborékról?
 3. Miben tértek el Salvi és munkatársai, illetve Hackenburg és Margetts eredményei?
 4. Milyen három kérdés segít elválasztani a releváns személyre szabást a manipulációtól?
+5. Mi a centrális és a perifériás út az ELM-modellben, és melyikhez kapcsolódik a releváns személyre szabás?
+6. Milyen háromféle eredetű adatra épülhet a személyre szabás, és melyik a legkockázatosabb?
 
 ::: {.megoldas}
 1. A tartalomalapú a tartalom jellemzőit veti össze a felhasználó korábbi érdeklődésével; az együttműködésen alapuló a hasonló felhasználók viselkedéséből következtet.
 2. Azt, hogy az ideológiailag eltérő tartalmakkal való találkozást a felhasználók saját választásai és ismerősi hálózata jobban korlátozta, mint az algoritmikus rangsorolás.
 3. Salviék párbeszédes vitában azt találták, hogy a személyre szabott modell jelentősen meggyőzőbb lehet az embernél; Hackenburg és Margetts üzenetalapú politikai célzásnál azt, hogy a személyre szabott üzenetek összességében nem meggyőzőbbek a nem személyre szabottaknál.
 4. Tudja-e a címzett, hogy személyre szabott üzenetet kap? Vállalnánk-e nyilvánosan, milyen adat alapján szabtuk személyre? Szolgálja-e a címzett érdekét is?
+5. A centrális úton a címzett mérlegeli az érveket, a perifériás úton egyszerű jelekre hagyatkozik. A releváns személyre szabás a személyes érintettség növelésével a centrális út felé terel.
+6. Megadott, megfigyelt és kikövetkeztetett adatra; a gép által kikövetkeztetett, érzékeny jellemzőkre épülő célzás a legkockázatosabb.
 :::
 :::
 
@@ -119,6 +163,8 @@ Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet 
 - Ricci, Rokach és Shapira [-@ricci2022] az ajánlórendszerek kézikönyve.
 - Salvi és munkatársai [-@salvi2025], Hackenburg és Margetts [-@hackenburg2024], valamint Costello, Pennycook és Rand [-@costello2024] a gépi meggyőzés három kulcskísérlete; érdemes együtt olvasni őket.
 - Pariser [-@pariser2011] és Zuboff [-@zuboff2019] a személyre szabás társadalmi kritikájának két alapműve.
+- Petty és Cacioppo [-@petty1986elm] az elaborációs valószínűség modelljéről; Susser, Roessler és Nissenbaum [-@susser2019] a manipuláció fogalmáról.
+- Az Ada Lovelace Institute jelentése [-@adalovelace2022psm] a közszolgálati ajánlórendszerek etikájáról.
 :::
 
 ::: {.labor}

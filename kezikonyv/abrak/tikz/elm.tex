@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  kerd/.style={diamond, aspect=2.2, draw=peSotet, fill=peSarga!18, line width=1pt, font=\footnotesize, align=center, inner sep=1pt, text width=28mm}]
+\node[doboz=34mm, minimum height=12mm, font=\footnotesize] (u) at (0,0) {\textbf{üzenet}\\a címzetthez};
+\node[kerd] (m) at (4.6,0) {motiváció és\\képesség a\\mérlegelésre?};
+\draw[nyil] (u) -- (m);
+\node[zolddoboz=46mm, minimum height=14mm, font=\footnotesize] (c) at (10.4,1.6) {\textbf{centrális út}\\az érvek mérlegelése $\rightarrow$\\tartós, ellenálló vélemény};
+\node[pirosdoboz=46mm, minimum height=14mm, font=\footnotesize] (p) at (10.4,-1.6) {\textbf{perifériás út}\\egyszerű jelek (sürgetés, tekintély,\\többség) $\rightarrow$ múlékony vélemény};
+\draw[nyil] (m.east) -- ++(0.8,0) |- node[pos=0.75, above, font=\scriptsize]{magas} (c.west);
+\draw[nyil] (m.east) -- ++(0.8,0) |- node[pos=0.75, below, font=\scriptsize]{alacsony} (p.west);
+\node[kiemeltdoboz=40mm, minimum height=12mm, font=\scriptsize] (r) at (4.6,3.4) {\textbf{releváns személyre szabás}\\személyes érintettség $\uparrow$};
+\node[liladoboz=40mm, minimum height=12mm, font=\scriptsize] (x) at (4.6,-3.4) {\textbf{manipulatív célzás}\\nyomás, félelem, sebezhetőség};
+\draw[nyil, peKiemel, line width=1.3pt] (r) -- (m);
+\draw[nyil, peLila, line width=1.3pt] (x) -| (p.south);
+\end{tikzpicture}
+\end{document}
