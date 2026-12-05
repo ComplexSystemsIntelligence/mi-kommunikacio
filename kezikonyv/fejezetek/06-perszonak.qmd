@@ -2,14 +2,23 @@
 
 ![](../abrak/gen/terkep-06.svg){width=100%}
 
-A kommunikáció egyik legrégebbi szabálya: tudd, kihez beszélsz. A perszóna, vagyis egy célcsoportot megszemélyesítő, kitalált, de adatokra épülő alak évtizedek óta a kommunikációs és termékfejlesztési munka bevett eszköze. Az MI két irányból alakítja át. Egyrészt sokkal több adatból, gyorsabban lehet perszónát építeni. Másrészt a nagy nyelvi modellek lehetővé teszik, hogy a perszóna „megszólaljon”: kérdezni lehet tőle, véleményezhet egy üzenetet, szimulálhatja egy célcsoport reakcióit. Ez izgalmas lehetőség, de komoly módszertani és etikai kérdéseket is felvet. Ez a fejezet a perszónák klasszikus és adatvezérelt módszereit, a szintetikus perszónák tudományos vitáját és a felelős használat szabályait mutatja be.
+::: {.tortenet title="Kétszázezer kóstoló, és amit nem mutattak meg"}
+1985 tavaszán a Coca-Cola kínos helyzetben volt: tizenöt éve lassan, de folyamatosan veszítette piaci előnyét fő versenytársával szemben. A vállalat alapos munkába kezdett. Csaknem kétszázezer fogyasztóval végeztek vakkóstolást, és az eredmény egyértelmű volt: az emberek többsége a kicsit édesebb új receptet választotta, mind a régi Coca-Colával, mind a versenytárssal szemben. 1985. április 23-án a vállalat bejelentette: kilencvenkilenc év után megváltoztatja az ital receptjét [@cocacola2012newcoke].
+
+Ami ezután következett, a marketingtörténet egyik leghíresebb esete lett. Naponta több ezer panaszos telefon érkezett, tiltakozó csoportok alakultak, volt, aki raktárra vásárolta a régi italt. Hetvenkilenc nap múlva, július 11-én a vállalat visszahozta az eredeti receptet Coca-Cola Classic néven. A cég saját utólagos összegzése szerint a kóstolások egy dolgot nem mutattak meg: azt a kötődést, amelyet a fogyasztók a márkájuk iránt éreztek, és amelyhez senkinek, maguknak a gyártóknak sem engedték, hogy hozzányúljanak.
+
+A tanulság negyven év után különös aktualitást kap. A kóstolás jól mérte, amit mérni akartak (az ízpreferenciát), de a közönség valódi viszonyát a termékhez nem. A szintetikus perszónák hasonló csapdát rejtenek: gyorsan, olcsón, nagy mennyiségben adnak választ arra, amit kérdezünk tőlük, és könnyű elfelejteni, hogy a válaszaik nem emberek tapasztalatából, hanem szövegek statisztikájából születnek.
+:::
+
+A kommunikáció egyik legrégebbi szabálya: tudd, kihez beszélsz. A perszóna, vagyis egy célcsoportot megszemélyesítő, kitalált, de adatokra épülő alak évtizedek óta a kommunikációs és termékfejlesztési munka bevett eszköze. Az MI két irányból alakítja át. Egyrészt sokkal több adatból, gyorsabban lehet perszónát építeni. Másrészt a nagy nyelvi modellek lehetővé teszik, hogy a perszóna „megszólaljon”: kérdezni lehet tőle, véleményezhet egy üzenetet, szimulálhatja egy célcsoport reakcióit. Ez izgalmas lehetőség, de komoly módszertani és etikai kérdéseket is felvet. Ez a fejezet a perszónák klasszikus és adatvezérelt módszereit, a szintetikus perszónák tudományos vitáját, a validálás módszerét és a felelős használat szabályait mutatja be.
 
 ::: {.cel}
 A fejezet végére képes leszel
 
 - elmagyarázni a perszóna szerepét és felépítését a kommunikációs munkában;
 - megkülönböztetni az intuitív, az adatvezérelt és a szintetikus perszónát;
-- bemutatni a szintetikus minták mellett és ellen szóló kutatási eredményeket;
+- bemutatni és kritikusan értékelni a szintetikus minták mellett és ellen szóló kutatási eredményeket;
+- egy szintetikus perszóna vagy minta használhatóságát egyszerű validálási eljárással ellenőrizni;
 - adatokra épülő, forrásolt perszóna-kártyát készíteni;
 - egy szöveget vagy kampánytervet perszóna-próbával előtesztelni, és tudni, mit kell valódi célcsoporttal ellenőrizni.
 :::
@@ -45,6 +54,16 @@ Argyle és munkatársai nagy hatású tanulmányukban azt javasolták, hogy a ny
 Wang, Morgenstern és Dickerson ugyanakkor elméleti érveléssel és nagyszabású, több ezer résztvevős empirikus vizsgálattal mutatták ki, hogy a demográfiai identitást felvevő nyelvi modellek **félreábrázolhatják** és **ellaposíthatják** az identitáscsoportokat [@wang2024flatten]. Félreábrázolás alatt azt értik, hogy a modell inkább úgy válaszol, ahogyan *mások gondolják*, hogy egy csoport tagja válaszolna, mint ahogyan a csoport tagjai valóban válaszolnak. Az ellaposítás pedig azt jelenti, hogy a modell egy csoporton belül sokkal kisebb változatosságot mutat, mint amekkora a valóságban van. A szerzők szerint ezek a korlátok a modellek tanításának jelenlegi módjából következnek, ezért az újabb modellek sem feltétlenül küszöbölik ki őket. A hátrányos helyzetű csoportokat érintő ártalmakra külön is felhívják a figyelmet.
 
 A két álláspont nem feltétlenül zárja ki egymást. A szintetikus minták egyes feladatokban (például nagy, jól dokumentált csoportok átlagos véleményének becslésében) használhatók lehetnek. Más feladatokban (például kisebb vagy kevésbé dokumentált csoportok, a csoporton belüli sokféleség vagy új helyzetek szimulálásában) megbízhatatlanok. A magyar kommunikátor számára külön kérdés, hogy a magyar nyelvű és magyar kulturális kontextusú csoportok mennyire szerepelnek a tanítóadatokban. A 2. fejezetben tárgyalt kulturális egységesedés [@agarwal2025] itt is fennáll.
+
+### A vita újabb eredményei {#sec-perszonak-ujabb}
+
+Az Argyle-féle optimizmust több későbbi vizsgálat árnyalta. Santurkar és munkatársai egy amerikai közvélemény-kutatási panel csaknem ezerötszáz kérdésén vetették össze a nyelvi modellek „véleményét” hatvan demográfiai csoportéval [@santurkar2023]. Jelentős eltérést találtak: a modellek véleménye a teljes amerikai lakosságétól nagyjából annyira tért el, mint a két nagy párt szavazóié egymásétól az éghajlatváltozás kérdésében. Az eltérés akkor is megmaradt, amikor a modellt kifejezetten egy adott csoport tagjaként kérték válaszolni. Egyes csoportok (például a 65 év felettiek és az özvegyek) véleményét a modellek különösen rosszul tükrözték.
+
+Bisbee és munkatársai azt vizsgálták, használhatók-e a szintetikus válaszok a valódi felmérési adatok helyett [@bisbee2024]. Az átlagos értékek meglepően közel estek a valódi felméréshez, de a szintetikus válaszok szórása jóval kisebb volt, a változók közötti összefüggések gyakran eltértek a valódiaktól, az eredmények érzékenyek voltak a prompt apró változtatásaira, és ugyanaz a kérdés három hónap alatt más eredményt adott. A szerzők szerint ez komoly kétségeket vet fel a szintetikus felmérési adatok minőségével, megbízhatóságával és megismételhetőségével kapcsolatban.
+
+A két vizsgálat együtt egy fontos mintázatra mutat rá ([-@fig-szintetikus-eloszlas]. ábra). A szintetikus minta gyakran **jól eltalálja az átlagot, de elveszíti a sokféleséget**: a szélsőséges, a kisebbségi, a meglepő válaszokat. Egy kommunikációs kampányban viszont gyakran éppen ezek számítanak: a kritikus kisebbség, amelyből egy válság kiindulhat, vagy az a meglepő igény, amelyre senki nem gondolt.
+
+![Valódi és szintetikus válaszok eloszlása egy ötfokú kérdésen. A szintetikus minta átlaga közel esik a valódihoz, de szórása kisebb, és a kisebbségi vélemények eltűnnek belőle. (Szemléltető ábra a szakirodalmi eredmények alapján.)](../abrak/gen/szintetikus-eloszlas.svg){#fig-szintetikus-eloszlas width=92%}
 
 ::: {.hiba title="A szintetikus perszóna mint kutatás"}
 A legsúlyosabb hiba a szintetikus perszóna válaszait valódi közönségkutatásnak tekinteni. A perszóna „véleménye” a modell feltételezése arról, mit gondolhat egy ilyen ember, nem pedig mérés. A szintetikus perszóna **előtesztre** jó: segít kiszűrni a nyilvánvaló hibákat, felveti a kérdéseket, gyorsan próbára teszi a változatokat. Arra viszont nem alkalmas, hogy egy kampány hatását vagy egy célcsoport valódi véleményét előre jelezze. A fontos döntések előtt mindig valódi emberekkel kell ellenőrizni.
@@ -90,6 +109,23 @@ A csatolt, anonimizált adatok ({{adat típusa}}) alapján készíts perszóna-k
 - A végén sorold fel, milyen kiegészítő adat tenné megbízhatóbbá a kártyát.
 :::
 
+## Validálás: mennyire bízhatunk a szintetikus perszónában? {#sec-perszonak-validalas}
+
+Ha egy szervezet szintetikus perszónát vagy mintát használ, nem az a kérdés, hogy „pontos-e” általában, hanem az, hogy *az adott célra* elég jó-e. Ezt egy egyszerű, négylépéses validálással lehet ellenőrizni ([-@fig-szintetikus-validalas]. ábra).
+
+![A szintetikus perszóna validálásának négy lépése. Az átlag mellett a szórást, a prompt-érzékenységet és az időbeli stabilitást is ellenőrizni kell; ha bármelyik nem teljesül, a perszóna csak ötletadásra használható.](../abrak/gen/szintetikus-validalas.svg){#fig-szintetikus-validalas width=100%}
+
+1. **Összevetés valódi adattal.** Legalább néhány kérdésre legyen valódi válasz (egy rövid kérdőív, korábbi felmérés, interjúk), és nézzük meg, hasonló-e a szintetikus válaszok átlaga *és* szórása.
+2. **Sokféleség-próba.** Kérjünk sok szintetikus választ, és nézzük meg, megjelennek-e a kisebbségi vélemények. Ha minden válasz egyforma, a perszóna ellaposított.
+3. **Prompt-érzékenység.** Fogalmazzuk át a kérdést két-háromféleképpen. Ha az eredmény lényegesen változik, a válasz inkább a prompt, mint a célcsoport tulajdonsága.
+4. **Időbeli stabilitás.** Ismételjük meg néhány hét múlva. A modellek frissülnek; ami ma igaz, holnap nem feltétlenül.
+
+Ha a perszóna mind a négy próbán átmegy, előtesztelésre és ötletadásra jó eszköz. Ha bármelyiken elbukik, csak ötletgyűjtésre használható, döntés előtt valódi emberekkel kell beszélni.
+
+::: {.jogyakorlat title="Kiegészít, nem helyettesít (Nielsen Norman Group)"}
+A felhasználói élmény kutatásának egyik legismertebb nemzetközi szakmai műhelye, a Nielsen Norman Group több vizsgálatban vetette össze a szintetikus felhasználókat valódi kutatási résztvevőkkel [@nngroup2024synthetic]. Ajánlásuk lényege két mondatban összefoglalható: a szintetikus felhasználók kiegészíthetik, de nem helyettesíthetik a valódi kutatást; asztali kutatásra és hipotézisek megfogalmazására használhatók, végső döntések megalapozására nem. Vizsgálataikban a szintetikus válaszok gyakran túl simák, túl pozitívak és túl általánosak voltak, és hiányzott belőlük az a fajta ellentmondásos, meglepő részlet, amely a valódi emberek beszámolóit értékessé teszi. A gyakorlatban ez azt jelenti, hogy a szintetikus perszóna a kutatás *előtt* hasznos (a kérdések élesítésére), és *helyette* soha.
+:::
+
 ## Perszóna-próba: előteszt, nem kutatás {#sec-perszonak-proba}
 
 A perszóna legfontosabb gyakorlati haszna, hogy próbára lehet tenni vele egy szöveget, posztot vagy kampánytervet, mielőtt a közönség elé kerül. A **perszóna-próba** öt kérdésből áll:
@@ -112,15 +148,17 @@ A fesztivál stábja két perszónát használ: a „helyi családot” és a �
 1. **Adatgyűjtés és anonimizálás.**
 2. **Kártya:** kilenc mező, minden sorhoz forrás, külön mező a nyitott kérdéseknek.
 3. **Gépi segítség:** szegmens- és jellemzőjavaslat forrásmegjelöléssel, emberi ellenőrzéssel.
-4. **Perszóna-próba:** öt kérdés; eredménye javaslat.
-5. **Valódi ellenőrzés és karbantartás:** interjú, kérdőív, A/B-teszt; rendszeres frissítés.
+4. **Validálás:** átlag és szórás valódi adattal, sokféleség-próba, prompt-érzékenység, időbeli stabilitás.
+5. **Perszóna-próba:** öt kérdés; eredménye javaslat.
+6. **Valódi ellenőrzés és karbantartás:** interjú, kérdőív, A/B-teszt; rendszeres frissítés.
 :::
 
 ::: {.vita}
 1. Ha egy szintetikus perszóna gyorsan és olcsón „megkérdezhető”, nem csökken-e a szervezetek hajlandósága valódi emberekkel beszélni?
-2. Etikus-e egy hátrányos helyzetű csoportot szintetikus perszónával modellezni, ha a modell bizonyítottan ellaposíthatja a csoportot?
-3. Kinek a hangja szól a szintetikus perszónában: a célcsoporté, a modell tanítóadataié vagy a promptot író kommunikátoré?
-4. Hasznosabb-e egy pontatlan, de használt perszóna, mint egy pontos, de fiókban porosodó felmérés?
+2. A Coca-Cola kétszázezer valódi emberrel végzett kóstolása sem mutatta meg a márkához való kötődést. Mit mutathat meg ebből egy szintetikus perszóna, és mit nem?
+3. Etikus-e egy hátrányos helyzetű csoportot szintetikus perszónával modellezni, ha a modell bizonyítottan ellaposíthatja a csoportot?
+4. Kinek a hangja szól a szintetikus perszónában: a célcsoporté, a modell tanítóadataié vagy a promptot író kommunikátoré?
+5. Hasznosabb-e egy pontatlan, de használt perszóna, mint egy pontos, de fiókban porosodó felmérés?
 :::
 
 ::: {.kutatas}
@@ -134,12 +172,16 @@ A fesztivál stábja két perszónát használ: a „helyi családot” és a �
 2. Mit értenek Argyle és munkatársai algoritmikus hűségen?
 3. Milyen két korlátot mutattak ki Wang, Morgenstern és Dickerson?
 4. Sorold fel a perszóna-próba öt kérdését!
+5. Mit találtak Bisbee és munkatársai a szintetikus felmérési válaszok átlagáról és szórásáról?
+6. Sorold fel a szintetikus perszóna validálásának négy lépését!
 
 ::: {.megoldas}
 1. Az adatvezérelt perszóna mért adatokra épülő leírás; a szintetikus perszónát nyelvi modell „játssza”, és szimulálja a válaszait. A szintetikus perszóna lehet adatvezérelt perszóna kiterjesztése, de lehet adatalap nélküli is.
 2. Azt, hogy a megfelelően kondicionált modell finoman és demográfiailag összefüggő módon képes közelíteni különböző emberi alcsoportok válaszeloszlásait.
 3. A félreábrázolást (a modell inkább a csoportról alkotott külső elképzelést adja vissza) és az ellaposítást (a csoporton belüli változatosság eltűnését).
 4. Kinek szól? Mit kérdez? Mi tartja vissza? Hol éri el? Mit mérünk?
+5. Az átlagok meglepően közel estek a valódi felméréshez, de a szórás jóval kisebb volt, az összefüggések eltértek, az eredmények érzékenyek voltak a promptra, és idővel változtak.
+6. Összevetés valódi adattal (átlag és szórás), sokféleség-próba, prompt-érzékenység vizsgálata, időbeli stabilitás ellenőrzése.
 :::
 :::
 
@@ -147,6 +189,7 @@ A fesztivál stábja két perszónát használ: a „helyi családot” és a �
 - Salminen és munkatársai [-@salminen2021persona] az adatvezérelt perszónafejlesztés átfogó szakirodalmi áttekintése.
 - Argyle és munkatársai [-@argyle2023], valamint Wang, Morgenstern és Dickerson [-@wang2024flatten] a szintetikus minták vitájának két pólusa; érdemes együtt olvasni őket.
 - Pruitt és Adlin [-@pruitt2006] a perszónák életciklusáról.
+- Santurkar és munkatársai [-@santurkar2023], valamint Bisbee és munkatársai [-@bisbee2024] a szintetikus vélemények és felmérési adatok korlátairól; a Nielsen Norman Group ajánlása [@nngroup2024synthetic] a gyakorlati használatról.
 :::
 
 ::: {.labor}

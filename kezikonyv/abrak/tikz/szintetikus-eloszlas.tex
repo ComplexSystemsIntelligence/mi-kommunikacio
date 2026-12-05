@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=13.5cm, height=7cm, bar width=7mm, ymin=0, ymax=62,
+  symbolic x coords={1,2,3,4,5}, xtick=data,
+  xticklabels={{1\\egyáltalán nem}, {2}, {3}, {4}, {5\\teljesen}}, xticklabel style={align=center, font=\footnotesize},
+  ylabel={válaszok aránya (\%)}, ylabel style={font=\footnotesize, text=peSzurke}, ticklabel style={font=\footnotesize},
+  legend style={at={(0.02,0.97)}, anchor=north west, font=\footnotesize, draw=none, fill=white},
+  axis lines*=left, ymajorgrids, grid style={peSzurke!25}, enlarge x limits=0.15]
+\addplot[fill=peKek, draw=peSotet] coordinates {(1,14) (2,16) (3,24) (4,27) (5,19)};
+\addplot[fill=peKiemel, draw=peKiemel!70!black] coordinates {(1,1) (2,9) (3,26) (4,58) (5,6)};
+\legend{{valódi válaszadók (átlag 3,2)}, {szintetikus minta (átlag 3,6)}}
+\end{axis}
+\node[pirosdoboz=46mm, font=\scriptsize] at (2.3,2.4) {a kisebbségi, elutasító\\vélemények szinte eltűnnek};
+\draw[nyilv, pePiros, line width=1pt] (1.3,1.9) -- (1.05,0.55);
+\node[font=\scriptsize\bfseries, text=peKiemel!85!black, align=center] at (11.0,3.6) {kisebb szórás,\\egy csúcs};
+\end{tikzpicture}
+\end{document}

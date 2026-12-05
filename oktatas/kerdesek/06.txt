@@ -214,3 +214,44 @@ E: Hogyan érdemes bemutatni egy vezetőnek a szintetikus perszónák „vélem�
 @ sec-perszonak-kartya
 I+: A perszóna-kártya akkor hasznos, ha minden állítása mögött ott van a forrás, és világosan jelzi, mit nem tudunk.
 = A forrás és a nyitott kérdések teszik ellenőrizhetővé a kártyát.
+
+@ sec-perszonak
+E: Mit nem mutatott meg a Coca-Cola 1985-ös, csaknem kétszázezer fős kóstolása?
++ A fogyasztók érzelmi kötődését a márkához.
+- Hogy melyik ízt preferálják a fogyasztók.
+- Hogy a versenytárs itala édesebb-e.
+- Hogy mennyibe kerül az új recept.
+= A kóstolás jól mérte az ízpreferenciát, de a márkához való viszonyt nem; 79 nap után visszatért az eredeti recept.
+
+@ sec-perszonak-ujabb
+E: Mit találtak Santurkar és munkatársai a nyelvi modellek „véleményéről”?
++ Jelentősen eltért az amerikai demográfiai csoportokétól, és ez akkor is megmaradt, amikor a modellt egy csoport tagjaként kérték válaszolni.
+- Pontosan megegyezett a teljes lakosságéval.
+- Csak a fiatalok véleményétől tért el.
+- A modellek nem adtak véleményt egyetlen kérdésre sem.
+= Egyes csoportok (például a 65 év felettiek) véleményét különösen rosszul tükrözték.
+
+E: Mi jellemezte a szintetikus felmérési válaszokat Bisbee és munkatársai vizsgálatában?
++ Az átlag közel esett a valódihoz, de a szórás kisebb volt, és az eredmények a prompttól és az időtől is függtek.
+- Minden szempontból azonosak voltak a valódi válaszokkal.
+- Az átlag teljesen eltért, de a szórás azonos volt.
+- A modell nem tudott számszerű választ adni.
+= A szerzők szerint ez komoly kétségeket vet fel a szintetikus adatok minőségével és megismételhetőségével kapcsolatban.
+
+I+: A szintetikus minta gyakran jól eltalálja az átlagot, de elveszíti a sokféleséget, különösen a kisebbségi véleményeket.
+= Kommunikációs szempontból gyakran éppen a kritikus kisebbség vagy a meglepő igény számít.
+
+@ sec-perszonak-validalas
+E: Melyik NEM része a szintetikus perszóna validálásának négy lépése közül?
++ a perszóna nevének és fényképének megváltoztatása
+- összevetés valódi adattal (átlag és szórás)
+- prompt-érzékenység vizsgálata
+- időbeli stabilitás ellenőrzése
+= A négy lépés: összevetés valódi adattal, sokféleség-próba, prompt-érzékenység, időbeli stabilitás.
+
+E: Mi a Nielsen Norman Group ajánlásának lényege a szintetikus felhasználókról?
++ Kiegészíthetik, de nem helyettesíthetik a valódi kutatást; hipotézisekhez jók, végső döntéshez nem.
+- Teljesen helyettesíthetik a valódi felhasználókat.
+- Semmilyen célra nem használhatók.
+- Csak a végső döntés meghozatalára alkalmasak.
+= A szintetikus válaszok gyakran túl simák, túl pozitívak és túl általánosak.

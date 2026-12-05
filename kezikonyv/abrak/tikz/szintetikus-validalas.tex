@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={doboz=33mm, minimum height=20mm, font=\footnotesize},
+  szam/.style={circle, fill=peKiemel, text=white, font=\cimbetu\small, minimum size=7mm, inner sep=0pt},
+  dont/.style={diamond, aspect=2.2, draw=peSotet, fill=peSarga!20, line width=1pt, font=\footnotesize, align=center, inner sep=1pt}]
+\node[lep] (a) at (0,0) {\textbf{Összevetés valódi}\\\textbf{adattal}\\átlag \emph{és} szórás};
+\node[lep] (b) at (4.2,0) {\textbf{Sokféleség-próba}\\megjelennek-e a\\kisebbségi válaszok?};
+\node[lep] (c) at (8.4,0) {\textbf{Prompt-}\\\textbf{érzékenység}\\két-három\\átfogalmazás};
+\node[lep] (d) at (12.6,0) {\textbf{Időbeli}\\\textbf{stabilitás}\\ismétlés hetek\\múlva};
+\foreach \n/\k in {a/1,b/2,c/3,d/4} \node[szam] at (\n.north west) {\k};
+\draw[nyil] (a) -- (b); \draw[nyil] (b) -- (c); \draw[nyil] (c) -- (d);
+\node[dont] (q) at (6.3,-3.2) {mind a négy\\teljesül?};
+\draw[nyil] (d.south) -- ++(0,-1.2) -| (q.north);
+\node[zolddoboz=46mm, minimum height=12mm, font=\footnotesize] (ok) at (12.0,-3.2) {\textbf{igen:} előtesztre és\\ötletadásra használható};
+\node[pirosdoboz=46mm, minimum height=12mm, font=\footnotesize] (no) at (0.6,-3.2) {\textbf{nem:} csak ötletgyűjtésre;\\döntés előtt valódi emberek};
+\draw[nyil, peZold] (q.east) ++(0,0) -- (ok.west) node[pos=0.5, above, font=\scriptsize, text=peZold] {};
+\draw[nyil, pePiros] (q.west) -- (no.east);
+\node[felirat] at (6.3,-4.6) {a valódi ellenőrzés a fontos döntések előtt mindkét ágon kötelező};
+\end{tikzpicture}
+\end{document}
