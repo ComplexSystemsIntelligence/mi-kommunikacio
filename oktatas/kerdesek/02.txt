@@ -218,3 +218,68 @@ E: Melyik a Kovászház márkahang-útmutatójának egyik hangvonása?
 - „minden posztban legalább öt felkiáltójel”
 - „az angol kifejezések előnyben részesítése”
 = A négy hangvonás: a sütőmester beszél; konkrét, nem jelzős; helyi, nem általános; néha önironikus, soha nem fölényes.
+
+@ sec-egyediseg-finomhangolas
+E: Mit mutatott ki Kirk és munkatársai vizsgálata az emberi visszajelzésből tanuló finomhangolásról (RLHF)?
++ Jelentősen csökkenti a modell kimeneteinek sokféleségét.
+- Növeli a modell kimeneteinek sokféleségét.
+- Semmilyen hatása nincs a kimenet stílusára.
+- Csak a modell sebességét befolyásolja.
+= A finomhangolás segítőkészebbé teszi a modellt, de egyre inkább ugyanazt a fajta választ adja hasonló kérdésekre.
+
+E: Mi volt a *delve*-ügy tanulsága?
++ A gépi stílus egy konkrét közösség írásmódját tükrözheti, és a gépiesség gyanúja ezt a közösséget is sújthatja.
+- A *delve* szót csak gépek használják.
+- A nyelvi modellek mindig a nyelv statisztikai átlagán szólalnak meg.
+- Az angol anyanyelvűek írják a legtöbb gépi szöveget.
+= Hern feltevése szerint az értékelők írásmódja beépülhetett a modellbe; a *delve* így vált a gépi szöveg „árulkodó jelévé”.
+
+@ sec-egyediseg-padmakumar
+E: Melyik helyzetben lettek egyformábbak az esszék Padmakumar és He kísérletében?
++ A finomhangolt modellel (InstructGPT) írt esszék esetében.
+- Az alapmodellel (GPT-3) írt esszék esetében.
+- A gépi segítség nélkül írt esszék esetében.
+- Mindhárom helyzetben egyformán.
+= Az alapmodellel írt esszék nem különböztek érdemben az emberi esszéktől; az egységesedés a modell típusától függ.
+
+@ sec-egyediseg-nyomok
+E: Mit találtak Liang és munkatársai az MI-detektorokról?
++ Nem anyanyelvi szerzők esszéinek több mint felét tévesen gépinek minősítették.
+- Hibátlanul felismerik a gépi szöveget.
+- Csak az anyanyelvi szerzők szövegeit tévesztik el.
+- Átfogalmazással nem lehet kijátszani őket.
+= A detektor a kiszámítható, szűkebb szókincsű szöveget bünteti, ezért szervezeti döntést nem szabad rá alapozni.
+
+I-: A LinkedIn-bejegyzésekről szóló 2024-es elemzés eredménye teljesen megbízható, mert pontos mérőeszközzel készült.
+= Az elemzés detektorral készült, ezért óvatosan kell kezelni; a tendencia iránya azonban egybevág a tudományos korpuszon mért eredményekkel.
+
+@ sec-egyediseg-elmelet
+E: Mi Romaniuk szerint egy megkülönböztető márkaelem két feltétele?
++ Egyedi (csak ehhez a márkához kötődik) és ismert (sokan összekapcsolják vele).
+- Olcsó és könnyen lemásolható.
+- Gépi úton előállítható és gyorsan cserélhető.
+- Hivatalos és semleges.
+= A szervezet hangja is lehet ilyen elem; a gépi átlaghang definíció szerint nem egyedi.
+
+E: Aaker márkaszemélyiség-modelljének melyik dimenziója erős a sütőmester saját szavaival, önironikusan író pékségnél?
++ őszinteség
+- kifinomultság
+- robusztusság
+- izgalom
+= A személyes, konkrét, önironikus hang az őszinteség dimenzióját erősíti.
+
+@ sec-egyediseg-meres
+E: Melyik mutató jelzi, hogy egy szervezet hangja összemosódik a piaci átlaggal?
++ Csökken a szövegbeágyazások átlagos távolsága a hasonló szervezetek szövegeitől.
+- Nő a saját szókincs aránya.
+- Csökken a tiltólistás kifejezések száma.
+- Nő a mondathosszak változatossága.
+= A pontfelhők közeledése a beágyazási térben az egységesedés jele.
+
+@ sec-egyediseg-megorzes
+E: Mi a Mailchimp nyilvános útmutatójának központi megkülönböztetése?
++ A hang mindig ugyanaz, a hangnem a helyzettől függően változik.
+- A hang és a hangnem ugyanazt jelenti.
+- A hangnem állandó, a hang változik.
+- A humor mindig fontosabb a világosságnál.
+= A hangot négy konkrét vonás írja le, a humor soha nem mehet a világosság rovására.

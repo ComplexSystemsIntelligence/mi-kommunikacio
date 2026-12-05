@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  reteg/.style={draw=white, line width=1.5pt, align=left, font=\footnotesize, inner sep=5pt, anchor=south}]
+\def\h{1.15}
+\node[reteg, fill=peSotet, text=white, minimum width=14cm, minimum height=\h cm] (r1) at (0,0) {};
+\node[reteg, fill=peKek, text=white, minimum width=12.2cm, minimum height=\h cm] (r2) at (0,\h) {};
+\node[reteg, fill=peKozep, text=white, minimum width=10.4cm, minimum height=\h cm] (r3) at (0,2*\h) {};
+\node[reteg, fill=peVilagos, minimum width=8.6cm, minimum height=\h cm] (r4) at (0,3*\h) {};
+\node[reteg, fill=peKiemelH, draw=peKiemel, minimum width=6.8cm, minimum height=\h cm] (r5) at (0,4*\h) {};
+\node[font=\cimbetu\small, text=white] at (0,0.5*\h) {Hangvonások: „közvetlen, de nem bizalmaskodó”};
+\node[font=\cimbetu\small, text=white] at (0,1.5*\h) {Saját szókincs és tiltólista};
+\node[font=\cimbetu\small, text=white] at (0,2.5*\h) {Mondat- és formaszabályok};
+\node[font=\cimbetu\small, text=peSotet] at (0,3.5*\h) {Hangnem helyzetenként};
+\node[font=\cimbetu\small, text=peKiemel!85!black] at (0,4.5*\h) {A szöveg};
+% jobb oldali tartomány
+\draw[decorate, decoration={brace, amplitude=6pt}, line width=1pt, peZold] (7.4,0.05) -- node[right=8pt, font=\footnotesize, text=peZold, align=left] {a szervezet\\rögzíti\\(útmutató,\\hangkorpusz)} (7.4,3*\h-0.05);
+\draw[decorate, decoration={brace, amplitude=6pt}, line width=1pt, peKiemel] (7.4,3*\h+0.05) -- node[right=8pt, font=\footnotesize, text=peKiemel!85!black, align=left] {a gép\\segíthet} (7.4,5*\h-0.05);
+% bal oldal: állandó / változó
+\draw[nyilv, line width=1pt] (-7.6,0.1) -- (-7.6,5*\h-0.1);
+\node[felirat, rotate=90, anchor=south] at (-7.75,2.5*\h) {állandó \hspace{2.2cm} helyzetfüggő};
+\end{tikzpicture}
+\end{document}

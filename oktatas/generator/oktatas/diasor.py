@@ -22,6 +22,7 @@ from pptx.enum.shapes import MSO_SHAPE
 from pptx.util import Inches, Pt
 
 from . import omml
+from . import abrazol
 from .forras import Blokk, Konyv, blokk_szoveg, plain, runs, sentences
 from . import pptxkit as _pk
 from .pptxkit import (ALSO, BAL, CIMBETU, CIMBETU_FEKETE, FEHER, HALVANY, JOBB, KEK, MONO, NARANCS, NARANCS_VIL,
@@ -299,7 +300,9 @@ class Diasor:
         self.utolso = None
         eredeti_uj = self.b.uj
         def uj(*a, **kw):
-            d = eredeti_uj(*a, **kw); self.utolso = d; return d
+            d = eredeti_uj(*a, **kw); self.utolso = d
+            self.szak_vizualis = getattr(self, "szak_vizualis", 0) + 1
+            return d
         self.b.uj = uj
         self.dia_cim(f)
         self.dia_nyito(f)
@@ -700,7 +703,9 @@ class Diasor:
 
     # -------------------------------------------------------------- szakasz tartalma
     def szakasz_tartalom(self, sz):
-        self.fuggo = {"m": [], "jegyzet": [], "cim": None}
+        self.fuggo = {"m": [], "jegyzet": [], "cim": None, "bl": []}
+        self.szak_vizualis = 0
+        self.abra_jegyzet = []
         kod_volt = False
         csoport = []
         alcim = None
@@ -716,6 +721,9 @@ class Diasor:
             t = b.tipus
             if t == "alcim":
                 kiurit(); self._kibocsat(sz, min_db=2); alcim = b.adat["cim"]
+            elif t in ("lista", "szamlista") and abrazol.lista_fogalmai(b, self.k):
+                kiurit(); self._kibocsat(sz, min_db=2)
+                self.dia_listaabra(sz, alcim, b, csoport_elotte=None)
             elif t in ("para", "lista", "szamlista"):
                 csoport.append(b)
                 if sum(len(blokk_szoveg([x], self.k)) for x in csoport) > 1800:
@@ -736,7 +744,7 @@ class Diasor:
                     i += 1
                 continue
             else:
-                kiurit(); self._kibocsat(sz, min_db=2)
+                kiurit(); self._kibocsat(sz, min_db=2, abra_elott=(t == "abra"))
                 if t == "abra":
                     self.dia_abra(sz, b)
                 elif t == "tablazat":
@@ -760,29 +768,74 @@ class Diasor:
             self.dia_kod(sz, kod_volt[1])
 
     def _gyujt(self, sz, alcim, csoport):
-        km = kulcsmondatok(csoport, self.k, max_db=5)
         if self.fuggo["cim"] is None:
             self.fuggo["cim"] = alcim or sz.cim
-        self.fuggo["m"].extend(km)
+        self.fuggo["bl"].extend(csoport)
         self.fuggo["jegyzet"].append(blokk_szoveg(csoport, self.k))
-        if len(self.fuggo["m"]) >= 4:
-            self._kibocsat(sz, min_db=4)
 
-    def _kibocsat(self, sz, min_db=2, vege=False):
-        fg = self.fuggo
-        if not fg["m"] and not fg["jegyzet"]:
+    def _jegyzethez(self, szoveg, cimsz):
+        """A szöveg az előző dia jegyzetébe kerül (a dián nem ismételjük meg)."""
+        if self.utolso is None or not szoveg.strip():
             return
-        if len(fg["m"]) >= min_db:
-            self.dia_szoveg(sz, fg["cim"], fg["m"][:5], "\n\n".join(fg["jegyzet"]))
-            fg["m"] = fg["m"][5:]
-            fg["jegyzet"] = [] if not fg["m"] else fg["jegyzet"]
-            fg["cim"] = None if not fg["m"] else fg["cim"]
-        elif vege:
-            # egyetlen kulcsmondat nem ér meg önálló diát: az előző dia jegyzetébe kerül
-            if self.utolso is not None and fg["jegyzet"]:
-                tf = self.utolso.notes_slide.notes_text_frame
-                tf.text = tf.text + "\n\nKIEGÉSZÍTÉS (" + (fg["cim"] or sz.cim) + "):\n" + "\n\n".join(fg["jegyzet"])
-            fg["m"], fg["jegyzet"], fg["cim"] = [], [], None
+        tf = self.utolso.notes_slide.notes_text_frame
+        tf.text = tf.text + f"\n\nMAGYARÁZAT ({cimsz}):\n" + szoveg
+
+    def _kibocsat(self, sz, min_db=2, vege=False, abra_elott=False):
+        """Szöveges csoport: fogalomkártyák, ha van legalább két félkövér fogalom; különben kulcsgondolat
+        (szakaszonként legfeljebb egy), vagy a magyarázat a jegyzetbe kerül."""
+        fg = self.fuggo
+        if not fg["bl"] and not fg["jegyzet"]:
+            return
+        cimsz = fg["cim"] or sz.cim
+        szoveg = "\n\n".join(fg["jegyzet"])
+        fog = abrazol.fogalmak(fg["bl"], self.k)
+        if len(fog) >= 2:
+            for d in range(0, len(fog), 6):
+                resz = fog[d:d + 6]
+                if len(resz) == 1 and d:
+                    break
+                self.dia_kartyak(sz, cimsz, resz, szoveg if d == 0 else "(Folytatás.)")
+        elif abra_elott:
+            self.abra_jegyzet.append(f"{cimsz}:\n{szoveg}")
+        elif self.szak_vizualis == 0 and len(szoveg) > 250:
+            km = kulcsmondatok(fg["bl"], self.k, max_db=1)
+            if km:
+                self.dia_kulcsgondolat(sz, cimsz, lapos(km[0][0]), szoveg)
+            else:
+                self._jegyzethez(szoveg, cimsz)
+        else:
+            self._jegyzethez(szoveg, cimsz)
+        fg["m"], fg["jegyzet"], fg["cim"], fg["bl"] = [], [], None, []
+
+    def dia_kartyak(self, sz, cimsz, elemek, jegyzetszoveg):
+        s = self.b.uj()
+        cim(s, cimsz)
+        abrazol.kartyak(s, elemek)
+        self.szak_vizualis += 1
+        jegyzet(s, f"{sz.szam} {cimsz}\n\nA dián a kulcsfogalmak láthatók; a magyarázat:\n\n" + jegyzetszoveg +
+                "\n\nTanítási javaslat: mielőtt egy-egy kártyát elmagyaráznál, kérd meg a hallgatókat, hogy mondjanak rá "
+                "egy példát a saját tapasztalatukból." + f"\n\nTankönyv: {self.k.urls.get(sz.azon, self.f.url)}")
+
+    def dia_kulcsgondolat(self, sz, cimsz, mondat, jegyzetszoveg):
+        s = self.b.uj()
+        cim(s, cimsz)
+        abrazol.kulcsgondolat(s, abrazol.rovid(mondat, 200))
+        self.szak_vizualis += 1
+        jegyzet(s, f"{sz.szam} {cimsz}\n\nKulcsgondolat a dián; a részletes magyarázat:\n\n" + jegyzetszoveg +
+                f"\n\nTankönyv: {self.k.urls.get(sz.azon, self.f.url)}")
+
+    def dia_listaabra(self, sz, alcim, b, csoport_elotte=None):
+        elemek = abrazol.lista_fogalmai(b, self.k)
+        s = self.b.uj()
+        cimsz = alcim or sz.cim
+        cim(s, cimsz)
+        if b.tipus == "szamlista" and len(elemek) <= 8:
+            abrazol.folyamat(s, elemek)
+        else:
+            abrazol.kartyak(s, elemek[:6])
+        self.szak_vizualis += 1
+        jegyzet(s, f"{sz.szam} {cimsz}\n\n" + blokk_szoveg([b], self.k) +
+                f"\n\nTankönyv: {self.k.urls.get(sz.azon, self.f.url)}")
 
     def dia_szoveg(self, sz, cimsz, km, jegyzetszoveg):
         k = self.k
@@ -818,7 +871,10 @@ class Diasor:
             also -= 0.7
         kep(s, ut, (BAL, y0, JOBB - BAL, also - y0))
         cimke(s, JOBB - 1.35, ALSO - 0.36, f"{a['szam']}. ábra", kitoltes=HALVANY, szin=SZURKE, pt=11, szel=1.35, mag=0.3)
-        jegyzet(s, f"{a['szam']}. ábra. {felirat}\n\nÁbraolvasat: vezesd végig a hallgatókat az ábrán (tengelyek, jelölések, "
+        self.szak_vizualis = getattr(self, "szak_vizualis", 0) + 1
+        magy = "\n\n".join(getattr(self, "abra_jegyzet", []))
+        self.abra_jegyzet = []
+        jegyzet(s, f"{a['szam']}. ábra. {felirat}" + (f"\n\nAZ ÁBRÁHOZ TARTOZÓ MAGYARÁZAT\n{magy}" if magy else "") + f"\n\nÁbraolvasat: vezesd végig a hallgatókat az ábrán (tengelyek, jelölések, "
                    f"fő üzenet), és kérdezd meg, mit látnak benne, mielőtt elmondod a következtetést.\n\n"
                    f"Tankönyv: {k.urls.get(a['azon'], self.f.url)}")
 
@@ -945,7 +1001,8 @@ class Diasor:
         w = box[2] - 0.44; h = box[3] - 0.48 - 0.36 - 0.1
         parok = list(parok_all)
         rovid = False
-        while parok and illeszt(parok, w, h, 22, 15) is None:
+        minpt = 15 if fajta in ("fogalom", "prompt") else 18
+        while parok and illeszt(parok, w, h, 24, minpt) is None:
             if len(parok) > 1:
                 parok = parok[:-1]; rovid = True
             else:
@@ -961,7 +1018,7 @@ class Diasor:
             parok.append(par([("(A teljes szöveg az előadói jegyzetben és a tankönyvben.)", {"i": True})], meret=13, szin=SZURKE, elotte=8))
         cimke(s, BAL, TARTALOM_FENT, nev or "Megjegyzés", kitoltes=szin, pt=13)
         panel_szoveggel(s, (BAL, TARTALOM_FENT + 0.48, JOBB - BAL, ALSO - TARTALOM_FENT - 0.48), parok, kitoltes=kit,
-                        max_pt=24, min_pt=14, illesztett=True, min_mag=1.6)
+                        max_pt=24, min_pt=minpt, illesztett=True, min_mag=1.6)
         tipp = {"hiba": "Kérdezd meg a csoportot, találkoztak-e már ezzel a hibával a saját munkájukban, és mi lett a következménye.",
                 "pelda": "Számoltasd végig a példát párban, mielőtt a megoldást megmutatod.",
                 "eset": "Kérd meg a hallgatókat, hogy azonosítsák az esetben a döntéshozót, az alternatívákat és a kulcsadatot.",

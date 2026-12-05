@@ -1,0 +1,31 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}
+\pgfplotsset{every axis/.style={width=5.4cm, height=4.4cm, axis lines=left, xtick=\empty, ytick=\empty,
+  xmin=-4, xmax=4, ymin=0, ymax=1.15, samples=120, domain=-4:4, clip=false,
+  xlabel style={font=\scriptsize, text=peSzurke}, xlabel={stílusok, fordulatok, érvek}}}
+\begin{axis}[name=a, title={\cimbetu\small 1. emberi szövegek}, title style={text=peSotet}]
+\addplot[fill=peKek!20, draw=peKek, line width=1pt] {0.42*exp(-x^2/(2*1.6^2))+0.05*exp(-(x-3)^2/0.3)+0.05*exp(-(x+3.1)^2/0.3)} \closedcycle;
+\node[font=\scriptsize, text=peKek, align=center] at (axis cs:3,0.35) {ritka,\\egyéni};
+\end{axis}
+\begin{axis}[name=b, at={(a.east)}, anchor=west, xshift=1.3cm, title={\cimbetu\small 2. alapmodell}, title style={text=peSotet}]
+\addplot[draw=peKek!40, densely dashed] {0.42*exp(-x^2/(2*1.6^2))};
+\addplot[fill=peKozep!25, draw=peKozep, line width=1pt] {0.6*exp(-x^2/(2*1.1^2))} \closedcycle;
+\node[font=\scriptsize, text=peKozep, align=center] at (axis cs:2.6,0.7) {valószínű\\folytatás};
+\end{axis}
+\begin{axis}[name=c, at={(b.east)}, anchor=west, xshift=1.3cm, title={\cimbetu\small 3. finomhangolás}, title style={text=peSotet}]
+\addplot[draw=peKek!40, densely dashed] {0.42*exp(-x^2/(2*1.6^2))};
+\addplot[fill=peKiemel!30, draw=peKiemel, line width=1pt] {1.0*exp(-(x-0.6)^2/(2*0.6^2))} \closedcycle;
+\node[font=\scriptsize, text=peKiemel!85!black, align=center] at (axis cs:2.6,0.9) {„segítőkész”\\stílus};
+\end{axis}
+\begin{axis}[name=d, at={(c.east)}, anchor=west, xshift=1.3cm, title={\cimbetu\small 4. önerősítő kör}, title style={text=peSotet}]
+\addplot[draw=peKek!40, densely dashed] {0.42*exp(-x^2/(2*1.6^2))};
+\addplot[fill=pePiros!25, draw=pePiros, line width=1pt] {1.1*exp(-(x-0.7)^2/(2*0.35^2))} \closedcycle;
+\node[font=\scriptsize, text=pePiros, align=center] at (axis cs:2.6,0.9) {eltűnő\\szélek};
+\end{axis}
+\foreach \p/\q/\t in {a/b/mintavétel, b/c/RLHF, c/d/gépi szöveg\\a tanítóadatban}{
+  \draw[nyil, line width=1.2pt] ([xshift=2mm,yshift=8mm]\p.east) -- ([xshift=-2mm,yshift=8mm]\q.west) node[midway, above, font=\scriptsize, align=center, text=peSotet] {\t};
+}
+\end{tikzpicture}
+\end{document}
