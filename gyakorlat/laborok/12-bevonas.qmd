@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [12. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/12-bevonas.html) (bevonás, játékosítás, érzelmi MI).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** B – Fényudvar Fesztivál és A – Pannon Egyetem · **Csatorna:** önkéntes csoport, Instagram; munkatársi hírlevél\
+**Leadandó:** bevonódási terv a fesztiválnak, egy munkatársi hírlevélszám az egyetemnek\
+**Szerepek:** csatornafelelős, megbízói kapcsolattartó · **Skill:** `bevonodasi-terv`, `munkatarsi-hirlevel`\
+**Nemzetközi minta a kézikönyvben:** [a Rijksmuseum Rijksstudio felülete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/12-bevonas.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A bevonás nem azonos az interakciók számával. Egy lájk figyelem, egy saját fotóval kitöltött pályázat már részvétel, egy közösen írt program pedig közös alkotás. Az MI itt nem a kommunikátort helyettesíti, hanem a résztvevőt segíti: lefordítja, megfogalmazza, vizualizálja az ötletét.
 
 ## Az alkalmazás
@@ -32,6 +41,16 @@ A bevonás nem azonos az interakciók számával. Egy lájk figyelem, egy saját
 ::: {.hiba title="Érzelemfelismerés a bevonás „méréseként”"}
 Csábító az arcról vagy hangról „leolvasni”, mennyire tetszik valami a közönségnek. A tudományos irodalom szerint az arckifejezésből nem lehet megbízhatóan következtetni a belső érzelmi állapotra, és az AI Act a munkahelyi és oktatási érzelemfelismerést (orvosi és biztonsági kivételekkel) tiltja. A véleményt kérdezd meg, ne az arcról olvasd le.
 :::
+
+## Skill a gyakorlatban
+
+**`munkatarsi-hirlevel`.** A bevonás nem csak a külső közönségnek szól. Állíts össze egy munkatársi hírlevélszámot az egyetemnek a munkatarsi-hirlevel skillel, a négy rovat szerint, legfeljebb mintegy 500 szóban. Utána nézd meg: melyik rovat hív valódi részvételre (kérdés, jelentkezés, javaslat), és melyik csak tájékoztat?
+
+::: {.prompt title="Mintaprompt: munkatarsi-hirlevel"}
+Használd a munkatarsi-hirlevel skillt. Beérkezett hírek és események az elmúlt két hétből: [lista, csatolva, személyes adatok nélkül]. Állítsd össze a hírlevél számát a négy rovatban, legfeljebb kb. 500 szóban, a szerkesztési elvek szerint. Legalább egy rovat tartalmazzon konkrét részvételi lehetőséget. Ami bizonytalan, azt jelöld [ELLENŐRIZENDŐ].
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

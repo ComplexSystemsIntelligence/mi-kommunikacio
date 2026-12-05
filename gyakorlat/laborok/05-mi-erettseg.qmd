@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [5. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/05-mi-erettseg.html) (MI-érettség: a MITRE, a Gartner és az OWASP AIMA keretének összevetése).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** C – Kovászház · **Csatorna:** minden csatorna\
+**Leadandó:** MI-érettségi diagnózis és a pékség felületeinek auditja, legfeljebb három következő lépéssel\
+**Szerepek:** főszerkesztő, etikai és jogi felelős · **Skill:** `mi-erettseg-diagnozis`, `media-audit`\
+**Nemzetközi minta a kézikönyvben:** [a Michigani Egyetem saját MI-környezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/05-mi-erettseg.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 Az érettségi modell nem rangsor, hanem tükör: azt mutatja meg, mely területeken tart előrébb a csapat, és hol marad le. Egy kommunikációs csapatban jellemző minta, hogy az eszközhasználat gyorsan halad, a szabályok, a közös tudásbázis és a mérés viszont lemarad. Ez a kiegyensúlyozatlanság a kockázat forrása.
 
 ## Az alkalmazás
@@ -30,6 +39,16 @@ Az alkalmazás a hét dimenziót (stratégia és cél; szervezet és felelőssé
 3. **Eltérések.** Hol tértek el egymástól leginkább az egyéni értékelések? Mit mutat ez a csapat közös képéről?
 4. **Kiegyensúlyozatlanság.** Nevezd meg a profil két leggyengébb dimenzióját, és írd le, milyen kockázatot hordoz, ha az erős dimenziók tovább fejlődnek, a gyengék nem.
 5. **Következő lépések.** Fogalmazz meg legfeljebb három fejlesztési lépést. Mindegyik kapcsolódjon egy kommunikációs célhoz, legyen kicsi és érezhető, és legyen hozzá felelős és ellenőrzési mód. A `mi-erettseg-diagnozis` skill a profil alapján segít a javaslatok megfogalmazásában.
+
+## Skill a gyakorlatban
+
+**`media-audit`.** Az érettségi diagnózis mellé készíts felületauditot a Kovászház csatornáiról (Instagram, Google-cégprofil, webáruház, hírlevél, kirakat). Az audit adja a diagnózis bizonyítékait: ha a pékség „rendszeresen méri” a hírlevelét, az auditban látszania kell a mérésnek.
+
+::: {.prompt title="Mintaprompt: media-audit"}
+Használd a media-audit skillt. Felületek: [a Kovászház csatornáinak leírása, képernyőképei, utolsó tíz bejegyzése – csatolva]. Auditáld őket a közös szempontrendszer szerint (gazda, rendszeresség, tartalommix, arculat, hang, akadálymentesség, mérés). Kimenet: egyoldalas összegzés, részletes táblázat, a három legfontosabb teendő. Építő hangon írj; amit a csatolt anyagból nem lehet megítélni, jelöld.
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

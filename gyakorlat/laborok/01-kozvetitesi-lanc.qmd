@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [1. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/01-mi-kozvetitett-kommunikacio.html) (MI-közvetített kommunikáció, a gép négy szerepe: szerkesztő, társszerző, szűrő és összefoglaló, szereplő) és [3. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html) (üzenetek gépen át).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A – Pannon Egyetem · **Csatorna:** honlap, hírek → generatív keresők és asszisztensek\
+**Leadandó:** egy egyetemi hír útjának térképe a keletkezéstől a befogadásig, emberi ellenőrzési pontokkal\
+**Szerepek:** főszerkesztő, MI- és skillgazda · **Skill:** `mi-kozvetites-elemzes`\
+**Nemzetközi minta a kézikönyvben:** [az AP és a Klarna tapasztalata az automatizálásról és az emberi kapcsolatról](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/01-mi-kozvetitett-kommunikacio.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 Egy mai üzenet ritkán jut el közvetlenül a feladótól a címzettig. A Pannon Egyetem (A eset) egy kutatási eredményről szóló híre például így haladhat: a kutató jegyzetéből nyelvi modell segítségével vázlat készül, a szerkesztő átírja, egy fordítóprogram angol változatot készít, a közösségi platform algoritmusa eldönti, kinek mutatja meg, a címzett telefonja összefoglalót kér róla egy asszisztenstől – és végül talán egy generatív kereső idézi fel egy felvételiző kérdésére. Minden láncszem formálja az üzenetet. A gyakorlatban ezt a láncot teszed láthatóvá.
 
 ## Az alkalmazás
@@ -30,6 +39,16 @@ Az alkalmazás a munkádat a böngésző helyi tárolójában megőrzi; az eredm
 3. **Kockázati pontok.** Jelöld meg azt a két lépést, ahol a gépi közreműködés a legnagyobb eséllyel torzíthatja az üzenetet (tartalom, hangnem, címzettkör). Az alkalmazás összegzése figyelmeztet a lánc tipikus gyenge pontjaira; vesd össze a saját ítéleteddel.
 4. **Beavatkozás.** Fogalmazz meg minden kockázati pontra egy konkrét beavatkozást (emberi ellenőrzés, jelölés, forrásmegjelölés, más eszköz), és írd le, mibe kerül.
 5. **Láthatatlan lépések.** Melyik lépésről nem tudhatja a címzett, hogy gép közreműködött benne? Mit jelent ez a bizalomra nézve? (A kézikönyv 1. fejezete szerint már a gépi közreműködés *gyanúja* is ronthatja a feladó megítélését.)
+
+## Skill a gyakorlatban
+
+**`mi-kozvetites-elemzes`.** Bontsd lépésekre egy friss egyetemi hír útját a megírástól addig, amíg egy felvételiző egy MI-asszisztens válaszában találkozik vele. A skill minden lépésnél megjelöli a gép szerepét (szerkesztő, társszerző, szűrő és összefoglaló, szereplő), és emberi ellenőrzési pontot javasol. Vesd össze a saját térképeddel, amelyet az alkalmazásban készítettél: mit látott a gép, amit te nem, és fordítva?
+
+::: {.prompt title="Mintaprompt: mi-kozvetites-elemzes"}
+Használd a mi-kozvetites-elemzes skillt. Üzenet: [a hír címe és első bekezdése, csatolva]. Csatornák, amelyeken megjelenik: honlap, Instagram, hírlevél. Elemezd, milyen lépéseken jut el a hír egy 17 éves felvételizőhöz, ha ő egy MI-asszisztenstől kérdez az egyetemről. Minden lépésnél: ki vagy mi dolgozik, mi változhat az üzeneten, hol kell emberi ellenőrzés. Ahol nem tudod, milyen eszköz működik, jelöld: [ISMERETLEN].
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [4. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/04-informacioigeny.html) (információigény és a CRISP-DM).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** B – Fényudvar Fesztivál · **Csatorna:** Facebook-esemény, jegyoldal, honlap\
+**Leadandó:** a fesztiválstáb információigény-térképe, a legfontosabb kérdés CRISP-DM-vázlata\
+**Szerepek:** megbízói kapcsolattartó, adat- és mérésfelelős · **Skill:** `informacioigeny-terkep`\
+**Nemzetközi minta a kézikönyvben:** [a brit kormányzati kommunikáció OASIS-kerete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/04-informacioigeny.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 Az MI-projektek többsége nem az algoritmuson bukik el, hanem azon, hogy nem világos, milyen kérdésre keresnek választ, és ki dönt az eredmény alapján. Ez a gyakorlat a kérdéssel kezd, nem az eszközzel.
 
 ## Az alkalmazás
@@ -28,6 +37,16 @@ Az MI-projektek többsége nem az algoritmuson bukik el, hanem azon, hogy nem vi
 3. **Döntéshez kötés.** Minden kérdéshez írd oda, milyen döntés függ tőle. Amelyik mögött nincs döntés, azt jelöld – ezek az „érdekes, de nem fontos” kérdések. Az alkalmazás ellenőrző panele figyelmeztet a hiányos sorokra.
 4. **Adat és módszer.** Rendelj adatforrást, módszert és eszközt a kérdésekhez. Hol elég egy táblázat, és hol indokolt gépi tanulás vagy nyelvi modell?
 5. **CRISP-DM.** A legfontosabb kérdést vidd végig a hat szakaszon (üzleti megértés, adatmegértés, adatelőkészítés, modellezés, értékelés, bevezetés). Szakaszonként egy-két mondat elég, de legyen benne a siker mérőszáma és a visszacsatolás.
+
+## Skill a gyakorlatban
+
+**`informacioigeny-terkep`.** Az alkalmazásban kézzel elkészített térkép után add át a nyers kérdéslistát az informacioigeny-terkep skillnek is. Hasonlítsd össze a két térképet: hol sorolta be másként a gép a kérdés típusát vagy szintjét, és melyik besorolás a helyes? Mely kérdésekhez nem talált a gép döntést, és mit mond ez a kérdés értékéről?
+
+::: {.prompt title="Mintaprompt: informacioigeny-terkep"}
+Használd az informacioigeny-terkep skillt. A Fényudvar Fesztivál stábjának kérdései: [a legalább tizenkét kérdés listája]. Rendezd őket információigény-térképpé (típus, szint, döntés, adatforrás, módszer, felelős). Ne adj hozzá új kérdést. A legfontosabb kérdést vázold a CRISP-DM hat szakaszán. Ahol a döntés nem derül ki a listából, jelöld: [DÖNTÉS?].
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

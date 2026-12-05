@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [9. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html) (generatív média, deepfake, válságkommunikáció).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** B – Fényudvar Fesztivál és A – Pannon Egyetem · **Csatorna:** helyi sajtó, Instagram; YouTube\
+**Leadandó:** válságeljárás hamisított videó esetére, jelölési döntés egy szintetikus hangú szakvideóhoz és annak YouTube-metaadatai\
+**Szerepek:** etikai és jogi felelős, csatornafelelős · **Skill:** `szintetikus-media-jeloles`, `youtube-metaadat`\
+**Nemzetközi minta a kézikönyvben:** [a Ferrari vezetőjének ellenőrző kérdése](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A kísérletek szerint az emberek a gépi arcokat a véletlen szintjén különböztetik meg a valódiaktól, és a saját felismerési képességüket túlbecsülik. A védekezés ezért nem a „jó szemre”, hanem az eljárásokra épül.
 
 ## Az alkalmazás
@@ -30,6 +39,16 @@ A napló nem tartalmaz képeket: a mintákat egy nyilvános, oktatási célú fo
 3. **Ellenőrzés.** Válassz két mintát, amelyekben bizonytalan voltál, és próbáld ki rajtuk az ellenőrzési eljárásokat: fordított képkeresés, forrás és első megjelenés, eredetadatok (C2PA-adatok, ha vannak), hivatalos csatorna. Melyik vezetett eredményre?
 4. **Válságeljárás.** Készíts egyoldalas eljárást a Fényudvar Fesztivál (B eset) számára arra az esetre, ha hamis videó terjed az igazgató nevében. Kövesd a kézikönyv hat lépését: észlelés, ellenőrzés, döntés, válasz, jogi és platformlépések, tanulás. Minden lépéshez rendelj felelőst, időkeretet és előre megírt szövegsablont.
 5. **Saját használat.** Írd le, milyen feltételekkel használná a fesztivál *maga* a szintetikus hangot (például többnyelvű programbemondás): hozzájárulás, célhoz kötöttség, jelölés. A `szintetikus-media-jeloles` skill segít a jelölési döntésben.
+
+## Skill a gyakorlatban
+
+**`youtube-metaadat`.** Az A eset szakvideójához (két nyelven, szintetikus hanggal) készíts YouTube-metaadatot a youtube-metaadat skillel. A leírásban szerepeljen a jelölés is, amelyről a szintetikus-media-jeloles skillel döntöttetek: ezt a skill magától nem tudja, neked kell megadnod.
+
+::: {.prompt title="Mintaprompt: youtube-metaadat"}
+Használd a youtube-metaadat skillt. Videó: [az angol szakbemutató átirata, csatolva]. Csatorna: a Pannon Egyetem YouTube-csatornája, a szakbemutató lejátszási lista. Készíts címet, leírást (benne a jelölés: „The English voice in this video is synthetic, created with the speaker’s consent.”), fejezeteket, címkéket és két Shorts-kivágat javaslatát. Tényt csak az átiratból vegyél.
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

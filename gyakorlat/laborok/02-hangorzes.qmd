@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [2. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html) (egységesedés és az egyediség megőrzése).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** C – Kovászház · **Csatorna:** Instagram, hírlevél\
+**Leadandó:** hangösszevetés a gépi és az emberi posztok között, a pékség üzenetkészlete\
+**Szerepek:** megbízói kapcsolattartó, csatornafelelős · **Skill:** `hangorzo`, `uzenetkeszlet`\
+**Nemzetközi minta a kézikönyvben:** [a Mailchimp hangútmutatója](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A kísérletek szerint a nyelvi modellek a szövegeket egy közös, „átlagos” stílus felé húzzák: a segítséggel írt szövegek jobbak lehetnek, de egymáshoz is hasonlóbbak lesznek. Egy szervezet számára ez azt jelenti, hogy a hangja – amiről a közönsége felismeri – észrevétlenül elkophat. A gyakorlatban ezt a jelenséget mérhetővé teszed, majd ellenszert készítesz rá.
 
 ## Az alkalmazás
@@ -32,6 +41,16 @@ A hangösszevető mondathosszt, szókincs-változatosságot, a tiltólistás kif
 5. **Próba.** Add meg az útmutatót és a saját szövegedet mintaként egy nyelvi modellnek, és kérj új szöveget egy másik témáról. Mérd meg az eredményt a hangösszevetővel. Közelebb került a saját hangodhoz?
 
 A `hangorzo` skill ([skillkönyvtár](../projektek/skillkonyvtar.qmd)) ugyanezt a munkamenetet vezeti végig: útmutatóból és mintakorpuszból dolgozik, és minden változtatását indokolja.
+
+## Skill a gyakorlatban
+
+**`uzenetkeszlet`.** A hangőrzés akkor működik, ha világos, mit mond a pékség. Készíts a Kovászháznak üzenetkészletet három célcsoportra (helyi törzsvásárló, webáruházi rendelő, betérő turista), bizonyítékokkal. Az üzenetkészlet és a hangkorpusz együtt lesz a csatornafelelős „kézikönyve”.
+
+::: {.prompt title="Mintaprompt: uzenetkeszlet"}
+Használd az uzenetkeszlet skillt. Márkaalapok: [a Kovászház küldetése, értékei, termékei – csatolva]. Célcsoportok: helyi törzsvásárló, webáruházi rendelő, betérő turista. Minden üzenethez rendelj bizonyítékot a csatolt anyagból; ahol nincs, jelöld: [BIZONYÍTÉK HIÁNYZIK]. Kimenet: táblázat (célcsoport | üzenet | pillér | bizonyíték | forrás | állapot).
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

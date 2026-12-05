@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [10. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html) (chatbotok és beszélgetéses felületek).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A – Pannon Egyetem és C – Kovászház · **Csatorna:** felvételi chatbot; Google-értékelések\
+**Leadandó:** chatbot-forgatókönyv kényes esetekkel, válaszjavaslatok vásárlói értékelésekre\
+**Szerepek:** csatornafelelős, megbízói kapcsolattartó · **Skill:** `chatbot-forgatokonyv`, `kozossegkezeles`\
+**Nemzetközi minta a kézikönyvben:** [a Georgia State University Pounce chatbotja](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A chatbot a szervezet hangja: amit mond, azt a szervezet mondja. A 2024-es *Moffatt kontra Air Canada* ügyben egy kanadai vitarendezési fórum kimondta, hogy a légitársaság felel a chatbotja által adott téves tájékoztatásért. A jó forgatókönyv ezért nemcsak arról szól, mit tud a chatbot, hanem arról is, mit nem mond, és mikor adja át a beszélgetést embernek.
 
 ## Az alkalmazás

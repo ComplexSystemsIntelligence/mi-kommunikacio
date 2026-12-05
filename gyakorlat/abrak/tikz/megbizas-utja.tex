@@ -1,0 +1,23 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  lep/.style={doboz=22mm, minimum height=13mm, font=\scriptsize},
+  sk/.style={font=\ttfamily\scriptsize, text width=27mm, align=center, text=peSotet}]
+\foreach \i/\n/\s in {
+ 0/{\textbf{téma}\\beérkezik}/{temakartya\\orszagos-szog},
+ 1/{\textbf{témakártya}\\hét kérdés}/{uzenetkeszlet\\perszona-proba},
+ 2/{\textbf{brief és}\\\textbf{gyártás}}/{gyartasi-brief\\prompt-epito\\hangorzo},
+ 3/{\textbf{csatornára}\\\textbf{szabás}}/{csatornara-szabas\\youtube-metaadat},
+ 4/{\textbf{négy}\\\textbf{ellenőrzés}}/{arculat-ellenorzes\\vizualis-kritika\\szintetikus-media-\\jeloles},
+ 5/{\textbf{jóváhagyás,}\\\textbf{közzététel}}/{(emberi lépés)},
+ 6/{\textbf{mérés,}\\\textbf{tanulság}}/{ketheti-riport\\kampanyriport}}{
+  \node[lep] (n\i) at (\i*3.05,0) {\n};
+  \node[sk, anchor=north] at (\i*3.05,-1.0) {\s};
+}
+\node[zolddoboz=22mm, minimum height=13mm, font=\scriptsize] (n5) at (5*3.05,0) {\textbf{jóváhagyás,}\\\textbf{közzététel}};
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,5}{\draw[nyil] (n\i) -- (n\j);}
+\draw[nyil] (n6.north) -- ++(0,0.7) -| node[pos=0.25, above, font=\scriptsize]{a következő heti ülésre} (n0.north);
+\node[liladoboz=40mm, minimum height=9mm, font=\scriptsize] at (4*3.05,-3.2) {tény $\cdot$ hang $\cdot$ cél $\cdot$ kockázat};
+\end{tikzpicture}
+\end{document}

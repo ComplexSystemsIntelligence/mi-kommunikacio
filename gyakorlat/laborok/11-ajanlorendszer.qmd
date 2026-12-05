@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [11. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html) (személyre szabás, ajánlórendszerek, szűrőbuborék).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** B – Fényudvar Fesztivál · **Csatorna:** honlap, programajánló\
+**Leadandó:** programajánló-terv felfedező elemmel és indoklással\
+**Szerepek:** adat- és mérésfelelős · **Skill:** `perszona-proba`\
+**Nemzetközi minta a kézikönyvben:** [a BBC közszolgálati ajánlója](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A szűrőbuborék gondolata [@pariser2011] intuitív, de az empirikus kép vegyes: a felhasználók saját döntései gyakran erősebben szűkítik a látókört, mint maga az algoritmus. A szimuláció nem a valóságot modellezi, hanem egy mechanizmust tesz megfoghatóvá.
 
 ## Az alkalmazás

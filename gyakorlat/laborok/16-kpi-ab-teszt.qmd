@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [16. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html) (mérés, hatás és kampányoptimalizálás). Kódszintű párja a [műhely 3.](../muhely/03-riport-dashboard.qmd) és [4. notebookja](../muhely/04-ab-teszt-elorejelzes.qmd).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** C – Kovászház és B – Fényudvar Fesztivál · **Csatorna:** hírlevél; jegyoldal\
+**Leadandó:** KPI-rendszer, egy A/B-teszt kiértékelése és kétheti riport\
+**Szerepek:** adat- és mérésfelelős · **Skill:** `kampanyriport`, `ketheti-riport`\
+**Nemzetközi minta a kézikönyvben:** [a brit adóhatóság levélkísérlete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A Barcelonai Elvek 3.0 [@amec2020barcelona] szerint a mérés a célból indul, a kimenetekre és a hatásra irányul, nem csak az outputra, és a hirdetési egyenérték (AVE) nem a kommunikáció értékének mérőszáma. A gyakorlatban egy valódi vagy kitalált kampányhoz építesz mérési rendszert.
 
 ## Az alkalmazás

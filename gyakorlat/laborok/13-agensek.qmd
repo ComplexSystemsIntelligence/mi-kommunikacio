@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [13. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html) (MI-ágensek a kommunikációban).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A gyakorló szerkesztőség maga · **Csatorna:** belső munkafolyamat\
+**Leadandó:** a heti ülés gépi előkészítésének átadási terve és felügyeleti feljegyzése\
+**Szerepek:** MI- és skillgazda, főszerkesztő · **Skill:** `agens-atadasi-terv`\
+**Nemzetközi minta a kézikönyvben:** [a brit kormányzat elve: érdemi emberi kontroll a megfelelő ponton](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 Az ágens nemcsak szöveget ír, hanem cselekszik: keres, fájlt ment, e-mailt fogalmaz, bejegyzést ütemez. Minél több eszközhöz fér hozzá, annál nagyobb a haszna – és a kockázata. Az alapszabály: az ágens előkészít, javasol és ellenőriz, de a nyilvánosság felé irányuló, vissza nem vonható lépést ember hagyja jóvá.
 
 ## Az alkalmazás

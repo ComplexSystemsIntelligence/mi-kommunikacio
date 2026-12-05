@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [14. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/14-etika.html) (etika és szabályozás) és [C. függeléke](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fuggelek/c-ai-act.html) (az AI Act kommunikációs szempontból).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** B – Fényudvar Fesztivál · **Csatorna:** honlap, programajánló\
+**Leadandó:** egyoldalas etikai audit-jelentés\
+**Szerepek:** etikai és jogi felelős · **Skill:** `etikai-audit`\
+**Nemzetközi minta a kézikönyvben:** [Amszterdam és Helsinki nyilvános MI-nyilvántartása](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/14-etika.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 ::: {.hiba title="Ez nem jogi tanácsadás"}
 Az alkalmazás és a gyakorlat oktatási célú, előzetes besorolást ad. A tényleges megfelelés megítéléséhez a jogszabály hatályos szövegét, a hatósági iránymutatásokat és szükség esetén jogi szakértőt kell igénybe venni. Az AI Act alkalmazási határidőit 2026-ban a digitális omnibusz módosította; a gyakorlat a 2026. decemberi állapotot tükrözi.
 :::

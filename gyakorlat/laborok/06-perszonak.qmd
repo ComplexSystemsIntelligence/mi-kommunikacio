@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [6. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html) (perszónák, szintetikus válaszadók, perszóna-próba).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A – Pannon Egyetem · **Csatorna:** Instagram, TikTok, Facebook (beiskolázás)\
+**Leadandó:** egy felvételizői és egy szülői perszóna-kártya forrásokkal, perszóna-próba egy kampányposzton\
+**Szerepek:** megbízói kapcsolattartó, csatornafelelős · **Skill:** `perszona-karbantartas`, `perszona-proba`\
+**Nemzetközi minta a kézikönyvben:** [a Nielsen Norman Group ajánlásai a szintetikus felhasználókról](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A nagy nyelvi modellek meggyőzően tudnak „perszónaként” beszélni. A kutatások szerint bizonyos aggregált mintázatokat jól visszaadnak, ugyanakkor ellaposítják a csoportokon belüli sokféleséget, és sztereotípiákat erősíthetnek. A gyakorlatban ezért kétféleképpen használjuk a gépet: adatból építünk vele perszónát, és előtesztre használjuk – a döntést azonban valódi emberekkel ellenőrizzük.
 
 ## Az alkalmazás
@@ -32,6 +41,16 @@ A nagy nyelvi modellek meggyőzően tudnak „perszónaként” beszélni. A kut
 ::: {.hiba title="A szintetikus válaszadó mint bizonyíték"}
 A perszónaként „megkérdezett” nyelvi modell válasza hipotézis, nem adat. Nem idézhető kutatási eredményként, és nem helyettesíti a valódi célcsoport megkérdezését – különösen kisebb, a tanítóadatokban alulreprezentált csoportoknál.
 :::
+
+## Skill a gyakorlatban
+
+**`perszona-karbantartas`.** A kézzel összeállított perszóna-kártyát add át a perszona-karbantartas skillnek „frissítésre”, egy új adatforrással együtt (például a nyílt nap utáni rövid kérdőív összesítőjével). A skill soronként javasol változtatást, forrással. Fogadd el vagy utasítsd el egyenként a javaslatokat, és indokold.
+
+::: {.prompt title="Mintaprompt: perszona-karbantartas"}
+Használd a perszona-karbantartas skillt, frissítés módban. Jelenlegi kártya: [a felvételizői perszóna kilenc mezője]. Új adat: [a nyílt nap utáni kérdőív összesítője, személyes adatok nélkül]. Javasolj soronkénti módosítást, mindegyiknél a forrással. Ami az új adatból nem következik, ahhoz ne nyúlj; az ellentmondásokat jelöld nyitott kérdésként.
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

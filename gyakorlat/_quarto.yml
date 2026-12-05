@@ -54,6 +54,7 @@ book:
     right: "[Kézikönyv](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/)"
   chapters:
     - index.qmd
+    - szerkesztoseg.qmd
     - part: "Gyakorlatok"
       chapters:
         - laborok/01-kozvetitesi-lanc.qmd

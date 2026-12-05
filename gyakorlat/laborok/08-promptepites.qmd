@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [3. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html#sec-gepen-at-prompt) (a prompt mint kommunikációs aktus) és [8. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html) (szövegírás nagy nyelvi modellekkel).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A, B és C · **Csatorna:** webcikk, Instagram, LinkedIn, hírlevél\
+**Leadandó:** témakártya, három szövegváltozat és két csatornaváltozat\
+**Szerepek:** csatornafelelős, megbízói kapcsolattartó · **Skill:** `prompt-epito`, `temakartya`, `csatornara-szabas`\
+**Nemzetközi minta a kézikönyvben:** [a hírügynökségek „ember > gép > ember” szabálya](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A prompt üzenet egy olyan címzettnek, aki mindent tud és semmit sem tud: ismeri a nyelvet és a műfajokat, de nem ismeri a szervezetet, a helyzetet és a szándékot. A jó prompt ezért ugyanazokat az elveket követi, mint bármely jó kommunikáció.
 
 ## Az alkalmazás
@@ -31,6 +40,22 @@ A promptépítő az összetevőkből összeállítja a promptot, a Grice-ellenő
 4. **Harmadik változat: promptmérnöki.** Építs a promptépítővel teljes promptot (szerep, feladat, közönség, háttéranyag, minta, forma, korlátozások, hiányjelzés, önellenőrzés), és készíts vele új változatot, legalább egy iterációval.
 5. **Összevetés.** Hasonlítsd össze a három változatot a négy ellenőrzési réteg szerint (tény, hang, cél, kockázat). Melyik szövegben van tévedés vagy kitalált részlet? Melyik őrizte meg leginkább a hangodat (használd a [hangösszevetőt](02-hangorzes.qmd))? Mennyi idő ment el összesen, az ellenőrzéssel együtt?
 6. **Csatornára szabás.** A legjobb változatot alakítsd át két másik csatornára (például Instagram-felirat és hírlevélblokk). A `csatornara-szabas` skill csatornaszabályok szerint dolgozik.
+
+## Skill a gyakorlatban
+
+**`prompt-epito`.** A harmadik változat promptját az alkalmazás mellett a prompt-epito skillel is megépítheted. Kérd meg, hogy ugyanarra a feladatra építsen promptot, majd vesd össze a sajátoddal a Grice-elvek szerint: melyik ad több szükséges és kevesebb fölösleges információt?
+
+::: {.prompt title="Mintaprompt: prompt-epito"}
+Használd a prompt-epito skillt. Feladat: a Pannon Egyetem egy kutatási eredményéről szóló hír megírása a honlapra. Közönség: felvételizők és szülők. Háttéranyag: [a kutatócsoport összefoglalója, csatolva]. Építs strukturált promptot (szerep, feladat, közönség, háttéranyag, minta, forma, korlátozások, hiányjelzés, önellenőrzés), ellenőrizd a Grice-elvek szerint, és add meg, mit érdemes ellenőrizni a kimeneten.
+:::
+
+**`temakartya`.** Mielőtt bármelyik változatot megírnád, készítsd el a téma témakártyáját a temakartya skillel. A kártya hét kérdése (lényeg, jelentőség, ember, bizonyíték, hatás, csatorna, cselekvés) lesz a három változat közös mércéje: amelyik változat nem felel a kártya kérdéseire, az nem jó, akármilyen gördülékeny.
+
+::: {.prompt title="Mintaprompt: temakartya"}
+Használd a temakartya skillt. Nyersanyag: [a hír vagy esemény leírása, csatolva]. Töltsd ki a témakártyát a hét kérdés szerint, és javasolj besorolást (téma, tartalomtípus, csatornák). Amit a nyersanyag nem tartalmaz, ne találd ki: [KÉRDEZD MEG: …].
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

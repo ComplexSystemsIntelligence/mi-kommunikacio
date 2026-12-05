@@ -1,0 +1,140 @@
+# A gyakorló szerkesztőség {#sec-szerkesztoseg .unnumbered}
+
+::: {.cel}
+A fejezet végére képes leszel
+
+- egy kommunikációs szerkesztőség szerepeit, heti ritmusát és egy megbízás útját leírni, és saját helyedet megtalálni benne;
+- a három futó eset szervezeteinek csatornáit közönség, szerep, ritmus és mutató szerint rendszerezni;
+- a gyakorlatokat szerkesztőségi megbízásként kezelni: tudni, kinek, melyik csatornára és milyen leadandót készítesz;
+- megmondani, melyik skill melyik munkafázist gyorsítja, és hol gyakorolod a használatát.
+:::
+
+A gyakorlatok önmagukban is elvégezhetők, de akkor adnak igazán valódi tapasztalatot, ha egy működő szerkesztőség munkájaként végezzük őket. Ez a fejezet egy **képzelt gyakorló szerkesztőséget** ír le, amelyben a hallgatók a félév során dolgoznak. A szerkesztőség három megbízónak dolgozik: a könyv három futó esetének szervezeteinek. A Pannon Egyetem (A) kommunikációját itt csak nyilvánosan is látható jellemzői alapján modellezzük; a valódi egyetemi médiaszerkesztőség munkáját a [nyílt esettanulmány](projektek/esettanulmany.qmd) mutatja be. A Fényudvar Fesztivál (B) és a Kovászház (C) kitalált szervezet.
+
+A fejezet először a szerepeket és a csatornákat írja le, utána a heti ritmust és egy megbízás útját, végül azt, hogy a tizenhat gyakorlat melyik megbízáshoz tartozik, és hol kerül sorra a skillkönyvtár mind a huszonhét skillje.
+
+## Szerepek
+
+A szerkesztőség kicsi: öt-hat ember, akik szerepeket vállalnak, és a félév során legalább egyszer szerepet cserélnek. Minden szerephez tartozik egy felelősség, amelyet gép nem vehet át.
+
+| Szerep | Feladat | Amit gép nem vehet át |
+|:--|:--|:--|
+| **Főszerkesztő** | vezeti a heti ülést, rangsorolja a témákat, jóváhagy | a közzététel jóváhagyása |
+| **Megbízói kapcsolattartó** (szervezetenként egy) | ismeri a megbízó céljait, csatornáit, hangját | a megbízóval egyeztetett tények és idézetek |
+| **Csatornafelelős** | csatornára szabja és ütemezi a tartalmat | a közösséggel folytatott párbeszéd hangja |
+| **Adat- és mérésfelelős** | exportok, riportok, kísérletek | a számok értelmezése és a döntési javaslat |
+| **MI- és skillgazda** | karbantartja a skilleket, promptokat, ágenseket | a jogosultságok és a leállítás |
+| **Etikai és jogi felelős** | jelölés, hozzájárulás, adatvédelem, audit | a kockázatos tartalom megállítása |
+
+: A gyakorló szerkesztőség szerepei {#tbl-szerepek}
+
+## A három megbízó csatornái
+
+A csatorna nem csak „hely, ahol posztolunk”: minden csatornának saját közönsége, szerepe, ritmusa és mutatója van. A [-@fig-csatornaterkep]. ábra és a három táblázat a megbízók csatornáit négy szerep szerint rendezi: **tájékoztat** (hiteles, kereshető információ), **bevon** (részvétel, közösség), **elad vagy toboroz** (konverzió: jelentkezés, jegy, rendelés) és **párbeszédet folytat** (kérdés, panasz, válasz). Ugyanaz a téma minden csatornán mást kíván: ezt gyakoroljuk a csatornára szabásnál.
+
+![A három megbízó csatornatérképe. A csatornák színe a fő szerepüket jelzi; a vonalak azt mutatják, hogyan terel egyik csatorna a másikra. Mindhárom szervezetnél a „tájékoztató” csatornák (honlap, cégprofil, programoldal) azok, amelyeket a generatív keresők és asszisztensek is olvasnak.](abrak/gen/csatornaterkep.svg){#fig-csatornaterkep width=100%}
+
+### A – Pannon Egyetem
+
+| Csatorna | Fő közönség | Szerep | Ritmus | Fő mutató | Gyakorlat |
+|:--|:--|:--|:--|:--|:--|
+| Honlap, hírek, szakoldalak | felvételizők, szülők, partnerek, gépi olvasók | tájékoztat | hetente | szakoldal-látogatás, olvasási idő | [1.](laborok/01-kozvetitesi-lanc.qmd), [3.](laborok/03-geo-lathatosag.qmd) |
+| Instagram | hallgatók, felvételizők | bevon | heti 3–4 | mentés, megosztás | [6.](laborok/06-perszonak.qmd), [8.](laborok/08-promptepites.qmd) |
+| TikTok, rövid videó | 17–19 évesek | bevon | heti 1–2 | végignézési arány | [6.](laborok/06-perszonak.qmd) |
+| Facebook | szülők, régió, öregdiákok | tájékoztat, párbeszéd | heti 2–3 | kattintás, komment | [6.](laborok/06-perszonak.qmd) |
+| LinkedIn | ipari partnerek, kutatók | tájékoztat | heti 1 | kattintás, megkeresés | [8.](laborok/08-promptepites.qmd) |
+| YouTube | felvételizők, nemzetközi közönség | tájékoztat, toboroz | havonta | megtekintési idő | [9.](laborok/09-deepfake.qmd) |
+| Felvételi chatbot | felvételizők | párbeszéd | folyamatos | helyes válasz, átadás | [10.](laborok/10-chatbot.qmd) |
+| Munkatársi hírlevél | munkatársak | tájékoztat, bevon | kéthetente | megnyitás, válasz | [12.](laborok/12-bevonas.qmd) |
+| Sajtó | regionális és országos média | tájékoztat | havonta | megjelenés, hangvétel | [15.](laborok/15-sajtovisszhang.qmd) |
+
+: Az A megbízó csatornái {#tbl-csatorna-a}
+
+### B – Fényudvar Fesztivál
+
+| Csatorna | Fő közönség | Szerep | Ritmus | Fő mutató | Gyakorlat |
+|:--|:--|:--|:--|:--|:--|
+| Honlap, programajánló | látogatók | tájékoztat | a program szerint | személyes program mentése | [11.](laborok/11-ajanlorendszer.qmd), [14.](laborok/14-etikai-audit.qmd) |
+| Jegyoldal | látogatók | elad | folyamatos | jegyeladás | [16.](laborok/16-kpi-ab-teszt.qmd) |
+| Instagram | fiatal felnőttek | bevon | napi a csúcsban | elérés, megosztás | [7.](laborok/07-vizualis.qmd), [12.](laborok/12-bevonas.qmd) |
+| Facebook-esemény | helyiek, családok | tájékoztat, párbeszéd | hetente | „érdekel” jelölés | [4.](laborok/04-informacioigeny.qmd) |
+| Hírlevél | jegyvásárlók | elad | kéthetente | kattintás | [16.](laborok/16-kpi-ab-teszt.qmd) |
+| Helyi rádió, sajtó | régió | tájékoztat | a csúcs előtt | megjelenés | [9.](laborok/09-deepfake.qmd) |
+| Önkéntes csoport | önkéntesek | bevon | hetente | részvétel | [12.](laborok/12-bevonas.qmd) |
+
+: A B megbízó csatornái {#tbl-csatorna-b}
+
+### C – Kovászház
+
+| Csatorna | Fő közönség | Szerep | Ritmus | Fő mutató | Gyakorlat |
+|:--|:--|:--|:--|:--|:--|
+| Instagram | helyi vásárlók | bevon | heti 3 | mentés, üzenet | [2.](laborok/02-hangorzes.qmd) |
+| Google-cégprofil, értékelések | keresők, asszisztensek | tájékoztat, párbeszéd | hetente | útvonal-kérés, értékelés | [3.](laborok/03-geo-lathatosag.qmd), [10.](laborok/10-chatbot.qmd) |
+| Webáruház és GYIK | rendelők | elad, tájékoztat | folyamatos | előrendelés | [3.](laborok/03-geo-lathatosag.qmd) |
+| Hírlevél | törzsvásárlók | elad, bevon | hetente | megnyitás, kattintás | [16.](laborok/16-kpi-ab-teszt.qmd) |
+| Kirakat, pultkártya | betérők | tájékoztat | hetente | „honnan hallott rólunk?” | [5.](laborok/05-mi-erettseg.qmd) |
+
+: A C megbízó csatornái {#tbl-csatorna-c}
+
+## A heti ritmus és egy megbízás útja
+
+A szerkesztőség hetente egyszer ül össze, a tanórán. Az ülést gépi előkészítés segíti, a döntés emberi. Egy megbízás mindig ugyanazt az utat járja be ([-@fig-megbizas]. ábra): a témából témakártya lesz, abból brief és gyártás, a tartalom négy ellenőrzésen megy át, a megbízó jóváhagyja, a csatornafelelős közzéteszi, a mérésfelelős mér, és a tanulság visszakerül a következő heti ülésre. Minden lépéshez tartozik skill, amely gyorsítja, de egyik sem helyettesíti az emberi döntést.
+
+![Egy megbízás útja a gyakorló szerkesztőségben. A felső sor a munkafolyamat, az alsó a lépéshez tartozó skillek. A négy ellenőrzés (tény, hang, cél, kockázat) és a megbízói jóváhagyás nélkül semmi nem kerül közzé.](abrak/gen/megbizas-utja.svg){#fig-megbizas width=100%}
+
+| Ülésrész | Kérdés | Gépi előkészítés |
+|:--|:--|:--|
+| Visszanézés | Mi jelent meg, mi működött? | `ketheti-riport`, `kampanyriport` |
+| Beérkezett témák | Mi a lényeg, kinek szól? | `temakartya`, `orszagos-szog` |
+| Csatornák | Melyik csatornán, milyen formában? | `csatornara-szabas`, `youtube-metaadat` |
+| Gyártás | Ki készíti, mire van szükség? | `gyartasi-brief` |
+| Közösség | Mit kérdeztek, mire kell válaszolni? | `kozossegkezeles` |
+| Kockázat | Kell-e jelölés, audit, egyeztetés? | `szintetikus-media-jeloles`, `etikai-audit` |
+
+: A heti ülés napirendje és gépi előkészítése {#tbl-heti-gyakorlo}
+
+::: {.prompt title="Mintaprompt: a heti ülés előkészítése"}
+A gyakorló szerkesztőség heti ülését készítem elő. Megbízók: Pannon Egyetem (A), Fényudvar Fesztivál (B), Kovászház (C).
+
+Csatolva: az elmúlt hét közzétett tartalmainak listája csatornánként; a beérkezett témajavaslatok; a következő két hét naptárja; a beérkezett kommentek összesítője.
+
+Készíts egyoldalas előkészítő anyagot a hat ülésrész szerint. Minden megbízónál jelöld: mi jelent meg, mi maradt el, mely témából hiányzik témakártya, melyik csatornán nincs tartalom a következő két hétben, és van-e jelölést vagy jogi egyeztetést igénylő tétel. Ne javasolj közzétételt; ahol adat hiányzik: [HIÁNYZIK: …].
+:::
+
+## A gyakorlatok mint megbízások
+
+Minden gyakorlat elején egy **szerkesztőségi megbízás** áll: megbízó, csatorna, leadandó és a használt skillek. A táblázat a teljes félévet mutatja.
+
+| Gyakorlat | Megbízó | Csatorna | Leadandó | Skill |
+|:--|:--|:--|:--|:--|
+| [1.](laborok/01-kozvetitesi-lanc.qmd) Közvetítési lánc | A | honlap → keresők | a hír útjának térképe ellenőrzési pontokkal | `mi-kozvetites-elemzes` |
+| [2.](laborok/02-hangorzes.qmd) Hangőrzés | C | Instagram, hírlevél | hangösszevetés, üzenetkészlet | `hangorzo`, `uzenetkeszlet` |
+| [3.](laborok/03-geo-lathatosag.qmd) GEO-láthatóság | A | honlap, szakoldalak | láthatósági napló, tartalmi javaslat | `geo-lathatosag` |
+| [4.](laborok/04-informacioigeny.qmd) Információigény | B | Facebook-esemény, jegyoldal | információigény-térkép | `informacioigeny-terkep` |
+| [5.](laborok/05-mi-erettseg.qmd) MI-érettség | C | minden csatorna | érettségi diagnózis, felületaudit | `mi-erettseg-diagnozis`, `media-audit` |
+| [6.](laborok/06-perszonak.qmd) Perszónák | A | Instagram, TikTok, Facebook | perszóna-kártya, perszóna-próba | `perszona-karbantartas`, `perszona-proba` |
+| [7.](laborok/07-vizualis.qmd) Vizuális alkotás | B | plakát, Instagram | képkritika, arculati ellenőrzés, gyártási brief | `vizualis-kritika`, `arculat-ellenorzes`, `gyartasi-brief` |
+| [8.](laborok/08-promptepites.qmd) Promptépítés | A, B, C | több csatorna | három változat, csatornaváltozatok | `prompt-epito`, `temakartya`, `csatornara-szabas` |
+| [9.](laborok/09-deepfake.qmd) Deepfake | B, A | sajtó, YouTube | válságeljárás, jelölési döntés, videó-metaadat | `szintetikus-media-jeloles`, `youtube-metaadat` |
+| [10.](laborok/10-chatbot.qmd) Chatbot | A, C | chatbot, cégprofil | forgatókönyv, válaszjavaslatok | `chatbot-forgatokonyv`, `kozossegkezeles` |
+| [11.](laborok/11-ajanlorendszer.qmd) Ajánlórendszer | B | programajánló | ajánlóterv felfedező elemmel | `perszona-proba` |
+| [12.](laborok/12-bevonas.qmd) Bevonás | B, A | önkéntes csoport, munkatársi hírlevél | bevonódási terv, hírlevélszám | `bevonodasi-terv`, `munkatarsi-hirlevel` |
+| [13.](laborok/13-agensek.qmd) Ágensek | A | a szerkesztőség maga | átadási terv, felügyeleti feljegyzés | `agens-atadasi-terv` |
+| [14.](laborok/14-etikai-audit.qmd) Etikai audit | B | programajánló | audit-jelentés | `etikai-audit` |
+| [15.](laborok/15-sajtovisszhang.qmd) Sajtóvisszhang | A | sajtó | sajtóvisszhang-riport, sajtóajánlat | `sajtovisszhang-elemzes`, `orszagos-szog` |
+| [16.](laborok/16-kpi-ab-teszt.qmd) KPI és A/B-teszt | C, B | hírlevél, jegyoldal | KPI-rendszer, tesztkiértékelés, riport | `kampanyriport`, `ketheti-riport` |
+
+: A gyakorlatok mint szerkesztőségi megbízások {#tbl-megbizasok}
+
+Így a félév végére **a skillkönyvtár mind a huszonhét skillje legalább egyszer sorra kerül**, mindegyik valódi megbízásban, ellenőrizhető leadandóval. A záróprojektben ([záróprojekt](projektek/zaroprojekt.qmd)) a csapat egy választott szervezetnek maga állítja össze a szerkesztőség csatornatérképét, heti ritmusát és skillkészletét.
+
+::: {.hiba title="A szerkesztőség, amely csak gyárt"}
+A gépi segítséggel könnyű sok tartalmat előállítani, és egy gyakorló szerkesztőség könnyen „posztgyárrá” válik. Ezt a heti visszanézés akadályozza meg: minden ülés azzal kezdődik, hogy mi működött és mi nem, és a mérésfelelős legalább egy kimeneti mutatót is bemutat (jelentkezés, jegyvásárlás, előrendelés), nem csak elérést. Amit nem tudunk mérni, arról azt mondjuk ki, hogy nem tudjuk.
+:::
+
+## Ellenőrző szempontok
+
+- Minden leadandónál megnevezted a megbízót, a csatornát, a közönséget és a fő mutatót?
+- A gépi kimeneteket a négy rétegben (tény, hang, cél, kockázat) ellenőrizted, és ezt dokumentáltad?
+- Közzététel előtt megvolt a megbízói jóváhagyás és szükség esetén a jelölés?
+- A heti visszanézésen a tanulság bekerült a következő heti tervbe?

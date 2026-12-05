@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [7. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html) (vizuális kommunikáció MI-vel).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** B – Fényudvar Fesztivál · **Csatorna:** plakát, Instagram\
+**Leadandó:** gépi kulcsvizuál kritikája, arculati és akadálymentességi ellenőrzés, gyártási brief a végleges anyaghoz\
+**Szerepek:** csatornafelelős, etikai és jogi felelős · **Skill:** `vizualis-kritika`, `arculat-ellenorzes`, `gyartasi-brief`\
+**Nemzetközi minta a kézikönyvben:** [a Dove vállalása a gépi képek kerüléséről](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 A gépi kép valószínű kép, nem dokumentáció: azt mutatja, ami egy leírásra „jellemző”, nem azt, ami megtörtént. Ott a leghasznosabb, ahol nincs fotózható valóság (elvont téma, vázlat, illusztráció), és ott a legkockázatosabb, ahol a néző valóságnak hiheti.
 
 ## Az alkalmazás
@@ -28,6 +37,22 @@ A gépi kép valószínű kép, nem dokumentáció: azt mutatja, ami egy leírá
 3. **Értékelés.** Pontozd mindhárom változatot az összevető lapon (1–5) az öt szempont szerint, és minden pontszámhoz írj egy mondatos indoklást. Kérj meg egy csoporttársat is, hogy függetlenül pontozzon.
 4. **Arculat.** Ellenőrizd a legjobbnak ítélt változatot a szervezet arculati szabályai szerint (az `arculat-ellenorzes` skill segít): színek, betűk, logóhasználat, kontraszt.
 5. **Jelölés és alt szöveg.** Döntsd el, kell-e jelölni a gépi közreműködést, és írd meg a kép alternatív szövegét úgy, hogy a kép *szerepét* adja vissza az adott posztban, ne csak a tartalmát.
+
+## Skill a gyakorlatban
+
+**`vizualis-kritika`.** A fesztivál kulcsvizuáljának gépi változatát értékeltesd a vizualis-kritika skillel az öt szempont szerint, és vesd össze a saját értékeléseddel az alkalmazásban. Figyelj külön a sztereotípiákra (kik szerepelnek a képen, kik nem) és arra, hogy a kép nem mutat-e valós helyszínt hamisan.
+
+::: {.prompt title="Mintaprompt: vizualis-kritika"}
+Használd a vizualis-kritika skillt. Kép: [a gépi kulcsvizuál, csatolva]. Felhasználás: a Fényudvar Fesztivál plakátja és Instagram-bejegyzése. Arculati kivonat: [csatolva]. Értékeld öt szempont szerint (minőség és hibák, arculat, hitelesség, jogi kockázat, akadálymentesség és sokszínűség), javasolj jelölést és alt szöveget. Ha valós személyre, helyszínre vagy védett műre emlékeztető elemet látsz, emeld ki.
+:::
+
+**`gyartasi-brief`.** A kritika után a csapat úgy dönt, hogy a végleges plakát egy grafikus munkája lesz, a gépi kép csak vázlat. Készíts gyártási briefet a grafikusnak a gyartasi-brief skillel: mit kell elérnie a plakátnak, kinek szól, mi kötelező, mi tilos, mikorra kell.
+
+::: {.prompt title="Mintaprompt: gyartasi-brief"}
+Használd a gyartasi-brief skillt. Témakártya: [a fesztivál nyári kampányának témakártyája]. Formátum: plakát (B1) és Instagram-változatok. Gyártó: külső grafikus. A gépi vázlat csak hangulati referencia, nem minta. Kimenet: egyoldalas brief (cél, közönség, fő üzenet, kötelező elemek, arculat, tiltások, akadálymentesség, határidő, jóváhagyó). Ahol adat hiányzik: [HIÁNYZIK: …].
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

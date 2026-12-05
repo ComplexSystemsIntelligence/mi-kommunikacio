@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [15. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html) (szövegek mint adatok). Kódszintű párja a [műhely 2. notebookja](../muhely/02-szovegelemzes-colab.qmd).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A – Pannon Egyetem · **Csatorna:** regionális és országos sajtó\
+**Leadandó:** validált sajtóvisszhang-riport és két sajtóajánlat-váz országos szöggel\
+**Szerepek:** adat- és mérésfelelős, megbízói kapcsolattartó · **Skill:** `sajtovisszhang-elemzes`, `orszagos-szog`\
+**Nemzetközi minta a kézikönyvben:** [a Media Cloud nyílt médiaelemző platform](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 @grimmer2013 óta a szövegelemzés első szabálya: a gépi módszer nem helyettesíti a gondos olvasást, hanem kiegészíti – és minden eredményt validálni kell. A promptolt nyelvi modellek ezen nem változtattak: @gilardi2023 szerint egyes besorolási feladatokban felülmúlják a crowdsourcing-kódolókat, de a teljesítmény feladatonként erősen változik.
 
 ## Az alkalmazás
@@ -30,6 +39,16 @@ Az alkalmazás egy egyszerű magyar szótárral előzetes besorolást ad, elkés
 3. **Kézi kódolás.** Egy csoporttárssal függetlenül kódoljátok a korpusz felét. Számoljátok ki az egyezést az alkalmazásban; ahol eltértek, beszéljétek meg, és pontosítsátok az útmutatót.
 4. **Két gépi út.** Futtasd a szótáralapú besorolást, majd a kódolási útmutatóból készült promptot egy nyelvi modellben, és illeszd vissza a címkéket. Hasonlítsd össze mindkét gépi eredményt a kézi kódolással.
 5. **Riport.** Készíts egyoldalas riportot: időszak, források, módszer, a hangvétel megoszlása, a legfontosabb témák, a validálás eredménye, korlátok. A `sajtovisszhang-elemzes` skill ugyanezt a szerkezetet követi.
+
+## Skill a gyakorlatban
+
+**`orszagos-szog`.** A sajtóvisszhang-elemzés megmutatja, milyen témák jutnak el az országos sajtóig. Válassz ki öt friss egyetemi témát, és engedd át őket az orszagos-szog skill öt kérdéses hírérték-szűrőjén. A legerősebb kettőhöz készíts sajtóajánlat-vázat, és vesd össze az elemzés eredményével: azok a témák kerültek-e eddig a sajtóba, amelyek a szűrőn is átmennek?
+
+::: {.prompt title="Mintaprompt: orszagos-szog"}
+Használd az orszagos-szog skillt. Témák: [öt egyetemi téma rövid leírása]. Engedd át mindegyiket az öt kérdéses szűrőn (szám, kivétel, relevancia, arc, a szervezet neve), és a két legerősebbhez készíts sajtóajánlat-vázat. Számot, nevet csak a csatolt anyagból használj.
+:::
+
+A skill kimenete vázlat: a megbízónak csak ellenőrzés és jóváhagyás után adható át ([skillkönyvtár](../projektek/skillkonyvtar.qmd)).
 
 ## Mintapromptok
 

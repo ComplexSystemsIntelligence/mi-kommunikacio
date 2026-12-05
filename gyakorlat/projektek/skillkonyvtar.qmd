@@ -22,6 +22,10 @@ A könyvtár 27 skillt tartalmaz. Tizenhárom a Pannon Egyetem Médiaszerkesztő
 
 : A skillkönyvtár {#tbl-skillek}
 
+## Hol gyakoroljuk az egyes skilleket?
+
+Mind a huszonhét skill legalább egy gyakorlatban, valódi szerkesztőségi megbízásban kerül sorra, mintapromptokkal és ellenőrizhető leadandóval. A teljes hozzárendelést [a gyakorló szerkesztőség](../szerkesztoseg.qmd) megbízási táblázata mutatja; egy megbízás útján a [-@fig-megbizas]. ábra jelöli, melyik munkafázist melyik skill gyorsítja.
+
 ## Telepítés
 
 **Claude (web és asztali alkalmazás).** A beállításokban legyen bekapcsolva a kódfuttatás és a fájlkészítés (szervezeti fióknál az adminisztrátor engedélyezi a skilleket). Ezután a skillek kezelésénél (*Customize → Skills*) a „skill feltöltése” lehetőséggel válaszd ki a skill ZIP-fájlját, majd kapcsold be. Szervezeti fióknál az adminisztrátor a skillt az egész csapatnak kioszthatja, így mindenki ugyanazt a verziót használja.

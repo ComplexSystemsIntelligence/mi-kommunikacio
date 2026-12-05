@@ -11,6 +11,15 @@ A gyakorlat végére képes leszel
 
 **Háttér:** a kézikönyv [3. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html#sec-gepen-at-geo) (generatív keresőoptimalizálás).
 
+::: {.projekt title="Szerkesztőségi megbízás"}
+**Megbízó:** A – Pannon Egyetem · **Csatorna:** honlap, szakoldalak (ezeket olvassák a generatív keresők)\
+**Leadandó:** láthatósági napló öt kérdésre, tartalmi javaslat a szakoldalakra\
+**Szerepek:** csatornafelelős, adat- és mérésfelelős · **Skill:** `geo-lathatosag`\
+**Nemzetközi minta a kézikönyvben:** [az EBU eszköztára a hírek gépi továbbadásának vizsgálatára](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html)
+
+A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
+:::
+
 Egyre több ember nem a találati listát olvassa, hanem egy generatív kereső vagy asszisztens összefoglalóját. Ezzel a szervezet üzenete egy újabb közvetítőn halad át, amely válogat, összefoglal – és tévedhet. A generatív keresőoptimalizálás (GEO) kutatása szerint a tartalom szerkezete és forrásolása befolyásolja, hogy a generatív válaszok mennyire támaszkodnak rá. A gyakorlatban egy szervezet „gépi tükörképét” veszed fel.
 
 ## Az alkalmazás
