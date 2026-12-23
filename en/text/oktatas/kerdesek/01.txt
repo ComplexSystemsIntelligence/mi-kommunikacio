@@ -1,0 +1,329 @@
+# Chapter 1 – AI-mediated communication
+@ sec-aimc-fogalom
+E: What is AI-mediated communication (AI-MC) according to Hancock and colleagues?
++ Interpersonal communication in which an intelligent agent modifies, augments or generates messages on behalf of a communicator.
+- Any conversation with a chatbot, regardless of whom the machine represents.
+- The exchange of data between machines in a communication network.
+- The sum total of social media algorithms.
+= The key to the definition is that the communication takes place between people, and the machine intervenes on behalf of one of them, for that person's goals.
+
+E: Which situation falls within AI-mediated communication?
++ The university's chatbot answers an applicant's question on behalf of the university.
+- Someone chats with a general-purpose chatbot for fun.
+- A student checks their homework with a calculator.
+- A researcher runs a simulation on their laptop.
+= Here the chatbot represents an institutional communicator, so this is mediated communication; mere conversation between a person and a machine is not.
+
+I+: According to Hancock, Naaman and Levy, the established theories of computer-mediated communication (CMC) need to be rethought, because they assumed that the channel does not write into the message.
+= If the machine writes into the message, the starting assumption of the theories of impression formation, trust and relationship building no longer holds.
+
+I-: The concept of AI-mediated communication applies only to assistants that write entire messages, not to spelling checkers or suggested replies.
+= The concept also covers modifying and augmenting: spelling checkers and suggested replies also intervene on behalf of the sender.
+
+P: Match each role of the machine with its typical activity.
+~ editor :: corrects, shortens or translates a message that has already been written
+~ co-author :: continues sentences during writing and offers variants
+~ filter and summariser :: ranks, recommends and summarises on the recipient's side
+~ actor :: answers the audience on its own on behalf of an organisation
+= The four roles in the handbook appear at different points in the chain and do not exclude one another.
+
+E: What role is the machine playing when a generative search engine summarises an article from a university website in two sentences?
++ filter and summariser
+- co-author
+- editor
+- actor
+= The sender's message does not change, but the recipient sees only the shortened version selected by the machine.
+
+E: In which role does the sender no longer write individual messages but instead set rules, tone and limits?
++ actor
+- editor
+- co-author
+- filter
+= As an actor the machine engages with the audience on its own (chatbot, agent), while the sender defines the framework.
+
+T: Which statements about the machine's four roles are true?
++ Several roles may appear at once along the path of a single message.
++ In the co-author role part of the line of argument may come from the machine's suggestions.
+- In the filter role the machine always changes the sender's original text.
+- In the editor role the machine determines the content.
+= The roles do not exclude one another; as a filter the machine does not rewrite the original text but determines what the recipient sees and how condensed it is.
+
+E: What does the Shannon–Weaver model, which served communication studies as a starting point for decades, emphasise?
++ That the path of a message is not the same as the message: it travels through an encoder, a channel and a decoder, and noise can distort it.
+- That communication is always a two-way dialogue.
+- That the medium itself is the message.
+- That the audience actively interprets and recreates the message.
+= The model, built for engineering purposes, makes the elements of the message's path visible; with AI mediation this path becomes more complex.
+
+I+: According to theories of impression formation, a carefully written personal letter also signals that the sender cares, and this signal may weaken if the recipient believes that a machine wrote it.
+= A message also says something about the sender; suspicion of machine involvement weakens that signal.
+
+E: At how many points did a machine intervene in the handbook's “journey of a university news story” (writing the story, channel versions, generative search engine, chatbot)?
++ at four points
+- at one point
+- at two points
+- at six points
+= Writing the text, producing the channel versions, the search engine's summary and the chatbot's answer are four points of intervention.
+
+@ sec-aimc-bizonyitekok
+E: What did the experiment by Hohenstein and colleagues show about the social effects of suggested replies?
++ The suggestions made the language more positive and improved the relationship, but anyone suspected of using machine suggestions was judged more negatively.
+- Suggested replies worsened the quality of conversations in every respect.
+- Participants could tell exactly who had used a machine suggestion.
+- The suggestions had no measurable effect on language use.
+= The result cuts both ways: the machine nudges towards a more positive tone, but suspicion in itself harms the judgement.
+
+I+: In the experiment by Hohenstein and colleagues, the more negative judgement appeared regardless of whether the suspected partner had actually used a machine suggestion.
+= The audience reacts not to actual AI use but to what it assumes about it.
+
+I-: According to the Hohenstein experiment, the machine is neutral: it does not shift language use in either direction.
+= Suggested replies increased the share of positive emotion words, so the machine did shift the language.
+
+E: What do Jakesch and colleagues call latent persuasion?
++ The effect whereby, under the influence of a biased writing-assistant model, the viewpoint favoured by the model appears in users' texts and later in their opinions too.
+- The covert placement of targeted political advertisements.
+- The insertion of subliminal messages into advertisements.
+- The encryption of the training data of language models.
+= The effect works not through open argument but unnoticed, through the writing itself.
+
+E: What practical lesson does the handbook draw from latent persuasion for a communication professional?
++ The essential claims should be put down before the model is involved.
+- Writing-assistant models should only be used for texts in English.
+- The model's suggestions should always be accepted unchanged.
+- Latent persuasion occurs only on political topics, so it does not affect organisational communication.
+= Since a writing-assistant model can also influence the line of argument, it is worth fixing your own position first.
+
+E: What did Noy and Zhang's preregistered experiment find among professionals using a language model?
++ On average they finished in about 40% less time, and independent evaluators rated their work as better.
+- The work became faster, but its quality deteriorated considerably.
+- There was no difference in either time or quality.
+- Only the performance of the most experienced participants improved.
+= In the experiment quality was rated 18% higher, and the differences in performance between participants narrowed.
+
+E: For whom was the effect greatest in the customer-service study by Brynjolfsson, Li and Raymond?
++ for novice and less skilled staff
+- for the most experienced staff
+- for managers
+- the effect was the same in every group
+= The AI assistant increased the number of issues resolved per hour by 14% on average, but barely measurably among the most experienced.
+
+T: Why should the results of productivity experiments be treated with caution when it comes to communication work as a whole?
++ The experiments measured short, well-defined writing tasks.
++ They did not examine long-term effects, such as the homogenisation of the organisation's voice.
++ Much of communication work is relationship building and taking responsibility, which the machine can at most support.
+- The experiments examined only machine translation.
+= Time savings are worth measuring on your own workflow, including checking and approval.
+
+I+: According to the handbook, the main question for a head of communications is not whether the work is faster with AI, but what may be lost along the way.
+= A speed-up usually happens; the question is whether voice, credibility and professional knowledge are preserved.
+
+E: Which is a common mistake concerning productivity results mentioned in the handbook?
++ Projecting experimental results (“40% faster”) onto communication work as a whole.
+- Ignoring experimental results altogether.
+- Reporting only the quality results.
+- Repeating the experiments in your own organisation.
+= Time savings should be measured over the whole cycle of your own workflow (writing, checking, approval).
+
+I-: According to the handbook, labelling AI use is solely a legal obligation and plays no part in building trust.
+= Because of the effect of suspicion, labelling can also be a means of building trust.
+
+@ sec-aimc-kozonseg
+E: What did the Reuters Institute's 2025 Digital News Report ask about for the first time?
++ Whether people use AI chatbots to follow the news.
+- How many journalists use AI in their work.
+- How much time people spend on social media.
+- Which language model is the most popular.
+= The report is based on almost a hundred thousand respondents in 48 markets.
+
+E: According to the Reuters Institute's 2025 data, what proportion of respondents used an AI chatbot weekly to follow the news?
++ about 7%
+- about 30%
+- about 50%
+- more than 70%
+= The proportion was small, but considerably higher among the under-25s.
+
+I+: According to the Reuters Institute survey, most of the audience is sceptical about the use of AI in news production and is more willing to accept solutions in which a human is also involved.
+= In the eyes of the audience, human involvement is a condition of credibility.
+
+E: What does the handbook mean by the “machine reader”?
++ The search engine, summariser or assistant that processes and passes on the organisation's message before the human reader does.
+- A screen reader for blind and partially sighted people.
+- Software that translates messages by machine.
+- The organisation's internal document management system.
+= The audience increasingly encounters messages through a machine, so the machine reader also becomes a target audience.
+
+E: What is the main lesson of the Sourdough House case (how do people hear about us?)?
++ A generative assistant can also recommend a business, and the owner does not know what the machine says about it, or why.
+- Social media advertisements are completely ineffective for a small business.
+- Regular customers come only on the strength of recommendations.
+- The online shop's sales are independent of communication.
+= This gives rise to the question of Chapter 3: how to find out and influence what generative search engines say about us.
+
+I-: According to the Reuters Institute's 2025 data, most people already get their news weekly from an AI chatbot.
+= In 2025 weekly use was still confined to a small proportion of respondents (about 7%).
+
+@ sec-aimc-trendek
+T: Which of these are among the trends listed in the handbook?
++ Mediation deepens: the machine is more and more a filter and an actor.
++ Multimodality becomes general.
++ Text becomes homogenised.
++ Trust gains in value.
+- Regulation drops off the agenda.
+= The fifth trend is precisely that regulation arrives: the transparency obligations of the EU AI Act apply from August 2026.
+
+E: What did the study by Kobak and colleagues of a large corpus of scientific texts show?
++ The frequency of certain “machine-like” style words jumped suddenly after language models spread.
+- The average length of scientific texts was halved.
+- The use of language models pushed back the English language.
+- Citations of scientific papers increased because of language models.
+= The result is one sign of the homogenisation of written language.
+
+E: From when do the EU AI Act transparency obligations that matter most for communication apply?
++ from August 2026
+- from January 2024
+- from 2030
+- no date has been set yet
+= The transparency rules that apply from August 2026 are detailed in Chapter 14 and Appendix C.
+
+I+: According to the handbook, as producing content becomes cheaper, what cannot be mass-produced becomes ever more valuable: a credible source, a verified fact, a human face.
+= This is the essence of the “trust gains in value” trend.
+
+I-: According to the handbook, the machine is increasingly being pushed back into the editor role in the communication chain.
+= Quite the opposite: the machine is moving from the roles of editor and co-author increasingly into those of filter and actor.
+
+E: According to the handbook, what is the first step in analysing AI-mediated communication?
++ Mapping the chain: where a machine writes, modifies, filters or passes on the message.
+- Choosing the cheapest language model.
+- Labelling every message as made with AI.
+- Banning the use of machine tools.
+= The six steps of the method: chain, machine points, genre and stakes, gains and losses, labelling, person responsible.
+
+E: What is the last step in analysing AI mediation according to the handbook's summary of the method?
++ Recording who is responsible: who answers for the message if the machine makes a mistake.
+- Deleting the traces of machine involvement.
+- Translating the message into English.
+- Measuring the reach of the message.
+= For every machine intervention the question of responsibility remains a human decision.
+
+@ sec-aimc-tortenet
+E: What caused the scandal over Vanderbilt University's letter of condolence in 2023?
++ A footnote left in by mistake revealed that the text had been drafted by ChatGPT.
+- The letter gave wrong information about the victims.
+- The letter was sent too late, weeks after the event.
+- The letter contained a political statement.
+= The content was formulaic but not wrong; recognising its machine origin destroyed the signal of care that is the essence of a condolence.
+
+E: Which tool was the first mass-scale attempt to have an algorithm suggest replies to emails?
++ Google's Smart Reply feature (2015)
+- ChatGPT (2022)
+- Generative search summaries (2024)
+- Agents (2025)
+= Smart Reply offered three short suggested replies; according to its developers it assisted with about a tenth of mobile replies.
+
+@ sec-aimc-casa
+E: What does the machine heuristic (Sundar) state?
++ People tend to regard the machine as more objective and more trustworthy than a human.
+- People always recognise text written by a machine.
+- Machines are more accurate than any human expert.
+- A machine source always reduces trust.
+= The ingrained assumption cuts both ways: it can raise credibility in genres that call for objectivity and weaken it in genres that call for care.
+
+I+: According to the CASA paradigm, people apply the rules of social behaviour to computers too, while denying that they regard them as human.
+= Nass and Moon called this a mindless social response.
+
+@ sec-aimc-beavatkozas
+P: Match each degree of intervention with its example.
+~ correction :: spelling and grammar checking
+~ suggestion :: sentence completion while typing
+~ generation :: a complete letter from a short instruction
+~ independent action :: a chatbot that replies without approval
+= The machine's influence on the content grows with each degree.
+
+E: Why is the “generation” degree the riskiest according to the chapter?
++ Because the machine is now writing the content, while the recipient typically assumes a human text.
+- Because at this degree the machine is legally responsible for the message.
+- Because the technology is most expensive here.
+- Because the use of machine tools is prohibited at this degree.
+= Visibility is lowest here: if the machine origin comes out, the more personal the genre, the greater the loss of trust.
+
+@ sec-aimc-bizalom
+E: What did Jakesch and colleagues call the replicant effect?
++ In a mixed environment, an author labelled or suspected as a machine is trusted less.
+- People always consider machine text more credible.
+- Over time chatbots take on human characteristics.
+- Profiles written by a machine bring more bookings.
+= When every profile was written by a machine, trust did not fall; the effect appears in the mixed, transitional situation.
+
+@ sec-aimc-jeloles
+E: What is the main lesson of Altay and Gilardi's experiment on the “AI-generated” label?
++ The label also lowers the believability of headlines that are true and written by people, because people assume full automation behind it.
+- The label lowers only the believability of false news.
+- The label has no measurable effect.
+- The label increases willingness to share.
+= The effect is three times smaller than that of a “false” label, but measurable; it is therefore worth stating the proportion of machine and human work as well.
+
+@ sec-aimc-felelosseg
+E: What does it mean that the machine is a “moral crumple zone”?
++ When things fail, participants shift part of the responsibility onto the machine and blame each other less.
+- The machine absorbs faulty data before they reach the recipient.
+- The machine automatically apologises to the user.
+- The machine can be held legally liable for the mistake.
+= According to Hohenstein and Jung's experiment, the machine absorbs the force of the impact; according to the Moffatt case, the organisation is nevertheless still responsible for its machine.
+
+@ sec-aimc-szerzoseg
+I-: According to Draxler and colleagues, people who write a text with a language model feel it is their own and openly declare the machine's involvement.
+= Quite the opposite: they do not feel it is their own, yet they sign it as authors and do not mention the machine (AI ghostwriter effect).
+
+@ sec-aimc-kreativitas
+E: What did Doshi and Hauser's experiment on short stories written with machine ideas show?
++ Individually they became more creative, but they were more similar to one another.
+- They became worse in every respect.
+- Only the texts of professional writers improved.
+- No difference could be detected.
+= The individual is better off, while the community produces a narrower range of novelty: this is a social dilemma.
+
+@ sec-aimc-termelekenyseg
+E: What happened in the experiment by Dell'Acqua and colleagues on the task that lay outside the model's capabilities?
++ Those using the model reached the correct solution 19 percentage points less often.
+- Those using the model finished twice as fast, without errors.
+- There was no difference between the groups.
+- Those using the model refused the task.
+= This is the jagged frontier of the technology: what is more, the wrong answers were more convincing and better written.
+
+E: How many consultants took part in the “jagged frontier” experiment conducted with the Boston Consulting Group?
++ 758
+- 58
+- 5000
+- 12000
+= On tasks inside the frontier they completed 12.2% more tasks, worked 25.1% faster and produced about 40% higher quality.
+
+@ sec-aimc-kozonseg
+E: According to the Reuters Institute's 2026 report, what proportion of respondents use an AI chatbot weekly to follow the news?
++ 10%
+- 1%
+- 34%
+- 51%
+= Within a year it rose from 7% to 10%, and to 16% among the under-35s; only 1% regard it as their main source of news.
+
+@ sec-aimc-modszer
+E: For which genre does the chapter's genre map call for human writing and commitment, with a manager's approval?
++ crisis statement, apology
+- subject line variants for a newsletter
+- a social media post about an event
+- the dates in a programme booklet
+= Both the emotional stakes and the factual risk are high there.
+
+@ sec-aimc-jogyakorlat
+E: What is the central idea of the Associated Press guidelines of 2023?
++ Every output of a machine tool must be treated as unverified source material.
+- Machine text may be published without editing if it is labelled.
+- Staff may not try out the tools in any form.
+- Photographs may be retouched with machine tools.
+= The approach extends the profession's established culture of verification to the machine.
+
+E: What is the main lesson of the Klarna case according to the chapter?
++ Simple, repetitive questions and complex, emotionally charged situations call for different solutions, and there must always be a route to a human.
+- The AI assistant failed completely, so it was shut down.
+- Automation is always cheaper and of better quality.
+- Customers did not notice that they were talking to a machine.
+= The machine assistant stayed, but the company began hiring people again, because cost had been too dominant a consideration.

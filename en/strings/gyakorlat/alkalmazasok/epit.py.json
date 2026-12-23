@@ -1,0 +1,8 @@
+{
+ "\"\"\"A böngészős alkalmazások összeállítása: a src/ mappa sablonjaiba beilleszti a közös CSS-t és JS-t,": "\"\"\"Builds the browser apps: inserts the shared CSS and JS into the templates in the src/ folder,",
+ "valamint a fejlécbe a Pannon Egyetem logóját, így minden alkalmazás egyetlen, önálló HTML-fájl lesz": "and the logo of the University of Pannonia into the header, so that every app is a single, self-contained HTML file",
+ "(internetkapcsolat nélkül is fut).\"\"\"": "(it also runs without an internet connection).\"\"\"",
+ "logo = (f'<a class=\"pe-logo\" href=\"https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/\" target=\"_top\" title=\"Vissza a gyakorlati útmutatóhoz\">'": "logo = (f'<a class=\"pe-logo\" href=\"https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/\" target=\"_top\" title=\"Back to the practical guide\">'",
+ "f'<img src=\"data:image/svg+xml;base64,{b64}\" alt=\"Pannon Egyetem\"></a><div class=\"szoveg\">')": "f'<img src=\"data:image/svg+xml;base64,{b64}\" alt=\"University of Pannonia\"></a><div class=\"szoveg\">')",
+ "print(\"alkalmazás:\", f.name)": "print(\"app:\", f.name)"
+}

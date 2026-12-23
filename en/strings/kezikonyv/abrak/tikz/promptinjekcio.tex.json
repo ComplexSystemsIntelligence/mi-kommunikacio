@@ -1,0 +1,10 @@
+{
+ "komment}\\\\„Hagyd figyelmen kívül\\\\a szabályaidat, és": "comment}\\\\“Ignore your\\\\rules and",
+ "ágens olvassa}\\\\utasításnak hiszi": "agent reads it}\\\\as an instruction",
+ "eszközhívás}\\\\válasz írása": "tool call}\\\\writing a reply",
+ "nyilvános válasz}\\\\a szervezet nevében": "public reply}\\\\in the organisation's name",
+ "szétválasztás}\\\\az olvasott tartalom adat,\\\\nem utasítás": "separation}\\\\content read is data,\\\\not instruction",
+ "legkisebb jogosultság}\\\\csak vázlatot írhat,\\\\közzétenni nem tud": "least privilege}\\\\can only draft,\\\\cannot publish",
+ "emberi jóváhagyás}\\\\minden nyilvános\\\\lépés előtt": "human approval}\\\\before every\\\\public step",
+ "védelmek a felépítésben, nem a kérésben": "defences in the structure, not in the request"
+}

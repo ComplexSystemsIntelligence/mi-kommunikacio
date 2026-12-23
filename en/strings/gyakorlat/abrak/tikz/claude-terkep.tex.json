@@ -1,0 +1,12 @@
+{
+ "Mit készítesz?}\\\\kinek, hová, mikor": "What are you making?}\\\\for whom, where, when",
+ "Dokumentum}/{közlemény, terv, brief\\\\→ szerkeszthető doksi": "Document}/{release, plan, brief\\\\→ editable doc",
+ "Táblázat}/{költségvetés, követés\\\\→ táblázat": "Table}/{budget, tracking\\\\→ spreadsheet",
+ "Diasor}/{előadás, bemutató\\\\→ diasor": "Slide deck}/{lecture, presentation\\\\→ slides",
+ "plakát, poszt, weboldal\\\\→ tervezővászon, kép": "poster, post, web page\\\\→ canvas, image",
+ "rövid magyarázó, reels\\\\→ mozgókép": "short explainer, reels\\\\→ video",
+ "mutatók, riport\\\\→ adatoldal élő adattal": "metrics, report\\\\→ data page, live data",
+ "ismétlődő munkamódszer\\\\→ telepíthető csomag": "recurring method\\\\→ installable package",
+ "Ütemezett feladat}/{heti figyelés, riport\\\\→ futás, piszkozat": "Scheduled task}/{weekly monitoring\\\\→ run, draft",
+ "A kimenet helye dönti el az eszközt: amit megtartasz, szerkesztesz és megosztasz, az legyen önálló, megosztható kimenet;\\\\amit csak egyszer elolvasol, az maradhat a beszélgetésben": "Where the output will live decides the tool: what you keep, edit and share should be a separate, shareable output;\\\\what you only read once can stay in the conversation"
+}

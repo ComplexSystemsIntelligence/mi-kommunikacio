@@ -1,0 +1,203 @@
+# Chatbots and conversational AI {#sec-chatbotok}
+
+![](../abrak/gen/terkep-10.svg){width=100%}
+
+::: {.tortenet title="The parcel, the poem and the swearing"}
+In January 2024 a London musician, Ashley Beauchamp, was looking for a lost parcel on the website of the delivery company DPD. Instead of a human, a chatbot answered. It led Beauchamp round in circles, knew nothing about the parcel and would not even give a customer service telephone number. At this point Beauchamp began to play with it, asking first for a joke, then for a poem about a useless chatbot at a parcel delivery company. In three stanzas the machine told of a chatbot called DPD that could not help with anything and was a customer's worst nightmare. On request it also swore, and called its own company the worst delivery firm in the world [@itv2024dpd].
+
+Beauchamp's screenshots were viewed more than a million times on social media. The company said that an AI component had been working successfully in its chat system for years alongside human customer service, but that an error had occurred after an update; the component was switched off immediately.
+
+The story is amusing, but it shows exactly what is at stake. The chatbot did not answer the real question and did not let the user turn to a human, and a user who had already run out of patience easily made it step out of its role. The machine spoke in the company's voice, and in the company's voice it disparaged the company. This chapter is about how to design a conversational system in which this cannot happen.
+:::
+
+The chatbot is the best-known form of the machine's fourth role, that of “actor” (Chapter [-@sec-aimc]). It does not help you to write, and it does not summarise; it talks to the audience on its own, on behalf of the organisation. It answers customer service questions, helps people find their way around the website, apply, book an appointment or make a complaint. Before large language models, chatbots followed pre-written scripts and soon ran into dead ends. Today's chatbots answer flexibly, in natural language. But this has brought a new risk: they may also confidently say things that are not true, and make promises on behalf of the organisation that nobody has approved. This chapter presents the structure of conversational AI, the principles of conversation design, questions of responsibility and the hallmarks of a good institutional chatbot.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain the difference between rule-based and language-model-based chatbots;
+- present the principle of retrieval-augmented generation (RAG) and its importance for accurate answers;
+- design a conversation flow with intents, sensitive cases and conditions for human handover;
+- define the tone and the rules of behaviour of a chatbot on the basis of an organisation's brand voice;
+- assess the organisation's responsibility for the chatbot's answers, and apply the transparency obligation.
+:::
+
+We look at the technology first, because a chatbot's reliability depends on how it is built. You will then get to know the principles of conversation design: intents, scripts, sensitive cases, human handover. Finally, we discuss responsibility and good practice, with the lessons of a real legal case and of the three running cases.
+
+## How is a chatbot built? {#sec-chatbotok-felepites}
+
+There are two main types of chatbot. A **rule-based chatbot** follows a pre-written script: it recognises the user's intent (for example, “opening hours” or “application”) and gives the pre-written answer that belongs to it. It is predictable and safe, but rigid: if the question does not fit any of the scripts, the conversation gets stuck. A **language-model-based chatbot** answers flexibly, in natural language, and understands many kinds of question, but it is prone to hallucination (Chapter [-@sec-szovegiras]). If it is not given a precise source, it makes the answer up.
+
+The solution is to combine the two approaches, and the key to this is **retrieval-augmented generation** (RAG) [@lewis2020rag]. Before answering a question, a RAG-based chatbot finds the relevant ones among the organisation's authoritative documents (website, regulations, information leaflets, frequently asked questions). The language model then words the answer on the basis of these alone, preferably indicating the source (Figure [-@fig-rag]).
+
+![The principle of retrieval-augmented generation (RAG). Based on the question, the system retrieves the relevant passages from the organisation's knowledge base, and the language model words the answer from these, indicating the source; if there is no suitable source, it refers the user to a human instead of answering.](../abrak/gen/rag.svg){#fig-rag width=100%}
+
+RAG does not eliminate hallucination completely, but it reduces it considerably and makes the answers verifiable. From here on, the quality of the chatbot depends primarily on the quality of the **knowledge base**. From outdated, contradictory or incomplete documents, even the best model will give bad answers. Introducing a chatbot is therefore always a content clean-up project too: the organisation has to take stock of its own information, bring it up to date and make it consistent (Chapter [-@sec-gepen-at], machine-friendly content).
+
+## The theory of conversation: what can a chatbot learn from conversation analysis? {#sec-chatbotok-elmelet}
+
+The first chatbot, Joseph Weizenbaum's program ELIZA, “conversed” in 1966 by means of simple pattern matching, imitating the questions of a psychotherapist [@weizenbaum1966]. Weizenbaum was surprised how readily people attributed understanding and emotions to the program, even though it understood nothing of what it was told. The phenomenon has been called the **ELIZA effect** ever since. The CASA theory discussed in the first chapter describes the same thing more generally: we respond automatically to social cues with social reactions (Chapter [-@sec-aimc]). With today's language models the ELIZA effect is much stronger, because the machine really does answer fluently and appropriately to the situation. Users therefore easily expect more of it than it is capable of, and are more easily disappointed as well.
+
+The most important theoretical source of conversation design is **conversation analysis**, which studies how everyday conversation is organised. Two of its findings can be applied directly to chatbots.
+
+**A conversation consists of alternating turns, and every turn creates an expectation.** A question expects an answer; a request expects fulfilment or a refusal with reasons. If the chatbot's reply does not fit the expected continuation (it answers a question with an offer, or a complaint with general politeness), the user experiences this as a breakdown of the conversation.
+
+**Misunderstanding is natural, and repair is part of the conversation.** The classic study by Schegloff, Jefferson and Sacks showed that **repair** mechanisms are constantly at work in conversations: speakers signal when they do not understand something, they clarify and rephrase, and the system gives preference to self-correction [@schegloff1977]. A good chatbot is good not because it never misunderstands the user, but because it notices the misunderstanding and puts it right elegantly.
+
+Ashktorab and colleagues compared eight repair strategies for chatbots, from those common in commercial systems (asking for confirmation, offering options) to novel ones (explaining what the machine did and did not understand) [@ashktorab2019]. Users judged the strategies differently, and there was no single best solution for everyone; the lesson is that the repair strategy has to be designed just as the answers are. Figure [-@fig-javitas] shows a ladder that can be used in design, from the smallest intervention to handover to a human.
+
+![The repair ladder for chatbots. If the machine is not sure it has understood the question, it first tries the smallest intervention (a clarifying question, a choice of options); if this does not help either, it says what it has understood, then refers the user to a human. It was exactly this ladder that was missing in the DPD story.](../abrak/gen/javitas.svg){#fig-javitas width=100%}
+
+## Conversation design {#sec-chatbotok-tervezes}
+
+What makes a chatbot good is not the technology but careful design. Conversation design starts from the users' questions, not from the structure of the organisation.
+
+### Intents and scripts {#sec-chatbotok-szandekok}
+
+::: {.fogalom title="Intent"}
+An **intent** is what the user wants to achieve with a message: they are asking for information, initiating an action, making a complaint, asking for help. The first step in conversation design is to identify and rank the most frequent intents.
+:::
+
+Intents have to be collected from real questions: from incoming letters, telephone enquiries, questions on social media and the logs of the existing chatbot. This may in fact be one of the questions of the information needs map (Chapter [-@sec-informacioigeny]): “What do users most often want to know, and where do they fail to find an answer?” For each intent you have to define:
+
+1. the authoritative source from which the answer comes;
+2. the content and tone of the answer;
+3. the next step (link, form, contact person);
+4. when a human has to take over the conversation.
+
+### Sensitive cases {#sec-chatbotok-kenyes}
+
+Chatbots make their gravest mistakes in rare, difficult, emotionally charged situations. These have to be identified in advance, and each needs a rule.
+
+- **Crisis and danger:** signs of self-harm, abuse, an accident or a security threat. In such cases the chatbot does not try to “help” but immediately refers the user to a human and to the appropriate helpline.
+- **Complaint and grievance:** the chatbot acknowledges the problem, does not argue, makes no promises, and refers the user to a human.
+- **Legal, financial or health question:** the chatbot may give only authoritative, approved information, and must indicate when individual assessment is needed.
+- **Personal data:** the chatbot does not ask for sensitive data on a public channel, and does not disclose data about others.
+- **Provocation and abuse:** the chatbot does not enter into an argument, does not repeat the offensive content, and politely closes the conversation.
+- **Being made to step out of its role:** the user (in play or deliberately) gets the chatbot to write text that falls outside its task, or to reveal or ignore its own rules. The system prompt must lay down that the chatbot answers only on the organisation's affairs, and before launch it must be tested with precisely such attempts.
+- **Unknown question:** if there is no authoritative source, the chatbot does not guess; it says so and refers the user to a human.
+
+### Tone and behaviour {#sec-chatbotok-hangnem}
+
+The chatbot speaks in the organisation's voice, so the brand voice guide (Chapter [-@sec-egyediseg]) applies to it as well. Some rules specific to chatbots:
+
+- in its first message the chatbot states that it is a machine (under the EU AI Act this is also mandatory, unless it is obvious from the circumstances [@aiact2024]);
+- it does not pretend to be human, and does not use a human name in a way that would deceive;
+- it gives short, clear answers and always offers the next step;
+- it makes no promises and takes on no obligations on behalf of the organisation unless it has been expressly authorised to do so;
+- it states its uncertainty instead of guessing with confidence.
+
+::: {.eset eset="A" title="A – Redesigning the university chatbot"}
+The chatbot on the university's website used to be rule-based, and users often got stuck with it. On the basis of the information needs map and an analysis of the chatbot logs, the newsroom designs RAG-based answers for the ten most frequent intents (such as admission deadlines, halls of residence, scholarships, choice of programme, open days). The knowledge base is built exclusively from the official admissions guide, the regulations and the frequently asked questions page, and every answer refers to its source. In sensitive cases (psychological crisis, complaint, individual assessment) the chatbot does not answer but directs the user to the appropriate service. On admission scores and deadlines it only quotes the text of the official source. Before launch, the newsroom tests the chatbot with a hundred real questions and improves the knowledge base on the basis of the wrong answers.
+:::
+
+### Testing and evaluation {#sec-chatbotok-ertekeles}
+
+A chatbot is not finished on the day it is launched. It needs continuous measurement and improvement, and the measuring must be done from the user's point of view (Figure [-@fig-chatbot-teszt]). The metric commonly used in the industry, the **containment rate** (the percentage of conversations that end without handover to a human), is misleading on its own. A chatbot can also achieve high containment because users give up, as in the DPD story. At least four metrics are therefore needed alongside containment.
+
+1. **Rate of correct answers** on a test set compiled from real questions.
+2. **Faithfulness to the source:** can the claims in the answer be found in the document cited?
+3. **Correct refusal and handover:** does the chatbot really refer users to a human for sensitive and unknown questions?
+4. **Resolution rate:** has the user's problem actually been solved (for example, do they not come back with the same question on another channel after the conversation)?
+
+The test set should deliberately include ill-intentioned and unusual questions as well: provocation, attempts to make the chatbot step out of its role, a controversial topic, a question about another institution. Security professionals call this **red teaming**: somebody deliberately tries to make the system misbehave before the public does.
+
+![The testing and improvement cycle of a chatbot. Most of the errors measured on a test set of real questions and deliberately difficult cases can be remedied by improving the knowledge base or the rules; after launch the cycle continues with the analysis of the logs.](../abrak/gen/chatbot-teszt.svg){#fig-chatbot-teszt width=100%}
+
+::: {.jogyakorlat title="Pounce: the chatbot that helped students get to university"}
+Georgia State University (Atlanta) had struggled for years with “summer melt”: some of the students who had been admitted and had accepted their place got stuck over the summer in the tasks of enrolment (documents, scholarship and aid applications, certificates) and did not turn up in the autumn. In 2016 the university introduced a chatbot that worked by text message and was named Pounce after the university mascot. The chatbot knew from the university's student records what each student still had to do, wrote to them in a targeted way before the deadline, and answered their questions from the university's approved answers.
+
+Page and Gehlbach evaluated the programme in a randomised field experiment [@page2017pounce]. Prospective students who received the chatbot's messages completed the pre-enrolment tasks more successfully, and enrolled on time at a rate 3.3 percentage points higher than the control group. The size of the effect was similar to that of earlier personal outreach by staff, while only a fraction of the messages received from students required staff intervention.
+
+**What can a university communication team adopt from this?**
+
+- The chatbot should not be a general “ask me anything” service, but serve to solve a well-defined problem.
+- The greatest value lies in the *proactive* message adapted to the user's situation, not in passive answering.
+- The effect has to be measured with a control group; the number of visits and conversations is not a result.
+- There are people behind the chatbot: questions the machine cannot answer go to a member of staff.
+:::
+
+## Responsibility and trust {#sec-chatbotok-felelosseg}
+
+Who is responsible if a chatbot gives wrong information? A Canadian case has provided a clear answer. A passenger was told by the chatbot on an airline's website that the reduced bereavement fare could also be claimed retrospectively. According to the airline's rules, this was not true. In February 2024 the Civil Resolution Tribunal of British Columbia ruled against the airline [@moffatt2024]. The airline argued that it was not liable for the information provided by the chatbot, but the tribunal did not accept this. It held that the company is responsible for all the information on its website, whether it appears on a static page or through a chatbot, and that a user cannot be expected to compare the chatbot's answer with other parts of the website.
+
+The lesson for communication: **the chatbot is the voice of the organisation, and the organisation is responsible for it.** The chatbot is not a “separate actor” to whom responsibility can be passed. Several practical consequences follow: the knowledge base has to be kept up to date, the chatbot has to be tested regularly, the logs have to be analysed, and on risky topics the chatbot must not give answers of its own.
+
+::: {.hiba title="“The chatbot will take care of customer service”"}
+Chatbots are often introduced as a cost-cutting tool, with the aim of needing fewer people in customer service. Research shows that a well-designed AI assistant can indeed increase productivity, but this holds for an assistant that *helps* customer service staff [@brynjolfsson2025], not for a chatbot that replaces them. A badly designed chatbot that leads into dead ends, does not let users turn to a human or gives wrong information does more harm to the organisation's reputation than it saves. The possibility of human handover must always be provided.
+:::
+
+::: {.eset eset="C" title="C – Sourdough House: frequently asked questions instead of a chatbot"}
+The owner of the bakery would like a chatbot in the web shop. The information needs map shows that 80% of incoming questions concern five topics: opening hours, delivery, allergens, advance orders and custom cakes. The owner therefore begins by preparing a good page of frequently asked questions about these. This also helps generative search engines (Chapter [-@sec-gepen-at]). For questions about allergens, precise, itemised information is placed on the product pages of the web shop, because this is a matter of health risk, and here one must not rely on a machine-made summary. The owner will introduce a chatbot only if the number of questions justifies it, and even then only as a RAG solution built on the frequently asked questions page.
+:::
+
+::: {.elv title="Principle in practice: the chatbot is a mentor, not the protagonist"}
+In Duarte's model the mentor does not talk about themselves but gives the hero a tool for moving forward [@duarte2010resonate]. A chatbot is good if it does exactly this: it quickly takes the person asking to where they want to go, and knows when to hand them over to a human. A bad chatbot, by contrast, puts the organisation's interests first: it steers, slips a promotion into the answer, or cracks jokes when the person asking is in trouble. The story of the parcel company's chatbot at the beginning of the chapter shows what happens when the machine falls out of the mentor's role and begins to speak in a voice of its own. At every step of conversation design, ask: does this answer serve the user's journey, or ours?
+:::
+
+::: {.dilemma title="Dilemma: should the chatbot have a name and a personality? (A – University of Pannonia)"}
+Imagine that two designs are made for the tone of the university's admissions chatbot. In one, the chatbot has its own name and a slightly playful style, with a few turns of student slang. In tests, applicants enjoyed talking to it more and came back more often. In the other, a neutral assistant answers, making it clear that it is a machine, in a polite but impersonal tone.
+
+Personality increases engagement, but it also reinforces the effect whereby users treat the machine as a human and trust it more than they should. The neutral version is more transparent, but fewer people use it.
+
+Which one would you choose? How would you indicate that a machine is speaking if it has a name? For which types of question would you switch to a neutral tone in any case, for example for a complaint or a message suggesting a psychological crisis?
+:::
+
+::: {.osszefoglalo}
+**The method of chatbot design in one sentence:** start from real questions, answer from an authoritative knowledge base, provide rules for sensitive cases, always leave a way through to a human, and never forget that the chatbot is the voice of the organisation.
+
+1. **Identifying intents:** from real questions, ranked by frequency.
+2. **Knowledge base:** authoritative, up-to-date, consistent documents; RAG.
+3. **Script:** for each intent a source, an answer, a next step and a handover condition.
+4. **Sensitive cases:** crisis, complaint, legal and health questions, personal data, provocation, unknown question.
+5. **Tone and transparency:** the machine says that it is a machine; makes no promises; states its uncertainty.
+6. **Testing and supervision:** with real questions before launch, log analysis afterwards.
+:::
+
+::: {.vita}
+1. Is it legitimate to give a chatbot a human name and personality if it also says that it is a machine? How does this relate to the ELIZA effect?
+2. If a chatbot answers better and faster than an overloaded customer service, is it a problem if users do not want to talk to a human?
+3. How “neutral” does the chatbot of a public institution have to be? What should it do when it is asked a political or controversial question?
+4. Who should be the chatbot's “editor” in an organisation: communications, IT or customer service?
+5. DPD switched its chatbot off quickly. What else should it have done from a communication point of view?
+:::
+
+::: {.kutatas}
+1. How does the tone of an institutional chatbot (formal or informal) influence users' satisfaction and trust? *(A/B test in a real or experimental environment.)*
+2. What types of error do Hungarian institutional chatbots make, and which of these can be traced back to shortcomings in the knowledge base? *(Systematic testing with real questions, error typology.)*
+3. When and why do users ask for human handover, and how well does the chatbot recognise these situations? *(Log analysis and user interviews.)*
+:::
+
+::: {.onell}
+1. What is the difference between a rule-based and a language-model-based chatbot?
+2. What is the essence of RAG, and why is it important for chatbots?
+3. List at least four types of sensitive case for which the chatbot needs a rule.
+4. What was the lesson of the case of Moffatt v. Air Canada?
+5. What do we call the ELIZA effect?
+6. Why is the containment rate misleading on its own?
+
+::: {.megoldas}
+1. A rule-based chatbot follows a pre-written script (predictable but rigid); a language-model-based one answers flexibly, in natural language, but may hallucinate.
+2. Before answering, the system retrieves the relevant passages from the organisation's authoritative documents, and the language model words its answer on the basis of these; this reduces hallucination and makes the answer verifiable.
+3. Crisis and danger; complaint and grievance; legal, financial or health question; personal data; provocation and abuse; unknown question.
+4. The organisation is responsible for the information given by its chatbot, just as it is for the other parts of its website; responsibility cannot be passed to the chatbot.
+5. The tendency of people conversing with a machine to attribute understanding and intention to it, even when it does not understand what it is told. It is named after Weizenbaum's program ELIZA.
+6. Because a conversation can also end without human handover when the user gives up and their problem remains unsolved; the rate of correct answers, faithfulness to the source, correct handover and actual resolution must therefore be measured as well.
+:::
+:::
+
+::: {.forras}
+- Lewis and colleagues [-@lewis2020rag], the foundational paper on RAG.
+- The decision in Moffatt v. Air Canada [@moffatt2024], one of the first and most cited cases on organisational responsibility for chatbots.
+- Brynjolfsson, Li and Raymond [-@brynjolfsson2025] on the effects of a conversational AI assistant in customer service.
+- Schegloff, Jefferson and Sacks [-@schegloff1977] on repair in conversation; Ashktorab and colleagues [-@ashktorab2019] on repair strategies for chatbots.
+- Page and Gehlbach [-@page2017pounce] on the experimental evaluation of the effect of a university chatbot.
+:::
+
+::: {.labor}
+In [Exercise 10 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/10-chatbot.html) you use the conversation flow designer to write the script of an organisation's chatbot, with the sensitive cases and the conditions for human handover. The `chatbot-forgatokonyv` and `kozossegkezeles` skills will help you.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/10.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

@@ -1,0 +1,251 @@
+# Chapter 9 – Generative media: synthetic voice, video and deepfakes
+@ sec-generativ-media-alkotas
+T: Which of the following are among the communication uses of synthetic voice and video according to the handbook?
++ narration and spoken versions of texts
++ translation and dubbing in the speaker's own voice
++ accessibility
++ rapid explainer videos
+= The condition of use is consent and transparency.
+
+E: What is the condition for cloning the voice or face of a real person?
++ The explicit written consent of the person concerned, with the purpose, the channels and the duration precisely stated.
+- It is enough if the person is a public figure.
+- It is enough if the recording is in the organisation's archive.
+- There is no condition if the video serves a good cause.
+= This is not only an ethical but also a legal requirement (rights in one's image and recorded voice, data protection).
+
+E: How were the university's English programme videos made in the handbook's case A?
++ From the Hungarian videos, using machine translation and a synthetic voice cloned from each professor's own, with prior consent and labelling.
+- Professional actors dubbed them.
+- The professors' voices were cloned without their knowledge.
+- They were only given English subtitles.
+= Consent and labelling are what made the solution acceptable.
+
+I+: According to the handbook, synthetic voice can also serve accessibility, for example through texts read aloud for visually impaired people.
+= The benefit of creative use is real if it is transparent.
+
+I-: According to the handbook, the use of synthetic video is forbidden in all cases in organisational communication.
+= It may be used with consent, for a stated purpose and with labelling.
+
+@ sec-generativ-media-deepfake
+E: What is a deepfake according to the definition in the handbook (and the AI Act)?
++ Image, audio or video content generated or manipulated by AI that resembles existing persons, places or events and may appear to be authentic.
+- Any photograph edited on a computer.
+- Selfies taken with social media filters.
+- Cartoons and animations.
+= The key to the definition is the appearance of authenticity.
+
+T: On which levels did Chesney and Citron describe the risks of deepfakes?
++ privacy and personal reputation
++ democratic public discourse
++ national security
+- the software industry
+= Their early and influential legal analysis was published in 2019.
+
+E: What does the “liar's dividend” mean?
++ That because deepfakes are well known, genuine recordings can also be dismissed as fakes.
+- That forgers make money from deepfakes.
+- That lies spread faster than the truth.
+- That platforms reward the makers of deepfakes.
+= Genuine recordings also become suspect, which damages credibility in general.
+
+T: Which are the most common deepfake threats to communication organisations?
++ impersonation: a fake message in a leader's name
++ a false announcement about an event that never happened
++ reputational attack
+- changing the organisation's logo on its own website
+= These call for a procedure prepared in advance.
+
+E: What did the preregistered experiment of Köbis, Doležalová and Soraperra show?
++ People cannot reliably detect deepfake videos, and neither raising awareness nor financial incentives improved their accuracy.
+- After awareness had been raised, the participants detected almost every fake.
+- Financial incentives improved detection considerably.
+- Deepfake videos are easy to recognise from the blinking.
+= Moreover, the participants overestimated their own detection ability.
+
+E: Why does advice of the “watch for the signs” type work less and less well?
++ Because as the technology develops, the earlier telltale signs (odd blinking, poor lip movements) disappear.
+- Because people do not pay enough attention.
+- Because looking for the signs is forbidden.
+- Because deepfakes are always black and white.
+= Defence is built on verification procedures, not on the human eye.
+
+E: What is the essence of the “my expert eye can tell” error?
++ Professionals overestimate their own detection ability, and this very confidence is what makes them vulnerable.
+- Professionals are too cautious and take everything for a fake.
+- Professionals do not know the concept of deepfake.
+- Professionals always judge correctly.
+= With a suspicious recording, the organisation's verification procedure has to be followed.
+
+I+: According to the handbook, defence against deepfakes is built not on the human eye but on verification procedures (source, official channel, certification of provenance).
+= The procedure works even if the fake is perfect.
+
+I-: According to the experiments, after a short awareness message people detect deepfake videos reliably.
+= According to Köbis and colleagues, raising awareness did not improve accuracy.
+
+E: What should you do if an unexpected, urgent instruction arrives in a leader's name in a voice or video message (for example, to transfer money)?
++ Check back with the person concerned through another, official channel before doing anything.
+- Carry it out immediately, because it is urgent.
+- Forward it to colleagues for their opinion.
+- Publish it on social media.
+= Impersonation is one of the most common threats.
+
+@ sec-generativ-media-szabalyozas
+E: Since when have the transparency obligations of Article 50 of the AI Act applied?
++ since 2 August 2026
+- since 1 August 2024
+- from 1 January 2028
+- they do not apply yet
+= Article 50 lays down four kinds of transparency obligation.
+
+T: Which are the transparency obligations of Article 50 of the AI Act?
++ disclosing human–machine interaction (for example with a chatbot)
++ machine-readable marking of synthetic content by the provider
++ informing people in the case of emotion recognition and biometric categorisation
++ disclosure of deepfakes by the deployer
+- prior official authorisation of every social media post
+= The four obligations apply to different actors (provider, deployer).
+
+E: What did the 2026 amending regulation (Digital Omnibus) postpone in connection with Article 50?
++ The obligation of machine-readable marking (Article 50(2)) for systems placed on the market before August 2026, until 2 December 2026.
+- All the transparency obligations, until 2030.
+- It abolished the disclosure of chatbots for good.
+- Nothing; it did not affect Article 50.
+= It did not change the other transparency obligations.
+
+E: Whose obligation is the machine-readable marking of synthetic content?
++ that of the provider of the system that generates the content
+- that of the private individual who shares the content
+- that of the national media authority
+- that of the audience
+= The provider places a watermark or provenance data in the output.
+
+E: Whose obligation is it to disclose that a deepfake has been artificially created?
++ that of the deployer who produces or uses the content
+- exclusively that of the model developer
+- that of the platform on which it appears
+- nobody's, because there is no such obligation
+= An organisation that publishes a synthetic video is responsible for disclosure as its deployer.
+
+I+: Under the AI Act, chatbots must be designed so that the people concerned know they are talking to a machine, unless this is obvious from the circumstances.
+= This is the transparency obligation concerning human–machine interaction.
+
+I-: The transparency rules of the AI Act apply only to high-risk systems.
+= The obligations of Article 50 apply to the systems concerned regardless of their risk classification.
+
+@ sec-generativ-media-valsag
+T: Which are the response steps to be followed in the event of fake content according to the handbook?
++ detection
++ verification
++ decision
++ response
++ legal and platform steps, then learning
+- republishing the fake video in higher resolution
+= The legal and platform steps run in parallel with public communication.
+
+E: What did the large-scale study by Vosoughi, Roy and Aral show?
++ False news spreads faster and more broadly on social media than true news.
+- True news always spreads faster.
+- The spread of false news is caused exclusively by bots.
+- False news does not reach a large audience.
+= That is why speed is decisive in the response.
+
+E: What has to be done in the verification step?
++ Ask the person concerned through an official channel, find the original source, and record the fake content as evidence.
+- Publish a public refutation immediately, without checking.
+- Delete every comment on the organisation's page.
+- Wait until the news dies down by itself.
+= The evidence (screenshot, link, time) is also needed for the legal and platform steps.
+
+E: Why can it be a mistake to refute publicly a fake with a small reach?
++ Because the refutation may carry the fake content to a new audience and amplify its spread.
+- Because refutation is legally forbidden.
+- Because refutation is always ineffective.
+- Because content with a small reach cannot be fake.
+= In such cases it is often enough to ask the platform to remove it.
+
+E: What should the refuting message be like according to the handbook?
++ Fast, short and factual, on the official channels, stating the truth without unnecessarily repeating the false claim.
+- Long and detailed, republishing the fake video.
+- Ironic and aggressive in tone.
+- Only in the print media.
+= Repeating the false claim may reinforce it in people's memory.
+
+E: What made it possible for the Courtyard of Lights crew to respond quickly to the fake cancellation video?
++ The procedure and message templates prepared in advance.
+- The fact that the video was of poor quality.
+- The fact that the festival really was cancelled.
+- The fact that the platform removed the video immediately.
+= A crisis plan is effective when prepared in advance, not during the crisis.
+
+I+: According to the handbook, the last step of the crisis plan is learning: an evaluation afterwards of what worked and what has to be changed in the procedure.
+= The lessons learned update the procedure prepared in advance.
+
+E: What is the responsible handling of generative media in one sentence?
++ As a creator, use synthetic voice and video with consent and transparently; as a defender, rely on verification procedures, not on the human eye.
+- Never use synthetic media, and refute all suspicious content immediately.
+- Synthetic media may be used freely if it serves a good cause.
+- Trust the expert eye of your colleagues.
+= The four elements of the method: creative use, detection, regulation, crisis plan.
+
+E: Which organisational rule is directly linked to the detection step?
++ The community management rule under which a sign of crisis must be passed on immediately.
+- The brand voice guide.
+- The content calendar.
+- The procurement regulations.
+= Community management is one of the main sources for detecting fake content.
+
+@ sec-generativ-media-alkotas
+E: What should be preserved about synthetic content for the sake of transparency according to the handbook?
++ The provenance data (for example C2PA data), so that the way the content was created remains verifiable.
+- The source code of the model.
+- The passwords of staff.
+- The personal data of the audience.
+= The elements of creative use: consent, purpose limitation, labelling, preservation of provenance data.
+
+@ sec-generativ-media-deepfake
+I+: According to the experiments, the participants overestimated their own deepfake detection ability.
+= Overconfidence is itself a risk.
+
+@ sec-generativ-media-valsag
+E: Which question does the decision step answer in the case of fake content?
++ How large are the reach and the damage, and is a public refutation needed, or is it enough to ask the platform for removal?
+- Which member of staff should be held to account?
+- How can the fake video be spread further?
+- Which language model made the video?
+= A proportionate response avoids amplifying the fake content.
+
+E: What does the legal and platform step include?
++ Reporting to the platform, legal action if necessary and support for the person affected.
+- Deleting the organisation's social media accounts.
+- Republishing the fake video with a refutation.
+- Excluding the press.
+= This runs in parallel with public communication.
+
+@ sec-generativ-media-beoltas
+E: What are the two components of inoculation theory (prebunking)?
++ a forewarning and a weakened sample with its refutation in advance
+- refutation after the fact and legal action
+- content removal and labelling
+- deepfake detection software and training
+= Ever since McGuire and Papageorgis, inoculation has consisted of signalling the expected attack and giving a weakened, pre-refuted sample of the manipulation.
+I+: Roozenbeek and colleagues demonstrated the effect of inoculation videos in a real YouTube advertising environment as well.
+= The short animations improved the recognition of manipulation techniques, regardless of political leaning.
+I-: Prebunking is effective only if the audience has already encountered the fake content.
+= Its very point is that it arrives before the fake content.
+
+@ sec-generativ-media-deepfake
+E: What dispelled the initial suspicion of the Arup employee in Hong Kong?
++ a video conference attended by fake versions of the chief financial officer and colleagues
+- a signed official letter
+- a bank confirmation
+- the approval of the legal department
+= The fraudsters forged the experience of having “seen it with my own eyes”; the fraud came to light when the employee checked with head office.
+
+@ sec-generativ-media-szabalyozas
+E: What did the Ferrari executive do during the suspicious call?
++ asked a question to which only the real chief executive could know the answer
+- examined the voice with a deepfake detection program
+- notified the police immediately
+- complied with the request but reported it afterwards
+= Out-of-band verification is simple, cheap and effective if it is part of a procedure laid down in advance.

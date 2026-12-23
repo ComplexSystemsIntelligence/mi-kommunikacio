@@ -1,0 +1,98 @@
+# Preserving your own voice: voice comparison and brand voice guide {#sec-l-hang}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- compare a text written by a human with a machine text (or one written with machine help) on the basis of simple, measurable features of style;
+- recognise the typical, homogenising turns of phrase of large language models in texts;
+- write a short, usable brand voice guide for an organisation of your choice, with example pairs and an avoid list;
+- build the guide into a prompt as samples (*few-shot*) and check its effect.
+:::
+
+**Background:** [Chapter 2](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html) of the handbook (homogenisation and the preservation of distinctiveness).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** C – Sourdough House · **Channel:** Instagram, newsletter\
+**Deliverable:** a voice comparison between machine and human posts, the bakery's message set\
+**Roles:** client liaison, channel manager · **Skill:** `hangorzo`, `uzenetkeszlet`\
+**International example in the handbook:** [Mailchimp's voice guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+Experiments show that language models pull texts towards a common, “average” style: texts written with their help may be better, but they also become more alike. For an organisation this means that its voice, by which its audience recognises it, can wear away unnoticed. In this exercise you make this phenomenon measurable, then prepare an antidote to it.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/hangosszevet.html" title="Voice comparison" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/hangosszevet.html)
+
+The voice comparison app measures sentence length, variety of vocabulary, and the occurrence of expressions on the avoid list and of phrases typical of machine texts, and highlights them in the text. The metrics are not “AI detectors”: no tool exists today that reliably recognises machine text. Their purpose is to let you talk about differences in voice in specific terms.
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Warm-up.** Load the built-in example pair (two introductory texts for the Sourdough House bakery, case C). In which metric do the two texts differ most? Do you agree with what has been highlighted?
+2. **Your own pair.** Write an introductory text of 150–200 words about an organisation you know well (a club, a workplace, a favourite café) in your own voice, without a machine. Then ask a language model to write about the same thing at the same length. Paste both in and compare them.
+3. **Avoid list.** Collect at least ten turns of phrase that occur in the machine version but are alien to the organisation's voice (for example “not only…, but also…”, “of key importance”, “an exciting journey”). Enter them in the avoid list and see how many matches they give in the two texts.
+4. **Brand voice guide.** Write a one-page guide for the organisation: three or four voice traits (each with a “like this, but not like that” pair), vocabulary and avoid list, sentence rules, two or three example pairs (avoid – use instead), tone scale (from formal to playful, by channel).
+5. **Trial.** Give the guide and your own text as a sample to a language model, and ask for a new text on a different topic. Measure the result with the voice comparison app. Has it come closer to your own voice?
+
+The `hangorzo` skill ([skill library](../projektek/skillkonyvtar.qmd)) takes you through the same workflow: it works from a guide and a sample corpus, and gives reasons for every change it makes.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`uzenetkeszlet`.** Preserving the voice works only if it is clear what the bakery has to say. Create a message set for Sourdough House for three target groups (local regular, online shop customer, tourist dropping in), with evidence. The message set and the voice corpus together will be the channel manager's “handbook”.
+
+::: {.prompt title="Sample prompt: uzenetkeszlet"}
+Use the uzenetkeszlet skill. Brand basics: [the mission, values and products of Sourdough House, attached]. Target groups: local regular, online shop customer, tourist dropping in. Attach evidence from the attached material to every message; where there is none, mark it: [EVIDENCE MISSING]. Output: table (target group | message | pillar | evidence | source | status).
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: a text in your own voice"}
+Task: write a 150-word post for [organisation] on the topic of [topic].
+
+Voice: follow the attached brand voice guide strictly. The three texts below were written in the organisation's own voice; match their sentence length, form of address and vocabulary, but do not take over their content.
+
+[sample 1] [sample 2] [sample 3]
+
+Forbidden: expressions on the avoid list; bullet points; more than one exclamation mark.
+
+At the end, list on a separate line where you departed from the guide, and why.
+:::
+
+::: {.prompt title="Sample prompt: voice analysis"}
+Compare the two texts below for tone, sentence structure, vocabulary and form of address. Do not guess which was written by a machine; describe how the two voices differ, with specific quotations. At the end, suggest three rules for a brand voice guide that would preserve the voice of text A.
+
+A: [text] — B: [text]
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/02.html).
+:::
+
+## What to check
+
+- Was your own text really written without a machine, and are the topic and length of the two texts comparable?
+- Does the avoid list start from the organisation's voice, rather than being a general list of “AI words”?
+- Are the voice traits in the guide specific, and does each have an example?
+- Did you measure the result of the trial, rather than judging it by impression alone?
+
+::: {.onell}
+1. Why is the voice comparison app not suitable for recognising machine text?
+2. What is a voice corpus, and why do separate samples have to be collected for each channel?
+3. What does “deliberate deviation” mean in preserving the voice?
+
+::: {.megoldas}
+1. Because the measurable features of style (sentence length, vocabulary, turns of phrase) also occur in human text, while machine text can easily be steered away from them with an instruction; research shows that recognising machine text is not reliable in general. The metrics are for describing the difference in voice.
+2. A voice corpus is a collection of the organisation's characteristic texts written by people, which we give the machine as samples. Genre and tone differ from channel to channel (press release, TikTok caption, newsletter), so a single common sample would mislead the model.
+3. From time to time we choose a form, structure or voice that the machine would not suggest by itself, so that the communication does not merge into the machine average.
+:::
+:::

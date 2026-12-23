@@ -1,0 +1,44 @@
+# D5. Dashboard and report from live data {#sec-d5 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- have a dashboard made from an export or from a data source available through a connector;
+- ask for a report in which the source of every number is visible and the calculation is done in code;
+- decide who may see the numbers on the dashboard before you share it;
+- complement the machine's interpretation with a human one.
+:::
+
+[Chapter 16](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html) of the handbook and the [data science workshop](../muhely/03-riport-dashboard.qmd) showed how a reliable report and dashboard are made. This part shows how you work with them in Claude day to day.
+
+In Claude the dashboard is a separate type of output. It can be made from an uploaded file (for example, a social media export) or from live data through a connector. In the latter case the page is refreshed when it is opened. A good dashboard shows where every one of its numbers came from, so the viewer can check them. When you share it, think through who can see the numbers: within an organisation, viewers can load the data with their own access or, with explicit permission, with yours. The exact options depend on your subscription and on the organisation's settings.
+
+::: {.prompt title="A campaign dashboard from an export"}
+The attached CSV contains the social media results of [campaign] (date, channel, post, reach, interactions, clicks). Create a dashboard:
+
+- at the top, four metric cards: total reach, interaction rate, clicks, best post;
+
+with a one-sentence definition on each;
+
+- below them, a line chart over time by channel, and a bar chart comparing the channels;
+- a filter for the period.
+
+Do the calculations in code, do not estimate. Under every card, give the source (file, column).
+
+If you find incomplete or odd data, flag it in a separate box.
+
+At the end, write five sentences on what the numbers show, and two questions that the numbers do not answer.
+:::
+
+The last request is the most important. The numbers show what happened, but usually not why. The two questions that the dashboard does not answer are often the starting point for next week's work.
+
+::: {.pelda title="The weekly sales dashboard of Sourdough House (case C)"}
+Every Monday the online shop produces an export of the previous week's orders. The first time, you ask for the dashboard from this file: sales by product and by day, the orders of loyalty programme members separately, and a card with the coupons redeemed that week. From the second week a scheduled task refreshes it ([D7](d7-utemezett.qmd)). In the third week you notice that sales of the rye bread always drop on Tuesdays. The dashboard cannot say why. The colleague at the counter can: Tuesday is the head baker's day off, and less is baked. This is a question of operations, not of data analysis, and it is not up to communication to find the solution either.
+:::
+
+## What to check
+
+- Is the source and the definition given next to every number?
+- Was the calculation done in code, and did you check at least one metric by hand?
+- Do you know who can see the dashboard's data once it has been shared?
+- Is there a part of the dashboard that also shows the limits of the numbers?

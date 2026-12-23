@@ -1,0 +1,249 @@
+# Chapter 12 – Engagement, experience design and emotional AI
+@ sec-bevonas-szintek
+E: Why is the usual measure of “engagement” (number of reactions, shares, comments) misleading?
++ Because it lumps together many very different kinds of behaviour.
+- Because platforms do not publish the number of reactions.
+- Because comments are always negative.
+- Because shares cannot be counted.
+= A like and a submitted piece of creative work are engagement of quite different depth.
+
+P: Match each level of engagement with its characteristic.
+~ attention :: sees and reads the message
+~ interaction :: reacts, comments, completes a quiz
+~ participation :: shares their own content, takes part in a challenge
+~ co-creation :: creates content or an event together with the organisation
+~ community :: a lasting relationship with the organisation and with each other
+= Moving upwards, the audience's investment grows, but the number of people involved falls.
+
+E: What happens as you move up the levels of engagement?
++ The audience's role and investment grow, but the number of people involved falls.
+- The number of people involved grows and the investment falls.
+- The same number of people are involved at every level.
+- The role of the audience diminishes.
+= Deeper engagement reaches fewer but more committed people.
+
+E: What did Henry Jenkins describe with the concept of participatory culture?
++ The media environment in which the audience does not merely consume but actively creates, spreads and reinterprets content.
+- The method of measuring television audiences.
+- The decline of political participation.
+- The internal communication of organisations.
+= The audience is not a passive recipient but a participant.
+
+I+: According to the handbook, AI offers a different tool at each level of engagement.
+= Different kinds of machine support suit the levels from attention to community.
+
+I-: The highest level of engagement is always the best goal for every organisation.
+= The target level must be matched to the organisation's goal and the persona's motivation.
+
+@ sec-bevonas-mi
+E: How can AI lower the barrier to participation?
++ People who could not have done so before can also create with the help of a machine (for example their own poster, a short video, a story draft).
+- It makes participation compulsory.
+- It creates instead of the participants.
+- It pays the participants a cash reward.
+= The machine helps the participant; it does not replace the work of the organisation.
+
+E: What is gamification according to Deterding and colleagues?
++ The use of design elements known from games (points, badges, leaderboards, challenges) in non-game contexts.
+- The development of computer games for marketing purposes.
+- Entertaining staff during working hours.
+- Organising games of chance.
+= The concept became an established research term in 2011.
+
+E: What did the review by Hamari, Koivisto and Sarsa find about the effect of gamification?
++ It can be positive overall, but it depends strongly on the context and the users, and part of it may fade as the novelty wears off.
+- It has a considerable, lasting positive effect in every case.
+- It is always harmful.
+- It has no effect at all.
+= The effect is not automatic.
+
+E: What does good gamification build on according to the handbook?
++ On intrinsic motivation: curiosity, competence, community.
+- Exclusively on external rewards, such as prizes.
+- On fierce competition between participants.
+- On punishment.
+= The effect of an external reward may pass quickly.
+
+T: In which ways can AI support gamification?
++ with personalised challenges
++ with difficulty that adapts dynamically
++ with interactive stories
+- by measuring participants' emotions with cameras
+= Emotion recognition is problematic both scientifically and legally.
+
+E: What was the essence of the Courtyard of Lights campaign “Write your own festival!”?
++ With the help of a machine, visitors could write and illustrate their own perfect festival day, and the best ideas could even be realised.
+- The festival had a language model write the whole programme.
+- Visitors' emotions were measured with cameras.
+- The festival sold the participants' data.
+= This is participation and co-creation in which the machine helps the participant.
+
+I+: According to the handbook, generative AI makes interactive, conversational experiences (for example the “talking” guide of an exhibition) cheaper to produce.
+= Immersive and interactive experiences are new forms of engagement.
+
+I-: AI-supported participation needs no moderation and no rules.
+= Rules on moderation, labelling, rights and data protection have to be laid down in advance.
+
+@ sec-bevonas-erzelmi
+E: What is emotional AI (affective computing)?
++ The research and development of systems that recognise, interpret, simulate or influence human emotions.
+- The study of machines' own emotions.
+- The production of emotional advertisements.
+- Measuring staff morale by questionnaire.
+= Rosalind Picard's book of 1997 laid the foundations of the field.
+
+E: What did the comprehensive review by Barrett and colleagues conclude about emotion recognition based on facial expressions?
++ That the inner emotional state cannot be reliably inferred from facial expressions.
+- That emotions can be read from the face universally and unambiguously.
+- That a smile always signals joy.
+- That machines read faces more accurately than people do.
+= We show the same emotion with many different facial expressions, and the same expression may signal many different emotions.
+
+I+: According to Barrett and colleagues, people show the same emotion with many different facial expressions, depending on the situation, culture and the individual.
+= This refutes the assumption of universal readability.
+
+E: What can a facial expression analysis tool really measure according to the handbook?
++ How the facial muscles move, not what the person feels.
+- The person's real emotions.
+- The person's intentions.
+- The person's personality.
+= The results have to be treated with great caution.
+
+E: What does the AI Act prohibit concerning emotion recognition?
++ The use of emotion recognition AI systems in workplaces and educational institutions, with exceptions for medical or safety purposes.
+- Emotion recognition in all circumstances.
+- Only voice-based emotion recognition.
+- Nothing; emotion recognition may be used freely.
+= In other areas a transparency obligation applies to it.
+
+E: Why is it a bad idea to measure visitors' reactions at an event with cameras and emotion recognition software?
++ Because it is scientifically unfounded and legally risky, and it destroys the audience's trust.
+- Because cameras are too expensive.
+- Because visitors are always smiling.
+- Because the software works only in English.
+= You should ask people for their opinion, not read it off their faces.
+
+T: Which of the following are among the communication applications of emotional AI according to the handbook?
++ sentiment analysis of texts
++ chatbots that respond to emotion
++ facial expression and voice analysis (with great caution)
+- reading the audience's thoughts
+= Text-based sentiment analysis can be used if validated; face-based analysis is scientifically disputed.
+
+I-: Emotion recognition systems reliably measure what the audience feels while watching an advertisement.
+= According to the science, emotion cannot be reliably inferred from facial expression.
+
+@ sec-bevonas-strategia
+T: Which are the steps in planning an engagement strategy?
++ goal: which level of engagement we want to reach
++ audience: which persona it addresses and what motivates them
++ data: on the basis of what data we plan
++ rules and measurement
+- copying a competitor's campaign
+= The form and the role of AI come after the goal and the audience.
+
+E: How should the result of an engagement strategy be measured?
++ By the depth of engagement, not only its quantity (for example the proportion of returning participants, submitted works, replies within the community).
+- Exclusively by the number of likes.
+- By the size of the reach.
+- By the cost of the campaign.
+= Depth shows whether we have reached the desired level.
+
+E: What do the student ambassadors get from the newsroom in the handbook's case A?
++ A framework: short training on accurate information and the responsible use of AI, and rules.
+- Ready-made, machine-written texts that they have to publish.
+- No support at all.
+- Full editing rights on the official channels.
+= The ambassadors make their own content; credibility comes from their own voice.
+
+I+: According to the handbook, the rules of engagement include moderation, labelling of machine involvement, usage rights and data protection.
+= These have to be laid down before participation starts.
+
+E: Who may hold the usage rights to a competition picture that a participant has made with the help of a machine?
++ This has to be laid down in advance in the rules of participation, with legal review if necessary.
+- Automatically the organisation.
+- Automatically the developer of the model.
+- Nobody, so it may be used freely.
+= With machine assistance, the question of authorship and use is more complicated.
+
+E: What is the method of an engagement strategy in one sentence?
++ Define the desired level of engagement, give a framework for the audience's participation, use AI to lower the barrier to entry, and measure the depth of engagement, not only its quantity.
+- Collect as many likes as possible.
+- Measure the audience's emotions with cameras.
+- Let AI replace the audience's participation.
+= The method: level, persona and motivation, form and the role of AI, rules, caution with emotional AI, measurement.
+
+E: What has to be done if minors take part in a participatory campaign?
++ Parental consent has to be obtained, and particular care taken over data protection.
+- Minors may not take part in any campaign.
+- They should be treated in the same way as adults.
+- The consent of the school is enough.
+= The handling of minors' images and personal data is subject to stricter rules.
+
+I-: According to the handbook, in planning engagement the AI tool should be chosen first, and a goal then sought for it.
+= The strategy begins with the goal and the audience; the tool and the role of AI come afterwards.
+
+E: Which source of motivation does participation rest on most durably according to the handbook?
++ intrinsic motivation (self-expression, community, learning, recognition)
+- exclusively cash rewards
+- compulsion
+- excluding competitors
+= The effect of an external reward may pass quickly.
+
+E: Which level of engagement does completing an online quiz belong to?
++ interaction
+- attention
+- co-creation
+- community
+= Interaction is a one-off reaction that takes little effort.
+
+E: Which level of engagement is it when visitors put together a programme jointly with the organisation?
++ co-creation
+- attention
+- interaction
+- participation
+= In co-creation the audience creates something together with the organisation.
+
+@ sec-bevonas-mi
+I+: According to Hamari and colleagues, part of the effect of gamification may fade as the novelty wears off.
+= That is why a lasting effect must be built on intrinsic motivation.
+
+@ sec-bevonas-erzelmi
+E: Who laid the foundations of the field of affective computing with a book in 1997?
++ Rosalind Picard
+- Henry Jenkins
+- Lisa Feldman Barrett
+- Sebastian Deterding
+= Numerous applications have appeared since Picard's book.
+
+@ sec-bevonas-szintek
+E: Which rungs of Arnstein's ladder of participation make up “tokenism”?
++ informing, consultation, placation
+- manipulation and “therapy”
+- partnership, delegated power, citizen control
+- consultation and partnership
+= On these rungs the participants are given a hearing but have no real influence on the decision.
+I+: The Boaty McBoatface affair shows that before engaging people it must be made clear what the audience really decides.
+= The NERC struck a compromise: the ship got Attenborough's name, and a submarine got the joke name.
+
+@ sec-bevonas-jatekositas
+E: According to self-determination theory, which three basic needs feed lasting intrinsic motivation?
++ autonomy, competence, relatedness
+- points, badges, leaderboard
+- attention, interaction, participation
+- reward, punishment, competition
+= According to Ryan and Deci, external rewards help only if they serve these; experienced as control, they may weaken intrinsic motivation.
+I-: Points and badges by themselves guarantee lasting engagement.
+= The effect may weaken as the novelty wears off; intrinsic motivation springs from the three basic needs.
+
+@ sec-bevonas-reszvetel
+E: What was the innovation of Rijksstudio?
++ It offered high-resolution images of the museum's collection free of charge for unrestricted use, and encouraged the audience to create.
+- It launched a paid virtual guided tour.
+- It measured visitors' reactions with emotion recognition.
+- The public could vote on the themes of exhibitions.
+= Co-creation worked as a lasting opportunity, not as a one-off campaign.
+
+@ sec-bevonas-barrett
+I+: In 2021 HireVue announced that it had removed the analysis of facial movements from its job interview assessment.
+= According to the company, the visual analysis added little and was not worth the concern it caused.

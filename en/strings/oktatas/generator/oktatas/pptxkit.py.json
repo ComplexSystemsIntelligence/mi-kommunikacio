@@ -1,0 +1,21 @@
+{
+ "A diák a sablon valódi mesteréhez és elrendezéseihez kapcsolódnak; minden elem natív,\nszerkeszthető PowerPoint-alakzat (szövegdoboz, alakzat, táblázat, kép, OMML-képlet).": "The slides use the real master and layouts of the template; every element is a native,\neditable PowerPoint shape (text box, shape, table, picture, OMML formula). The layout names\n(\"1_Címdia\", \"2_Cím és tartalom\") are those of the Hungarian template file and must stay as they are.",
+ "\"\"\"Alacsony szintű segédfüggvények a Pannon Egyetem ferdevonalas PowerPoint-sablonjához.": "\"\"\"Low-level helpers for the slanted-line PowerPoint template of the University of Pannonia.",
+ "# ------------------------------------------------------------------ bemutató": "# ------------------------------------------------------------------ presentation",
+ "# a sablon mintadiáinak eltávolítása (a mester és az elrendezések maradnak)": "# remove the sample slides of the template (the master and the layouts stay)",
+ "\"\"\"Új dia a sablon elrendezésével. A tartalmi elrendezés üres törzshelyőrzőjét eltávolítjuk,": "\"\"\"New slide with a layout of the template. The empty body placeholder of the content layout is",
+ "mert a tartalmat pontosan elhelyezett natív alakzatok hordozzák; a cím helyőrző marad.\"\"\"": "removed, because the content is carried by precisely placed native shapes; the title placeholder stays.\"\"\"",
+ "if layout == \"Csak cím\":": "if layout == \"Title only\":                 # alias of the content layout",
+ "\"\"\"Élőláb és diaszám a sablon saját helyőrzőiből (mezőkóddal).\"\"\"": "\"\"\"Footer and slide number from the template's own placeholders (with field code).\"\"\"",
+ "# ------------------------------------------------------------------ szöveg": "# ------------------------------------------------------------------ text",
+ "\"\"\"forras.runs kimenete -> lapos (szöveg, stílus) lista; a képleteket indexes szakaszokra bontja.\"\"\"": "\"\"\"Output of source.runs -> flat (text, style) list; formulas are split into runs with sub/superscripts.\"\"\"",
+ "# egymás utáni azonos stílusok összevonása, ismétlődő szóközök": "# merge consecutive runs of the same style, repeated spaces",
+ "\"\"\"PIL-betűkészlet 100 pt-on a szövegszélesség méréséhez (None, ha nem található).\"\"\"": "\"\"\"PIL font at 100 pt for measuring text width (None if not found).\"\"\"",
+ "\"\"\"A bekezdés sorainak száma valódi betűmetrikával, szóhatáros tördeléssel; None, ha nincs betűkészlet.\"\"\"": "\"\"\"Number of lines of a paragraph with real font metrics and word wrapping; None if there is no font.\"\"\"",
+ "\"\"\"Becsült szövegmagasság (hüvelyk). A sortávolság a bekezdesek() 1,08-os értékével, LibreOffice-ban mérve 1,29 em.\"\"\"": "\"\"\"Estimated text height (inches). Line spacing with the 1.08 value of bekezdesek(), measured in LibreOffice as 1.29 em.\"\"\"",
+ "\"\"\"A legnagyobb betűméret (pt), amellyel a bekezdések elférnek; None, ha a legkisebbel sem.\"\"\"": "\"\"\"The largest font size (pt) at which the paragraphs fit; None if they do not fit even at the smallest.\"\"\"",
+ "\"\"\"Kép arányosan (contain) a dobozba; sosem vág.\"\"\"": "\"\"\"Picture scaled proportionally (contain) into the box; never crops.\"\"\"",
+ "# oszlopszélesség a tartalom hosszával arányosan": "# column widths proportional to the content length",
+ "# minimális szélesség: a leghosszabb szó (legfeljebb 18 karakter) ne törjön szét": "# minimum width: the longest word (at most 18 characters) must not be broken",
+ "\"\"\"Bekezdések egyenletes elosztása a lehető legkevesebb diára (mindegyik elfér legalább cel_pt méretben).\"\"\"": "\"\"\"Distribute paragraphs evenly over as few slides as possible (each fits at cel_pt or larger).\"\"\""
+}

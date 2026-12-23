@@ -1,0 +1,77 @@
+# Introduction {.unnumbered}
+
+This practical guide is the [companion](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/) to the handbook *AI in Communication*. The handbook shows how artificial intelligence is transforming communication, and which scientific findings, principles and rules are worth following when you work with it. The guide lets you try all this with your own hands, on tasks of realistic scale, with no previous knowledge of programming.
+
+The sixteen exercises follow the chapters of the handbook, and the same three characters accompany you throughout. For the **University of Pannonia** (case A, based solely on public information) you follow the path of a news item to a generative search engine, redesign its chatbot, and get a glimpse of the work of its media newsroom. For the fictional **Courtyard of Lights Festival** (case B) you design a poster and a programme recommender, prepare the festival for a fake video, and work out whether there will be enough tickets. With the fictional **Sourdough House** (case C) you recover the lost voice of a family bakery, find out what machines say about it, and take it through a complete campaign. You do the exercises as assignments of an imaginary **practice newsroom** that works for all three organisations: with roles, a weekly rhythm and the organisations' real set of channels, and in which each of the twenty-nine exercise skills of the skill library has its turn ([the practice newsroom](szerkesztoseg.qmd)). Alongside the exercises, your work is supported by the seven guides of the Claude in practice part, a data science workshop, four further guides, a skill library, a project bank, an idea bank, an open case study and the description of the capstone project (Figure [-@fig-attekintes]).
+
+![The structure of the guide. The exercises follow the seven parts of the handbook; the Claude in practice part, the guides and the skills can be used for every exercise, while the workshop goes deeper into the exercises on measurement and personalisation; every route leads to the projects and the capstone project.](abrak/gen/labor-attekintes.svg){#fig-attekintes width=100%}
+
+## What does the guide offer? {.unnumbered}
+
+**Browser apps.** Each of the sixteen exercises comes with a self-contained app that runs without installation: mediation chain analyser, voice comparison, visibility log, information needs map, maturity self-assessment, persona card, visual comparison, prompt builder, deepfake log, dialogue flow planner, recommender system simulator, engagement plan sheet, delegation map, EU AI Act classifier, sentiment analyser and KPI calculator. The apps are embedded in the pages and can also be opened in a new tab. They work without an internet connection, send no data anywhere, and keep your work in the browser's local storage (if the browser allows this). The results can be downloaded as CSV or Markdown files.
+
+**Data science workshop.** Four Colab notebooks present the same tasks by two routes: with a controlled model running in code, and with a prompt given to a language model. The workshop also shows how you can have an analysis, a dashboard and a report made from a prompt, and how to check the numbers.
+
+**Guides.** Setting up the working environment (C1), making small apps with vibe coding (C2), taking a marketing campaign from start to finish (C3) and the prompt library (C4).
+
+**Claude in practice.** Seven short guides on how a document, table, slide deck, poster, short film, dashboard, skill and scheduled task are actually made in an AI assistant, with worked examples and sample prompts.
+
+**Skill library.** Thirty-five installable skills, including samples made for the University of Pannonia media newsroom and generalised versions of methods that have proved themselves in everyday work.
+
+**Sample prompts.** Every exercise provides sample prompts. The prompts always ask the model to work from sources, to mark its uncertainties, and not to invent data or references.
+
+## Learning outcomes {.unnumbered}
+
+After working through the guide you will be able to
+
+- map the path of a message and name where, and in what role, the machine shapes it;
+- make your own voice and that of your organisation measurable, and preserve them against homogenisation by machines;
+- explore the information needs and the AI maturity of an organisation, and derive well-founded next steps from them;
+- build personas from data with sources, and keep machine pre-testing separate from real audience research;
+- design text, images, chatbots and participatory elements with AI, checking facts, voice, legal issues and authenticity;
+- plan the oversight of machine steps, and audit an AI application from an ethical and legal point of view;
+- analyse texts, design measurement systems and experiments, and check analyses made from prompts;
+- make small tools with no previous knowledge of programming, and share the team's knowledge in skills and a prompt library.
+
+| Exercise | Handbook | App | Skill | Main competence |
+|:--|:--|:--|:--|:--|
+| [1. Mediation chain](laborok/01-kozvetitesi-lanc.qmd) | 1, 3 | mediation chain analyser | `mi-kozvetites-elemzes` | recognising the machine's roles |
+| [2. Preserving the voice](laborok/02-hangorzes.qmd) | 2 | voice comparison | `hangorzo` | own voice and brand voice |
+| [3. GEO visibility](laborok/03-geo-lathatosag.qmd) | 3 | visibility log | `geo-lathatosag` | machine readability |
+| [4. Information needs](laborok/04-informacioigeny.qmd) | 4 | information needs map | `informacioigeny-terkep` | data work that starts from a question |
+| [5. AI maturity](laborok/05-mi-erettseg.qmd) | 5 | maturity self-assessment | `mi-erettseg-diagnozis` | organisational diagnosis |
+| [6. Personas](laborok/06-perszonak.qmd) | 6 | persona card | `perszona-karbantartas`, `perszona-proba` | audience model from data |
+| [7. Visual AI](laborok/07-vizualis.qmd) | 7 | visual comparison | `vizualis-kritika`, `arculat-ellenorzes` | critical evaluation of machine-made pictures |
+| [8. Prompt building](laborok/08-promptepites.qmd) | 3, 8 | prompt builder | `prompt-epito`, `csatornara-szabas` | human–machine writing |
+| [9. Deepfakes](laborok/09-deepfake.qmd) | 9 | deepfake log | `szintetikus-media-jeloles` | verification and crisis management |
+| [10. Chatbot](laborok/10-chatbot.qmd) | 10 | dialogue flow planner | `chatbot-forgatokonyv`, `kozossegkezeles` | dialogue design |
+| [11. Recommender system](laborok/11-ajanlorendszer.qmd) | 11 | recommender simulator | – | personalisation and horizons |
+| [12. Engagement](laborok/12-bevonas.qmd) | 12 | engagement plan sheet | `bevonodasi-terv` | designing participation |
+| [13. Agents](laborok/13-agensek.qmd) | 13 | delegation map | `agens-atadasi-terv` | oversight and delegation |
+| [14. Ethics audit](laborok/14-etikai-audit.qmd) | 14 | EU AI Act classifier | `etikai-audit` | compliance and ethics |
+| [15. Media coverage](laborok/15-sajtovisszhang.qmd) | 15 | sentiment analyser | `sajtovisszhang-elemzes` | text analysis and validation |
+| [16. KPIs and A/B test](laborok/16-kpi-ab-teszt.qmd) | 16 | KPI calculator | `kampanyriport`, `ketheti-riport` | measurement and experiment |
+
+: Overview of the exercises {#tbl-gyakorlatok tbl-colwidths="[22,10,22,24,22]"}
+
+## How should you work with large language models? {.unnumbered}
+
+In the exercises language models are thinking partners, drafters and checkers. Five rules help to keep the work your own.
+
+1. **Think first.** Write down the main point, the facts and your own ideas, and only then ask the machine for help. Experiments show that a co-writing model can shift our opinions too.
+2. **Give it material and rules.** Role, task, audience, background material, sample, form; and ask the model to mark uncertainty and not to invent anything.
+3. **Check everything.** Facts against the source, numbers in code or a spreadsheet, voice against the guide, legal statements with a professional.
+4. **Document the machine's role.** Which tool you used for what, with what prompt, and what you checked.
+5. **Take care with data.** Personal and confidential data may go only into an approved, institutional environment.
+
+::: {.prompt title="General framework prompt"}
+You are helping with a communication task. The organisation: [description]. The task: [task]. The audience: [who it is for]. The material: [facts, samples]. My work so far: [own draft]. Please work only from the material provided; if something is missing, flag it with a line beginning “MISSING:”; mark uncertain statements with (?); do not invent references or numbers. At the end, list the factual statements and their sources.
+:::
+
+## About the data {.unnumbered}
+
+The examples concerning the University of Pannonia are based on public information. The Courtyard of Lights Festival and Sourdough House are fictional organisations; the numbers, comments and exports about them are synthetic data made for teaching purposes, which we generate with a fixed random seed so that the results can be reproduced. You can also work with your own data in the exercises: in that case, remove personal data first.
+
+## Technical information {.unnumbered}
+
+The apps run in modern browsers (Chrome, Firefox, Edge, Safari), on phones too. You need a Google account to open the notebooks; the free version of Colab is sufficient for all the calculations. The notebooks are stored in the repository with their output, so they can be read without running them. The exercises can be done with any general-purpose AI assistant; the examples also show the Claude interface, because the skills were made for it. The source of the guide, the apps, the notebooks and the skills are available in the [GitHub repository](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio); the text may be used under the CC BY-NC-SA 4.0 licence, the code under the MIT licence.

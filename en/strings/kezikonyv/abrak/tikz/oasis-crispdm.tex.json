@@ -1,0 +1,10 @@
+{
+ "c/.style={rounded corners=3pt, line width=1pt, draw=peZold, fill=peZoldH, minimum height=12mm, text width=25mm, align=center, font=\\footnotesize}]": "c/.style={rounded corners=3pt, line width=1pt, draw=peZold, fill=peZoldH, minimum height=12mm, text width=21mm, align=center, font=\\footnotesize}]",
+ "-- a kampány": "– the campaign",
+ "Célok}\\\\SMART},1/{\\textbf{Közönség és}\\\\\\textbf{belátás}},2/{\\textbf{Stratégia}\\\\\\textbf{és ötletek}},3/{\\textbf{Megvalósítás}},4/{\\textbf{Értékelés}\\\\output, reakció,\\\\eredmény": "Objectives}\\\\SMART},1/{\\textbf{Audience}\\\\\\textbf{insight}},2/{\\textbf{Strategy}\\\\\\textbf{and ideas}},3/{\\textbf{Implementation}},4/{\\textbf{Evaluation}\\\\output, outtake,\\\\outcome",
+ "tanulságok a következő kampányba": "lessons for the next campaign",
+ "-- az adatelemzés": "– the data analysis",
+ "helyzet\\\\megértése},1/{adatok\\\\megértése},2/{előkészítés},3/{modellezés},4/{értékelés},5/{bevezetés": "business\\\\understanding},1/{data\\\\understanding},2/{preparation},3/{modelling},4/{evaluation},5/{deployment",
+ "a cél adja\\\\a kérdést": "objective sets\\\\the question",
+ "right, font=\\scriptsize, text=peKiemel!85!black, align=left]{mérés\\\\adatprojektként": "below right=1pt, font=\\scriptsize, text=peKiemel!85!black, align=left]{measurement as\\\\a data project"
+}

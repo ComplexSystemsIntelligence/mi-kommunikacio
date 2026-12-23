@@ -1,0 +1,9 @@
+{
+ "kommunikációs\\\\kérdés és szövegek": "communication\\\\question, texts",
+ "kontrollált modell}\\\\lexikon, finomhangolt huBERT,\\\\LDA; notebookban futtatva": "controlled model}\\\\lexicon, fine-tuned huBERT,\\\\LDA; run in a notebook",
+ "promptolt nyelvi modell}\\\\feladat, kategóriák és\\\\minták szavakban": "prompted language model}\\\\task, categories and\\\\examples in words",
+ "validálás}\\\\ugyanazon a kézzel\\\\kódolt mintán": "validation}\\\\on the same\\\\hand-coded sample",
+ "döntés: melyikre\\\\építünk, mire": "decision: which one\\\\to use, for what",
+ "megismételhető, auditálható,\\\\olcsó nagy adaton, helyben futtatható": "repeatable, auditable,\\\\cheap on large data, runs locally",
+ "rugalmas, gyors, kevés címkézett adat,\\\\indoklást is ad": "flexible, fast, little labelled data,\\\\gives reasons too"
+}

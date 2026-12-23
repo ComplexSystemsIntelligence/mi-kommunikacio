@@ -1,0 +1,9 @@
+{
+ "alacsony,2/közepes,3/magas": "low,2/medium,3/high",
+ "gépi önállóság": "machine autonomy",
+ "információgyűjtés}/3.6/peZold/{megjelenések\\\\begyűjtése": "acquisition}/3.6/peZold/{collecting\\\\coverage",
+ "elemzés}/2.4/peKiemel/{osztályozás, összefoglaló\\\\— ember ellenőrzi": "analysis}/2.4/peKiemel/{sorting, summaries\\\\— human checks",
+ "döntés}/1.0/peKek/{mit emelünk ki?\\\\— ember": "decision}/1.0/peKek/{what to highlight?\\\\— human",
+ "végrehajtás}/0.6/pePiros/{elküldés, közzététel\\\\— ember hagyja jóvá": "action}/0.6/pePiros/{sending, publishing\\\\— human approves",
+ "heti sajtószemle": "weekly press review"
+}

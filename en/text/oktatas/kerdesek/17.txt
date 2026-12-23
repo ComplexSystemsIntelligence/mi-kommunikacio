@@ -1,0 +1,248 @@
+# Chapter 17 – The communicator in 2030
+@ sec-jovo-keret
+E: Around which question are the chapters of the book arranged?
++ How can communication remain human, credible and effective once a machine has entered the chain?
+- Which is the best language model?
+- How can the communication team be cut?
+- How can one gain the most followers?
+= The answer consists of four layers.
+
+T: Which are the layers of the book's summarising framework?
++ understanding
++ asking
++ creating and engaging
++ deciding responsibly and measuring
+- copying competitors
+= Understanding and asking lay the foundation for creating and engaging.
+
+E: To which layer do the four roles of the machine, homogenisation and the machine reader belong?
++ understanding
+- asking
+- creating and engaging
+- measuring
+= This is the content of Part I of the book.
+
+E: To which layer do information need, maturity and audience belong?
++ asking
+- understanding
+- creating and engaging
+- deciding responsibly
+= The question comes before the tool.
+
+I+: According to the handbook, new questions arise from measurement and learning, so the framework is circular.
+= The results of text analysis, KPIs and experiments lead back to asking.
+
+I-: In the framework of the book, creating and engaging come before asking.
+= Asking lays the foundation for creating and engaging.
+
+@ sec-jovo-feszultsegek
+T: Which are the lasting tensions described in the handbook?
++ efficiency and credibility
++ individual improvement and collective impoverishment
++ personalisation and the shared public sphere
++ automation and responsibility
++ speed and regulation
+- cheapness and expensiveness
+= These are not resolved; organisations have to find the balance again and again.
+
+E: On which research does the “efficiency and credibility” tension rest?
++ On the productivity experiments (Noy and Zhang; Brynjolfsson et al.) and the experiment on the effect of suspicion (Hohenstein et al.).
+- Exclusively on regulatory texts.
+- On the methodology of sentiment analysis.
+- On the technical description of recommender systems.
+= The machine speeds things up, but the audience receives machine communication with suspicion.
+
+E: To which tension do the findings of Doshi and Hauser and of Agarwal and colleagues belong?
++ individual improvement and collective impoverishment
+- automation and responsibility
+- speed and regulation
+- personalisation and the shared public sphere
+= The machine makes individual texts better but the totality more uniform.
+
+E: To which tension is the Moffatt case linked?
++ automation and responsibility
+- efficiency and credibility
+- individual improvement and collective impoverishment
+- speed and regulation
+= Agents can take over more and more tasks, but responsibility remains with the organisation.
+
+E: To which tension is the persuasion experiment of Salvi and colleagues linked?
++ personalisation and the shared public sphere
+- automation and responsibility
+- individual improvement and collective impoverishment
+- speed and regulation
+= Finely personalised, persuasive machine argument affects the shared public sphere too.
+
+I+: According to the handbook, technology changes faster than regulation and organisational practice.
+= This is the “speed and regulation” tension.
+
+I-: According to the handbook, the tensions listed will be resolved for good within a few years.
+= The tensions are lasting; a balance has to be found in them continually.
+
+@ sec-jovo-szerep
+T: Towards which roles is the communicator's work shifting according to the handbook?
++ owner of the questions
++ guardian of the voice
++ gatekeeper of the facts
++ designer of the system
+- substitute for machines in every routine task
+= Part of content production passes to the machine.
+
+E: What does it mean that the communicator is the “gatekeeper of the facts”?
++ They check what comes out of the machine before it reaches the audience.
+- They guard the entrance to the organisation's building.
+- They decide which news may appear in the press.
+- They store the organisation's data.
+= Fact-checking gains in value as content production becomes cheaper.
+
+E: What does it mean that the communicator is the “guardian of the voice”?
++ They are responsible for the organisation speaking in a distinctive, credible voice.
+- They are the organisation's official announcer.
+- They make the sound recordings.
+- They manage the organisation's music rights.
+= The voice-keeping method of Chapter 2 provides a tool for this.
+
+E: What does it mean that the communicator is the “designer of the system”?
++ They design the workflow in which human and machine work together, including the oversight.
+- They program the language models.
+- They buy the computers.
+- They design the organisation's logo.
+= Designing skills, agents and approval points.
+
+E: In which meta-skill can the communicator's new roles be summed up according to the handbook?
++ In the ability to approach communication problems in a data-driven, critical and responsible way.
+- In quickly mastering the latest tools.
+- In knowledge of programming languages.
+- In recognising machine-written text.
+= Tools become obsolete in a few years; the way of thinking remains.
+
+I+: According to the handbook, the communicator's role does not disappear but is transformed.
+= The work shifts towards asking, the voice, the facts and the system.
+
+E: How does the handbook imagine the university newsroom in five years' time?
++ Some routine tasks are carried out by agents with human approval, and staff spend more time on people, stories and quality.
+- The newsroom is entirely replaced by machines.
+- The newsroom gives up using AI.
+- The newsroom only prepares reports.
+= The time freed can be spent on the parts of the work that cannot be mass-produced by machine.
+
+I-: According to the handbook, the most important competence is knowing how to operate one particular tool.
+= Tools quickly become obsolete; the meta-skill is a data-driven, critical and responsible approach.
+
+@ sec-jovo-zaroprojekt
+E: What is the task of the course's capstone project?
++ An AI maturity diagnosis and a data-driven communication strategy for a real organisation.
+- Programming a language model.
+- A literature review for a thesis.
+- Shooting a commercial.
+= The project integrates the methods of the book into a single task.
+
+T: Which are the compulsory elements of the capstone project?
++ an AI maturity diagnosis along the seven dimensions
++ personas and an audience model with sourced cards
++ the integrated use of at least two AI tools with a description of the oversight
++ a measurement system by KPI levels
++ an ethical risk assessment from the five points of view of the audit
+- training a new language model
+= The five elements draw together the parts of the book.
+
+E: Where are the steps, sample prompts and checking criteria of the capstone project to be found?
++ in the capstone project chapter of the Practical guide
+- in the bibliography of the handbook
+- on the organisation's website
+- in the help of the language model
+= The results of the exercises are the building blocks of the project.
+
+E: How many AI tools at least have to be used in an integrated way in the capstone project?
++ two
+- one
+- five
+- none
+= The workflow and the human oversight also have to be described.
+
+I+: The measurement system of the capstone project has to be built according to the KPI levels of Chapter 16.
+= From input to impact, with baselines and targets.
+
+E: What is the book in one sentence?
++ The machine is present at every point of communication; the communicator's task is to understand its role, to ask good questions, to create and engage together with the machine, and to do all this responsibly, measurably and in their own voice.
+- The machine takes over communication, and the communicator's task is to operate the machine.
+- The machine should be avoided in communication.
+- The essence of communication is to produce as much content as possible.
+= The five elements of the framework: understanding, asking, creating and engaging, deciding responsibly, measuring and learning.
+
+E: Which chapter's method provides the points of view for the ethical risk assessment of the capstone project?
++ the ethical audit of Chapter 14
+- the brand voice guide of Chapter 2
+- the image prompt of Chapter 7
+- the recommender system of Chapter 11
+= Data protection, bias, transparency, human oversight, legal compliance.
+
+E: Which chapter's method provides the audience model of the capstone project?
++ the persona work of Chapter 6
+- the delegation map of Chapter 13
+- the crisis plan of Chapter 9
+- the topic modelling of Chapter 15
+= Sourced persona cards, persona test, checking with real people.
+
+I-: In the capstone project it is enough to choose an invented organisation, without involving real people.
+= The project is built on a real organisation; even with an invented case, the audience research has to be done with real people.
+
+E: In what role does the communicator appear when deciding what needs to be asked and for what decision the answer is needed?
++ as owner of the questions
+- as guardian of the voice
+- as gatekeeper of the facts
+- as designer of the system
+= This is the logic of the information needs map in Chapter 4.
+
+E: To which tension is the voice-keeper workflow an answer?
++ individual improvement and collective impoverishment
+- speed and regulation
+- automation and responsibility
+- personalisation and the shared public sphere
+= Preserving one's own voice counterbalances homogenisation.
+
+@ sec-jovo-keret
+E: To which layer do oversight, ethics and regulation belong?
++ deciding responsibly
+- understanding
+- asking
+- creating and engaging
+= Responsible decision making frames creating and engaging.
+
+@ sec-jovo-feszultsegek
+E: What does the “efficiency and credibility” tension mean for an organisation?
++ The machine makes content production faster and cheaper, but the audience's trust in machine communication may be lower.
+- Efficient organisations are always credible.
+- Credibility cannot be measured, so it does not count.
+- Using the machine always increases credibility.
+= The organisation has to find a balance between the two.
+
+@ sec-jovo-szerep
+I+: According to the handbook, the time freed should be spent on the work that cannot be mass-produced: relationships, stories, quality.
+= This is in line with the trend that “trust gains in value”.
+
+@ sec-jovo-feladatok
+E: What did Bessen show about the effect of cash machines?
++ The number of bank tellers rose overall, because branches became cheaper and more of them opened; the content of the work changed.
+- The job of bank teller disappeared within a few years.
+- The machines did not change the way branches worked.
+- The number of tellers stayed the same, and so did their work.
+= The machine took over tasks, not jobs; the tellers' work shifted towards advice and looking after relationships.
+E: According to Eloundou and colleagues, for roughly what percentage of workers does a language model affect at least half of their tasks?
++ about 19%
+- about 80%
+- about 3%
+- about 50%
+= For about 80% of workers it affects at least a tenth of their tasks; the exposure of writing-based occupations is particularly high.
+I+: According to Autor, Levy and Murnane, computers mainly take over routine tasks that can be described with rules.
+= Language models partly redraw this picture, because they can also carry out some non-routine tasks of writing and analysis.
+
+@ sec-jovo-forgatokonyvek
+E: What is called a robust strategy in the scenario method?
++ a step that performs well in all four scenarios
+- a strategy tailored to the most likely scenario
+- the cheapest strategy
+- copying competitors' strategies
+= Scenarios are not forecasts; they serve to try out decisions in several possible futures.
+I-: The aim of the scenario method is to forecast the most likely future accurately.
+= According to Schoemaker, scenarios are images of the future that differ from one another yet are equally believable, not forecasts.

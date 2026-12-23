@@ -1,0 +1,51 @@
+# The three running cases {#sec-esetek}
+
+The methods of the book are linked by three cases. The first is a real institution: the description is based solely on public information and generalised working methods, and contains no internal data or confidential content. The other two are fictional organisations. Their names, data and stories were created for this book and do not refer to real people or organisations, but they model real communication situations. This appendix summarises the background of the cases and the role they play in each chapter.
+
+## A – University of Pannonia {#sec-eset-a}
+
+**Background.** The University of Pannonia is a state university based in Veszprém, in western Hungary, with several campuses (Veszprém, Nagykanizsa, Zalaegerszeg, Keszthely) and programmes in engineering, economics, information technology, the humanities and agriculture. Its communication addresses many audiences: prospective and current students, parents, staff, industrial and regional partners, the press and an international audience. The central communication work is coordinated by a media newsroom, which works together with the communicators of the faculties and campuses.
+
+**Communication challenges.** Student recruitment in a highly competitive market; strengthening regional roots and international visibility at the same time; coordinating many channels and target groups; presenting research results in plain language; developing a framework for the responsible use of AI.
+
+**In the book.** Information needs map (Chapter [-@sec-informacioigeny]), AI maturity profile (Chapter [-@sec-erettseg]), personas (Chapter [-@sec-perszonak]), visual identity and accessibility check (Chapter [-@sec-vizualis]), synthetic voice in the international videos (Chapter [-@sec-generativ-media]), chatbot (Chapter [-@sec-chatbotok]), personalised recruitment letters (Chapter [-@sec-szemelyre-szabas]), student ambassadors (Chapter [-@sec-bevonas]), scheduled agents (Chapter [-@sec-agensek]), media coverage analysis (Chapter [-@sec-szovegelemzes]), KPI system for recruitment (Chapter [-@sec-meres]). The working routine of the newsroom is presented in detail in the case study of the Practical guide.
+
+## B – Courtyard of Lights Festival (fictional) {#sec-eset-b}
+
+**Background.** A two-day summer music and arts festival in a small town in Transdanubia, in western Hungary. Several stages, events for children and families, a small experimental stage. A small permanent staff (director, communication officer, production manager) and many volunteers. The two main groups of the audience are families from the town and the surrounding area, and music fans who come from further away.
+
+**Communication challenges.** Limited budget and capacity; strong seasonality; forecasting ticket sales; visual appearance; handling visitors' questions; crises (weather, programme changes, fake content).
+
+**In the book.** Information needs (Chapter [-@sec-informacioigeny]), outdated content in generative search engines (Chapter [-@sec-gepen-at]), persona test (Chapter [-@sec-perszonak]), three routes to visual content (Chapter [-@sec-vizualis]), a fake cancellation video (Chapter [-@sec-generativ-media]), programme recommender (Chapter [-@sec-szemelyre-szabas]), participatory campaign (Chapter [-@sec-bevonas]), ethics audit (Chapter [-@sec-etika]), ticket sales forecast (Chapter [-@sec-meres]).
+
+## C – Sourdough House (fictional) {#sec-eset-c}
+
+**Background.** A family bakery with three shops and an online shop. The owner does the communication personally, and the head baker is “the voice of the bakery”. A tight marketing budget, strong local ties, a circle of regular customers.
+
+**Communication challenges.** Preserving the personal, local voice; visibility in search engines and generative assistants; handling customer reviews and complaints; increasing the turnover of the online shop; measurement with small amounts of data.
+
+**In the book.** How do they know about us (Chapter [-@sec-aimc]), losing and regaining the brand voice (Chapter [-@sec-egyediseg]), visibility in generative search engines (Chapter [-@sec-gepen-at]), is AI needed at all (Chapter [-@sec-informacioigeny]), maturity in a micro-enterprise (Chapter [-@sec-erettseg]), replying to a complaint (Chapter [-@sec-szovegiras]), frequently asked questions instead of a chatbot (Chapter [-@sec-chatbotok]), handing work over to an agent (Chapter [-@sec-agensek]), analysing reviews (Chapter [-@sec-szovegelemzes]), A/B test of a subject line (Chapter [-@sec-meres]).
+
+## The cases by chapter {#sec-esetek-tabla}
+
+| Chapter | A – University of Pannonia | B – Courtyard of Lights | C – Sourdough House |
+|:--|:--:|:--:|:--:|
+| 1. AI-mediated communication | yes | | yes |
+| 2. Distinctiveness | yes | | yes |
+| 3. Messages through machines | | yes | yes |
+| 4. Information needs | yes | yes | yes |
+| 5. AI maturity | yes | | yes |
+| 6. Personas | yes | yes | |
+| 7. Visual AI | yes | yes | |
+| 8. Writing | | | yes |
+| 9. Generative media | yes | yes | |
+| 10. Chatbots | yes | | yes |
+| 11. Personalisation | yes | yes | |
+| 12. Engagement | yes | yes | |
+| 13. Agents | yes | | yes |
+| 14. Ethics | yes | yes | |
+| 15. Text analysis | yes | | yes |
+| 16. Measurement | yes | yes | yes |
+| 17. The future | yes | | |
+
+: The running cases by chapter {#tbl-esetek}

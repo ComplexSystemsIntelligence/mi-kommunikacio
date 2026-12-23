@@ -1,0 +1,82 @@
+# D2. Document, table, slide deck {#sec-d2 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- have a press release, campaign plan or brief made as an editable document and pass it on in the right format;
+- ask for a table that the team can fill in and that does its own calculations;
+- have a figure-centred, on-brand slide deck made from finished material, with the explanation in the speaker notes;
+- have the finished work corrected with targeted requests instead of starting from scratch.
+:::
+
+The three most common office outputs are the document, the table and the slide deck. The machine produces all three in minutes, so the question is not whether it *can do it* but whether it *will be good*. A good result depends on two things: whether there is real material behind it, and whether there is a decision behind it about what you want to say.
+
+## Document
+
+The document is the basic unit of communication work: press release, background paper, campaign plan, Q&A list, internal briefing. Ask for it as an editable document. Then the machine and your colleagues can work in the same place and add comments to it, and at the end you can download it as a Word or PDF file.
+
+Three habits make it good:
+
+1. **Outline first, text second.** Ask first only for the section headings and one sentence per section. Correct this, and only then ask for the full text.
+2. **Sources from the project.** Say which file it should work from. It should take facts, figures and quotations only from there.
+3. **Targeted correction.** If something is not right, do not ask for a new version. Say what to change and in which paragraph: “make the second paragraph shorter and start it with the date”.
+
+::: {.prompt title="A press release in two steps"}
+Step 1: On the basis of the [background paper] in the project, prepare an outline for a press release
+
+on the topic of [topic]. I want only a title, a subtitle and one sentence per paragraph.
+
+The big idea: [one sentence]. Audience: the local press and the people of the region.
+
+Step 2 (after the outline has been corrected): Write the full press release as a document,
+
+in no more than 2,500 characters, following the brand voice guide. Take facts only from the background paper; if something is missing, mark it with a line beginning MISSING:. At the end include a contact block with [name, email] placeholders.
+:::
+
+## Table
+
+A table is good if other people fill it in too, and it does the calculations by itself in the meantime. A campaign budget, a list of media appearances, a content calendar or a volunteer rota is like this. Ask for it with instructions for filling it in, a sample row and formulas, not hard-coded numbers. If the table has to be carried on in Excel later, you can download it as an Excel file, but check what is left out of the download (certain interactive elements, for example).
+
+::: {.prompt title="A content calendar to fill in"}
+Create a table for the summer content calendar of the Courtyard of Lights Festival.
+
+Columns: date, channel (drop-down list: Instagram, Facebook, newsletter, website), topic, owner, status (drop-down: idea, draft, approved, published), photo needed (yes/no), notes. Include one sample row and short instructions for filling it in. A summary section should count the items per channel and per status with formulas.
+:::
+
+## Slide deck
+
+The slide deck is where we go wrong most often, because the machine happily writes six bullet points per slide. This is the worst thing you can do to an audience: they read instead of paying attention to you. A good slide deck is centred on figures. Each slide has a single statement in its title, with a figure, a photo or a number underneath, and the explanation goes into the speaker notes (Figure [-@fig-diasor-folyamat]). The arc is the same as that of a good speech: the present and the possible future alternate, and there is a call to action at the end ([Chapter 8](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html) of the handbook).
+
+![The path of a slide deck from the material to delivery. Spend most of your time on the big idea and the outline: if these are good, the machine builds the slides quickly and well.](../abrak/gen/diasor-folyamat.svg){#fig-diasor-folyamat width=100%}
+
+In Claude you can ask for the slide deck as a slide deck artifact, which can be presented in the browser, edited, and downloaded as a PowerPoint or PDF file. If your organisation works with its own PowerPoint template, ask for a PowerPoint file and attach the template. The easiest way to apply the visual identity is the `arculatos-diasor` skill: in it you record the colours, the typefaces, the use of the logo and the prohibitions once.
+
+::: {.prompt title="A figure-centred slide deck"}
+On the basis of the attached [report], create a slide deck for a 15-minute presentation to [audience].
+
+Big idea: [one sentence].
+
+Rules:
+
+- no more than 10 slides; the title of every slide is a full sentence that states the point of the slide;
+- no more than 20 words on a slide; a figure, a photo or a single large number instead of a list;
+- put the explanation in the speaker notes, 80–120 words per slide;
+- do not use icons or decorative pictograms;
+- use only the attached photos and give their source in the notes;
+- the last slide but one is the call to action, the last is a picture of the future.
+
+First write down only the slide titles and the planned visual elements; make the slides afterwards.
+:::
+
+::: {.hiba title="The machine draws a beautiful slide but does not know what is true"}
+Always compare the numbers in charts with the source. If the machine “rounds” for a chart or fills in a missing year, it looks credible on the slide. Ask for the source and the date to be written under every figure, and go through them slide by slide at the end.
+:::
+
+## What to check
+
+- Did you approve the outline of the document before the full text was written?
+- Does every fact, number and quotation come from the source provided?
+- Does the table calculate with formulas, and does it have a sample row and instructions for filling it in?
+- Are the titles of the slide deck full sentences, and is there one idea per slide?
+- Is there little text on the slides, with the explanation in the notes?
+- Does every picture and figure have a source?

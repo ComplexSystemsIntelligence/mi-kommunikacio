@@ -1,0 +1,91 @@
+# M1. Two routes to data analysis: code and prompt {#sec-m-ket-ut .unnumbered}
+
+::: {.cel}
+By the end of this workshop session you will be able to
+
+- solve a communication data analysis task by two routes: with code running in a Colab notebook and with a prompt given to a language model;
+- argue which route is appropriate when (repetition, volume of data, data protection, verifiability);
+- have an analysis, a dashboard and a report produced from a prompt in such a way that code does the calculating;
+- check the machine's result methodically before a decision is based on it.
+:::
+
+**Background:** [Chapter 15](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html#sec-szovegelemzes-ket-ut) of the handbook (controlled model or prompted analysis) and [Chapter 16](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html#sec-meres-riport) (report and dashboard from a prompt).
+
+As a communication professional you get two tools that complement each other. One is the **controlled model**: pre-written code that you can run, that always calculates in the same way, shows its steps and stays cheap even on large data. The other is the **prompted language model**: it receives the task in words, understands from a few examples what we expect, and produces an analysis, a chart or a report within minutes. The workshop presents both on the same tasks. It also shows how one finds its way into the other: a prompt can write code that we then run in the notebook, and the language model can help to turn the notebook's result into readable text.
+
+![The two routes in practice. Both routes end in the same place: the result has to be checked before a report and a decision are based on it.](../abrak/gen/ket-ut-gyak.svg){#fig-ket-ut-gyak width=100%}
+
+## Which one when?
+
+| Criterion | Controlled model (Colab) | Prompted language model |
+|:--|:--|:--|
+| Repetition | regular measurement (weekly, monthly), comparable time series | one-off, exploratory question |
+| Volume of data | thousands or tens of thousands of items, still cheap | a smaller sample, or sampling |
+| Repeatability | the same code gives the same result | may differ from run to run; the prompt and the model must be recorded |
+| Transparency | the weights and the steps can be inspected | the reasoning is text, not the actual mechanism |
+| Data protection | runs locally or in your own environment | only in an approved environment, without personal data |
+| Entry threshold | you need to read code (but the notebook guides you) | can be put into words |
+| Initial work | labelled training data needed | a few good examples are enough |
+
+: Comparison of the two routes {#tbl-ket-ut}
+
+The advantage of the controlled model, then, is **control**: we know what it does, and it will do the same tomorrow. Because language models have developed so quickly, however, the prompted route now also gives usable results, especially if we show the model a few hand-coded examples (*few-shot* prompting). According to @gilardi2023, in some text classification tasks the prompted model even outperformed crowdsourced coders, but its performance varied greatly from task to task. The same rule therefore applies on both routes: **validate**.
+
+## Analysis, dashboard and report from a prompt
+
+Most of today's chat interfaces can run code and create files (Claude's analysis tool and artifacts, ChatGPT's data analysis, Gemini in Google Sheets). This means that the language model does not calculate “in its head”: if we ask it to, it writes and runs code. This is the basis of good practice.
+
+::: {.prompt title="Sample prompt: exploratory analysis of an export"}
+I have attached a CSV file: [what is in it, meaning of the columns]. My question is: [question], because [which decision it supports].
+
+1. First describe what you see in the data (rows, period, missing values), and ask if anything is unclear.
+2. Do the calculations in code, and show me the code.
+3. Make no more than three charts that answer the question, with a one-sentence interpretation under each.
+4. At the end, list separately your assumptions and what cannot be established from the data.
+Do not invent data that is not in the file.
+:::
+
+::: {.prompt title="Sample prompt: interactive dashboard"}
+From the same data, make a one-page HTML dashboard that opens in a browser: four metric cards at the top ([metrics, with definitions]), below them a line chart over time by channel, a bar chart comparing the channels and a filter for the period. Colours: #285780 (blue), #00B0B9 (orange); the contrast between text and background should meet WCAG 2.2 level AA. The dashboard should do its calculations from the same CSV, not from hard-coded numbers.
+:::
+
+::: {.prompt title="Sample prompt: executive report"}
+On the basis of the analysis, write a one-page executive report: (1) a three-sentence summary; (2) the four most important numbers in a table, each with the previous period next to it; (3) what worked and what did not, one paragraph each; (4) two recommended steps. Take every number from the table that the code calculated; if something cannot be calculated, say so. Tone: direct, matter-of-fact, no jargon.
+:::
+
+## Seven questions for checking
+
+1. **The data:** did the model see the same data as you (number of rows, period)?
+2. **The definitions:** did it calculate the metrics the way you asked (for example a ratio of totals, not an average of ratios)?
+3. **The numbers:** recalculate at least three key figures yourself (in a spreadsheet or in the notebook).
+4. **The charts:** are the axes, units and periods correct? Has the model cut off any inconvenient data?
+5. **The interpretation:** do the statements follow from the numbers, or did the model fill them in from “general knowledge”?
+6. **The gaps:** did it point out what cannot be established?
+7. **Repeatability:** have you saved the prompt, the name of the model, the date and the code?
+
+::: {.hiba title="The trap of the beautiful dashboard"}
+A machine-made dashboard is often more convincing than it is reliable: clean colours, round numbers, confident text. Visual quality does not prove that the calculation is correct. The more important the decision, the more numbers you have to check.
+:::
+
+## The notebooks of the workshop
+
+| Notebook | What it shows | Exercise |
+|:--|:--|:--|
+| [Text analysis by two routes](02-szovegelemzes-colab.qmd) | dictionary, TF-IDF + logistic regression, few-shot prompt, pre-trained language model | [15](../laborok/15-sajtovisszhang.qmd) |
+| [Campaign report and dashboard](03-riport-dashboard.qmd) | platform exports, ratios, outlier weeks, HTML dashboard | [16](../laborok/16-kpi-ab-teszt.qmd) |
+| [A/B test and forecast](04-ab-teszt-elorejelzes.qmd) | confidence interval, sample size, peeking, bootstrap band | [16](../laborok/16-kpi-ab-teszt.qmd) |
+| [Recommender system](05-ajanlorendszer-colab.qmd) | content-based and collaborative filtering, feedback loop | [11](../laborok/11-ajanlorendszer.qmd) |
+
+You do not have to install anything to open the notebooks: the Colab link opens them in your browser, and you can run them with a Google account. Every code cell starts with an explanation in plain English. If you do not program, you can still follow the analysis by running the cells in order, and in the task cells you can modify the code yourself, with the help of a language model if you like ([Guide C2](../utmutatok/c2-vibe-coding.qmd)).
+
+::: {.onell}
+1. Name two situations in which the controlled model is the better choice.
+2. Why should you ask the language model to calculate in code?
+3. What has to be recorded so that a prompted analysis can be repeated?
+
+::: {.megoldas}
+1. For example for regular, comparable measurement (monthly media coverage), for large volumes of data, and when the data must not go to an external provider.
+2. Because a language model that “calculates” by generating text can make mistakes; code calculates deterministically, and the code itself can be checked.
+3. The prompt, the name and version of the model, the date, the input data and the code that was run.
+:::
+:::

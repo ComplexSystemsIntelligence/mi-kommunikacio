@@ -1,0 +1,16 @@
+{
+ "gépre bízható,\\\\szúrópróbával": "leave it to the machine,\\\\spot-check",
+ "gépi vázlat,\\\\szigorú tényellenőrzés": "machine draft,\\\\strict fact-checking",
+ "emberi hang,\\\\a gép csak javít": "human voice,\\\\machine only corrects",
+ "ember írja és vállalja,\\\\vezetői jóváhagyással": "written and owned by a human,\\\\approved by leadership",
+ "érzelmi tét: mennyire vár a címzett személyes törődést": "emotional stakes: how much personal care the recipient expects",
+ "ténybeli kockázat: mekkora kárt okoz egy hiba": "factual risk: how much harm an error causes",
+ "hírlevél-tárgysor változatai": "newsletter subject lines",
+ "közösségi poszt rendezvényről": "social post about an event",
+ "6,5.4) {}; \\node[pcimke, right] at (p3.east) {programfüzet (dátumok, helyszínek": "4,5.4) {}; \\node[pcimke, right] at (p3.east) {programme booklet (dates, venues",
+ "8,7.2) {}; \\node[pcimke, right] at (p4.east) {chatbot jegyárakról, határidőkről": "2,7.2) {}; \\node[pcimke, right] at (p4.east) {chatbot on prices, deadlines",
+ "köszönőlevél fellépőknek": "thank-you note to performers",
+ "3.3) {}; \\node[pcimke, right] at (p6.east) {rajongói levél": "2.9) {}; \\node[pcimke, right] at (p6.east) {fan letter",
+ "részvétnyilvánítás": "condolence",
+ "válságközlemény, bocsánatkérés": "crisis statement, apology"
+}

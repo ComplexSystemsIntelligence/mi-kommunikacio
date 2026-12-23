@@ -1,0 +1,9 @@
+{
+ "megadott adat}\\\\a címzett maga közölte\\\\\\textit{pl. érdeklődési terület}\\\\\\textit{a regisztrációkor": "provided data}\\\\given by the recipient\\\\\\textit{e.g. area of interest}\\\\\\textit{at registration",
+ "megfigyelt adat}\\\\a viselkedéséből származik\\\\\\textit{pl. kattintások,}\\\\\\textit{olvasott oldalak": "observed data}\\\\comes from their behaviour\\\\\\textit{e.g. clicks,}\\\\\\textit{pages read",
+ "kikövetkeztetett adat}\\\\a gép becslése róla\\\\\\textit{pl. személyiség, élethelyzet,}\\\\\\textit{hangulat, anyagi helyzet": "inferred data}\\\\the machine's estimate of them\\\\\\textit{e.g. personality, life situation,}\\\\\\textit{mood, finances",
+ "alapállás: erre építs": "default: build on this",
+ "átláthatóan, mérsékelten": "transparently, in moderation",
+ "érzékeny jellemzőnél kerüld": "avoid for sensitive traits",
+ "növekvő kockázat: rejtettség, tévedés, sebezhetőség kihasználása": "growing risk: concealment, error, exploitation of vulnerability"
+}

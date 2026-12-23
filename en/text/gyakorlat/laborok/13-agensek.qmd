@@ -1,0 +1,74 @@
+# What should we hand over to the machine? Delegation map and oversight memo {#sec-l-agensek}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- break down a communication process into steps, and identify the repetitive tasks that can be automated;
+- place the tasks on the delegation map by risk and structure;
+- assign a level of oversight to every task (human in the loop, human on the loop, human work);
+- write an oversight memo for the introduction of an AI agent: purpose, tools, permissions, risks, logging, shutdown.
+:::
+
+**Background:** [Chapter 13](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html) of the handbook (AI agents in communication).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** The practice newsroom itself · **Channel:** internal workflow\
+**Deliverable:** a delegation plan and an oversight memo for the machine preparation of the weekly meeting\
+**Roles:** AI and skill owner, editor-in-chief · **Skill:** `agens-atadasi-terv`\
+**International example in the handbook:** [the UK government's principle: meaningful human control at the right stage](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+An agent does not only write text, it acts: it searches, saves files, drafts emails, schedules posts. The more tools it has access to, the greater its benefit, and its risk. The basic rule: the agent prepares, suggests and checks, but any irrevocable step directed at the public is approved by a human.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/atadasi-terkep.html" title="Delegation map" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/atadasi-terkep.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Process.** Choose a recurring communication process, such as the weekly media monitoring, putting together the monthly newsletter, the report after an event or handling comments on social media. Break it down into at least eight steps.
+2. **Map.** Assess every step for risk (what happens if the machine makes a mistake) and structure (how clear it is what has to be done), and place it on the map. The app suggests a level of oversight.
+3. **Overruling.** Where do you disagree with the suggestion? Give your reasons. Pay particular attention to the steps that are directed at the public or involve personal data.
+4. **Permissions.** Write down which tools and data the agent has access to, and why these in particular (the principle of least privilege). What is it forbidden to do?
+5. **Oversight memo.** From the app's outline, write a one-page memo: purpose, tools and permissions, levels of oversight, risks, logging, shutdown and review. The `agens-atadasi-terv` skill follows the same structure. The [open case study](../projektek/esettanulmany.qmd) of the University of Pannonia media newsroom shows a working example of scheduled tasks that end with human approval.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: breaking down a process"}
+Break down the following communication process into steps: [process]. For each step, give the input, the output, the tool, and whether an error can be reversed. Mark the steps that are directed at the public or involve personal data. Do not suggest automation yet.
+:::
+
+::: {.prompt title="Sample prompt: checking the oversight memo"}
+Read the oversight memo below on the introduction of a communication AI agent. Look for gaps in it: is there a step where the agent can carry out a public or irrevocable operation without approval; is any of the permissions too broad; are the shutdown and the review of the logs specified? Answer in points.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/13-agensek.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/13-agensek.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/13.html).
+:::
+
+## What to check
+
+- Are the steps of the process specific, with inputs and outputs?
+- Is there human approval for the steps that are directed at the public and those that are irrevocable?
+- Are the permissions kept to the minimum necessary?
+- Does the memo include logging, shutdown and review?
+
+::: {.onell}
+1. What is the difference between “human in the loop” and “human on the loop” oversight?
+2. Why is it dangerous if an agent both reads and sends emails?
+3. What does the principle of least privilege mean?
+
+::: {.megoldas}
+1. In the loop, the human approves every step (or every critical step) before it is carried out; on the loop, the agent works independently while the human monitors it, checks samples, and can stop it at any time.
+2. Because incoming letters may contain a hidden instruction (prompt injection) that can induce the agent to send out data or write messages in our name; the right to read and the right to send together make this possible.
+3. The agent should have access only to the tools and data that are strictly necessary for its task, and only for as long as necessary.
+:::
+:::

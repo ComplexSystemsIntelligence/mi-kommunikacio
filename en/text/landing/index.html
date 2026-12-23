@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI in Communication – János Abonyi</title>
+<meta name="description" content="Open access handbook and practical guide on data science and artificial intelligence as a communication technology: AI-mediated communication, a voice of your own, generative media, chatbots, ethics, measurement.">
+<style>
+@font-face{font-family:'Raleway';font-weight:900;src:url(kezikonyv/assets/fonts/raleway-900.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Raleway';font-weight:700;src:url(kezikonyv/assets/fonts/raleway-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'IBM Plex Serif';font-weight:400;src:url(kezikonyv/assets/fonts/ibm-plex-serif-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'IBM Plex Sans';font-weight:400;src:url(kezikonyv/assets/fonts/ibm-plex-sans-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'IBM Plex Sans';font-weight:600;src:url(kezikonyv/assets/fonts/ibm-plex-sans-600.woff2) format('woff2');font-display:swap}
+:root{--kek:#285780;--sotet:#1B3A57;--kozep:#4F7FAD;--halvany:#E6EEF6;--kiemel:#00B0B9;--szoveg:#1F2933;--szurke:#5B6573}
+*{box-sizing:border-box}
+body{margin:0;font-family:'IBM Plex Serif',Georgia,serif;color:var(--szoveg);line-height:1.6;background:#fff}
+a{color:var(--kek)}
+header{background:var(--kek);color:#fff;position:relative;overflow:hidden;padding:64px 24px 88px}
+header::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-40px;height:90px;background:var(--kiemel);transform:skewY(-3deg);transform-origin:left}
+header::before{content:"";position:absolute;left:-5%;right:-5%;bottom:-160px;height:188px;background:#fff;transform:skewY(-3deg);transform-origin:left;z-index:1}
+.belso{max-width:1040px;margin:0 auto;position:relative;z-index:2}
+header .logo{display:inline-block;margin:0 0 26px}
+header .logo img{height:58px;width:auto;display:block}
+.sorozat{font-family:'IBM Plex Sans',sans-serif;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin:0 0 12px}
+h1{font-family:'Raleway',sans-serif;font-weight:900;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;margin:0 0 16px}
+.alcim{font-family:'IBM Plex Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.35;max-width:720px;margin:4px 0 22px;padding:2px 0 2px 18px;border-left:5px solid var(--kiemel);hyphens:none}
+.kotetek{font-family:'Raleway',sans-serif;font-weight:800;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px;opacity:.9}
+.kotetek span{color:var(--kiemel);margin:0 .4em}
+.szerzo{font-family:'IBM Plex Sans',sans-serif;font-weight:600;margin:0}
+main{max-width:1040px;margin:0 auto;padding:24px 24px 48px}
+.bevezeto{font-size:1.08rem;max-width:820px}
+.kartyak{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin:32px 0}
+.kartya{border:1px solid #d8dee6;border-top:6px solid var(--kek);border-radius:4px;padding:22px 24px;background:#fff;display:flex;gap:22px;align-items:flex-start}
+.borito{flex:0 0 118px}
+.borito img{width:118px;height:auto;display:block;border:1px solid #d8dee6;box-shadow:0 3px 12px rgba(27,58,87,.18)}
+.tartalom{min-width:0}
+.kartya.gyak{border-top-color:var(--kiemel)}
+.kartya h2{font-family:'Raleway',sans-serif;font-weight:900;color:var(--sotet);font-size:1.5rem;margin:0 0 8px}
+.kartya p{margin:0 0 14px}
+.gombok{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.gomb{font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;padding:9px 16px;border-radius:3px;border:1.5px solid var(--kek);color:var(--kek)}
+.gomb.fo{background:var(--kek);color:#fff}
+.gomb:hover{background:var(--sotet);border-color:var(--sotet);color:#fff}
+h3{font-family:'Raleway',sans-serif;font-weight:700;color:var(--sotet);font-size:1.25rem;margin:36px 0 10px}
+ol.reszek{padding-left:1.3em;columns:2;column-gap:40px}
+ol.reszek li{break-inside:avoid;margin-bottom:6px}
+.alkalmazasok{font-family:'IBM Plex Sans',sans-serif;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 24px;padding:0;list-style:none}
+.alkalmazasok a{text-decoration:none;border-bottom:1px solid var(--halvany)}
+.hivatkozas{font-family:'IBM Plex Sans',sans-serif;background:var(--halvany);border-left:4px solid var(--kek);padding:14px 18px;font-size:.95rem}
+footer{border-top:1px solid #d8dee6;font-family:'IBM Plex Sans',sans-serif;font-size:.85rem;color:var(--szurke);padding:18px 24px}
+footer .belso{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.lablogo{display:flex;align-items:center;gap:14px}
+.lablogo img{height:34px;width:auto}
+@media (max-width:700px){ol.reszek{columns:1}.kartya{flex-direction:column}}
+</style>
+<style>
+/* Shared series bar: the same top navigation as in the web version of the volumes */
+.sorozatsav{background:#285780;color:#fff;font-family:'IBM Plex Sans',system-ui,sans-serif;border-bottom:4px solid transparent;border-image:linear-gradient(100deg,#1B3A57 0 70%,#00B0B9 70% 72%,#1B3A57 72% 100%) 1}
+.sorozatsav .belso-sav{max-width:1180px;margin:0 auto;padding:.55rem 1.2rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.4rem}
+.sorozatsav a{color:#fff;text-decoration:none;font-size:.95rem;opacity:.9}
+.sorozatsav a:hover,.sorozatsav a:focus{opacity:1;text-decoration:underline;text-underline-offset:.3em}
+.sorozatsav .sav-cim{font-family:'Raleway','IBM Plex Sans',sans-serif;font-weight:800;font-size:1.15rem;opacity:1;margin-right:.4rem}
+.sorozatsav .sav-fo{margin-left:auto;border:1px solid rgba(255,255,255,.55);border-radius:3px;padding:.15rem .55rem}
+.sorozatsav .sav-nyelv{margin-left:auto}
+.sorozatsav .sav-nyelv+.sav-fo{margin-left:0}
+@media (max-width:640px){.sorozatsav .sav-fo{margin-left:0}}
+</style>
+  <script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="sorozatsav" aria-label="Series navigation"><div class="belso-sav"><a class="sav-cim" href="./" aria-current="page">AI in Communication</a><a href="kezikonyv/">Handbook</a><a href="gyakorlat/">Practical guide</a><a href="oktatas/">Teaching materials</a><a class="sav-nyelv" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" hreflang="hu" lang="hu">Magyar</a><a class="sav-fo" href="https://complexsystemsintelligence.github.io/#textbooks">All textbooks</a></div></nav>
+<header>
+  <div class="belso">
+    <a class="logo" href="./" title="AI in Communication – course home page"><img src="kezikonyv/assets/logo/pe-cimer-nevjel-fekvo-feher.svg" alt="University of Pannonia"></a>
+    <p class="sorozat">Open access textbook</p>
+    <h1>AI in Communication</h1>
+    <p class="alcim">Data science and artificial intelligence as effective tools of communication</p>
+    <p class="kotetek">Handbook <span aria-hidden="true">·</span> Practical guide</p>
+    <p class="szerzo">János Abonyi</p>
+  </div>
+</header>
+<main>
+  <p class="bevezeto">A piece of news rarely reaches its reader directly today. A language model helps to write it, a search engine sums it up in three sentences, a recommender system decides who gets to see it, and a chatbot answers questions about it in the organisation’s name. The book takes you along this path. First it shows what current research tells us about how the machine is transforming language, trust and the public sphere, and why our own voice is pulled towards the average in the process. Then it moves from good questions and getting to know the audience, through creating text, images, sound and dialogue with machine help, and through personalisation and engagement, to responsible decisions: the oversight of agents, ethics and the AI Act. Finally, it teaches you to measure: to find out from texts and numbers what worked, and why.</p>
+  <p class="bevezeto">The book looks through the eyes of the audience: it is built on eight principles distilled from the work of the best thinkers of modern marketing and communication (Nancy Duarte, Seth Godin, Byron Sharp, Les Binet and Peter Field, the Heath brothers, Marshall Ganz). Every chapter shows how these principles work in the age of AI, and brings dilemmas from the three running cases in which two good considerations pull in two directions.</p>
+  <p class="bevezeto">The practical guide puts all this into your hands. Sixteen exercises with apps that run in the browser; a data science workshop, where the same analysis is made once in a Colab notebook and once from a well-written prompt; a guide to vibe coding and to a complete marketing campaign; a part on how a document, slide deck, poster, short film, dashboard and scheduled task are actually made in an AI assistant; a prompt library, thirty-five skills you can install, project ideas and the open case study of a real university media newsroom. You do not need to know how to program.</p>
+  <p class="bevezeto">Three actors accompany you through the book. The <strong>University of Pannonia</strong>, which has to speak at the same time to the seventeen-year-old applicant, the parent, the industrial partner and its own staff, and whose news is now passed on by machines as well. The <strong>Courtyard of Lights Festival</strong>, the summer light and music festival of a small town in western Hungary, with a small staff and many volunteers, which a fake video tries to have cancelled two days before the opening. And <strong>Sourdough House</strong>, a family bakery where, after a month of machine-made posts, nobody recognises the head baker’s voice any more, while an AI assistant is unexpectedly sending new customers to the shop, and nobody knows why. In their stories every method becomes tangible.</p>
+
+  <div class="kartyak">
+    <section class="kartya">
+      <a class="borito" href="kezikonyv/"><img src="kezikonyv/abrak/gen/borito.png" alt="Cover of the handbook"></a>
+      <div class="tartalom">
+      <h2>Handbook</h2>
+      <p>Seventeen chapters and four appendices: the eight principles of modern communication, theory and research findings, cases, dilemmas, summaries of methods, thought-provoking questions and research questions, self-check questions with solutions, a glossary and a summary of the AI Act.</p>
+      <div class="gombok">
+        <a class="gomb fo" href="kezikonyv/">Read online</a>
+        <a class="gomb" href="kezikonyv/mi-a-kommunikacioban.pdf" target="_blank" rel="noopener">PDF</a>
+        <a class="gomb" href="kezikonyv/mi-a-kommunikacioban.epub" target="_blank" rel="noopener">EPUB</a>
+      </div>
+      </div>
+    </section>
+    <section class="kartya gyak">
+      <a class="borito" href="gyakorlat/"><img src="gyakorlat/abrak/gen/borito.png" alt="Cover of the practical guide"></a>
+      <div class="tartalom">
+      <h2>Practical guide</h2>
+      <p>Sixteen exercises with browser apps, Claude in practice (seven guides), a data science workshop with four Colab notebooks, guides to vibe coding and marketing, a prompt library, 35 skills, a project bank, an idea bank, an open case study and a capstone project.</p>
+      <div class="gombok">
+        <a class="gomb fo" href="gyakorlat/">Read online</a>
+        <a class="gomb" href="gyakorlat/mi-a-kommunikacioban-gyakorlat.pdf" target="_blank" rel="noopener">PDF</a>
+      </div>
+      </div>
+    </section>
+  </div>
+
+  <h3>Teaching materials</h3>
+  <p>Every chapter comes with a PowerPoint slide deck with speaker notes (also in PDF), designed for a class of two 45-minute parts, and an HTML quiz that can also be embedded in Moodle. Each time you start the quiz, it draws 20–30 questions from the chapter’s bank of 35–36 questions, and after every answer it gives an explanation with a link to the relevant section of the textbook.</p>
+  <div class="gombok">
+    <a class="gomb fo" href="oktatas/">Slide decks and quizzes</a>
+  </div>
+
+  <h3>The parts of the handbook</h3>
+  <ol class="reszek">
+    <li>Understanding: AI-mediated communication, homogenised voice and distinctiveness, messages through machines</li>
+    <li>Asking: information needs and CRISP-DM, AI maturity</li>
+    <li>Audience: synthetic personas and data-driven audience modelling</li>
+    <li>Creating: visual AI, writing, generative media and deepfakes, chatbots</li>
+    <li>Engaging: personalisation and recommender systems, engagement and emotional AI</li>
+    <li>Deciding responsibly: agents, ethics, the AI Act, disinformation</li>
+    <li>Measuring: text and media analysis, KPIs, A/B test, report</li>
+  </ol>
+
+  <h3>Direct links to the apps</h3>
+  <ul class="alkalmazasok">
+    <li><a href="gyakorlat/alkalmazasok/kozvetitesi-lanc.html" target="_blank" rel="noopener">Mediation chain analyser</a></li>
+    <li><a href="gyakorlat/alkalmazasok/hangosszevet.html" target="_blank" rel="noopener">Voice comparison</a></li>
+    <li><a href="gyakorlat/alkalmazasok/geo-naplo.html" target="_blank" rel="noopener">Visibility log</a></li>
+    <li><a href="gyakorlat/alkalmazasok/informacioigeny.html" target="_blank" rel="noopener">Information needs map</a></li>
+    <li><a href="gyakorlat/alkalmazasok/mi-erettseg.html" target="_blank" rel="noopener">AI maturity self-assessment</a></li>
+    <li><a href="gyakorlat/alkalmazasok/perszona.html" target="_blank" rel="noopener">Persona card and test</a></li>
+    <li><a href="gyakorlat/alkalmazasok/vizualis-osszevet.html" target="_blank" rel="noopener">Visual comparison</a></li>
+    <li><a href="gyakorlat/alkalmazasok/promptepito.html" target="_blank" rel="noopener">Prompt builder</a></li>
+    <li><a href="gyakorlat/alkalmazasok/deepfake-naplo.html" target="_blank" rel="noopener">Deepfake log</a></li>
+    <li><a href="gyakorlat/alkalmazasok/parbeszedfolyam.html" target="_blank" rel="noopener">Conversation flow designer</a></li>
+    <li><a href="gyakorlat/alkalmazasok/ajanlo-szimulator.html" target="_blank" rel="noopener">Recommender system simulator</a></li>
+    <li><a href="gyakorlat/alkalmazasok/bevonodasi-terv.html" target="_blank" rel="noopener">Engagement plan sheet</a></li>
+    <li><a href="gyakorlat/alkalmazasok/atadasi-terkep.html" target="_blank" rel="noopener">Delegation map</a></li>
+    <li><a href="gyakorlat/alkalmazasok/aiact-audit.html" target="_blank" rel="noopener">AI Act classifier and audit</a></li>
+    <li><a href="gyakorlat/alkalmazasok/hangulat.html" target="_blank" rel="noopener">Sentiment analysis practice</a></li>
+    <li><a href="gyakorlat/alkalmazasok/kpi-ab.html" target="_blank" rel="noopener">KPIs and A/B test</a></li>
+  </ul>
+
+  <h3>How to cite</h3>
+  <p class="hivatkozas">János Abonyi (2026): <em>AI in Communication – Handbook and practical guide. Data science and artificial intelligence as effective tools of communication.</em> University of Pannonia, Veszprém.</p>
+
+  <p>The source text, figures, apps, notebooks and skills are in the <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" target="_blank" rel="noopener">GitHub repository</a>. You can report errors and suggestions there, on the “Issues” page.</p>
+</main>
+<footer>
+  <div class="belso">
+    <span class="lablogo"><a href="./" title="Course home page"><img src="kezikonyv/assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="University of Pannonia"></a><span>© 2026 János Abonyi</span></span>
+    <span><a href="./">Course home page</a> · <a href="https://uni-pannon.hu/" target="_blank" rel="noopener">University of Pannonia</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks">All textbooks</a> · <a href="https://complexsystemsintelligence.github.io/">ComplexSystemsIntelligence</a></span>
+    <span>Text and figures: CC BY-NC-SA 4.0 · Code: MIT</span>
+  </div>
+</footer>
+</body>
+</html>

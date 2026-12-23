@@ -1,0 +1,9 @@
+{
+ "Ütemezés}\\\\mikor, milyen\\\\utasítással": "Schedule}\\\\when, with what\\\\instruction",
+ "Futás}\\\\keresés, olvasás,\\\\elemzés": "Run}\\\\search, reading,\\\\analysis",
+ "Piszkozat}\\\\riport, levél,\\\\posztvázlat": "Draft}\\\\report, letter,\\\\post outline",
+ "Emberi döntés}\\\\elolvas, javít,\\\\jóváhagy": "Human decision}\\\\read, correct,\\\\approve",
+ "Közzététel}\\\\ember küldi\\\\vagy publikálja": "Publication}\\\\a human sends\\\\or publishes",
+ "eddig mehet a gép magától": "the machine may go this far alone",
+ "visszajelzés: jobb utasítás a következő futásra": "feedback: a better instruction for the next run"
+}

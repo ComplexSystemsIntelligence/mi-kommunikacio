@@ -1,0 +1,12 @@
+{
+ "valós embert, helyet, terméket\\\\vagy eseményt ábrázol,\\\\amelyet a néző valóságnak hihet": "does it show a real person,\\\\place, product or event\\\\a viewer may take as real",
+ "valódi fotó kell}\\\\(vagy a kép elhagyása": "a real photo is needed}\\\\(or drop the image",
+ "igen": "yes",
+ "felismerhető védett mű,\\\\márka, stílus vagy\\\\valós személy van rajta": "recognisable protected\\\\work, brand, style or\\\\real person in it",
+ "\\draw[nyil] (q1) -- node[right, font=\\scriptsize]{nem} (q2);": "\\draw[nyil] (q1) -- node[right, font=\\scriptsize]{no} (q2);",
+ "új generálás}\\\\általános stílusleírással": "generate again}\\\\with a generic style description",
+ "arculati és keretezési}\\\\\\textbf{ellenőrzés}\\\\négy szinten": "identity and framing}\\\\\\textbf{check}\\\\on four levels",
+ "\\draw[nyil] (q2) -- node[right, font=\\scriptsize]{nem} (a);": "\\draw[nyil] (q2) -- node[right, font=\\scriptsize]{no} (a);",
+ "akadálymentesség}\\\\alt szöveg, kontraszt": "accessibility}\\\\alt text, contrast",
+ "közzététel jelölve}\\\\gépi illusztrációként": "publish, labelled}\\\\as AI illustration"
+}

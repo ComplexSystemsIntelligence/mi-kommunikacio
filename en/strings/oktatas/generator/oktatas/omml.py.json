@@ -1,0 +1,16 @@
+{
+ "\"\"\"Kiemelt egyenletek natív PowerPoint-képletként (OMML) és képi tartalékkal.": "\"\"\"Display equations as native PowerPoint formulas (OMML) with an image fallback.",
+ "A szerkezet a Microsoft [MS-ODRAWXML] szerinti mc:AlternateContent: a Choice ágban a natív": "The structure is mc:AlternateContent as specified in Microsoft [MS-ODRAWXML]: the Choice branch holds",
+ "a14:m/m:oMath képlet (PowerPointban szerkeszthető), a Fallback ágban ugyanannak a képletnek a": "the native a14:m/m:oMath formula (editable in PowerPoint), the Fallback branch an image of the same",
+ "képe a nem OMML-képes megjelenítőknek (LibreOffice, régebbi nézők). Az OMML-t a Pandoc": "formula for viewers without OMML support (LibreOffice, older viewers). The OMML is produced by",
+ "PPTX-írója, a képi tartalékot XeLaTeX állítja elő, fejezetenként egyetlen futással.": "Pandoc's PPTX writer, the image fallback by XeLaTeX, in a single run per chapter.",
+ "\"\"\"A könyv képleteiben előforduló, a Pandoc/OMML számára fölösleges jelölések.\"\"\"": "\"\"\"Markup occurring in the book's formulas that is superfluous for Pandoc/OMML.\"\"\"",
+ "\"\"\"LaTeX-képletek -> a14:m elemek (sorrendhelyesen), egyetlen Pandoc-futással.\"\"\"": "\"\"\"LaTeX formulas -> a14:m elements (in order), with a single Pandoc run.\"\"\"",
+ "\"\"\"LaTeX-képletek -> PNG-képek (tartalék), XeLaTeX-hel; hibás képletnél None.\"\"\"": "\"\"\"LaTeX formulas -> PNG images (fallback), with XeLaTeX; None for a faulty formula.\"\"\"",
+ "# egyenként, hogy a hibás képlet ne vigye el a többit": "# one by one, so that a faulty formula does not take the others down",
+ "def beilleszt(slide, math_el, kep: Path | None, box, meret_pt: int = 26, nev: str = \"képlet\"):": "def beilleszt(slide, math_el, kep: Path | None, box, meret_pt: int = 26, nev: str = \"formula\"):",
+ "\"\"\"Natív OMML-alakzat + képi tartalék mc:AlternateContent szerkezetben.": "\"\"\"Native OMML shape + image fallback in an mc:AlternateContent structure.",
+ "box: (x, y, w, h) hüvelykben; a tartalékkép a dobozba arányosan, középre kerül.": "box: (x, y, w, h) in inches; the fallback image is scaled proportionally and centred in the box.",
+ "# a kép 300 dpi-s; a képlet természetes mérete meret_pt-hez skálázva, de a dobozba szorítva": "# the image is 300 dpi; the natural size of the formula scaled to meret_pt, but confined to the box",
+ "cnv.set(\"name\", \"OMML tartalék / \" + nev)": "cnv.set(\"name\", \"OMML fallback / \" + nev)"
+}

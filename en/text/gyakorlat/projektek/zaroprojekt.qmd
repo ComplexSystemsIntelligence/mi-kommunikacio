@@ -1,0 +1,143 @@
+# Capstone project and examination questions {#sec-zaroprojekt .unnumbered}
+
+::: {.cel}
+By completing the capstone project you show that you are able to
+
+- assess the communication situation and AI maturity of a real organisation on the basis of evidence;
+- build an audience model from data, and design an AI-supported communication solution for it;
+- organise the organisation's communication as a newsroom: channel map, roles, weekly rhythm, media monitoring and skills tailored to the organisation's own material;
+- deal methodically with the questions of responsibility, ethics and law that the solution raises;
+- design a measurement system, and present the whole work clearly and in your own voice.
+:::
+
+The capstone project is the task described in [Chapter 17](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/17-jovo.html#sec-jovo-zaroprojekt) of the handbook: **an AI maturity assessment and a data-driven communication strategy for a real organisation.** It has five compulsory elements: a maturity assessment; personas with sources; the integrated use of at least two AI tools, with a description of the workflow and of human oversight; a measurement system; and an assessment of ethical risks. The results of the exercises are the building blocks: most of the project is prepared during the semester, in the exercises. The core of the solution is a **newsroom** for the chosen organisation, on the same model on which the [practice newsroom](../szerkesztoseg.qmd) worked during the semester. The team is promoted from working on assignments to designing the newsroom itself.
+
+![The course of the capstone project and its links with the exercises. Feedback may open a new question.](../abrak/gen/zaroprojekt.svg){#fig-zaroprojekt width=100%}
+
+## Choosing the organisation
+
+Work with a real organisation (your workplace, an association, a small business, a university unit, a cultural institution) whose representative agrees and is available on at least two occasions. You do not process personal data; if the organisation gives you internal material, agree on what may go into the dossier. If you cannot find such an organisation, you may choose the Courtyard of Lights Festival or Sourdough House (fictional cases), but then the audience research has to be done with real people (acquaintances or fellow students who match the target group).
+
+## Steps with sample prompts
+
+**1. Organisation and question.** Describe the organisation, its communication goal and its main problem; draw up an information needs map ([Exercise 4](../laborok/04-informacioigeny.qmd)).
+
+::: {.prompt title="Sample prompt: interview outline for the organisation's representative"}
+For a course project I am going to conduct a 45-minute interview with the person responsible for communication at a [organisation]. Topics: communication goals, audiences, channels, current use of AI, difficulties, measurement. Write ten open questions, with a possible follow-up question for each. The questions should ask about actual practice, not opinions.
+:::
+
+**2. Assessment.** Record the mediation chain of a typical message ([Exercise 1](../laborok/01-kozvetitesi-lanc.qmd)), the maturity profile together with the team ([Exercise 5](../laborok/05-mi-erettseg.qmd)) and, if relevant, visibility in generative search ([Exercise 3](../laborok/03-geo-lathatosag.qmd)).
+
+**3. Audience.** Make two or three persona cards with sources from data, and run a persona test on a current piece of communication; check it with real people ([Exercise 6](../laborok/06-perszonak.qmd)).
+
+**4. The organisation's newsroom.** Plan how the organisation's communication would work as a newsroom, on the model of the [practice newsroom](../szerkesztoseg.qmd):
+
+- **channel map:** the organisation's channels by audience, role (informs, engages, sells or recruits, holds a dialogue), rhythm and main metric, with real data;
+- **roles:** who bears what responsibility, and what a machine cannot take over;
+- **weekly rhythm:** the agenda of the meeting and its machine preparation, including **weekly media monitoring** (the sources, screening rules and pillars of the `mediafigyeles` skill, tailored to the organisation);
+- **the path of an assignment** in a flowchart: who does what, with which skill, and where human approval comes in;
+- **at least two skills filled in with the organisation's approved material**, one of them with a summary of the organisation's visual identity (for example the `references/` files of the `arculati-kartya` or `arculat-ellenorzes` skill);
+- **a working sample:** one assignment worked out from the topic card to the deliverable (text, card, report or prototype).
+
+::: {.prompt title="Sample prompt: the organisation's channel map"}
+Attached is a description of the communication channels of [organisation] (accounts, website, newsletter, press relations, internal channels, reach data for the last quarter). Make a channel map in a table: channel | main audience | role (informs, engages, sells or recruits, holds a dialogue) | rhythm | main metric | owner. Mark which channel has no owner or no metric, and which are probably read by generative search engines. Take numbers only from the attached data; where something is missing: [MISSING: …].
+:::
+
+::: {.prompt title="Sample prompt: a critique of the solution"}
+This is an AI-supported communication solution designed for a [organisation]: [description, flowchart in words]. The organisation's AI maturity profile: [profile]. Examine it critically: does it fit the maturity of the organisation; where is human approval missing; what happens if a tool makes a mistake or is discontinued; what does it cost to maintain (time, money, knowledge). Answer in no more than eight points, with suggestions.
+:::
+
+**5. Responsibility.** Draw up a delegation map and an oversight memo for the machine steps ([Exercise 13](../laborok/13-agensek.qmd)), and an ethics audit of the solution ([Exercise 14](../laborok/14-etikai-audit.qmd)).
+
+**6. Measurement.** Design a KPI system on five levels, with baseline values and targets, and at least one experiment (for example an A/B test) to measure the effect of the solution ([Exercise 16](../laborok/16-kpi-ab-teszt.qmd)).
+
+**7. Presentation and reflection.** Put the dossier together, and present it to the organisation's representative and to the group.
+
+::: {.prompt title="Sample prompt: checking the dossier"}
+Here is the dossier of my capstone project: [text]. Check it against the following points: (1) are all five compulsory elements there; (2) does every factual statement have a source; (3) does the solution follow from the assessment and the audience model; (4) is there human approval before every public step; (5) can success be measured. Do not rewrite the text, only point out the gaps, as a list.
+:::
+
+## Contents of the dossier
+
+1. Executive summary (one page).
+2. The organisation and the question; information needs map.
+3. Assessment: mediation chain, maturity profile, visibility.
+4. Audience model: persona cards with sources, result of the persona test.
+5. The organisation's newsroom: channel map, roles, weekly rhythm and media monitoring, the path of an assignment in a flowchart, the skills tailored to the organisation (with the completed `references/` files), a working sample.
+6. Responsibility: delegation map, oversight memo, ethics audit.
+7. Measurement system and design of the experiment.
+8. AI use log: which tool you used for what, with what prompt, and what you checked.
+9. Reflection (one page, in your own voice): what you learned, what the machine added, what it did not, what remained a human decision.
+
+## What to check
+
+| Aspect | What do we look at? |
+|:--|:--|
+| Assessment | is based on evidence, recognises imbalance |
+| Audience | cards with sources, open questions, checked with real people |
+| Newsroom and solution | follows from the assessment, fits the maturity of the organisation; the channel map is based on real data; the skills work from the organisation's approved material (visual identity, sources, pillars); there is a working sample |
+| Human oversight | human approval before every public and irreversible step |
+| Ethics and law | the five audit criteria worked out in concrete terms, open legal questions marked |
+| Measurement | KPI system on five levels with baseline values and targets, design of an experiment |
+| Transparency | AI use log, facts with sources, checked numbers |
+| Communication | a dossier and presentation that are clear, useful to the organisation and in your own voice |
+
+: What to check in the capstone project {#tbl-zaro-szempontok}
+
+## Examination question bank
+
+The questions of the oral or written examination follow the parts of the handbook. They call for reasoning rather than for reciting facts: a good answer connects a concept, a research finding and a practical example.
+
+**I. Understanding**
+
+1. Present the concept of AI-mediated communication and the machine's four roles by following the path of a message of your choice.
+2. What do the experiments show about the linguistic and social effects of machine help, and what follows from this for labelling?
+3. Why does a language model homogenise, and what organisational procedures can preserve an organisation's own voice?
+4. How does generative search change organisational communication, and what can a communicator do?
+5. Analyse the prompt as an act of communication with the help of Grice's maxims.
+
+**II. Asking**
+
+6. How would you explore the information needs of a communication team, and how would you take the most important question through the phases of CRISP-DM?
+7. Compare two AI maturity frameworks, and argue which one suits a communication team.
+8. Why does an imbalance in the maturity profile say more than its average level?
+
+**III. Audience**
+
+9. What makes a persona card good, and how can the machine help in making one?
+10. Can a language model replace the target group? Argue on the basis of the research findings.
+
+**IV. Creating**
+
+11. How does an image model work, and by what criteria would you judge whether a machine-made image can be published?
+12. Present the levels of human–machine collaboration in writing, and justify your choice using the example of a statement in a crisis.
+13. What obligations does Article 50 of the AI Act impose, and what does this mean for the communication of organisations?
+14. Plan the steps of a response to a fake video circulating about an organisation's leader.
+15. By what design principles is a responsible chatbot made, and why is the organisation responsible for its answers?
+
+**V. Engaging**
+
+16. What do we actually know about the filter bubble? Set the hypothesis against the empirical findings.
+17. What do the experiments in machine persuasion show, and what are the ethical limits of personalisation?
+18. Present the levels of engagement, and design an AI-supported participatory element for an organisation.
+19. Why is emotion recognition problematic in measuring engagement, from a scientific and a legal point of view?
+
+**VI. Deciding responsibly**
+
+20. What is an AI agent, and by what principles would you decide what to hand over to it from a communication process?
+21. Present the five principles of AI ethics using a communication example.
+22. What risk categories does the AI Act define, and how would you classify a communication tool?
+23. What forms does algorithmic bias take in communication, and how can they be tested?
+24. What is the communicator's responsibility in the face of disinformation?
+
+**VII. Measuring**
+
+25. Compare the controlled model and the prompted language model in text analysis, and explain when you would choose which.
+26. Why does machine text analysis have to be validated on a manually coded sample, and how do you measure agreement?
+27. Design a five-level measurement system for a campaign, and explain why you do not use advertising value equivalents.
+28. How do you design and evaluate an A/B test, and what mistakes have to be avoided?
+29. How would you have a report and a dashboard produced with a language model so that the result is reliable?
+
+**Closing**
+
+30. The book in a single frame: how are understanding, asking, creating, responsible decision making and measuring connected in a real piece of communication work? Present it using the example of your own capstone project.

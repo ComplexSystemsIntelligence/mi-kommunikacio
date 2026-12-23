@@ -1,0 +1,190 @@
+# Personalisation, recommender systems and persuasion {#sec-szemelyre-szabas}
+
+![](../abrak/gen/terkep-11.svg){width=100%}
+
+::: {.tortenet title="A million dollars for a better recommendation"}
+In October 2006 Netflix, which in those days still sent rented DVDs through the post, announced an open competition: one million dollars to the team that could make the company's film recommendation algorithm ten per cent more accurate. Contestants could download a hundred million film ratings given by about half a million subscribers, with the names removed and the identifiers replaced by random numbers. Several thousand teams around the world worked on the task. In September 2009 the prize went to an international team that had combined several hundred algorithms.
+
+The competition ended with two unexpected lessons. The first: Netflix never put the winning solution into service in full. According to the company's engineers, the additional gain in accuracy did not justify the effort of building it into the live system, and in the meantime the business itself had changed: subscribers were no longer renting films but watching them online, and that called for a different kind of recommendation [@netflix2012beyond]. The second: two researchers in Texas, Narayanan and Shmatikov, showed that by comparing some of the “anonymous” data with ratings on a public film website, subscribers could be identified, even from the ratings and dates of just a few films [@narayanan2008]. Taste in films turned out to be a far more individual fingerprint than anyone had thought. One subscriber sued; in 2010 Netflix settled and called off the second competition it had planned [@lohr2010netflix].
+
+Every important question about personalisation is contained in this story: what is worth predicting more accurately in the first place, who decides what a good recommendation is, and what the things we like reveal about us.
+:::
+
+![A stallholder and customers at a street market in São Paulo. A good stallholder knows the regulars: personalisation is older than the algorithm, and it depends on trust. Photo: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Produce_stall_at_the_Sa%C3%BAde_street_market,_S%C3%A3o_Paulo.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/11-piac.jpg){#fig-foto-11-piac width=100%}
+
+Mass communication sent one message to many people. The promise of digital communication was that everyone could be sent the message meant for them, at the right time and through the right channel. Today recommender systems decide which posts, videos, news items or products we see. Large language models, in turn, make it possible to personalise the text of the message as well, down to a single reader. For you this is a powerful tool: a more relevant message, less waste, better results. But the most sensitive boundaries of communication ethics also run here: where does relevant information end, and where does manipulation begin? This chapter presents how recommender systems work, the debate about the filter bubble, and the latest experimental results on machine persuasion.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain the main types of recommender system (content-based, collaborative, hybrid) and the biases that follow from how they work;
+- assess the filter bubble and the echo chamber critically in the light of the research evidence;
+- present the latest experimental results on personalised machine persuasion, including their contradictions;
+- distinguish relevant personalisation from manipulative targeting;
+- plan a personalised campaign that respects data protection and ethical limits.
+:::
+
+You will first learn how recommender systems work, because the audience's attention is now largely distributed through them. Then you will go through the filter bubble debate. The experiments on machine persuasion follow, and finally the ethical and practical conclusions, together with a question you have to answer before every personalised message: is it anticipated, personal and relevant?
+
+## How do recommender systems work? {#sec-szemelyre-szabas-ajanlo}
+
+A recommender system is an algorithm that uses a user's past behaviour and characteristics, together with the behaviour of others, to estimate which content or products may interest them, and then offers these in ranked order [@ricci2022]. We distinguish three basic types (Figure [-@fig-ajanlorendszer]).
+
+![The three basic types of recommender system. A content-based system compares the features of the content with the user's past interests; a collaborative system draws conclusions from the behaviour of similar users; a hybrid system combines the two.](../abrak/gen/ajanlorendszer.svg){#fig-ajanlorendszer width=100%}
+
+- **Content-based recommendation:** the system compares the features of the content (topic, genre, keywords, style) with what the user has liked before. “Because you watched jazz concerts, here is another jazz concert.”
+- **Collaborative filtering:** the system draws conclusions from the choices of users who behave similarly. “People who watched this concert also watched that one.”
+- **Hybrid system:** a combination of the two, used by most large platforms today and supplemented with contextual data (time, place, device) and the recency of the content.
+
+As for their goal, these systems usually optimise a measurable indicator: clicks, viewing time, reactions, purchases. Several biases follow from this, and they matter for communication.
+
+- **Popularity bias:** content that is already popular gets even more exposure, while small players find it harder to become visible.
+- **Engagement optimisation:** emotionally charged, divisive content often performs better on engagement metrics and is therefore ranked higher.
+- **Cold start:** little data is available on new content or a new user, so the system finds it hard to recommend the one or serve the other.
+- **Feedback loop:** the system shows what the user likes, the user likes what they see, and this can narrow their horizon.
+
+## The filter bubble: what do we actually know? {#sec-szemelyre-szabas-buborek}
+
+Eli Pariser's 2011 book popularised the concept of the **filter bubble**: because algorithms personalise what we see, each of us lives in our own invisible information bubble and meets content that differs from our own views less and less often [@pariser2011]. The idea was highly influential, but the research evidence is more nuanced. A large-scale study by Bakshy, Messing and Adamic of news consumption among the users of a social media platform showed that encounters with ideologically different content were limited more by users' own choices and their network of friends than by the algorithmic ranking itself [@bakshy2015]. At the same time, the study was based on the data of a single platform and carried out with the participation of the platform's own researchers, so others received its findings with criticism.
+
+According to the present state of the literature, personalisation *may contribute* to a narrowing of horizons, but the strength of the effect is disputed, it varies between platforms and user groups, and users' own choices matter at least as much. Two conclusions follow for you. One is that the filter bubble should not be treated as the explanation for every communication failure. The other is that it has to be reckoned with when we try to reach our own audience: an organisation's content mainly reaches those who were already in contact with it.
+
+::: {.eset eset="B" title="B – Courtyard of Lights: a programme recommender for visitors"}
+A simple programme recommender runs on the festival website. Visitors mark the genres that interest them, and the system puts together a personal programme on that basis. The crew notices that the system recommends almost nothing but the popular main-stage events, while the more experimental productions on the smaller stages get hardly any attention. This is popularity bias. The crew therefore builds in a “discovery” recommendation: every personal programme also includes one production that differs from the interests the visitor has marked, with a short explanation (“If you love jazz, you may also enjoy Saturday afternoon's improvised theatre.”). In this way the recommender serves the festival's mission (new artistic experiences) and not only the clicks.
+:::
+
+## Experiments in machine persuasion {#sec-szemelyre-szabas-meggyozes}
+
+### Theoretical background: why does a personalised message work? {#sec-szemelyre-szabas-elm}
+
+According to the most influential model in persuasion research, Petty and Cacioppo's **Elaboration Likelihood Model** (ELM), persuasion can work along two routes [@petty1986elm]. On the **central route** the recipient thinks the arguments through carefully; if these are strong, the change of opinion will be lasting and resistant. On the **peripheral route** the recipient does not weigh things up but relies on simple cues: the attractiveness of the source, the number of arguments, the opinion of others. Opinions formed in this way are weaker and more short-lived. Which route prevails depends on the recipient's **motivation** and **ability**. The most important source of motivation is **personal relevance**: if the message is about me, I am more willing to think it through.
+
+The model explains why personalisation works, and why it cuts both ways (Figure [-@fig-elm]). Good personalisation increases personal relevance and thereby steers the recipient towards the central route: if the arguments are strong, this is the most honest form of persuasion. Manipulative personalisation, by contrast, bypasses precisely this weighing-up: it creates urgency, plays on fear or social pressure, in other words it strengthens the peripheral cues, often with recipients whose capacity for judgement is limited in the given situation.
+
+![The Elaboration Likelihood Model [@petty1986elm] and the two directions of personalisation. Relevant personalisation works through personal relevance and steers towards the central, deliberative route; manipulative targeting strengthens the peripheral cues and bypasses deliberation.](../abrak/gen/elm.svg){#fig-elm width=100%}
+
+The philosophical analysis by Susser, Roessler and Nissenbaum captures the same difference in conceptual terms: **manipulation** is influence that works *covertly* and exploits the weaknesses and vulnerabilities in the recipient's decision-making instead of addressing their capacity for deliberation [@susser2019]. It follows that manipulation lies not in the technology but in the relationship: the same data and the same algorithm can serve either information or manipulation, depending on whether we use them openly and in a way that relies on the recipient's own judgement.
+
+### The experiments {#sec-szemelyre-szabas-kiserletek}
+
+Large language models have raised a new question: how persuasive are personalised messages and dialogues written by a machine? The research results partly contradict each other, and that is exactly what makes them interesting.
+
+**A forerunner: psychological targeting.** Matz and colleagues showed, before the age of language models, that advertisements matched to personality traits, with personality estimated from social media behaviour, brought more clicks and purchases in large samples than advertisements that did not match [@matz2017]. The study demonstrated the effectiveness of psychological targeting and, at the same time, its dangers.
+
+**Persuasion in dialogue.** In a preregistered experiment by Salvi and colleagues, participants held short, multi-round debates on social issues, either with another person or with a language model [@salvi2025]. When the model had access to a few pieces of sociodemographic data about the participant and could adapt its arguments accordingly, it proved more persuasive than the human in 64.4% of the debate pairs in which the two sides were not equally persuasive. Without personalisation the model's advantage was smaller and not statistically significant.
+
+**Message-based targeting.** In a large, preregistered experiment (with more than eight thousand participants), Hackenburg and Margetts examined whether persuasion becomes more effective when the language model adapts a political message to the participant's demographic and political data [@hackenburg2024]. They found that the machine-written messages were generally persuasive, but overall the personalised messages were not statistically more persuasive than the non-personalised ones.
+
+**Persuasion for a good cause.** In an experiment by Costello, Pennycook and Rand, more than two thousand participants who believed in a conspiracy theory held a personalised, evidence-based dialogue with a language model that responded to the participant's own arguments [@costello2024]. On average the conversation reduced belief in the chosen conspiracy theory by about 20%, and the effect was still there two months later.
+
+Taken together, the three results suggest that the power of machine persuasion comes mainly from **dialogue** and from **responding** to individual arguments, and less from targeting messages on the basis of demographic data. However, these studies were carried out in controlled settings, on particular issues and with particular models, and the field is changing fast. The communication profession therefore has to be cautious in both directions: neither the simplification of “all-powerful machine manipulation” nor that of “ineffective personalisation” is justified.
+
+::: {.hiba title="Confusing relevance with manipulation"}
+Personalisation is not manipulation by definition. If a university shows information about its engineering programmes to someone who has enquired about engineering programmes, that is relevant information. It becomes manipulation when the personalisation exploits the recipient's *vulnerability* (their anxiety, loneliness or financial difficulties), when it is hidden (the recipient does not know why they are seeing this in particular), or when it works against the recipient's interests. Three questions help to draw the line. Does the recipient know that they are receiving a personalised message? Would we be willing to say publicly which data we used to personalise it? Does it serve the recipient's interests too?
+:::
+
+## Ethics, data protection and regulation {#sec-szemelyre-szabas-etika}
+
+### What data is personalisation built on? {#sec-szemelyre-szabas-adat}
+
+The risk of personalisation depends largely on where the data comes from (Figure [-@fig-adatlepcso]). **Provided data** is what the recipient has told us themselves (an area of interest on a registration form, a subscription to a newsletter topic). **Observed data** comes from their behaviour (what they clicked on, what they read, for how long). **Inferred data** is the machine's estimate of them (personality, life situation, mood, state of health, financial circumstances). The Netflix story showed that even observed data reveals a surprising amount, while inferred data “knows” things about the recipient that they have never told anyone. The safe default for a communication organisation is therefore to build personalisation on provided data, to use observed data only transparently and in moderation, and to avoid inferred sensitive characteristics.
+
+![The origin of the data and the risk of personalisation. Personalisation based on data provided by the recipient is the least risky and the easiest to stand by; data observed from behaviour calls for transparency; targeting based on sensitive characteristics inferred by a machine is on the borderline of manipulation and unlawfulness.](../abrak/gen/adatlepcso.svg){#fig-adatlepcso width=100%}
+
+### Law and responsible practice
+
+Personalisation is built on data, so the rules of data protection largely determine its framework. Under the EU's General Data Protection Regulation (GDPR), processing personal data requires a legal basis (for example consent or legitimate interest), data subjects must be informed about profiling, and in the case of certain automated decisions they have the right to request human intervention. The EU AI Act includes among its prohibited practices AI systems that use subliminal techniques beyond people's consciousness or purposefully manipulative or deceptive techniques, or that exploit the vulnerabilities of particular groups (due, for example, to their age, disability, or social or economic situation), and thereby cause or are likely to cause significant harm [@aiact2024]. With the concept of “surveillance capitalism”, Zuboff drew attention to the fact that collecting behavioural data and predicting behaviour have become an economic logic in their own right, one that also threatens personal autonomy [@zuboff2019].
+
+Principles of responsible personalisation for a communication organisation:
+
+1. **Data minimisation:** collect only as much data as you need to achieve the purpose.
+2. **Transparency:** the recipient knows that they are receiving a personalised message, and on the basis of what data.
+3. **Choice:** it should be possible to switch personalisation off.
+4. **No targeting of vulnerability:** never target vulnerability (anxiety, addiction, dependence).
+5. **Public interest and mission:** personalisation should serve the audience's interests and the organisation's mission too, not only short-term metrics.
+
+::: {.jogyakorlat title="A recommender that serves the mission too: the BBC"}
+For public service media, recommender systems pose a special dilemma. A recommender modelled on commercial platforms optimises engagement, whereas the public service mission requires the audience to encounter the full breadth of the content: the diversity of the news, and programmes that are less popular but valuable. The BBC therefore built the recommenders for its news and audio content (BBC Sounds) in-house, and in 2021 published the principles of responsibility that apply to its machine learning systems [@macgregor2021bbc]. According to an analysis by the Ada Lovelace Institute, produced in cooperation with the BBC, the greatest challenge of a public service recommender is not technical. Knowledge of public service values lies with the editors, expertise in recommender systems lies with the data scientists, and the two have to be connected; diversity and public service goals must be made measurable, because what cannot be measured cannot be taken into account by the algorithm [@adalovelace2022psm].
+
+**What can a university or cultural institution take from this?**
+
+- The goal of the recommender must be derived from the mission, not from clicks: what do we want the audience to discover?
+- Editors and data scientists decide together what a good recommendation is.
+- Diversity and discovery must be measured too (for example, how many different topics, authors and venues reach the user), not only clicks.
+- The principles must be made public: this in itself is communication that builds trust.
+:::
+
+::: {.eset eset="A" title="A – Personalised recruitment letters"}
+The university sends a personalised follow-up letter to everyone who registered for the open day. The personalisation is based solely on what applicants themselves provided when they registered: their area of interest and their place of residence (for the information on halls of residence). A sentence at the beginning of the letter says: “We are sending you this information because you registered for our open day.” The letter is written with the help of a language model, based on the personas and the official prospectus (Chapter [-@sec-perszonak]), and every letter can be unsubscribed from with a single click. The newsroom explicitly rules out messages that put pressure on the reader (“only now”, “don't miss out”), because these would play on the anxiety of secondary school students who are facing a decision.
+:::
+
+::: {.elv title="Principle in practice: anticipated, personal, relevant – and no more"}
+Godin describes permission-based communication in three words: the message should be anticipated, personal and relevant [@godin1999permission]. This standard works very well for personalisation, because all three words are defined from the recipient's point of view. *Anticipated*: do they know they will be getting something like this from you? *Personal*: is it really about them, or have we just inserted their name? *Relevant*: does it help them now, in this situation? Anything beyond that is no longer service but surveillance. In the closing chapter of *Resonate*, Duarte warns that the tools of persuasion can also be used for bad ends, and that an effective presentation comes with responsibility [@duarte2010resonate]. The experiments on machine persuasion show that this warning is far more pointed today than it was in 2010.
+:::
+
+::: {.dilemma title="Dilemma: an offer “just for you” or a “how do they know?” feeling (C – Sourdough House)"}
+The loyalty scheme of the Sourdough House webshop knows who buys what, and when. From this, the language model could write a letter that begins: “We've noticed you haven't been in for your rye bread so often lately – is everything all right?” Some of the testers found this a kind gesture, others found it creepy.
+
+The same data could also produce a simpler, “anticipated” message: once a month, members of the loyalty scheme receive a letter about the new baked goods, and they can set for themselves what interests them.
+
+Where would you draw the line? Which data would you use, and which would you leave alone even if the law allowed it? How would you ask the customers themselves what they still consider kind?
+:::
+
+::: {.osszefoglalo}
+**The method of responsible personalisation in one sentence:** personalise what is relevant to the recipient, with the recipient's knowledge and with as little data as possible, and never build on their vulnerability.
+
+1. **Goal:** what information is relevant to whom?
+2. **Data:** what is the minimum needed, and is there a legal basis for it?
+3. **Mechanism:** what recommendation or text version, with what bias?
+4. **Transparency and choice:** a notice and an option to switch it off.
+5. **Ethical test:** does the recipient know, would we say so publicly, does it serve the recipient's interests?
+6. **Measurement:** trust and mission alongside the short-term metrics.
+:::
+
+::: {.vita}
+1. If a machine is more persuasive in a dialogue than a human, is it ethical for a public institution to use it, for example, for health education? And for a political campaign?
+2. Is a communication organisation responsible for who its content reaches through the platforms' recommender systems?
+3. The filter bubble theory is more popular than the evidence warrants. Why might this explanation be so attractive?
+4. Where is the line between “relevant” and “manipulative” personalisation if both use the same data?
+5. Netflix did not deploy the winning algorithm. What does this say about what is worth optimising in a recommender system in the first place?
+:::
+
+::: {.kutatas}
+1. Does a machine-personalised recruitment message increase the intention to apply compared with a non-personalised one, and what is the effect of disclosing the personalisation? *(Preregistered A/B experiment.)*
+2. How aware are young Hungarians of how recommender systems work, and is this awareness related to the diversity of their news consumption? *(Questionnaire and data log study.)*
+3. Can the results on machine persuasion in dialogue be replicated in Hungarian and on Hungarian social issues? *(Adaptation of the international experimental protocols, with ethical approval.)*
+:::
+
+::: {.onell}
+1. What is the difference between content-based and collaborative recommendation?
+2. What did the study by Bakshy and colleagues show about the filter bubble?
+3. How did the results of Salvi and colleagues differ from those of Hackenburg and Margetts?
+4. Which three questions help to separate relevant personalisation from manipulation?
+5. What are the central and the peripheral routes in the ELM, and which one is relevant personalisation linked to?
+6. What three origins can the data behind personalisation have, and which is the riskiest?
+
+::: {.megoldas}
+1. A content-based system compares the features of the content with the user's past interests; a collaborative one draws conclusions from the behaviour of similar users.
+2. That encounters with ideologically different content were limited more by users' own choices and their network of friends than by algorithmic ranking.
+3. In debates held as dialogues, Salvi and colleagues found that a personalised model can be significantly more persuasive than a human; for message-based political targeting, Hackenburg and Margetts found that personalised messages are not more persuasive overall than non-personalised ones.
+4. Does the recipient know that they are receiving a personalised message? Would we be willing to say publicly which data we used to personalise it? Does it serve the recipient's interests too?
+5. On the central route the recipient weighs up the arguments; on the peripheral route they rely on simple cues. By increasing personal relevance, relevant personalisation steers towards the central route.
+6. Provided, observed and inferred data; the riskiest is targeting based on sensitive characteristics inferred by a machine.
+:::
+:::
+
+::: {.forras}
+- Ricci, Rokach and Shapira [-@ricci2022]: the handbook of recommender systems.
+- Salvi and colleagues [-@salvi2025], Hackenburg and Margetts [-@hackenburg2024], and Costello, Pennycook and Rand [-@costello2024]: three key experiments on machine persuasion, best read together.
+- Pariser [-@pariser2011] and Zuboff [-@zuboff2019]: two fundamental works in the social critique of personalisation.
+- Petty and Cacioppo [-@petty1986elm] on the Elaboration Likelihood Model; Susser, Roessler and Nissenbaum [-@susser2019] on the concept of manipulation.
+- The Ada Lovelace Institute's report [-@adalovelace2022psm] on the ethics of recommender systems in public service media.
+:::
+
+::: {.labor}
+In [Exercise 11 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/11-ajanlorendszer.html) you use the recommender system simulator to try out how the feedback loop narrows the horizon, and you keep a week-long log of recommendations on a platform of your choice. The Colab notebook of the [data science workshop](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/05-ajanlorendszer-colab.html) also shows how recommendation works.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/11.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

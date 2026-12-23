@@ -1,0 +1,262 @@
+# Chapter 14 – Ethics, regulation and disinformation
+@ sec-etika-elvek
+E: Into how many principles did Floridi and Cowls condense the common core of the principles of AI ethics?
++ five
+- three
+- ten
+- twenty
+= Beneficence, non-maleficence, autonomy, justice, explicability.
+
+P: Match each principle of AI ethics with its communication question.
+~ beneficence :: does the use of AI serve the good of the audience and society?
+~ non-maleficence :: can it cause harm, for example misinformation?
+~ autonomy :: does it respect the audience's independent decision?
+~ justice :: is it biased with respect to groups; does it exclude anyone?
+~ explicability :: does the audience know that AI is involved, and why they are seeing this?
+= The principles become usable when translated into concrete questions.
+
+I+: According to the handbook, the principles of AI ethics can be used in communication when we translate them into concrete questions.
+= An abstract principle by itself gives no guidance for a decision.
+
+I-: Explicability is not among the five principles of Floridi and Cowls.
+= Explicability is precisely the fifth principle, specific to AI ethics.
+
+E: To which principle does the question “Does it manipulate the audience, or does it respect their independent decision?” belong?
++ autonomy
+- beneficence
+- justice
+- explicability
+= Autonomy is also connected with the ban on manipulation.
+
+@ sec-etika-szabalyozas
+E: On what principle is the EU AI Act built?
++ It is risk-based: how strict the obligations are depends on the risk involved in the use of the AI system.
+- Technology-based: every language model is regulated in the same way.
+- Size-based: it applies only to large companies.
+- Voluntary: it has no binding element.
+= The Act is the world's first comprehensive regulation of AI (Regulation (EU) 2024/1689).
+
+T: Which of the following are among the risk categories of the AI Act?
++ prohibited practices
++ high-risk systems
++ systems subject to transparency obligations
++ minimal-risk systems
+- systems that must be nationalised
+= Separate rules apply to general-purpose AI models.
+
+E: Which of these is among the prohibited practices under the AI Act?
++ using subliminal or purposefully manipulative techniques that cause significant harm
+- using a chatbot in customer service
+- using an image generator for an illustration
+- summarising a newsletter by machine
+= The prohibition also extends to exploiting vulnerabilities.
+
+E: Which area is among the high-risk systems of the AI Act and affects universities as well?
++ education (for example admissions, assessment)
+- scheduling social media posts
+- spelling correction
+- resizing images
+= Strict requirements apply to high-risk systems.
+
+P: Match each date of the AI Act with the corresponding event.
+~ 1 August 2024 :: the Act entered into force
+~ 2 February 2025 :: the ban on prohibited practices and AI literacy apply
+~ 2 August 2025 :: the rules on general-purpose AI models apply
+~ 2 August 2026 :: the transparency obligations apply
+= The Act becomes applicable in stages.
+
+E: What did the 2026 amending regulation (Digital Omnibus on AI) do with the requirements for high-risk systems?
++ It postponed their application, leaving the transparency obligations essentially untouched.
+- It abolished them entirely.
+- It made them applicable immediately, from January 2026.
+- It extended them to all AI systems.
+= For high-risk systems under Annex III, to 2 December 2027.
+
+E: What does Article 4 of the AI Act (AI literacy) require?
++ Providers and deployers must ensure that their staff have an adequate level of AI literacy.
+- Every citizen must take an AI examination.
+- Only IT specialists may use AI.
+- AI systems must be able to read.
+= It has applied since 2 February 2025.
+
+I+: The AI Act lays down separate rules for providers of general-purpose AI models, such as documentation and respect for copyright rules.
+= There are further obligations for models that pose a systemic risk.
+
+T: Which are the main principles of the GDPR for the use of AI in communication?
++ legal basis
++ purpose limitation and data minimisation
++ information, including about profiling
++ a data processing agreement with an external provider
+- free transfer of personal data to partners
+= The GDPR applies to every use of AI that involves personal data.
+
+E: What is the handbook's practical rule on personal data?
++ Personal data must not be entered into an AI tool that the organisation has not approved for that purpose; if necessary, it must be anonymised first.
+- Personal data may be loaded into any AI tool if a quick result is needed.
+- Only the name has to be deleted; all other data may stay.
+- The handling of personal data is not the communicator's business.
+= This is a common situation when analysing comments, letters and personas.
+
+I+: At the University of Pannonia a rector's directive governs the use of AI-based systems in learning, teaching and research.
+= The assignments of the course comply with it: disclosure and critical reflection.
+
+I-: The 2026 amendment abolished the transparency obligations of the AI Act entirely.
+= It left the transparency obligations essentially untouched; it only postponed machine-readable marking for earlier systems.
+
+@ sec-etika-torzitas
+E: What does algorithmic bias mean?
++ That an AI system produces systematically different, unfair results for different groups.
+- That the system sometimes makes random errors.
+- That the system works slowly.
+- That the system understands only English.
+= Broussard uses many examples to show how prejudices become built in.
+
+P: Match each form of bias with its example.
+~ representational bias :: the “professor” in pictures is always an elderly man
+~ cultural bias :: the predominance of Western, English-language patterns
+~ reach bias :: targeting reaches some groups better than others
+~ quality bias :: sentiment analysis is less accurate on text in dialect or by non-native speakers
+= Bias may appear at several points of communication.
+
+T: What can a communicator do against bias?
++ asks for diverse examples in prompts
++ checks the outputs group by group
++ takes the diversity of the audience into account in measurement
++ openly acknowledges bias if it occurs
+- conceals the bias so as not to damage the organisation's reputation
+= Recognising and handling bias is the communicator's task too.
+
+I+: Quality bias means that machine analysis is less accurate for the language use of some groups.
+= It is common with slang, dialect and text by non-native speakers.
+
+@ sec-etika-dezinformacio
+E: What did Vosoughi, Roy and Aral show by analysing more than a decade of social media data?
++ False news spreads faster, deeper and more broadly than true news.
+- True news spreads faster.
+- The spread of false news is caused exclusively by bots.
+- False news does not spread on social media.
+= Generative AI, moreover, makes false content cheaper to produce.
+
+T: Which are the communicator's three roles in the face of disinformation according to the handbook?
++ does not spread it
++ defends
++ strengthens
+- censors
+= The three roles: checking, preparing, strengthening the audience's resilience.
+
+E: What did Roozenbeek and colleagues show with “inoculation videos” (prebunking)?
++ Short videos presenting manipulation techniques improved the recognition of misleading content, in a field experiment on a large video-sharing platform as well.
+- Inoculation videos increased the spread of false news.
+- Inoculation videos had no effect at all.
+- Inoculation videos worked only in the laboratory.
+= This is one tool of the “strengthen” role.
+
+E: What does the “do not spread it” role mean?
++ We check every factual claim, including those in machine-written text, and do not publish unverified content.
+- We publish no news at all.
+- We write only about our own organisation.
+- We label all content as fake.
+= Communicators themselves can be unwitting spreaders of disinformation.
+
+I-: According to the handbook, AI can be used only for spreading disinformation and has no role in defence.
+= According to the experiment by Costello and colleagues, evidence-based dialogue with a machine can reduce false beliefs.
+
+@ sec-etika-audit
+T: Which are the five points of view of the ethical audit?
++ data protection
++ algorithmic bias
++ transparency
++ human oversight
++ legal compliance
+- the share price of the model's manufacturer
+= The result is a short audit report with risks and measures.
+
+E: What does the data protection point of the audit ask about?
++ What personal data it processes, on what legal basis, who has access to it, and whether the provider uses it for training.
+- How much the tool costs.
+- How many users the tool has worldwide.
+- What colour the interface is.
+= Data processing by the provider is often a hidden risk.
+
+E: What did the audit of the Courtyard of Lights programme recommender find about data protection?
++ Visitors give only their genre interests, no name or e-mail address, and the data stored in the browser does not reach the server.
+- The recommender collects the full profile of every visitor.
+- The recommender sells personal data.
+- The recommender stores nothing and does not work either.
+= Data-minimising design simplifies compliance.
+
+E: How did Courtyard of Lights deal with the popularity bias of its programme recommender?
++ By bringing “discovery” events into the recommendations.
+- By switching the recommender off.
+- By deleting the small events.
+- By hiding the popular events.
+= Taking diversity into account is a means of handling bias.
+
+I+: The subject of an ethical audit may be a tool, a process or a campaign.
+= An audit is a methodical examination, not only the assessment of a tool.
+
+E: What is the method of ethical deliberation in one sentence?
++ Translate the five principles into concrete questions, know the mandatory framework (AI Act, GDPR, organisational policy), and audit every AI application from five points of view.
+- Follow the provider's terms of use, and that is enough.
+- Leave ethical questions to the lawyers.
+- Ethics concerns only large organisations.
+= The method: principles, AI Act, GDPR, bias, disinformation, audit.
+
+E: What does the human oversight point of the audit ask about?
++ Who checks the output, and when and how a human intervenes.
+- How many people work in the organisation.
+- The working hours of staff.
+- The age of the audience.
+= Human oversight is linked to the delegation map of Chapter 13.
+
+@ sec-etika-szabalyozas
+E: From when do the requirements for high-risk systems under Annex III apply according to the 2026 amendment?
++ from 2 December 2027
+- from 2 February 2025
+- from 2 August 2026
+- never, because the amendment abolished them
+= The amendment postponed the high-risk requirements.
+
+@ sec-etika-torzitas
+E: Which form of bias is it when a recommender system does not deliver the organisation's message to some groups?
++ reach bias
+- representational bias
+- quality bias
+- cultural bias
+= Targeting and recommendation can lead to unequal reach.
+
+@ sec-etika-audit
+E: What does the transparency point of the audit ask about?
++ Whether the audience knows that AI is involved in the communication, and whether we label it.
+- Whether the organisation's budget is transparent.
+- How fast the tool is.
+- Who developed the model.
+= Transparency is also linked to Article 50 of the AI Act.
+
+@ sec-etika-tares
+E: What are the five questions of the TARES test?
++ truthfulness, authenticity, respect, equity, social responsibility
+- beneficence, non-maleficence, autonomy, justice, explicability
+- data protection, bias, transparency, oversight, legal compliance
+- goal, audience, message, channel, measurement
+= Baker and Martinson developed it for the ethics of persuasive communication; the second list gives Floridi and Cowls's principles of AI ethics, the third the points of view of the ethical audit.
+I+: The “equity” question of the TARES test examines whether we are exploiting the recipient's disadvantaged position.
+= Targeting vulnerability is a particularly great risk with machine personalisation.
+
+@ sec-etika-torzitas
+E: What did the Gender Shades study show?
++ Commercial facial analysis systems had a far higher error rate for darker-skinned women than for lighter-skinned men.
+- The facial analysis systems were equally accurate for every group.
+- The facial analysis systems were more accurate for women.
+- The errors occurred only with poor-quality images.
+= The error rate reached up to 34.7 per cent for darker-skinned women and at most 0.8 per cent for lighter-skinned men.
+E: In the framework of Suresh and Guttag, which bias is the main lesson of Gender Shades?
++ evaluation bias: the test data was not representative
+- historical bias
+- deployment bias
+- learning bias
+= The commonly used test datasets consisted overwhelmingly of lighter-skinned faces, so the error did not show up in measurement.
+
+@ sec-etika-audit
+I+: In 2020 Amsterdam and Helsinki were the first to launch public AI registers of the algorithms used in city services.
+= The register states for every system its purpose, data, human oversight, examined risks and contact details.

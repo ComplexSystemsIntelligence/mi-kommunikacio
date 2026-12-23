@@ -1,0 +1,12 @@
+{
+ "hipotézis}\\\\és egyetlen\\\\fő mutató": "hypothesis}\\\\and a single\\\\main metric",
+ "mintanagyság}\\\\és időtartam\\\\előre rögzítve": "sample size}\\\\and duration\\\\fixed in advance",
+ "véletlen}\\\\besorolás,\\\\egyidejű futás": "random}\\\\assignment,\\\\concurrent run",
+ "futtatás}\\\\kukucskálás\\\\nélkül": "running}\\\\without\\\\peeking",
+ "kiértékelés}\\\\különbség és\\\\bizonytalanság": "evaluation}\\\\difference and\\\\uncertainty",
+ "gyakorlatilag\\\\is jelentős": "significant\\\\in practice",
+ "bevezetés}\\\\és dokumentálás": "roll-out}\\\\and documentation",
+ "tanulság rögzítése}\\\\új hipotézis": "record the lesson}\\\\new hypothesis",
+ "igen": "yes",
+ "\\draw[nyil] (q) -- node[right, font=\\scriptsize]{nem} (n);": "\\draw[nyil] (q) -- node[right, font=\\scriptsize]{no} (n);"
+}

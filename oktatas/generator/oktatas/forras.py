@@ -41,7 +41,8 @@ def qmd_to_ast(text: str) -> list:
 
 def tex_szoveg(s: str) -> str:
     """Nyers attribútumszövegben (callout-cím, fig-cap) a $…$ képletek olvasható Unicode-szöveggé."""
-    if not s or "$" not in s:
+    s = re.sub(r"(?<!~)~([^~\s]+)~(?!~)", r"\1", s or "")  # alsó index jelölése (PFD~avg~)
+    if "$" not in s:
         return s
     from .matek import egyszeru
     def csere(m):
@@ -250,7 +251,9 @@ def bib_mezok(s: str):
                 q2 = body.index('"', p + 1); val = body[p + 1:q2]
             else:
                 val = re.match(r"[^,\s}]*", body[p:]).group(0)
-            mez.setdefault(k, re.sub(r"\s+", " ", val.replace("{", "").replace("}", "")).strip())
+            if k not in ("author", "editor"):  # a neveknél a zárójel jelzi az egyben maradó (intézményi) nevet
+                val = val.replace("{", "").replace("}", "")
+            mez.setdefault(k, re.sub(r"\s+", " ", val).strip())
         out[m.group(2)] = mez
     return out
 
@@ -283,10 +286,14 @@ def bib_cimkek(bib: Path):
     if not bib.exists():
         return out
     for key, mez in bib_mezok(bib.read_text(encoding="utf-8")).items():
-        auth = latex_ekezet(mez.get("author") or mez.get("editor") or "")
+        # a kapcsos zárójelbe tett intézményi szerző egyetlen név: ne bontsuk szét az „and” mentén
+        nyers = re.sub(r"\{([^{}\\]*\s[^{}]*)\}", lambda m: re.sub(r"\s+", "\x01", m.group(1)).replace(",", "\x02"),
+                       mez.get("author") or mez.get("editor") or "")
+        auth = latex_ekezet(nyers)
         if auth:
             names = [n.strip() for n in re.split(r"\s+and\s+", auth) if n.strip()]
             fam = [(n.split(",")[0].strip() if "," in n else n.split()[-1]) for n in names]
+            fam = [n.replace("\x01", " ").replace("\x02", ",") for n in fam]
             if fam and fam[-1].lower() == "others":
                 fam = fam[:-1] + ["mtsai"]
             lab = fam[0] if len(fam) == 1 else f"{fam[0]} és {fam[1]}" if len(fam) == 2 else f"{fam[0]} és mtsai"

@@ -1,0 +1,251 @@
+# Chapter 10 – Chatbots and conversational AI
+@ sec-chatbotok-felepites
+P: Match each type of chatbot with the way it works.
+~ rule-based chatbot :: recognises the intent and gives a pre-written answer
+~ generative chatbot :: a language model words the answer freely
+~ RAG-based chatbot :: searches the organisation's authoritative documents before answering, and builds on them
+= In practice a combination of the two approaches is the most widespread.
+
+E: What is the main weakness of a rule-based chatbot?
++ It only follows the pre-written script, so the user gets stuck with unexpected questions.
+- It often hallucinates.
+- It is too expensive to run.
+- No tone can be set for it.
+= Reliable but rigid; in the university case, too, users often got stuck.
+
+E: What is the main risk of a purely generative chatbot?
++ It may hallucinate: it can confidently give wrong information in the organisation's name.
+- It can only give pre-written answers.
+- It does not understand natural language.
+- It cannot express itself politely.
+= That is why the answer has to be tied to an authoritative source.
+
+E: What is RAG (retrieval-augmented generation)?
++ A procedure in which the system retrieves the relevant passages from the organisation's knowledge base on the basis of the question, and the model words the answer from these.
+- Manual rewriting of the chatbot's answers afterwards.
+- Retraining the model after every question.
+- Random redirection of questions to a human.
+= It was introduced by Lewis and colleagues in 2020.
+
+I+: RAG does not eliminate hallucination completely, but it reduces it considerably and makes the answers verifiable.
+= From then on the quality of the chatbot depends primarily on the quality of the knowledge base.
+
+I-: The quality of a RAG-based chatbot is independent of the quality of the organisation's documents.
+= Quite the opposite: outdated or contradictory documents lead to wrong answers.
+
+T: What should the knowledge base of a RAG-based chatbot be like?
++ authoritative
++ up to date
++ consistent, free of contradictions
+- collected from as many unverified sources as possible
+= A poor knowledge base gives poor answers even with the best model.
+
+@ sec-chatbotok-tervezes
+E: What is an intent in conversation design?
++ What the user wants to achieve with a message: asking for information, initiating an action, making a complaint, asking for help.
+- The communication goal of the organisation.
+- A function in the chatbot's program code.
+- The user's emotional state.
+= The first step of design is to identify and rank the most frequent intents.
+
+E: Where should intents be collected from?
++ From real questions: incoming letters, telephone enquiries, questions on social media, chatbot logs.
+- From the organisation chart.
+- From a competitor's chatbot.
+- From the language model's suggestions, without real data.
+= Conversation design starts from the users' questions, not from the structure of the organisation.
+
+T: What has to be defined for each intent in the script?
++ the authoritative source
++ the content and tone of the answer
++ the next step
++ when a human has to take over the conversation
+- the user's personal data
+= The condition for human handover is a mandatory element of every intent.
+
+T: Which of the following are among the sensitive cases listed in the handbook?
++ crisis and danger
++ complaint and grievance
++ legal, financial or health question
++ personal data
++ provocation and unknown question
+- a question about opening hours
+= A rule has to be assigned to each of these in advance.
+
+E: What should the chatbot do if the user signals a crisis or danger?
++ Not try to solve the situation, but immediately give the contact details for help and refer the user to a human.
+- Try at length to persuade the user.
+- Change the subject.
+- Ask for detailed personal data.
+= Chatbots make their gravest mistakes in rare, emotionally charged situations.
+
+E: How should a chatbot handle a complaint?
++ Acknowledge the problem, not argue, make no promises and refer the user to a human.
+- Refute the complaint with the organisation's regulations.
+- Promise immediate compensation.
+- Ignore it.
+= A promise may create a legal obligation.
+
+E: What should a chatbot do with a legal, financial or health question?
++ Give only authoritative, approved information, no individual advice, and refer the user to a specialist.
+- Give detailed individual advice.
+- End the conversation without giving a reason.
+- Look for an answer on the open internet.
+= Individual advice creates liability.
+
+T: Which of the following are among the rules of behaviour specific to chatbots?
++ states in the first message that it is a machine
++ does not pretend to be human
++ gives short, clear answers and offers the next step
++ makes no promises and states its uncertainty
+- introduces itself with a human name to inspire trust
+= The brand voice guide applies to the chatbot as well.
+
+I+: According to the handbook, the chatbot speaks in the organisation's voice, so the brand voice guide applies to it as well.
+= The chatbot is the “voice” of the organisation, not a neutral tool.
+
+E: What did the university newsroom do when redesigning the chatbot in the handbook's case?
++ On the basis of the information needs map and the chatbot logs, it designed a RAG-based solution working from authoritative documents for the ten most frequent intents, with human handover.
+- It did away with the chatbot altogether.
+- It switched on a general chatbot without any checks.
+- It gave the chatbot a human name.
+= The design started from real questions.
+
+I-: According to the handbook, a chatbot should be given a human name and personality so that the user does not know they are talking to a machine.
+= A chatbot must not pretend to be human; under the AI Act it must be disclosed that it is a machine.
+
+E: Why is it important that the chatbot always offers the next step?
++ Because the user then does not get stuck and knows where to carry on (link, form, contact person).
+- Because the website collects more clicks that way.
+- Because regulation requires a link in every answer.
+- Because users cannot ask questions.
+= The aim of the conversation is to move the user's matter forward.
+
+@ sec-chatbotok-felelosseg
+E: What happened in the case of Moffatt v. Air Canada?
++ A chatbot gave wrong information about the bereavement fare, and the tribunal ruled against the airline.
+- The chatbot gave correct information, and the passenger lost the case.
+- The airline sued the developer of the chatbot.
+- The tribunal declared the chatbot a legal person.
+= The Civil Resolution Tribunal of British Columbia ruled in February 2024.
+
+E: What is the lesson of the Moffatt case for communication?
++ The chatbot is the voice of the organisation, and the organisation is responsible for it; it is not a “separate actor” to whom responsibility can be passed.
+- It is forbidden to use chatbots in customer service.
+- Users themselves are responsible for checking the chatbot's answers.
+- Information given by a chatbot is not legally binding.
+= The tribunal rejected the airline's argument that it was not liable for the chatbot.
+
+I+: In the Moffatt case the airline argued that it was not liable for the information given by the chatbot, but the tribunal did not accept this.
+= The organisation is responsible for all the information that appears on its website.
+
+E: What mistake concerning the introduction of chatbots does the handbook describe?
++ Introducing one solely as a cost-cutting tool, with the aim of needing fewer people in customer service.
+- Starting the design from real questions.
+- Providing human handover.
+- Testing before launch.
+= A well-designed assistant supports people but does not replace them in difficult cases.
+
+E: Why did the owner of Sourdough House decide on a page of frequently asked questions instead of a chatbot?
++ Because 80% of the questions concerned five topics, and for these a well-written FAQ page is simpler, cheaper and more reliable.
+- Because small businesses are not allowed to use chatbots.
+- Because the customers do not ask questions.
+- Because chatbots cannot speak Hungarian.
+= Here too, the information needs map showed that not every question calls for AI.
+
+S: In the case of Sourdough House, what percentage of incoming questions concerned five topics?
+> 80 ± 1 %
+= Opening hours, delivery, allergens, advance orders, custom cakes.
+
+T: What is part of testing and supervising a chatbot?
++ testing with real questions before launch
++ regular analysis of the logs after launch
++ updating the knowledge base on the basis of experience
+- identifying users from their personal data
+= A chatbot is not a one-off project but continuous work.
+
+I-: A well-designed chatbot no longer needs supervision after launch.
+= Log analysis and updating the knowledge base are ongoing tasks.
+
+E: What is the method of chatbot design in one sentence?
++ Start from real questions, answer from an authoritative knowledge base, provide rules for sensitive cases, always leave a way through to a human, and remember that the chatbot is the voice of the organisation.
+- Switch on a general chatbot on the website.
+- The chatbot should answer every question, even if it does not know the answer.
+- The chatbot should take over all the work of customer service.
+= The six steps: intents, knowledge base, script, sensitive cases, tone and transparency, testing and supervision.
+
+E: What should a chatbot say if the answer is not in the knowledge base?
++ That it cannot give a reliable answer to this, and offer contact with a human.
+- Make up a plausible answer.
+- Repeat the previous answer.
+- End the conversation.
+= Stating uncertainty strengthens trust.
+
+E: Which rule is directly linked to Article 50(1) of the AI Act?
++ The chatbot should disclose that it is a machine if this is not obvious from the circumstances.
+- The chatbot's answers should be short.
+- The chatbot should address users informally.
+- The chatbot should operate only during working hours.
+= This is the transparency obligation concerning human–machine interaction.
+
+I+: According to the handbook, once RAG has been introduced the quality of the chatbot depends primarily on the quality of the knowledge base.
+= Looking after the documents is a communication task.
+
+E: What question should the communication team ask, with the help of the information needs map, before introducing a chatbot?
++ What do our users most often want to know?
+- Which is the cheapest chatbot provider?
+- How many members of staff can be dismissed?
+- What name should we give the chatbot?
+= The frequency of real questions determines the intents.
+
+E: What does the condition for human handover in the script mean?
++ Situations defined in advance in which the chatbot hands the conversation over to a member of staff.
+- That the chatbot is programmed by a human.
+- That every answer is approved by a human before it is sent.
+- That the user can choose a human name.
+= Complaint, crisis and unknown question are typical handover situations.
+
+I-: According to the handbook, a chatbot should reply to provocative messages with a similarly provocative, humorous answer.
+= Provocation, too, needs a rule laid down in advance that fits the organisation's voice and does not escalate.
+
+@ sec-chatbotok-felepites
+E: Why are the rule-based and generative approaches combined in practice?
++ So that the chatbot understands questions flexibly, while its answers rest on authoritative sources and fixed rules.
+- So that the chatbot is cheaper.
+- So that the chatbot answers faster.
+- So that the chatbot needs no knowledge base.
+= RAG is the key to the combination.
+
+@ sec-chatbotok-elmelet
+E: What is called the ELIZA effect?
++ The fact that people attribute understanding and intention to a conversational program.
+- The fact that chatbots answer more and more accurately over time.
+- The fact that users avoid machine customer service.
+- The fact that a rule-based chatbot is faster than one based on a language model.
+= Weizenbaum's program of 1966 used simple pattern matching, yet users attributed understanding to it.
+I+: According to conversation analysis, misunderstanding is a natural part of conversation, and repair mechanisms are constantly at work.
+= According to the classic study by Schegloff, Jefferson and Sacks, conversation is a self-correcting system; a chatbot, too, needs its repair to be designed.
+E: Which is the correct order of the repair ladder?
++ clarifying question → choice of options → what did I understand? → handover to a human
+- handover to a human → clarifying question → choice of options → what did I understand?
+- choice of options → handover to a human → what did I understand? → clarifying question
+- what did I understand? → clarifying question → handover to a human → choice of options
+= The ladder proceeds from the smallest intervention to handover to a human; the user can ask for a human at any point.
+
+@ sec-chatbotok-ertekeles
+E: Why is the containment rate misleading on its own?
++ Because a conversation may also end without handover to a human because the user gives up.
+- Because it cannot be measured precisely.
+- Because the law forbids its use.
+- Because it is meaningful only for rule-based chatbots.
+= Correctness, faithfulness to the source, correct handover and actual resolution also have to be measured.
+I+: In red teaming, somebody deliberately tries to make the system misbehave before launch.
+= Attempts to make it step out of its role, as in the DPD case, can thus be uncovered in advance.
+
+@ sec-chatbotok-felelosseg
+E: What did Page and Gehlbach show about Pounce, the chatbot of Georgia State University?
++ Those who received the chatbot's messages enrolled on time at a rate 3.3 percentage points higher.
+- The chatbot reduced student satisfaction.
+- The chatbot completely replaced the registrar's office.
+- The chatbot had no measurable effect.
+= According to the randomised field experiment, targeted, proactive messages reduced “summer melt”.

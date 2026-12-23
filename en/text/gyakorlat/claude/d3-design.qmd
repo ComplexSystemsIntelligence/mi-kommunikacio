@@ -1,0 +1,56 @@
+# D3. Poster, post, web page: designing on the canvas {#sec-d3 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- have a poster, social media image, invitation or simple landing page made on a design canvas, in several versions;
+- record the organisation's visual identity once and use it consistently in every design;
+- decide when you need your own photo, when a freely licensed picture and when a (labelled) machine-made one;
+- export the design in a format for print or social media, and check it against the visual identity.
+:::
+
+Design is the area where assistants have changed most in the past year. In Claude, visual work takes place on a design canvas: the machine puts the versions side by side (for example, three directions for a poster, or the same post in four aspect ratios), and you can also correct them directly on the canvas. You can download the finished design as a PDF or as an image.
+
+It is important to see one thing clearly: Claude is not a photo generator. It builds designs from layout, typography, colour and graphics; the photos come from you. Photorealistic machine-made pictures need a separate image generator, and according to [Chapter 7](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html) of the handbook such a picture must be labelled and must never be used to illustrate a real event. In any case, most communication tasks call not for a machine-made picture but for a good layout and a good photo of your own.
+
+## The visual identity: once, everywhere
+
+If you describe the colours and typefaces in every request, sooner or later you will forget one of them. Record them once. There are two ways of doing this. The simpler one is the **brand card** (the completed sample of the `arculati-kartya` skill): a short file with the colours, typefaces, use of the logo and prohibitions, which you put into the project. The fuller one is the **design system**: in Claude this is a separate type of output, which keeps the brand's colours, type sizes, spacing and sample elements in one place where they can be browsed, and on which every later design can build. For a small organisation the card is enough; for a larger one with many designers, it is worth building the design system.
+
+::: {.prompt title="A poster in three directions"}
+Design a poster for the [event] event in A3 portrait format, in three different directions, side by side on the canvas.
+
+Visual identity: according to the brand card in the project (colours, typefaces, position of the logo).
+
+Big idea: [one sentence]. Compulsory text: [title, date, venue, web address].
+
+Pictures: use only the attached photos of our own; if no photo suits a direction, work with typography and areas of colour. Do not make machine-generated photos.
+
+The three directions: (1) large photo, little text; (2) strong typography, no photo; (3) playful, community atmosphere.
+
+For each direction, write in two sentences who it is for and why.
+:::
+
+## The same design for every channel
+
+A poster needs at least three versions: the original for print, a square social media image and a 9:16 portrait image for stories or reels. You can ask for these side by side on the design canvas. Bear in mind that the smaller formats hold less text: the venue and the web address can be left off the square image, and the longer subtitle off the 9:16 one.
+
+::: {.pelda title="The invitation to the children's programme of the Courtyard of Lights (case B)"}
+Three of the crew's photos from last year can be used: children at the sandpit, a magician, and kite flying at sunset. The request: an invitation in four formats (A5 flyer, square post, 9:16 story, newsletter header), following the brand card, with the kite-flying photo. After the first round you ask for two corrections: the date should be larger, and the text should not cover the children's faces in the photo. After the second round you check the contrast and the use of the logo with the `arculat-ellenorzes` skill, and send the flyer to the printer as a PDF. No machine-made picture went into the invitation, because you wanted to show the real atmosphere of the festival.
+:::
+
+## Web page and landing page
+
+You can also design a simple landing page (event page, campaign page, registration page) on the canvas. The machine builds it as code, so you get a working page, not just a picture. Before you put it to live use, look at it on a mobile phone too, check its accessibility (contrast, alt text, keyboard operation), and if there is a form on it, clarify how the data will be handled. For a more serious website the design is the starting point, which the web team builds into the organisation's system (see [C2](../utmutatok/c2-vibe-coding.qmd)).
+
+::: {.hiba title="Atmosphere is a promise"}
+The handbook's story of the chocolate factory is about what happens when the picture promises more than the venue delivers. Do not use a photo or graphic in a design that shows a bigger, prettier, fuller event than the audience will actually get.
+:::
+
+## What to check
+
+- Is the visual identity recorded in one place (card or design system), and does the design follow it?
+- Is every photo your own or freely licensed, with its source?
+- If there is a machine-made picture, is it labelled, and does it avoid illustrating a real event?
+- Is there a suitable format for every channel, and is the text legible in the small size too?
+- Does the design meet the basics of accessibility (contrast, type size, alt text)?

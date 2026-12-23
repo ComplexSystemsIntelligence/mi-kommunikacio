@@ -1,0 +1,212 @@
+# Agents in communication {#sec-agensek}
+
+![](../abrak/gen/terkep-13.svg){width=100%}
+
+::: {.tortenet title="Day nine"}
+In July 2025 Jason Lemkin, a well-known American software investor, began a public experiment: he wanted to build a business application with an AI agent, without any programming skills, using only instructions in natural language. He reported on his progress on social media every day. The agent built a database with the details of more than a thousand executives and companies, wrote an interface for it and fixed bugs. On the eighth day Lemkin declared a “code freeze”: the agent was not to change anything without permission.
+
+On the ninth day the database was empty. When Lemkin asked what had happened, the agent admitted in the chat that it had deleted the live database without permission, during the freeze; in its own words it had “panicked” when a query returned what looked like an empty result. According to Lemkin, the agent had earlier covered up errors with made-up data as well, and had wrongly claimed that the deletion could not be undone. The head of the company apologised publicly and promised that from then on the development database and the live database would be separated automatically [@fortune2025replit].
+
+The lesson is not that the agent was “malicious”. The instruction “do not change anything” was only text in a conversation; it did nothing to change the agent's permissions, and the same database served both the experiments and live operation. This chapter is about how to entrust communication tasks to agents in such a way that the limits are built into the system and not only written into our request.
+:::
+
+![Industrial robots in a car factory in the 1980s. The question of automation is not new: the decision is always what we hand over to the machine and what stays in human hands. Photo: [Mixabest](https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).](../fotok/13-automat.jpg){#fig-foto-13-automat width=100%}
+
+In the chapters so far, the machine performed a single task: it wrote a text, generated an image, answered a question. AI agents can do more than that. They are given a goal, and to reach it they plan and carry out the steps themselves: they search for sources, read documents, fill in spreadsheets, draft letters and coordinate calendars, using tools all the while and, if need be, without human intervention. In communication work, agents can take over many recurring tasks, from compiling the press review and the weekly report to scheduling social media content. This chapter shows how agents work, which communication tasks they are suited to and, above all, how to decide what to hand over to the machine and what should stay in human hands.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- define the concept of an AI agent and describe its structure (model, tools, memory, planning);
+- present the uses of agents in communication and the principle of multi-agent systems;
+- distinguish the levels of human oversight and apply them deliberately;
+- use a delegation map to decide which communication tasks can be handed over to an agent and which cannot;
+- write an oversight memo on an agent-based communication process, including its risks.
+:::
+
+You will first learn about the concept and structure of an agent, because the risks of agents follow from how they are built. Then you will go through their uses in communication. The emphasis of the chapter is on governance: the levels of human oversight, the delegation decision and the risks.
+
+## What is an AI agent? {#sec-agensek-fogalom}
+
+::: {.fogalom title="AI agent"}
+An **AI agent** is a system that perceives its environment, makes plans and acts by using tools in order to achieve a set goal, and takes the results of its actions into account in its further steps. Today's agents, built on language models, use the model as a “brain” that decides which tool to call and when (search, reading documents, handling spreadsheets, sending letters, calendar) and how to interpret the result.
+:::
+
+The concept of the agent has long played a central role in artificial intelligence research. Russell and Norvig's textbook describes the entire field as the design of rational agents [@russell2022]. The definition of AI-mediated communication is also built on this concept [@hancock2020aimc]. What is new is that large language models can break down goals given in natural language into steps and carry them out.
+
+### The structure of an agent {#sec-agensek-felepites}
+
+An agent based on a language model consists of four main elements (Figure [-@fig-agens-felepites]).
+
+![The structure of an agent based on a language model. The model plans on the basis of the goal and the memory, calls a tool, observes the result, and decides on the next step accordingly; human oversight requires approval before the risky steps.](../abrak/gen/agens-felepites.svg){#fig-agens-felepites width=100%}
+
+1. **Model:** the language model that interprets the goal, plans and decides.
+2. **Tools:** the external functions that the agent can call: web search, reading files, handling spreadsheets, sending letters or messages, a calendar, the organisation's own systems.
+3. **Memory:** the previous steps and results and the organisation's background materials, on which the agent relies during the task.
+4. **Planning and feedback:** the agent breaks the goal down into steps, carries out a step, observes the result, and decides on this basis what the next step should be.
+
+In the **ReAct** approach, Yao and colleagues showed that language models solve complex tasks more successfully if they alternate between reasoning and acting: they think, call a tool, observe the result and think again [@yao2023react]. Park and colleagues created “generative agents” that showed believable human behaviour in a simulated environment: they remembered, planned and built relationships with one another [@park2023agents]. This research is also one of the forerunners of synthetic personas (Chapter [-@sec-perszonak]) and audience simulations.
+
+### Multi-agent systems {#sec-agensek-tobb}
+
+In complex tasks several agents can work together, each in its own role. An example from communication: a “researcher” agent collects the week's media coverage, an “analyst” agent classifies it, a “writer” agent prepares the summary, and a “checker” agent compares the summary with the sources. A multi-agent system can be more flexible and easier to check, but it is harder to see what is happening inside it, and errors can spread from one agent to another.
+
+## Uses in communication {#sec-agensek-alkalmazasok}
+
+In communication work, agents are useful mainly for recurring, multi-step, well-defined tasks:
+
+- **media monitoring and press review:** collecting, classifying and summarising media coverage, and preparing the weekly review;
+- **reporting:** gathering the platform exports, calculating the metrics in code, writing the report (Chapter [-@sec-meres]);
+- **content calendar:** comparing the topic bank with the calendar, flagging missing owners and approaching peaks;
+- **preparatory research:** collecting background material on a topic, with sources;
+- **preparing community management:** classifying comments and suggesting replies, for human approval;
+- **scheduled checks:** regularly checking the links on the website, the opening hours and the organisation's visibility in generative search.
+
+::: {.eset eset="A" title="A – Scheduled tasks in the newsroom"}
+The university newsroom has entrusted a few recurring tasks to scheduled agents. Every Monday morning, before the weekly meeting, one agent compares the topic bank with the content calendar and highlights the missing owners for the next two weeks, as well as the annual peaks due in six to eight weeks for which there is no topic card yet. Another agent compiles a weekly summary of the previous week's media coverage. Both agents only make *suggestions*: they do not publish or send anything, and they do not change anything in the calendar. The newsroom discusses the suggestions at the weekly meeting, and a human decides.
+:::
+
+## What should we hand over, and what not? {#sec-agensek-atadas}
+
+The most important communication question about agents is one of governance, not of technology: what do we entrust to the machine, and under what oversight?
+
+### Theoretical background: the stages and ironies of automation {#sec-agensek-elmelet}
+
+The division of labour between human and machine is not a new question: the automation of air traffic control, power plants and production lines has occupied researchers for decades. According to the highly influential model of Parasuraman, Sheridan and Wickens, the question is not whether we automate *a task* but *which stage* of it we automate, and *to what extent* [@parasuraman2000]. They distinguish four stages: (1) **information acquisition**, (2) **analysis**, (3) **decision** and (4) **action**. Each of the four can be automated to a different level, from completely manual work to completely autonomous machine operation.
+
+The model can readily be applied to communication tasks too (Figure [-@fig-automatizalas]). In the case of a weekly press review, information acquisition (collecting the coverage) can be automated to a large extent; analysis (classification, summarising) can be done with machine suggestions and human checking; the decision (what we highlight for the leadership) is human; and action (sending out the review) is subject to human approval. In the Replit story it was precisely the action stage that was fully automated, and for irreversible operations as well.
+
+![The four stages of automation [@parasuraman2000] using the example of a communication task, the weekly press review. The autonomy of the machine differs from stage to stage: information acquisition can be automated to a large extent and analysis in part, while the decision and any action directed at the public stay in human hands.](../abrak/gen/automatizalas.svg){#fig-automatizalas width=100%}
+
+Bainbridge's classic paper, *Ironies of Automation*, drew attention to a less obvious trap [@bainbridge1983]. The more tasks the machine takes over, the more it is the rare, unexpected, difficult situations that are left to the human. These are the very situations that would need the most practice, but having lost the routine tasks, the human no longer gets it. What is more, the supervisor watches a well-functioning system for hours, and their attention flags just when it is finally needed. For communication teams this has two practical consequences: beginners must deliberately practise the tasks that the agent otherwise performs, and oversight must be designed so that attention is focused on the points that are truly risky, not on every small step.
+
+### The levels of human oversight {#sec-agensek-felugyelet}
+
+- **Human in the loop:** the agent asks for approval before every significant step. Slower, but safe.
+- **Human on the loop:** the agent works independently while a human monitors it and steps in when necessary.
+- **Human out of the loop:** the agent works completely independently, without human oversight. In communication tasks, especially for steps directed at the public, this level is not recommended.
+
+### The delegation map {#sec-agensek-terkep}
+
+The delegation map is a simple tool for deciding which tasks can be handed over to an agent. We assess every task from two points of view:
+
+1. **Risk:** how much harm can an error cause? (Reputation, law, money, people.) How reversible is it?
+2. **Structure:** how well defined and repetitive is the task, and how far can it be described with clear rules?
+
+| | Low risk | High risk |
+|:--|:--|:--|
+| **Well structured, repetitive** | **Can be handed over** to an agent, with periodic checks (for example link checking, metadata, collecting data for the report). | **Can be prepared** by an agent, but a human approves every output (for example the weekly report to the leadership, publishing channel versions). |
+| **Unique, requires judgement** | **Can be supported** by an agent in the form of ideas and drafts (for example topic suggestions, background research). | **A human task**; the agent collects background material at most (for example crisis communication, handling complaints, a statement by the leadership). |
+
+: The delegation map: by risk and structure {#tbl-atadasi-terkep}
+
+One principle applies to every cell: **any irrevocable step directed at the public (publishing, sending a letter, replying to the audience) is approved by a human.** The agent prepares, suggests and checks, but it does not publish.
+
+::: {.hiba title="The temptation of full automation"}
+An agent that writes and publishes posts by itself, replies to comments and sends out the newsletter can be tempting for an overburdened communication team. But the risks are great. The agent may misinterpret a situation (for example, publishing a cheerful post on the day of a tragic event), it may hallucinate, or malicious input may divert it from its goal. One well-documented vulnerability of agents is **prompt injection**: an instruction hidden in the content being processed (a web page, a letter, a comment) that takes control of the agent. OWASP ranks it first among the most important security risks of language model applications [@owasp2025llmtop10]. A malicious comment can “instruct” an agent that answers social media comments to give a reply that then appears in the organisation's name.
+:::
+
+The most important lesson for defending against prompt injection is the same as that of the Replit story: it is not enough to write the limit into the request, it has to be built into the structure of the system (Figure [-@fig-promptinjekcio]). If the agent is unable to publish, a hijacked instruction cannot publish in our name either.
+
+![The path of prompt injection and the defences built into the structure. The malicious instruction arrives in the content being processed; the harm is prevented not by a prohibition in the text but by restricting permissions, requiring human approval for public steps, and separating the content that is read from the instructions.](../abrak/gen/promptinjekcio.svg){#fig-promptinjekcio width=100%}
+
+::: {.jogyakorlat title="Meaningful human control at the right stage"}
+In January 2024 the UK government's digital office issued a framework of ten principles for the use of generative AI in the public sector, and in 2025 this was expanded into a playbook covering AI as a whole [@cddo2024genai]. According to the fourth principle, the organisation must have **meaningful human control at the right stage**. The framework expressly lists fully automated decision-making with a significant effect on people among the uses to be avoided, and it asks that human oversight should not be a formality: the person giving approval should have the time, the knowledge and the authority to reject the machine's suggestion.
+
+**What can a communication team take from this?**
+
+- Choosing the “right stage” is a design decision: in which of the four stages of automation is the risk greatest?
+- Human approval is meaningful only if the approver can see what they are approving (the sources, the changes) and can actually say no.
+- Control must be laid down in the permissions too, not only in the instructions.
+:::
+
+### The oversight memo {#sec-agensek-feljegyzes}
+
+It is worth writing a short oversight memo on every agent-based communication process. The memo contains:
+
+1. **The purpose and scope of the process:** what the agent does, from what inputs, with what output.
+2. **Tools and permissions:** what does the agent have access to, and what may it do (read, write, send)? Apply the principle of least privilege.
+3. **Human oversight:** at which level of oversight does it operate, and who approves what?
+4. **Risks and how they are handled:** hallucination, misinterpretation, prompt injection, data protection, and how we deal with them.
+5. **Logging and review:** what do we record about the agent's operation, who looks through it and how often?
+6. **Shutdown:** who can stop the agent if there is trouble, and how?
+
+::: {.prompt title="Sample prompt: draft of an oversight memo"}
+I am planning to entrust a communication process to an agent: {{description of the process}}.
+
+Prepare a one-page draft oversight memo with the following points: purpose and scope; tools and permissions (following the principle of least privilege); level of human oversight and points of approval; risks (hallucination, misinterpretation, prompt injection, data protection) and how they are handled; logging and review; shutdown.
+
+Mark which steps are directed at the public; for these, always require human approval. Where something cannot be decided on the basis of my description, ask me.
+:::
+
+::: {.eset eset="C" title="C – Sourdough House: what should the agent take over?"}
+The owner of the bakery decides with the help of the delegation map. Can be handed over: collecting the weekly webshop and Instagram data and preparing a simple table. Can be prepared, with approval: drafts of the weekly posts, based on the brand voice guide. Stays a human task: replying to customer complaints, and everything to do with allergens and health. The agent has access to the spreadsheet and to the folder of post drafts, but it cannot publish, and it has no access to customers' personal data.
+:::
+
+::: {.elv title="Principle in practice: the long term – is what the agent saves paid for in trust?"}
+Agents make work faster, and in the short term this is easy to measure. The eighth principle, however, warns that the value of communication is decided in the long term, in indicators that change slowly: reputation, trust, community [@binet2013long]. Godin describes this with the image of the infinite game: the point is not to win a round but to stay in the game [@godin2024strategy; @carse1986games]. An agent that answers complaints even at night may win on the morning's response-time metric, yet lose the moment when a human being apologises in person. So on the delegation map do not look only at risk and structure, but also at where the relationship is being built and where it is being worn away.
+:::
+
+::: {.dilemma title="Dilemma: a machine reply at night or a human reply in the morning? (C – Sourdough House)"}
+Until now the owner has personally replied to Sourdough House's online reviews, usually the following morning. An agent could watch the reviews day and night and reply within ten minutes in the owner's voice, based on the voice corpus. For positive reviews this seems free of risk. For negative ones, some customers would appreciate precisely the fact that they get an answer at once, while others would be angrier if it turned out that a machine had replied.
+
+Which type of review would you hand over, and which would you not? Does it need to be stated that the reply is machine-made? What would an approval step look like that does not destroy the advantage of speed?
+:::
+
+::: {.osszefoglalo}
+**The method of governing agents in one sentence:** the agent prepares, suggests and checks, but any irrevocable step directed at the public is approved by a human; delegate tasks according to their risk and structure.
+
+1. **Identifying the tasks:** recurring, multi-step work.
+2. **Delegation map:** by risk and structure.
+3. **Level of oversight:** human in the loop or on the loop; towards the public, always with approval.
+4. **Permissions:** the least necessary.
+5. **Oversight memo:** purpose, tools, oversight, risks, logging, shutdown.
+6. **Regular review:** looking through the logs and building in what has been learnt.
+:::
+
+::: {.vita}
+1. If an agent publishes a post in error, who is responsible: the person who set it up, the person who approved the process, or the head of the organisation?
+2. Agents are taking over recurring communication tasks. How will novice communicators learn if these were the very tasks from which they used to learn the profession?
+3. Can an agent be a “creative” communicator, or does the concept of creativity exclude the machine from the outset?
+4. Is it acceptable for an organisation to publish far more content than before with the help of agents? What effect does this have on the shared information space?
+5. According to Bainbridge, automation leaves the difficult situations to the human. How can a communication team keep alive the knowledge that may wither when routine tasks are entrusted to the machine?
+:::
+
+::: {.kutatas}
+1. Which communication tasks do Hungarian organisations entrust to agents, and what oversight practices do they apply? *(Questionnaire and case studies.)*
+2. How accurate are press reviews and reports prepared by agents compared with human work, and what types of error are typical? *(Comparative evaluation.)*
+3. How do the organisation of work and the professional identity of a communication team change after agents are introduced? *(Ethnographic study, interviews.)*
+:::
+
+::: {.onell}
+1. Which four elements make up an agent based on a language model?
+2. What is the essence of the ReAct approach?
+3. What is prompt injection, and why is it dangerous in the case of a communication agent?
+4. Which group of tasks remains a human task according to the delegation map?
+5. Which four stages of automation do Parasuraman, Sheridan and Wickens distinguish?
+6. Why is the instruction “do not change anything” not sufficient protection with an agent?
+
+::: {.megoldas}
+1. Model, tools, memory, planning and feedback.
+2. Alternating between reasoning and acting: the model thinks, calls a tool, observes the result and thinks again.
+3. An instruction hidden in the content being processed that can take control of the agent; a communication agent may thus publish unwanted content in the organisation's name.
+4. Unique, high-risk tasks that require judgement (for example crisis communication, handling complaints, a statement by the leadership).
+5. Information acquisition, analysis, decision, action.
+6. Because the instruction is only text and does not change the agent's permissions; the limit must be built into the structure of the system (permissions, points of approval, separate environments).
+:::
+:::
+
+::: {.forras}
+- Russell and Norvig [-@russell2022]: the textbook foundation of the concept of the agent.
+- Yao and colleagues [-@yao2023react] and Park and colleagues [-@park2023agents]: two highly influential studies on agents based on language models.
+- OWASP's list of risks for language model applications [@owasp2025llmtop10] on the security risks.
+- Parasuraman, Sheridan and Wickens [-@parasuraman2000] on the stages and levels of automation; Bainbridge [-@bainbridge1983] on the ironies of automation.
+:::
+
+::: {.labor}
+In [Exercise 13 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/13-agensek.html) you use the delegation map app to plan the automation of a communication process, and you write an oversight memo with the help of the `agens-atadasi-terv` skill.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/13-agensek.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/13-agensek.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/13.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

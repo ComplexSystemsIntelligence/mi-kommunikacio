@@ -1,0 +1,223 @@
+# Ethics, regulation and disinformation {#sec-etika}
+
+![](../abrak/gen/terkep-14.svg){width=100%}
+
+::: {.tortenet title="The white mask"}
+At the MIT Media Lab, Joy Buolamwini was working on an interactive art installation that used a camera to follow the participants' faces. The system did not detect Buolamwini's face, but it did detect those of lighter-skinned colleagues. When the project had to be shown in public, they had to rely on a light-skinned member of the team. As an experiment, Buolamwini put on a white mask: the machine immediately “saw” the face.
+
+The chance discovery turned into research. In 2018 Buolamwini and Timnit Gebru examined the commercial facial analysis systems of three large technology companies on a set of images in which genders and skin tones were represented in balance [@buolamwini2018]. The systems determined the gender of light-skinned men with an error of at most 0.8 per cent; for dark-skinned women the error rate reached 34.7 per cent. The test databases in common use consisted overwhelmingly of light-skinned faces, so the error did not even show up in the developers' measurements.
+
+The case carries what may be the most important lesson in the ethics of machine systems: bias does not necessarily come from bad intentions but from *who was left out of account* when we collected the data and measured the system. It is the same in the communication profession: if we check the quality of machine-made text, images or recommendations only on the “typical” audience, the errors will hit precisely those who are hardest to reach anyway.
+:::
+
+Ethical questions have come up in every chapter of this book: labelling machine-made text, the homogenisation of voice, the biases of synthetic personas, deepfakes, responsibility for the chatbot, manipulative personalisation, emotion recognition, the oversight of agents. In this book ethics is not a separate block but reflection built into every topic. This chapter draws these threads together from three directions. First it reviews the principles of AI ethics, which give decisions a common language. Then it turns to regulation, primarily the EU AI Act and the data protection regulation, which set the mandatory framework. Finally it deals with disinformation, perhaps the most important field of the communicator's responsibility. The chapter closes with a practical tool, the ethical audit.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- describe the main principles of AI ethics and apply them to communication situations;
+- present the risk-based structure of the EU AI Act, its timetable of application and the obligations that affect communication organisations;
+- recognise the sources of algorithmic bias and the forms it takes in communication;
+- describe the patterns in which disinformation spreads and the tools the communicator has against it;
+- carry out an ethical audit of an AI-based communication application.
+:::
+
+## The principles of AI ethics {#sec-etika-elvek}
+
+Over the past decade many organisations have formulated principles of AI ethics. Floridi and Cowls analysed these and condensed their common core into five principles [@floridi2019]. Four of them are known from bioethics: **beneficence** (AI should serve the well-being of people and society), **non-maleficence** (it should do no harm, and it should protect privacy and security), **autonomy** (it should preserve people's freedom to decide) and **justice** (it should not discriminate, and it should share benefits and burdens fairly). The fifth, new principle is **explicability**: intelligibility and accountability, that is, knowing how the system works and who is responsible for it.
+
+In communication the principles can be translated into concrete questions:
+
+| Principle | Question for communication |
+|:--|:--|
+| Beneficence | Does the use of AI serve the audience's real interests and the organisation's mission? |
+| Non-maleficence | Can it cause harm (misinformation, breach of data protection, offensive content)? |
+| Autonomy | Does it respect the audience's freedom to decide, or does it manipulate? |
+| Justice | Is it biased with respect to groups, does it exclude anyone? |
+| Explicability | Does the audience know that AI is involved in the communication, and do we know who is responsible for it? |
+
+: The five principles of AI ethics as questions for communication {#tbl-etika-elvek}
+
+### A test of ethical persuasion: the TARES test {#sec-etika-tares}
+
+Alongside the general principles of AI ethics, the communication profession has an ethical tradition of its own. For the ethics of persuasive communication (advertising, public relations, campaigns), Baker and Martinson developed the **TARES test**, which puts five questions to every persuasive message [@baker2001tares]. The test is particularly suitable for examining machine communication, because it asks about the relationship with the audience and not about the technology (Figure [-@fig-tares]).
+
+1. **Truthfulness:** is the message true, and does it avoid giving a false impression through omission or misleading emphasis?
+2. **Authenticity:** do we stand by the message and the intention behind it; is the sender of the message really who they say they are?
+3. **Respect:** do we treat the recipient as an independent person capable of judgement, and not as a means?
+4. **Equity:** are sender and recipient on an equal footing, or do we exploit the recipient's disadvantage in knowledge, emotions or life situation?
+5. **Social responsibility:** does the message serve the common good, or at least do it no harm?
+
+![The TARES test [@baker2001tares] applied to AI-supported communication. It must be possible to answer yes to all five questions; the machine's contribution adds a new aspect to each question (labelling, hallucination, personalisation, vulnerability, information space).](../abrak/gen/tares.svg){#fig-tares width=100%}
+
+## Regulation {#sec-etika-szabalyozas}
+
+### The EU AI Act {#sec-etika-aiact}
+
+The EU's Artificial Intelligence Act (Regulation (EU) 2024/1689, hereafter the AI Act) is the world's first comprehensive regulation of AI [@aiact2024]. It is risk-based: how strict the obligations are depends on the risk involved in the use of the AI system (Figure [-@fig-aiact-piramis]).
+
+![The risk-based structure of the EU AI Act. From prohibited practices to minimal-risk systems, the obligations are proportionate to the risk; separate rules apply to general-purpose AI models.](../abrak/gen/aiact-piramis.svg){#fig-aiact-piramis width=86%}
+
+1. **Prohibited practices:** for example subliminal or purposefully manipulative techniques that cause significant harm; exploiting vulnerable groups; social scoring; emotion recognition in workplaces and educational institutions (with an exception for medical and safety reasons).
+2. **High-risk systems:** for example systems used in education (admissions, assessment), in employment and in access to public services. Strict requirements apply to these: risk management, data quality, documentation, human oversight, accuracy.
+3. **Transparency obligations:** for chatbots, systems that generate synthetic content, emotion recognition and the labelling of deepfakes (Article 50, Chapter [-@sec-generativ-media]).
+4. **Minimal risk:** most AI applications (for example spelling correction or spam filtering), for which there is no separate obligation.
+
+Separate rules apply to the providers of **general-purpose AI models** (for example large language models): documentation, respect for copyright rules and, for models that pose a systemic risk, further obligations.
+
+The regulation becomes applicable in stages. The most important dates for communication organisations are:
+
+| Date | What became or becomes applicable? |
+|:--|:--|
+| 1 August 2024 | The regulation entered into force. |
+| 2 February 2025 | The ban on prohibited practices and the **AI literacy obligation** (Article 4): organisations that deploy AI systems must ensure that their staff have an adequate level of AI literacy. |
+| 2 August 2025 | The rules on general-purpose AI models. |
+| 2 August 2026 | The transparency obligations (Article 50) and the general application of the regulation; the provisions on supervision and enforcement. |
+| 2 December 2026 | The deadline for the machine-readable marking obligation for generative systems placed on the market before August 2026 (Article 50(2), according to the amending regulation). |
+| 2 December 2027 | The requirements for stand-alone high-risk systems (those listed in Annex III) (the new deadline according to the amending regulation). |
+
+: The main dates of application of the AI Act, with the 2026 amendment {#tbl-aiact-utemterv}
+
+The amending regulation adopted in 2026 (the *Digital Omnibus on AI*) postponed the application of the requirements for high-risk systems but left the transparency obligations essentially untouched [@omnibus2026]. Appendix C contains a detailed summary and a to-do list for communication organisations.
+
+::: {.kitekintes title="AI literacy as an obligation"}
+Under Article 4 of the AI Act, the providers and deployers of AI systems must take the necessary measures to ensure that their staff and the people acting on their behalf have an adequate level of AI literacy, taking into account their knowledge, experience and training and the context of use [@aiact2024]. For a communication team this means that introducing AI tools without training may be not only a professional but also a legal shortcoming. This course and this book themselves serve to develop AI literacy.
+:::
+
+### Data protection {#sec-etika-gdpr}
+
+The General Data Protection Regulation (GDPR) applies to every use of AI that involves personal data [@gdpr2016]. In communication work this is more common than we might think: analysing comments, summarising letters, building personas, personalised campaigns, chatbot logs. The most important rules are:
+
+- **legal basis:** every processing of data needs a legal basis (for example consent or legitimate interest);
+- **purpose limitation and data minimisation:** only data necessary to achieve the purpose may be processed;
+- **information:** data subjects must be informed about the processing of their data, including profiling;
+- **data processor:** if an external AI service processes the personal data, a data processing agreement is needed, and it must be clarified whether the provider uses the data to train its models;
+- **sensitive data:** the processing of health, religious, political and similar data is subject to stricter conditions.
+
+The practical rule is simple: **personal data must not be entered into any AI tool that the organisation has not approved for that purpose.** If a collection of comments or a correspondence has to be analysed, it must first be anonymised, or a tool must be used that the organisation has approved and that offers adequate data protection guarantees.
+
+::: {.eset eset="A" title="A – Institutional rules"}
+At the University of Pannonia, a rector's directive regulates the use of AI-based systems in learning, teaching and research. Every assignment in the course follows it: content made with AI must be labelled, and every assignment requires critical reflection on the limitations, biases and ethical implications of the tools. The same principles apply to the newsroom's communication work, supplemented by the newsroom's own rules on labelling, checking and data protection.
+:::
+
+## Algorithmic bias {#sec-etika-torzitas}
+
+**Algorithmic bias** means that an AI system produces systematically different, unfair results for different groups. Broussard's book uses many examples to show how prejudices about race, gender and disability become built into technology. In Broussard's view these are not simple “glitches” that can be removed with a fix but technological reflections of social inequalities [@broussard2023]. In the case of large language models, Bender and colleagues warned that huge training datasets, collected without selection, overrepresent the dominant viewpoints, and that the models may reproduce these biases in amplified form [@bender2021].
+
+The framework by Suresh and Guttag shows that bias does not arise at a single point but throughout the entire life cycle of a machine learning system [@suresh2021harms]. The sources range from **historical** bias (the world itself is unequal, and the data reflects this) through **representation** bias (some groups are underrepresented in the sample), **measurement** bias (the metric does not mean the same thing in every group) and **evaluation** bias (the test data is not representative, as in the case of Gender Shades) to **deployment** bias (the system is used for a different purpose or with a different audience from the one it was made for). Figure [-@fig-torzitas-forrasai] shows this chain with an example from communication.
+
+![The sources of bias during the life cycle of a machine system [@suresh2021harms], using the example of a university recruitment campaign. Bias can enter at any stage, and later stages can amplify it; the examination must therefore cover the whole chain, not only the model.](../abrak/gen/torzitas-forrasai.svg){#fig-torzitas-forrasai width=100%}
+
+In communication, bias appears in several forms:
+
+- **representational bias:** stereotyped images and texts (the “professor” is always an elderly man, the “nurse” is always a woman, Chapter [-@sec-vizualis]);
+- **cultural bias:** the predominance of Western, English-language patterns (Chapter [-@sec-egyediseg]);
+- **reach bias:** recommender systems and targeting reach some groups better than others (Chapter [-@sec-szemelyre-szabas]);
+- **quality bias:** machine analysis (for example sentiment analysis) is less accurate for the language use of some groups (slang, dialect, text by non-native speakers) (Chapter [-@sec-szovegelemzes]).
+
+Recognising and handling bias is your task too: asking for diverse examples in prompts, checking outputs group by group, taking the diversity of the audience into account in measurement, and openly acknowledging bias when it occurs.
+
+## Disinformation and the communicator's responsibility {#sec-etika-dezinformacio}
+
+Generative AI makes it cheaper to produce false content, and in larger quantities. By analysing more than a decade of social media data, Vosoughi, Roy and Aral showed that false news spreads faster, deeper and more widely than true news, and that human decisions to share play a greater part in this than automated accounts [@vosoughi2018]. False news seems more novel and provokes a stronger emotional response.
+
+You have three roles in the face of disinformation.
+
+1. **Do not spread it.** Check every factual claim, including those in machine-written text (Chapter [-@sec-szovegiras]), and do not publish unverified content, even if it would serve the organisation's interests.
+2. **Defend.** Prepare for disinformation and forgeries aimed at the organisation, with a crisis plan (Chapter [-@sec-generativ-media]).
+3. **Strengthen.** Contribute to the audience's resilience. Roozenbeek and colleagues showed that short “inoculation” videos that present manipulation techniques (*prebunking*) improved people's ability to recognise misleading content, in a field experiment on a large video-sharing platform as well [@roozenbeek2022]. At the same time, AI can also be used on the right side: in the experiment by Costello and colleagues, personalised, evidence-based dialogue with a machine lastingly reduced belief in conspiracy theories [@costello2024].
+
+::: {.jogyakorlat title="Public algorithm registers: Amsterdam and Helsinki"}
+In September 2020 Amsterdam and Helsinki were the first in the world to launch public **AI registers**, a “window” onto the systems using artificial intelligence that the cities employ in their services [@haataja2020registers]. The register gives a plain-language description of each system: what it is used for, what data it learned from, how people use the machine's predictions, how the possibility of bias and other risks was examined, and who to contact with a question or complaint. The first entries included the enforcement of parking rules, the automatic categorisation of reports from residents and a health advice chatbot. At first the register contained only a few systems, and participation was voluntary, but the aim was clear: to build trust through transparency and to involve residents in the debate about algorithms.
+
+**What can a university or other institution take from this?**
+
+- A public, plain-language list of the AI tools that the organisation uses in communicating with its audience (chatbot, recommender, machine translation, machine-written text).
+- For each tool: purpose, data, human oversight, the risks examined and a contact.
+- The list itself is a communication tool: it forestalls suspicion and gives criticism a forum.
+:::
+
+## The ethical audit {#sec-etika-audit}
+
+An ethical audit is the methodical examination of an AI-based communication application (a tool, a process, a campaign) from five points of view. The result is a short audit report that contains the risks and the measures proposed.
+
+1. **Data protection:** what personal data does it process, on what legal basis, who has access to it, and does the provider use it for training?
+2. **Algorithmic bias:** could it be biased with respect to groups? Have we checked?
+3. **Transparency:** does the audience know that AI is involved in the communication? Do we label it?
+4. **Human oversight:** who checks, who approves, who is responsible? Is there a possibility of human intervention?
+5. **Legal compliance:** which AI Act category does it belong to? Are the obligations that apply to it met (Article 50 in particular)? Does it comply with the organisation's own policy?
+
+::: {.eset eset="B" title="B – Auditing the programme recommender"}
+The festival crew audits the personalised programme recommender (Chapter [-@sec-szemelyre-szabas]). Data protection: visitors give only the genres that interest them, not their name or e-mail address; the data stored in the browser does not reach the server. Bias: the “discovery” recommendation counterbalances popularity bias. Transparency: a sentence above the recommender explains how it works. Human oversight: the crew checks the recommendations before the festival. Legal compliance: a minimal-risk system with no separate obligation. The audit closes with one suggestion: the explanation of the recommender should be worded more simply, because several of the testers did not understand it.
+:::
+
+::: {.elv title="Principle in practice: the audience is the hero – even when it is not the target group"}
+Ethical principles often seem abstract until you ask through whose eyes you are looking at the situation. According to the first principle the audience is the hero, but in the age of targeted advertising and recommender systems there is always another audience too: those who do *not* receive the message. In an experiment by Anja Lambrecht and Catherine Tucker, a neutrally targeted advertisement promoting careers in engineering and technology was shown by the advertising algorithm to fewer women than men, because reaching young women was more expensive [@lambrecht2019stem]. Nobody wanted to discriminate, and yet this was the result. Duarte's warning about the responsibility that comes with the tools of persuasion [@duarte2010resonate] can thus be extended: who your voice does not reach is a responsibility too.
+:::
+
+::: {.dilemma title="Dilemma: efficient targeting or equal reach? (A – University of Pannonia)"}
+Suppose the university is running a recruitment advertisement for an engineering programme on social media. According to the data from the first week, the advertising algorithm showed 78 per cent of the impressions to boys, and this is what makes the cost per click lowest. If the communication team sets the advertisement to reach girls and boys in equal proportion, the cost rises by a third, and fewer applicants can be reached with the same budget.
+
+What would you do? Whose interests count here: those of the number of applicants, those of a profession that needs more women engineers, or those of the girl who never sees the advertisement? How would you document the decision, and how would you present it to the leadership?
+:::
+
+::: {.osszefoglalo}
+**The method of ethical deliberation in one sentence:** translate the five principles into concrete questions, know the mandatory framework (AI Act, GDPR, organisational policy), and audit every AI application from five points of view.
+
+1. **Principles:** beneficence, non-maleficence, autonomy, justice, explicability.
+2. **AI Act:** risk category, transparency obligations, AI literacy, timetable.
+3. **GDPR:** legal basis, data minimisation, information, data processor, sensitive data.
+4. **Bias:** representational, cultural, reach, quality.
+5. **Disinformation:** do not spread it, defend, strengthen.
+6. **Audit:** data protection, bias, transparency, human oversight, legal compliance.
+:::
+
+::: {.vita}
+1. Is it enough to keep to the principles of AI ethics if regulation does not require it? Or the other way round: is it enough to comply with regulation without ethical deliberation?
+2. The prohibited practices include manipulative techniques that cause “significant harm”. Where does significant harm begin in communication?
+3. Is a communication professional responsible if an AI tool used in their work is biased but they did not know about it?
+4. In the fight against disinformation the machine can be part of the problem and part of the solution. Which side is stronger today?
+5. Apply the TARES test to a personalised recruitment letter written with the help of a machine. Which question is the hardest to answer with a yes?
+:::
+
+::: {.kutatas}
+1. What AI policies do Hungarian universities and public institutions have, and to what extent do they cover the AI Act obligations that concern communication? *(Document analysis.)*
+2. How familiar are Hungarian communication professionals with the transparency obligations and the AI literacy requirement of the AI Act? *(Questionnaire survey.)*
+3. Do inoculation videos in Hungarian improve young people's ability to recognise misleading content made with AI? *(Hungarian adaptation of the international experiment.)*
+4. What biases do language models show in texts about social groups in Hungary? *(Systematic generation and content analysis.)*
+:::
+
+::: {.onell}
+1. What are the five principles of AI ethics according to Floridi and Cowls?
+2. List the four risk levels of the AI Act.
+3. What does Article 4 of the AI Act require, and since when has it applied?
+4. What did Vosoughi, Roy and Aral show about the spread of false news?
+5. What are the five questions of the TARES test?
+6. What did the Gender Shades study show, and why had the developers not noticed the problem earlier?
+
+::: {.megoldas}
+1. Beneficence, non-maleficence, autonomy, justice, explicability.
+2. Prohibited practices, high-risk systems, systems subject to transparency obligations, minimal-risk systems.
+3. The AI literacy obligation: providers and deployers must ensure that their staff have an adequate level of AI literacy; it has applied since 2 February 2025.
+4. False news spreads faster, deeper and more widely than true news, and human sharing plays a greater part in this than automated accounts.
+5. Truthfulness, authenticity, respect, equity, social responsibility.
+6. The commercial facial analysis systems worked with an error of up to 34.7 per cent for dark-skinned women and at most 0.8 per cent for light-skinned men; the test databases in common use consisted overwhelmingly of light-skinned faces, so the measurements did not show the error (evaluation bias).
+:::
+:::
+
+::: {.forras}
+- The official texts of the AI Act [@aiact2024] and the amending regulation [@omnibus2026] are available on EUR-Lex; Appendix C summarises what they mean for communication.
+- Floridi and Cowls [-@floridi2019]: a unified framework of the principles of AI ethics.
+- Broussard [-@broussard2023] on algorithmic bias; Vosoughi, Roy and Aral [-@vosoughi2018] on the spread of false news.
+- Buolamwini and Gebru [-@buolamwini2018] on the Gender Shades study; Suresh and Guttag [-@suresh2021harms] on the sources of bias.
+- Baker and Martinson [-@baker2001tares] on the TARES test of ethical persuasion.
+- NIST's AI risk management framework [@nist2023airmf]: practical guidance on managing the risks.
+:::
+
+::: {.labor}
+In [Exercise 14 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/14-etikai-audit.html) you use the AI Act classifier and the ethical audit sheet to examine an AI tool from one of the earlier exercises, and you prepare a one-page audit report with the help of the `etikai-audit` skill.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/14.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

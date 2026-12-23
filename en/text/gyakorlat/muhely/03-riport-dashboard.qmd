@@ -1,0 +1,49 @@
+# M3. Campaign report and dashboard from platform exports {#sec-m-riport .unnumbered}
+
+::: {.cel}
+By the end of this workshop session you will be able to
+
+- arrange the exports of several platforms in a common table and form the ratios correctly;
+- pick out unusual weeks with a robust rule and interpret them in terms of content;
+- make a self-contained HTML dashboard from code and from a prompt;
+- check every number in a report produced from a prompt.
+:::
+
+**Background:** [Chapter 16](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html) of the handbook. **Notebook:** [Open in Google Colab](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/03_riport_dashboard.ipynb) · [view in the repository](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/03_riport_dashboard.ipynb)
+
+## What does the notebook do?
+
+1. **Exports.** It creates a synthetic weekly export for the four channels (Facebook, Instagram, TikTok, newsletter) of the twenty-week campaign of the Courtyard of Lights Festival (case B): reach, impressions, interactions, clicks, spend. A paid campaign starts in week 9, and in week 14 an Instagram post that sparks an argument brings an outlier in interactions.
+2. **Metrics.** Engagement rate (ER), click-through rate (CTR) and cost per click (CPC), each as a ratio of totals. In the version we ran, the ER is 7.76% for TikTok, 6.28% for Instagram, 3.68% for Facebook and 2.07% for the newsletter. The simple average of the weekly ratios is different (5.99% on Instagram, 8.06% on TikTok), which illustrates the common mistake.
+3. **Outlier weeks.** It uses a robust z-score based on the median and the median absolute deviation; the filter flags only week 14 on Instagram.
+4. **Dashboard.** Metric cards, an embedded chart, a table of channels and an interpretation in a single HTML file.
+5. **Prompted route.** It prints the CSV and a tested prompt with which a language model produces the same thing.
+
+![The notebook's chart: weekly reach by channel, and the engagement rate for the whole campaign.](../abrak/gen/nb-03.png){width=100%}
+
+## Tasks
+
+1. Run the notebook and download the file `fenyudvar_dashboard.html`. Open it on your phone as well: is it readable?
+2. Give `fenyudvar_export.csv` and the notebook's prompt to a language model. Compare every number in the dashboard you receive with the notebook's table.
+3. Write a three-line interpretation of the week 14 outlier for the dashboard, so that a manager does not read it as a success.
+4. Adapt the prompt to the channels of your own (or an invented) organisation. The `kampanyriport` skill uses the same structure.
+
+::: {.prompt title="Sample prompt: asking for a check table"}
+List every number in the dashboard you have just made in a table: metric, value, formula of the calculation, columns used. Run the calculation again in code, and flag any value that differs from the one shown on the dashboard.
+:::
+
+## What to check
+
+- Did you form the ratios as ratios of totals?
+- Is there an explanation of the content next to the outlier?
+- Do the numbers in the prompted dashboard match those calculated in code?
+
+::: {.onell}
+1. Why is the simple average of the weekly ratios biased?
+2. Why are the median and the MAD more robust than the mean and the standard deviation?
+
+::: {.megoldas}
+1. Because it gives every week the same weight, including weeks with low reach; the ratio for the whole campaign is all interactions divided by all reach.
+2. Because a single outlier hardly moves them, so the outlier does not “hide itself” by inflating the standard deviation.
+:::
+:::

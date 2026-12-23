@@ -1,0 +1,10 @@
+{
+ "\\node[font=\\cimbetu\\small, text=peSotet] at (2,1.2) {szint};": "\\node[font=\\cimbetu\\small, text=peSotet] at (2,1.2) {level};",
+ "\\node[font=\\cimbetu\\small, text=peSotet, anchor=west] at (4.5,1.2) {kérdés};": "\\node[font=\\cimbetu\\small, text=peSotet, anchor=west] at (4.5,1.2) {question};",
+ "\\node[font=\\cimbetu\\small, text=pePiros, anchor=west] at (10.2,1.2) {a gépi kép tipikus hibája};": "\\node[font=\\cimbetu\\small, text=pePiros, anchor=west] at (10.2,1.2) {typical fault of AI images};",
+ "0/peKek/{\\textbf{1. Denotatív}\\\\mit ábrázol?}/{Kik, mi, hol? Létezik-e, amit mutat?}/{nem létező helyszín, díszlet, termék},": "0/peKek/{\\textbf{1. Denotative}\\\\what does it show?}/{Who, what, where?\\\\Does what it shows exist?}/{non-existent place, set or product},",
+ "1/peKozep/{\\textbf{2. Stilisztikai}\\\\hogyan ábrázolja?}/{nézőpont, távolság, kompozíció, színek}/{gyakori, sablonos kompozíció; arculatidegen stílus},": "1/peKozep/{\\textbf{2. Stylistic}\\\\how does it show it?}/{viewpoint, distance,\\\\composition, colours}/{stock composition; off-brand style},",
+ "2/peKiemel/{\\textbf{3. Konnotatív}\\\\mit sugall?}/{érzések, utalások, kulturális jelentések}/{túlzott ígéret: „varázslat”, „luxus”},": "2/peKiemel/{\\textbf{3. Connotative}\\\\what does it suggest?}/{feelings, allusions, cultural meanings}/{overpromise: “magic”, “luxury”},",
+ "3/peLila/{\\textbf{4. Ideológiai}\\\\milyen világképet erősít?}/{kiket mutat, kiket nem; kinek az érdekét szolgálja?}/{sztereotípia: ki a „professzor”, ki a „segítő”}}{": "3/peLila/{\\textbf{4. Ideological}\\\\what worldview does it reinforce?}/{who is shown, who is not; whose interest does it serve?}/{stereotype: who is “professor”,\\\\who “assistant”}}{",
+ "\\draw[nyil, line width=1.3pt] (-0.5,0.3) -- (-0.5,-6.0) node[pos=0.5, left, font=\\scriptsize, align=right, text=peSzurke] {egyre\\\\nehezebben\\\\észrevehető};": "\\draw[nyil, line width=1.3pt] (-0.5,0.3) -- (-0.5,-6.0) node[pos=0.5, left, font=\\scriptsize, align=right, text=peSzurke] {ever\\\\harder\\\\to notice};"
+}

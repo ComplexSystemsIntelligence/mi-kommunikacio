@@ -1,0 +1,89 @@
+# The path of a message: mapping the mediation chain {#sec-l-lanc}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- break down the full path of a communication message into steps, from its creation to its reception;
+- name for each step whether a human, a machine or the two together are at work, and in what role (editor, co-author, filter and summariser, actor);
+- recognise the points where the machine's contribution may alter the meaning, the voice or the responsibility;
+- argue where a human check should be built in.
+:::
+
+**Background:** [Chapter 1](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/01-mi-kozvetitett-kommunikacio.html) of the handbook (AI-mediated communication, the machine's four roles: editor, co-author, filter and summariser, actor) and [Chapter 3](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html) (messages through machines).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** A – University of Pannonia · **Channel:** website, news → generative search engines and assistants\
+**Deliverable:** a map of the path of a university news item from creation to reception, with human checkpoints\
+**Roles:** editor-in-chief, AI and skill owner · **Skill:** `mi-kozvetites-elemzes`\
+**International example in the handbook:** [the experience of AP and Klarna with automation and human contact](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/01-mi-kozvetitett-kommunikacio.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+These days a message rarely gets straight from sender to recipient. Take a news item by the University of Pannonia (case A) about a research result. Its path might look like this: a draft is made from the researcher's notes with the help of a language model, the editor rewrites it, a translation program produces an English version, the algorithm of the social media platform decides whom to show it to, the recipient's phone asks an assistant for a summary, and in the end, perhaps, a generative search engine cites it in answer to an applicant's question. Every link in the chain shapes the message. In this exercise you make this chain visible.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/kozvetitesi-lanc.html" title="Mediation chain analyser" style="width:100%;height:1350px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/kozvetitesi-lanc.html)
+
+The app keeps your work in the browser's local storage; you can download the result as a Markdown or CSV file.
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Sample chain.** Load the built-in example (the University of Pannonia's research news) and look at the picture of the chain. In how many steps is a machine present? Where does it edit, where does it write as a co-author, where does it filter or summarise, and where does it appear as an actor in its own right?
+2. **Your own chain.** Choose a message that you came across in the past week or sent yourself (a newsletter, a post, an email from a public office, a chatbot's answer). Record at least six of its steps in the app. For each step, state who or what carries it out, in what role, and what changes in the message.
+3. **Risk points.** Mark the two steps where the machine's contribution is most likely to distort the message (content, tone, recipients). The summary in the app draws attention to the typical weak points of the chain; compare it with your own judgement.
+4. **Intervention.** For each risk point, formulate one specific intervention (human check, labelling, naming the source, a different tool) and write down what it costs.
+5. **Invisible steps.** At which step can the recipient not know that a machine was involved? What does this mean for trust? (According to Chapter 1 of the handbook, the mere *suspicion* of machine involvement can damage the way the sender is judged.)
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`mi-kozvetites-elemzes`.** Break down the path of a recent university news item into steps, from the writing to the moment when an applicant meets it in an AI assistant's answer. For each step the skill indicates the machine's role (editor, co-author, filter and summariser, actor) and suggests a human checkpoint. Compare it with your own map made in the app: what did the machine see that you did not, and vice versa?
+
+::: {.prompt title="Sample prompt: mi-kozvetites-elemzes"}
+Use the mi-kozvetites-elemzes skill. Message: [title and first paragraph of the news item, attached]. Channels where it appears: website, Instagram, newsletter. Analyse the steps by which the news reaches a 17-year-old applicant who asks an AI assistant about the university. For each step: who or what is at work, what may change in the message, where a human check is needed. Where you do not know what tool is operating, mark it: [UNKNOWN].
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: uncovering the chain"}
+I received the message below [text of the message] via [channel] from [sender]. Help me to uncover what steps it may have gone through from its creation until it reached me. For each step, say whether it was probably done by a human or a machine, and in what role (editor, co-author, filter and summariser, actor). Separate what we **know** from the message from what we only **assume**; mark assumptions with (?). Do not invent specific names of tools if nothing points to them.
+:::
+
+::: {.prompt title="Sample prompt: critical fellow reader"}
+I have drawn up the mediation chain of a communication message (below). Read it critically: where have I left out a probable machine step, where have I exaggerated the machine's role, and at which two points would you suggest a human check? Answer in no more than ten points, with one sentence of justification for each.
+
+[the downloaded Markdown summary]
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/01-mi-kozvetitett-kommunikacio.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/01-mi-kozvetitett-kommunikacio.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/01.html).
+:::
+
+## What to check
+
+- Does the chain run from creation to reception, in at least six steps?
+- Is it clear for each step who carries it out and in what role?
+- Is the reasoning behind the risk points specific (what may change, whom it harms)?
+- Are the interventions feasible, and do they take their cost into account?
+- Is what is known separated from what is assumed?
+
+::: {.onell}
+1. What is the difference between the machine's roles as editor and as filter?
+2. Why is it difficult for the recipient to judge whether a machine took part in creating a message?
+3. Give an example of a case where the last link in the chain is also a machine.
+
+::: {.megoldas}
+1. As an editor, the machine works on the sender's side and modifies a message that has already been written (corrects, shortens, translates, adjusts the tone). As a filter and summariser, it stands in the channel or on the recipient's side and decides whether the message reaches someone, in what order and how condensed (feed ranking, search result, summary).
+2. Because the machine's contribution usually leaves no trace: the text does not show it, labelling is not compulsory in every case, and text written with machine help often cannot be reliably distinguished from human text.
+3. When the recipient has an assistant summarise their incoming mail, or meets the content of the message in the answer of a generative search engine; in such cases they may never read the original text at all.
+:::
+:::

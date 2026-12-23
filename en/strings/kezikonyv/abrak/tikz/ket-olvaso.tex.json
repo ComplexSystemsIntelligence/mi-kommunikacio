@@ -1,0 +1,8 @@
+{
+ "A szöveg}\\\\[3pt] „Különleges estére készülünk: idén is ragyogni fog a belváros! ... A fesztivál 2026. október 16--18. között, 18--23 óra között ... a belépés ingyenes ... (forrás: a szervező": "The text}\\\\[3pt] “A special evening is coming: the city centre will shine again this year! ... The festival runs 16--18 October 2026, 18:00--23:00 ... entry is free ... (source: the organiser",
+ "emberi olvasó": "human reader",
+ "gépi olvasó": "machine reader",
+ "hangulat és lelkesedés, 0.7/irónia és tréfa, -0.2/a szervezet személyisége, -1.1/kontextus és utalások, -2.0/a forrás hitele": "mood and enthusiasm, 0.7/irony and jokes, -0.2/the organisation's personality, -1.1/context and allusions, -2.0/credibility of the source",
+ "kimondott állítások, 0.7/{nevek, dátumok, számok}, -0.2/{szerkezet: cím, alcím, lista}, -1.1/források és hivatkozások, -2.0/ellentmondások más oldalakkal": "explicit claims, 0.7/{names, dates, figures}, -0.2/{structure: title, subheads, lists}, -1.1/sources and citations, -2.0/contradictions with other pages",
+ "A gépi olvasó nem a hangulatot, hanem a kimondott, ellenőrizhető elemeket dolgozza fel; amit a szöveg nem mond ki, azt máshonnan pótolja": "The machine reader processes not the mood but the explicit, verifiable elements; what the text leaves unsaid, it fills in from elsewhere"
+}

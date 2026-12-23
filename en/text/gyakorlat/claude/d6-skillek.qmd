@@ -1,0 +1,61 @@
+# D6. Skills: reusing a proven working method {#sec-d6 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- recognise which of your tasks is ready to be turned into a skill;
+- write, try out and package a skill so that others can install it too;
+- share a skill with your team or your organisation, and maintain it;
+- make a version of the book's shareable skills tailored to your own organisation.
+:::
+
+If you are doing something the same way for the third time, turn it into a skill. A skill is a written-down working method: steps, rules, samples and the background materials they refer to, in a folder built around a file called `SKILL.md`. The assistant loads it when a request matches it, or when you ask for it explicitly. A skill thus gives you what an experienced colleague does: you do not have to explain each time how we usually do things.
+
+![The life of a skill. The first version is never perfect: the trials show where a more precise step or a new rule is needed, and a new version is born in the course of maintenance.](../abrak/gen/skill-eletut.svg){#fig-skill-eletut width=100%}
+
+## How is a skill made?
+
+The simplest way is to ask the machine in the conversation, after a piece of work that has turned out well, to turn what you have just done into a skill. Claude then prepares a draft of the skill, which you can review and save on a card. If you write it by hand, there are two compulsory fields at the top of `SKILL.md`: `name` (a name made up of lower-case letters, numbers and hyphens) and `description`, which says in a sentence or two *when* the skill should be used. The latter is the most important line, because this is what the machine uses to decide whether to load it.
+
+::: {.prompt title="A skill from a finished piece of work"}
+Turn the working method of the [weekly media report] we have just made into a skill.
+
+The name of the skill: [name-with-hyphens]. In the description, say for what kinds of request it should be used.
+
+Write down step by step what we did, and include as rules the corrections I asked for along the way. Do not write details specific to the organisation (names, channels, colours) into SKILL.md; put them in a references/ folder, marked TO BE COMPLETED, so that other organisations can use the skill too.
+:::
+
+Try the skill out on at least three real tasks. Where it went wrong, it is not the task that has to be explained again but the skill that has to be made more precise: with a clearer step, a new rule or a counter-example.
+
+## Sharing and maintenance
+
+You can upload a skill packaged as a ZIP file (with a single folder at the root of the ZIP, containing `SKILL.md`). In team and enterprise plans you can share a skill with your colleagues, or with the whole organisation if the administrator allows this. In an individual plan you can download the skill and pass it on as a file. Shared skills should have an owner, a version number and a review date; otherwise a year from now nobody will know which version is the right one (see the ground rules of the [skill library](../projektek/skillkonyvtar.qmd)).
+
+## Shareable skills from practice
+
+In the recent past several skills have been made for university communication and organisational work which we are sharing in a generalised form. All of them can be downloaded from the skill library, and you have to complete the reference files with the details of your own organisation.
+
+| Skill | What is it good for in practice? |
+|:--|:--|
+| `mediafigyeles` | weekly press monitoring: collecting media appearances, assessing them by tone and relevance, short summary report |
+| `arculati-kartya` | recording the organisation's visual identity once, as the basis of the other visual skills |
+| `arculatos-diasor` | a figure-centred, on-brand slide deck from finished material, with the explanation in the notes |
+| `nagy-gondolat` | testing the outline of a speech, video or presentation: does it have a big idea, something at stake, an arc and a call to action? |
+| `film-forgatokonyv` | a scene table for a short film, starting from the big idea, with aspect ratio versions and labelling |
+| `postafiok-osszefoglalo` | an overview of incoming mail by priority: deadline, approval, reply |
+| `honlap-frissites` | preparing updates to web pages with a change log and approval before publication |
+| `feladatnaplo` | keeping a shared task list in a single file, with deadlines and owners |
+
+: Shareable skills from practice {#tbl-gyakorlati-skillek}
+
+::: {.pelda title="The media monitoring skill in a newsroom"}
+Every week a university media newsroom collected where the university had appeared in the press. At first a member of staff searched for the articles by hand and entered them in a table. Later they had the assistant find and assess the items, but every week they had to explain again by what criteria. After the third week they turned the method into a skill: which sources to look at, how to assess the tone, in what form to deliver the report, and what not to do (for example, not to invent a media appearance if it finds no source). As a fourth step it became a scheduled task, which prepares a draft of the report every Monday morning; a member of staff checks it and sends it out within half an hour. The generalised version of the skill is `mediafigyeles`.
+:::
+
+## What to check
+
+- Does the description of the skill say clearly when it should be used?
+- Are the details specific to the organisation in separate reference files?
+- Have you tried it out on at least three real tasks and built in the lessons?
+- Does the shared skill have an owner, a version and a review date?
+- Does the skill contain a rule that forbids invented data and publication without approval?

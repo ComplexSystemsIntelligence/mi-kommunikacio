@@ -1,0 +1,9 @@
+{
+ "szövegkörnyezet}\\\\„A fesztivál szombaton\\\\délután háromkor": "context}\\\\“On Saturday afternoon\\\\at three the festival",
+ "nyelvi modell\\\\(transzformer,\\\\figyelem": "language model\\\\(transformer,\\\\attention",
+ "kezdődik/0.46/2.1, nyit/0.21/1.55, indul/0.17/1.0, zárul": "begins/0.46/2.1, opens/0.21/1.55, starts/0.17/1.0, closes",
+ "a következő token valószínűsége": "probability of the next token",
+ "választás (mintavétel)\\\\→ „kezdődik": "choice (sampling)\\\\→ “begins",
+ "10.6,-1.0) -- (v.north": "13.25,0.85) -- (13.8,0.85) |- (v.east",
+ "hozzáfűzés a szöveghez, és újra": "append to the text, and repeat"
+}

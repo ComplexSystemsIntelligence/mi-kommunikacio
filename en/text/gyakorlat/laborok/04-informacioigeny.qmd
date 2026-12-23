@@ -1,0 +1,86 @@
+# What do we want to know? Information needs map and CRISP-DM {#sec-l-igeny}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- collect the information needs of a communication organisation in the form of questions;
+- classify the questions as operational or research questions, and as descriptive, explanatory, predictive or prescriptive;
+- assign a decision, a data source, a method, a frequency and an owner to every question;
+- think the most important question through along the six phases of CRISP-DM, and decide whether it needs AI.
+:::
+
+**Background:** [Chapter 4](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/04-informacioigeny.html) of the handbook (information needs and CRISP-DM).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** B – Courtyard of Lights Festival · **Channel:** Facebook event, ticket page, website\
+**Deliverable:** the information needs map of the festival crew, a CRISP-DM outline of the most important question\
+**Roles:** client liaison, data and measurement lead · **Skill:** `informacioigeny-terkep`\
+**International example in the handbook:** [the OASIS framework of UK government communication](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/04-informacioigeny.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+Most AI projects fail not because of the algorithm but because it is unclear what question they are meant to answer and who will decide on the basis of the result. This exercise begins with the question, not with the tool.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/informacioigeny.html" title="Information needs map" style="width:100%;height:1500px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/informacioigeny.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Collection.** Choose an organisation: the Courtyard of Lights Festival (case B), Sourdough House (case C) or a real organisation. Collect at least twelve questions to which the communication team should have an answer (for example “Which channel do ticket buyers come from?”, “Why has the newsletter's open rate fallen?”). If you work in a group, everyone should write their own first, and only then compare.
+2. **Sorting.** Enter the questions on the map. For each one, give its type (operational or research) and its level (descriptive, explanatory, predictive, prescriptive).
+3. **Linking to decisions.** For every question, write down what decision depends on it. Mark those with no decision behind them: these are the “interesting but not important” questions. The checking panel of the app warns you about incomplete rows.
+4. **Data and method.** Assign a data source, a method and a tool to the questions. Where is a spreadsheet enough, and where is machine learning or a language model justified?
+5. **CRISP-DM.** Take the most important question through the six phases (business understanding, data understanding, data preparation, modelling, evaluation, deployment). One or two sentences per phase are enough, but include the measure of success and the feedback.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`informacioigeny-terkep`.** After you have made the map by hand in the app, give the raw list of questions to the informacioigeny-terkep skill as well. Compare the two maps: where did the machine classify the type or level of a question differently, and which classification is right? For which questions did the machine find no decision, and what does this say about the value of the question?
+
+::: {.prompt title="Sample prompt: informacioigeny-terkep"}
+Use the informacioigeny-terkep skill. The questions of the Courtyard of Lights Festival crew: [the list of at least twelve questions]. Arrange them into an information needs map (type, level, decision, data source, method, owner). Do not add new questions. Outline the most important question along the six phases of CRISP-DM. Where the decision is not clear from the list, mark it: [DECISION?].
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: sorting questions"}
+The questions below were collected by the communication team of a [organisation]. Classify each one: operational or research; descriptive, explanatory, predictive or prescriptive. For each question, write in one sentence what decision it could support. If you see no decision behind a question, write “no decision”. Do not add new questions to the list.
+
+[questions]
+:::
+
+::: {.prompt title="Sample prompt: CRISP-DM outline"}
+The question: [question]. The decision: [decision]. The data available: [data]. Outline the six phases of CRISP-DM for this project, in no more than three sentences per phase. In the evaluation phase, name one measurable criterion of success. If the question cannot be answered from the data, say so at the beginning.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/04.html).
+:::
+
+## What to check
+
+- Do the questions start from the organisation's real situation, not from the range of tools on offer?
+- Does every important question have a decision and an owner?
+- Is the choice of method in proportion to the question (no AI where a spreadsheet is enough)?
+- Does the CRISP-DM outline contain a criterion of success and feedback?
+
+::: {.onell}
+1. What is the difference between operational and research information needs?
+2. Give an example of a predictive and a prescriptive question in the communication of a festival.
+3. Why is the feedback after “deployment” one of the most important elements of CRISP-DM?
+
+::: {.megoldas}
+1. Operational needs arise from day-to-day work and recur regularly (for example, weekly reach); research needs seek an answer to a deeper, often one-off question (for example, why local young people do not come).
+2. Predictive: “How many tickets will we sell in the last week before the festival?”; prescriptive: “To which channel should we move the rest of the advertising budget?”
+3. Because using the result brings new questions and experience, and the model, the data and the environment change too; without feedback the project remains a one-off and becomes outdated.
+:::
+:::

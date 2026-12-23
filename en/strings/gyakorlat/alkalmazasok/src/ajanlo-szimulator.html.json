@@ -1,0 +1,17 @@
+{
+ "<html lang=\"hu\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">": "<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+ "Ajánlórendszer-szimulátor": "Recommender system simulator",
+ "Ajánlórendszer-szimulátor</h1><p>MI a kommunikációban – 11. gyakorlat. Hogyan szűkíti a látókört a visszacsatolási hurok, és mit tesz a felfedező ajánlás és a népszerűségi súly": "Recommender system simulator</h1><p>AI in Communication – Exercise 11. How does the feedback loop narrow the user’s horizons, and what do exploratory recommendations and the popularity weight do",
+ "Beállítások": "Settings",
+ "felfedező ajánlások aránya": "share of exploratory recommendations",
+ "népszerűségi súly": "popularity weight",
+ "tanulási ütem (mennyire erősít a kattintás): <b id=\"tv\">0,3": "learning rate (how strongly a click reinforces): <b id=\"tv\">0.30",
+ "körök száma": "number of rounds",
+ "szimuláció</button><p class=\"megj\">A felhasználó kezdetben minden témát kissé eltérően kedvel; az ajánló minden körben 5 tartalmat ajánl, a felhasználó a kedvelt témákra nagyobb eséllyel kattint, és a rendszer a kattintásokból tanul. A véletlenszám-generátor rögzített, így az eredmény megismételhető": "simulate</button><p class=\"megj\">At the start the user likes each topic to a slightly different degree. In every round the recommender offers 5 items, the user is more likely to click on topics they like, and the system learns from the clicks. The random number generator has a fixed seed, so the result can be reproduced",
+ "A látókör alakulása": "How the user’s horizons change",
+ "A témák aránya az utolsó 10 kör ajánlásaiban": "Share of topics in the recommendations of the last 10 rounds",
+ "Abonyi János · Pannon Egyetem · MIT licenc · Az adatok csak a böngésződben tárolódnak; semmi nem kerül el a gépedről": "János Abonyi · University of Pannonia · MIT licence · Your data is stored only in your browser; nothing leaves your device",
+ "elektronikus','komolyzene','színház','gyerekprogram','kiállítás','beszélgetés": "electronic','classical music','theatre','children’s events','exhibition','talks",
+ "az ajánlások sokfélesége (entrópia, bit)',pontok:E},{nev:'maximum (5 különböző téma)',pontok:[[1,Math.log2(5)],[N,Math.log2(5)]],szaggatott:true,szin:'#6B7280'}],xcimke:'kör',ycimke:'sokféleség [bit": "diversity (entropy, bits)',pontok:E},{nev:'maximum (5 different topics)',pontok:[[1,Math.log2(5)],[N,Math.log2(5)]],szaggatott:true,szin:'#6B7280'}],xcimke:'round',ycimke:'diversity [bits",
+ "Az utolsó 10 körben <b>${lat}</b> témát látott a felhasználó a 8-ból.</p><p class=\"megj\">Kísérletezz: mi történik felfedező ajánlás nélkül (0%)? És ha a népszerűségi súly": "In the last 10 rounds the user saw <b>${lat}</b> of the 8 topics.</p><p class=\"megj\">Experiment: what happens without exploratory recommendations (0%)? And if the popularity weight is"
+}

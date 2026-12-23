@@ -1,0 +1,78 @@
+# Visibility in generative search: a visibility log {#sec-l-geo}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- survey methodically what generative search engines and assistants say about an organisation, and how accurately;
+- assess the answers for accuracy, completeness, freshness and citation of sources;
+- look for the possible causes of discrepancies in the organisation's own content;
+- make specific, verifiable suggestions about content to improve machine readability.
+:::
+
+**Background:** [Chapter 3](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html#sec-gepen-at-geo) of the handbook (generative engine optimization).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** A – University of Pannonia · **Channel:** website, degree programme pages (these are what generative search engines read)\
+**Deliverable:** a visibility log for five questions, a content proposal for the degree programme pages\
+**Roles:** channel manager, data and measurement lead · **Skill:** `geo-lathatosag`\
+**International example in the handbook:** [the EBU's toolkit for examining how machines pass on the news](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+More and more people read not the list of results but the summary by a generative search engine or assistant. The organisation's message thus passes through yet another intermediary, which selects, summarises and can make mistakes. According to research on generative engine optimization (GEO), the structure and sourcing of content influence how far generative answers rely on it. In this exercise you record an organisation's “reflection in the machine”.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/geo-naplo.html" title="Generative search visibility log" style="width:100%;height:1400px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/geo-naplo.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Set of questions.** Choose an organisation (the University of Pannonia, case A, or an institution, company or club you know). Write eight questions that its target audience probably asks (for example “What master's programmes are there at the University of Pannonia?”, “How much does a hall of residence cost?”, “Who is the rector?”). Include at least two factual questions, two comparative ones and one about a recent event.
+2. **Recording.** Put the questions to at least two generative assistants, preferably twice, in separate conversations. Record every answer in the log: accuracy, completeness, freshness, citation of sources, tone.
+3. **Summary.** The app summarises the results by assistant. Where are there most errors? Is there any outdated information, confusion between institutions, or invented fact?
+4. **Looking for causes.** For the three most serious errors, find the content on the organisation's website from which the correct answer should come. Does it exist at all? Is it unambiguous and dated, with one statement per page?
+5. **Proposal.** Write a content proposal of no more than ten points (for example, an FAQ page, dated facts, structured data, consistent names). The `geo-lathatosag` skill helps you to organise the suggestions.
+
+::: {.hiba title="Asking only once"}
+Generative answers vary with the question, the time and the user. No conclusion can be drawn from a single answer to a single question. Ask several times, ask several assistants, and date your records: the value of the log lies in repetition.
+:::
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: generating a set of questions"}
+The target audiences of a [type of organisation] are: [target groups]. For each target group, write five questions that they would probably put to a generative search engine about the organisation. Mix factual, comparative and practical questions with questions about recent events. Do not answer the questions.
+:::
+
+::: {.prompt title="Sample prompt: content proposal based on the log"}
+I have attached a visibility log (CSV): questions, the assistants' answers and their assessment. Identify the three most common types of error, and for each suggest a specific change to the content of the organisation's website (what page, what structure, what data). Do not state anything about the internal workings of the search engines that you cannot support; where you are assuming something, say so.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/03.html).
+:::
+
+## What to check
+
+- Do the questions reflect the real questions of the target audience?
+- Is every answer recorded with the date, the assistant and the repetition?
+- Did you look for the cause of the errors in your own content, rather than blaming the search engine?
+- Are the suggestions specific and feasible, and will their effect be measurable by repeating the recording?
+
+::: {.onell}
+1. Why does the same question have to be asked several times?
+2. Name three features of content that help machine readability.
+3. Why is the year important in dates?
+
+::: {.megoldas}
+1. Because generative answers come from a probabilistic process and also vary over time and between users; only repeated recording shows what the typical answer is.
+2. For example: a page with one main statement; verifiable facts with sources; a clear structure with headings; dated information; consistent names; structured data (schema.org).
+3. Because a machine (and a human too) may take a date without a year to refer to a different year, and so pass on outdated information as current.
+:::
+:::

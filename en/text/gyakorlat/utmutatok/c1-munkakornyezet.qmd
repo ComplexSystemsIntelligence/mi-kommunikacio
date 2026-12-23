@@ -1,0 +1,66 @@
+# C1. Working environment: tools, projects, skills, rules {#sec-c1 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- find your way around the main building blocks of today's AI assistants (conversation, project and knowledge base, skill, connector, artifact, scheduled task, agent);
+- set up a working environment for a communication task, for yourself or for a team;
+- write project instructions that set down the organisation's voice, audience and rules;
+- follow the basic rules of data protection and responsibility.
+:::
+
+This guide is **tool-independent**: the concepts work in a similar way in the interfaces of the big providers (Anthropic Claude, OpenAI ChatGPT, Google Gemini, Microsoft Copilot), and only their names and menus differ. The examples use Claude's interface, because the skills of the book were made for it; the principles can be applied anywhere. Interfaces change quickly, so we concentrate on functions rather than menu items.
+
+## The building blocks
+
+| Element | What is it for? | Communication example |
+|:--|:--|:--|
+| **Conversation** | one-off task, thinking partner | three versions of a post |
+| **Project and knowledge base** | lasting background: documents and standing instructions for every conversation | brand voice guide, personas, visual identity summary in one place |
+| **Skill** | the written-down method of a recurring piece of work, which the model loads when the request matches it | topic card, persona test, fortnightly report |
+| **Connector** | access to the organisation's systems (email, calendar, document store) | reading the latest factual material without copying |
+| **Artifact / canvas** | a stand-alone output that can be shared: document, web page, dashboard, slide deck | interactive campaign dashboard |
+| **Code execution** | the model writes and runs code, creates files | calculating ratios from an export |
+| **Scheduled task** | recurring work at a fixed time | report draft on Monday morning |
+| **Agent** | multi-step work using tools | media monitoring: searching, sorting, summary |
+
+: The building blocks of AI assistants {#tbl-epitoelemek}
+
+According to [Chapter 13 of the handbook](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html), the more tools the machine has access to, the more important oversight becomes: preparation may be automatic, but a step towards the public may not.
+
+## Setting up step by step
+
+1. **Account.** For the organisation's work use an organisational (institutional) account if there is one: there the organisation regulates how data is handled, and the settings are not your private affair. Check whether the provider uses conversations for training models, and where this can be switched off.
+2. **Project.** Create a project for the organisation or the campaign. Upload the background material: brand voice guide ([Exercise 2](../laborok/02-hangorzes.qmd)), personas ([Exercise 6](../laborok/06-perszonak.qmd)), visual identity summary, checked factual material. Do not upload personal data or confidential strategic material, except in an approved environment.
+3. **Project instructions.** Write the standing instructions (see below).
+4. **Skills.** Install the skills you need for your work from the [skill library](../projektek/skillkonyvtar.qmd).
+5. **Connectors.** Switch on only what is needed, and with read-only rights wherever possible.
+6. **Test.** Give the project three tasks: a typical one, a borderline one, and one that it has to refuse (for example a request for personal data). Improve the instructions in the light of what you see.
+
+::: {.prompt title="Sample: project instructions for a communication team"}
+In this project you work for the communication team of [organisation].
+
+Background: of the project's documents, the brand voice guide, the personas and the visual identity summary are authoritative. Base factual statements only on the uploaded factual material or on a source given by the user; flag anything that is missing with a line beginning “MISSING:”.
+
+Voice: [two or three voice traits]. Form of address: [informal/formal], channel by channel, following the brand voice guide.
+
+Rules: you do not write invented quotations, data or references; you do not ask for or process personal data; at the end of the finished text you list the factual statements and their sources; if a request touches on a legal, health or crisis communication question, you say that a human decision is needed.
+
+Output: in English by default, following the formal rules of the channel requested.
+:::
+
+## Six ground rules
+
+1. **We work from sources.** The machine does not invent facts; it says when it does not know something.
+2. **A person approves.** Nothing appears in public automatically.
+3. **No secrets in the package.** Passwords, access keys and personal data do not go into prompts, projects or skills.
+4. **We build on a shared background.** The voice, the personas and the visual identity live in one place, and everyone uses the same ones.
+5. **We label where it is needed.** We decide on labelling the machine's contribution on the basis of [Exercise 14](../laborok/14-etikai-audit.qmd) and Appendix C of the handbook.
+6. **We learn.** Mistakes and good solutions go back into the instructions and the skills.
+
+## What to check
+
+- Is the working environment in an organisational account, and has the handling of data been clarified?
+- Is the background material of the project checked and up to date?
+- Do the project instructions include keeping to sources, flagging gaps, and the prohibitions?
+- Have the three test tasks been run, and did the instructions improve as a result?

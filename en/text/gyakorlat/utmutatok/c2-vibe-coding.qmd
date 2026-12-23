@@ -1,0 +1,88 @@
+# C2. Vibe coding: small apps with no programming background {#sec-c2 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- make a small app that helps with communication work (form, calculator, programme finder, interactive explainer, dashboard) with the help of a language model;
+- describe the app so that the model understands it well: goal, user, screens, data, rules, examples;
+- run the cycle of trying out and correcting efficiently;
+- check the finished app (data protection, security, accessibility) and share it responsibly;
+- recognise when you need a professional rather than vibe coding.
+:::
+
+The term *vibe coding* was first used by Andrej Karpathy, in a social media post on 2 February 2025, for a way of working in which the developer says in words what they want, the language model writes the code, and the developer tries out the result rather than reading the code. Karpathy himself recommended it for throwaway weekend projects. For a communication professional this is exactly the point: small, well-defined tools for which you would previously have had to ask a developer, such as a programme finder for an event, a newsletter subscription calculator, an interactive explainer for a campaign or an internal dashboard.
+
+The 16 browser apps of the exercises in this guide were also made by this method, with the help of a language model, and then checked by people.
+
+![The workflow of vibe coding. The cycle of trying out and correcting runs until the app works; errors found in the check lead back to making the description more precise.](../abrak/gen/vibe-coding.svg){#fig-vibe width=100%}
+
+## What is it good for, and what not?
+
+| A good choice | Not a good choice |
+|:--|:--|
+| a one-page, self-contained tool (one HTML file) | a system that collects or stores personal data |
+| internal use, prototype, presenting an idea | payment, login, password handling |
+| a calculator, search tool or explainer working on public data | a service with many users that is operated in the long term |
+| modifying a Colab notebook for your own data | automation with legal or security consequences |
+
+: When should we choose vibe coding? {#tbl-vibe}
+
+Machine-written code can contain security flaws, and the user often does not notice them. If the app processes personal data, asks for a login or connects to the organisation's systems, vibe coding can produce a prototype at most; the live version has to be checked by a professional.
+
+## The six steps with sample prompts
+
+The example is the **programme finder** of the Courtyard of Lights Festival (case B), which shows the events from a table and can be filtered by day, age group and price.
+
+**1. Goal.** In one sentence: whose problem does it solve, what is the problem, and how can we tell that it works? *“Visiting families can find the free events suitable for children on their phones in two clicks.”*
+
+**2. Description.** This is the most important step: whatever you do not say here, the model will make up.
+
+::: {.prompt title="Sample prompt: describing the app"}
+Make a single, self-contained HTML file (HTML, CSS and JavaScript in one file, with no external library).
+
+Goal: a festival's programme finder for families, mainly on phones.
+Data: the table below (CSV), columns: day, start, title, venue, age group, price, description. [paste the 8–10-row sample here]
+Screen: title at the top; below it three filters (day, age group, “free only”); below them the events on cards, in chronological order. If there is no match, display: “No events match this filter.”
+Rules: English language and number format; colours #285780 and #00B0B9; font size at least 16 points; the filters can also be operated from the keyboard; the contrast meets WCAG 2.2 level AA.
+Do not use cookies and do not send data anywhere.
+At the beginning of the code, explain in an English comment how the data can be replaced.
+:::
+
+**3. First version.** Open the file you receive in the browser (or in the preview of the interface), and try it out the way the user would: at phone size too.
+
+**4. Correction.** Ask for one thing at a time, precisely. If you see an error message (on the “Console” tab of the browser's developer tools), paste it in word for word.
+
+::: {.prompt title="Sample prompt: a targeted correction"}
+When the “free only” filter is switched on, the events costing HUF 0 disappear too. The browser console says: [error message]. Correct only this error, do not change anything else, and tell me in one sentence what the cause was.
+:::
+
+**5. Checking.** Before you show it to anyone:
+
+::: {.prompt title="Sample prompt: self-check"}
+Review the code of the app on the following points, and list the problems: (1) does it send data anywhere, does it use cookies or local storage; (2) is there any part that inserts user input into the page without checking it; (3) accessibility: labels, contrast, keyboard operation, alternative text for images; (4) does it work on a screen 360 pixels wide. Do not correct anything, just list the problems.
+:::
+
+Then check it yourself: try it with the keyboard, look at it with a contrast checker, and ask someone who has not seen the description to try it.
+
+**6. Publication.** At the bottom of the app, state who its owner is, when it was updated and where the data comes from. To share it you can use the shareable output of the chat interface (for example an artifact), an internal page or a free static hosting service (for example GitHub Pages). Save the final prompt and the file with a version number.
+
+## Modifying notebooks
+
+The Colab notebooks of the [workshop](../muhely/01-ket-ut.qmd) can be adapted to your own data in the same way. The rule here is the same: paste in the cell, say what you want, ask for a minimal modification and an explanation, and at the end check that the numbers make sense (for example by recalculating a known value).
+
+## What to check
+
+- Does the description contain the goal, the data, the screen and the rules?
+- Does the app neither collect nor send data, and have you checked this?
+- Is it accessible, and usable on a phone?
+- Are the owner, the date of the update and the data source stated?
+
+::: {.onell}
+1. Why is the description the most important step of vibe coding?
+2. When is vibe coding not enough?
+
+::: {.megoldas}
+1. Because every decision that is not in the description is made by the model itself, following its own “average” idea; a precise description means fewer rounds of correction and a more predictable result.
+2. When the app processes personal data, asks for a login or payment, connects to the organisation's systems, or serves many users in the long term; it then has to be checked and operated by a professional.
+:::
+:::

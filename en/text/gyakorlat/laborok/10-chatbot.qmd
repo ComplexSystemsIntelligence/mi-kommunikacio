@@ -1,0 +1,74 @@
+# A chatbot script with sensitive cases {#sec-l-chatbot}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- identify the intents for an organisation's chatbot from real questions and rank them by frequency;
+- assign a source, an answer, a next step and a condition for human takeover to every intent;
+- lay down rules in advance for sensitive cases (crisis, complaint, legal and health questions, personal data, provocation, unknown question);
+- write the chatbot's first, transparent message, and check the script with test questions.
+:::
+
+**Background:** [Chapter 10](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html) of the handbook (chatbots and conversational interfaces).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** A – University of Pannonia and C – Sourdough House · **Channel:** admissions chatbot; Google reviews\
+**Deliverable:** a chatbot script with sensitive cases, suggested replies to customer reviews\
+**Roles:** channel manager, client liaison · **Skill:** `chatbot-forgatokonyv`, `kozossegkezeles`\
+**International example in the handbook:** [Georgia State University's Pounce chatbot](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+A chatbot is the voice of the organisation: what it says, the organisation says. In the 2024 case of *Moffatt v. Air Canada*, a Canadian dispute resolution tribunal ruled that the airline was liable for the incorrect information given by its chatbot. A good script is therefore not only about what the chatbot knows but also about what it does not say, and when it hands the conversation over to a human.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/parbeszedfolyam.html" title="Dialogue flow planner" style="width:100%;height:1550px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/parbeszedfolyam.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Real questions.** Collect at least thirty real questions from an organisation (emails, comments, FAQs, customer service notes, without personal data). If you have no access to any, use the admissions FAQ page of the University of Pannonia (case A) and the questions asked publicly on its social media pages.
+2. **Intents.** Group the questions into no more than ten intents, and rank them by frequency. Enter them in the planner: source document, draft answer, next step, takeover condition.
+3. **Sensitive cases.** Complete the table of sensitive cases for all six types. What does the chatbot say, and to whom does it hand over the conversation? The response procedure of the `kozossegkezeles` skill gives a model for passing cases on.
+4. **First message.** Write the chatbot's introduction: it should say that it is a machine, what it can and cannot do, and how to reach a human.
+5. **Testing.** Write fifteen test questions, including five “tricky” ones (ambiguous, provocative, out of scope). If you have access to a language model, give it the script as a system prompt and test it. The `chatbot-forgatokonyv` skill helps you to put the system prompt together.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: identifying intents"}
+Below are real questions received by a [organisation] (anonymised). Group them into no more than ten intents; for each intent, give the number of questions, a typical example and the kind of document from which an authoritative answer could be given. List separately the questions that cannot be classified. Do not write answers.
+:::
+
+::: {.prompt title="Sample prompt: system prompt for testing"}
+You are the information assistant of [organisation]. Answer only from the attached documents; if the answer is not in them, say “I can't give you a certain answer to that”, and offer contact with a human: [contact details]. You make no promises, give no legal or health advice, and do not ask for personal data. In the case of a complaint, a crisis or an urgent matter, offer at once to hand over to a human. In your first message, say that you are a machine.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/10-chatbotok.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/10.html).
+:::
+
+## What to check
+
+- Do the intents come from real questions, and are they ranked by frequency?
+- Does every intent have an authoritative source and a takeover condition?
+- Are there rules for all six types of sensitive case?
+- Is the first message transparent, and do the test questions include out-of-scope ones?
+
+::: {.onell}
+1. What was the ruling in the case of *Moffatt v. Air Canada*?
+2. What is RAG, and why does it reduce the risk of hallucination?
+3. Why does the chatbot have to say that it is a machine?
+
+::: {.megoldas}
+1. That the organisation is liable for the information given by its chatbot; it cannot claim that the chatbot is a “separate entity”.
+2. Retrieval-augmented generation: before answering, the model searches for relevant passages in the organisation's knowledge base and builds the answer on them. It reduces the risk of error but does not eliminate it, so the quality of the sources and testing are decisive.
+3. Because the person concerned has the right to know that they are talking to a machine (Article 50(1) of the EU AI Act also requires this if it is not obvious from the circumstances), and because concealed machine communication destroys trust.
+:::
+:::

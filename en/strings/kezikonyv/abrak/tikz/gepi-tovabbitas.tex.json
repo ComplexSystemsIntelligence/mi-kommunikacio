@@ -1,0 +1,12 @@
+{
+ "legalább egy jelentős probléma": "at least one significant issue",
+ "komoly forrásmegjelölési hiba": "serious sourcing problem",
+ "súlyos pontatlanság": "major accuracy issue",
+ "Központ (2025): téves válasz a forrásra": "Center (2025): wrong answer on the source",
+ "kattintás találatra, összefoglaló nélkül": "click on a result, no summary",
+ "kattintás találatra, összefoglalóval": "click on a result, with summary",
+ "a válaszok, illetve a látogatások aránya": "share of answers or of visits",
+ "\\addplot[fill=pePiros!80, draw=pePiros] coordinates {(45,0) [45\\,\\%] (31,1) [31\\,\\%] (20,2) [20\\,\\%]};": "\\addplot[fill=pePiros!80, draw=pePiros] coordinates {(45,0) [45\\%] (31,1) [31\\%] (20,2) [20\\%]};",
+ "több mint 60\\,": "more than 60",
+ "\\addplot[fill=peKek, draw=peSotet] coordinates {(15,4) [15\\,\\%] (8,5) [8\\,\\%]};": "\\addplot[fill=peKek, draw=peSotet] coordinates {(15,4) [15\\%] (8,5) [8\\%]};"
+}

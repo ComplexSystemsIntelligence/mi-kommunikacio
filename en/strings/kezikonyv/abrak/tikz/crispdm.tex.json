@@ -1,0 +1,10 @@
+{
+ "kommunikációs\\\\kérdés és adat": "communication\\\\question, data",
+ "A helyzet megértése}\\\\cél, döntés, siker": "Business understanding}\\\\goal, decision, success",
+ "Az adatok megértése}\\\\forrás, minőség, korlát": "Data understanding}\\\\source, quality, limits",
+ "Előkészítés}\\\\gyűjtés, tisztítás,\\\\címkézés": "Preparation}\\\\collection, cleaning,\\\\labelling",
+ "Modellezés}\\\\elemzés, szövegelemzés,\\\\előrejelzés": "Modelling}\\\\analysis, text analysis,\\\\forecasting",
+ "Értékelés}\\\\megbízható? válaszol\\\\a kérdésre": "Evaluation}\\\\reliable? does it\\\\answer the question",
+ "Bevezetés}\\\\riport, dashboard,\\\\új gyakorlat": "Deployment}\\\\report, dashboard,\\\\new practice",
+ "szürke nyíl: visszalépés\\\\egy korábbi szakaszba": "grey arrow: a step back\\\\to an earlier phase"
+}

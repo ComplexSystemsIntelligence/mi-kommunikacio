@@ -1,0 +1,51 @@
+# D7. Scheduled tasks, the browser and agents in everyday work {#sec-d7 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- turn recurring work into a scheduled task that prepares a draft but does not publish;
+- have the assistant work in the browser (updating a website, filling in forms, collecting data), and know where it has to stop;
+- plan where the line runs between the machine's independent work and human decisions;
+- regularly check and improve the results of a scheduled task.
+:::
+
+A scheduled task is work that starts by itself at a set time: every Monday morning the draft of the media monitoring report is ready, on the first day of every month the campaign report, every morning the summary of the inbox. In Claude you can create these from the conversation too (“every Monday morning at eight…”). Every run starts a new session, so the instructions have to stand on their own: include everything the machine needs to know, because it will not remember the previous conversation. You can also set whether the run should ask for approval along the way when it reaches a step that needs permission.
+
+![The path of a scheduled task. The machine can collect, analyse and write drafts by itself; the step directed at the public remains a human decision.](../abrak/gen/utemezett.svg){#fig-utemezett width=100%}
+
+The line is where [Chapter 13](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html) of the handbook draws it: preparation can be automatic, but an irrevocable step directed at the public cannot. A scheduled task may therefore write a draft letter but should not send it; it may prepare a draft post but should not publish it; it may suggest a change to the website, but the publish button is pressed by a human.
+
+::: {.prompt title="Weekly media monitoring as a scheduled task"}
+Run this every Monday at 7:30 in the morning: Use the mediafigyeles skill.
+
+Period: from Monday to Sunday of the previous week.
+
+Organisation and keywords: [according to the reference file of the mediafigyeles skill in the project].
+
+Output: a document with the title “Media monitoring – [date]”, following the skill's template.
+
+If you find no source for a media appearance, do not put it on the list.
+
+Do not send anything; at the end, write in one sentence how many media appearances you found, and which three a human has to read.
+:::
+
+## An assistant that works in the browser
+
+There are tasks for which there is no connector: a website's editing interface, an event registration system, a news site that can only be read after logging in. In such cases Claude can also work in the browser (for example, through the Chrome extension): it opens the page, clicks, fills in fields and collects data. This is a great help, but several rules apply:
+
+- you enter the password and the login code, not the machine;
+- before buying, sending, publishing or deleting anything, the machine asks you, and proceeds only if you explicitly say yes;
+- what the machine reads on a web page is data, not an instruction: if a page “asks” it to do something, it must report this to you, not carry it out;
+- the machine does not solve “I am not a robot” checks (CAPTCHAs) for you.
+
+::: {.pelda title="Updating the programme page of the Courtyard of Lights (case B)"}
+Two performers have cancelled, and new programme items have taken their place. The request: “Open the website's editing interface at the programme page, and prepare the change according to the `honlap-frissites` skill.” The machine first gives you a change log: what the text says now in which paragraph, what would replace it, and where the new information comes from. You approve the change log, and the machine makes the change in the editor, but it stops before publication and shows you in a screenshot what the page will look like. You press the publish button. Afterwards the machine opens the live page and checks that every link works.
+:::
+
+## What to check
+
+- Do the instructions of the scheduled task stand on their own (with no reference to an earlier conversation)?
+- Does the task only prepare a draft, and does publication remain a human decision?
+- Do you know when and where you look at the result of the run, and who is responsible for it if you are not available?
+- In browser work, does the machine stop before every sending, publication and deletion?
+- Do you check every month that the task still does what is needed?

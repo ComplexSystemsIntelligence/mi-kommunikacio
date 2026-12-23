@@ -1,0 +1,126 @@
+# C4. Prompt library {#sec-c4 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- keep a record of proven prompts in a uniform format, with an owner and a version;
+- adapt the samples of the prompt library to your own organisation;
+- improve a prompt using Grice's maxims and the four layers of checking.
+:::
+
+The prompt library is the shared knowledge of the team: the prompts that work well, in one place and in a uniform format, so that not everyone has to start from scratch. The prompts in the library are templates: always fill in the parts in square brackets with your own material. The sample prompts of the exercises can be found with each exercise; here you will find prompts for everyday work that do not depend on the exercises.
+
+## The prompt card
+
+Every prompt is a card with the following fields. The prompt library can be kept in a spreadsheet, in a shared document or in the saved files of the [prompt builder app](../laborok/08-promptepites.qmd).
+
+| Field | Content |
+|:--|:--|
+| Name and goal | what it is for, in one sentence |
+| Prompt | the full text, with fields to fill in |
+| Input | what material it needs (factual material, export, persona) |
+| Check | what has to be checked in the output |
+| Owner and version | who is responsible for it, when it was updated |
+| Experience | when it worked well and when it did not |
+
+: The fields of the prompt card {#tbl-promptkartya}
+
+## Five rules that apply to every prompt
+
+1. **Role, task, audience, material.** The model does not know the organisation; whatever you do not tell it, it fills in with the average.
+2. **Keeping to sources and flagging gaps.** “Work only from the attached material; flag anything that is missing.”
+3. **Form.** Length, structure, output format.
+4. **Marking uncertainty.** “Where you are uncertain, mark it with (?); do not invent references.”
+5. **Self-check.** “At the end, list the factual statements and their sources.”
+
+## Research and planning
+
+::: {.prompt title="Background research with sources"}
+Summarise what is known about [topic] from the point of view of [audience]. Cite only sources that you have actually found (with a link); keep apart the facts, the disputed claims and your own conclusions. At the end, list what you were unable to find.
+:::
+
+::: {.prompt title="Outline of a communication plan"}
+Organisation: [description]. Period: [period]. Goals: [goals]. Audiences: [personas]. Prepare a one-page outline of a communication plan: main messages for each audience, channels and their roles, key occasions, metrics. Where a decision is needed (cost, person responsible), do not decide for us, but mark it.
+:::
+
+::: {.prompt title="Analysis of competitors and the environment"}
+The public material below is about the communication of [organisations]: [material or links]. Compare them in terms of main message, tone, channels and visual world. Describe what gap you see for our organisation ([description]). Do not state anything that is not in the material.
+:::
+
+## Writing
+
+::: {.prompt title="Press release"}
+From the attached factual material, write a press release of no more than 300 words in an inverted pyramid structure: a headline (no more than 12 words, including the name of the organisation), a lead that answers the six questions, two paragraphs of detail, one quotation taken word for word from those attached, and a closing with the contact person. Do not rewrite or invent quotations.
+:::
+
+::: {.prompt title="Plain-language version"}
+Rewrite the specialist text below for [audience], in no more than [number] words. Explain the technical terms or replace them with everyday ones, but do not compromise on accuracy. At the end, list what you left out of the original.
+:::
+
+::: {.prompt title="Version in English"}
+Make an English version of the text below for an international audience. Do not translate word for word: explain whatever is not obvious to a foreign reader (names of institutions, places, systems). At the end, list where you departed from the original, and why.
+:::
+
+::: {.prompt title="Outline of a speech or welcome address"}
+[Occasion], [audience], [length]. The speaker's three ideas: [ideas]. Prepare an outline of the speech in bullet points (not a finished text), leaving the wording to the speaker's own voice. Mark where it would be worth telling a personal story.
+:::
+
+## Checking and editing
+
+::: {.prompt title="Fact-checking against the source"}
+Compare every factual statement in the text below with the attached source material. In a table: statement, its counterpart in the source (quotation), matches / differs / not in the source. Do not correct the text, only check it.
+:::
+
+::: {.prompt title="Critical reader"}
+Read this text through the eyes of [audience]. In no more than five points, say where it is hard to understand, where it is not credible, where evidence is missing, and what might put the reader off. Do not rewrite the text.
+:::
+
+::: {.prompt title="Accessibility check"}
+Review the text and image description below for accessibility: sentence length, technical terms, abbreviations, link texts (“click here” is to be avoided), alternative text for images, captions for the video. Suggest improvements as a list.
+:::
+
+## Visual work
+
+::: {.prompt title="Versions of an image prompt"}
+For the same topic ([topic]), write three different image prompts: one with a photographic, one with an illustrative and one with a graphic approach. Each should include: composition, colours, format, exclusions (recognisable person, logo, text), diversity.
+:::
+
+::: {.prompt title="Structure of a slide deck"}
+For a presentation on [topic], [length], [audience]. Suggest a structure of no more than ten slides: for each slide one statement as the title, an idea for the figure or picture that goes with it, and one sentence for the speaker notes. Use bullet points only where they cannot be avoided.
+:::
+
+## Community and relations
+
+::: {.prompt title="Collecting recurring questions"}
+On the basis of the comments and messages below, received this week (anonymised), collect the recurring questions by frequency, and for each one mark whether the attached FAQ contains an answer. List the missing ones separately.
+:::
+
+::: {.prompt title="Preparing an expert for an interview"}
+One of our experts is giving an interview on [topic] to [media outlet]. Prepare a one-page briefing: the three main messages, five likely questions (including two sensitive ones), and for each a short, factual direction for the answer. Do not word the answers for them.
+:::
+
+## Measurement and analysis
+
+::: {.prompt title="Interpreting an export in code"}
+I have attached a platform export (CSV). Describe what columns it contains and what they mean, then calculate in code: [metrics with definitions]. Give the result in a table, show the code, and flag any metric that cannot be calculated.
+:::
+
+::: {.prompt title="Draft of a monthly media report"}
+On the basis of the list of coverage below (title, media outlet, date, link, short extract), prepare a draft monthly media report: the number of items by type of media, the main topics, the distribution of tone (with a reason for every classification), three highlighted items. Do the calculations in code.
+:::
+
+## Learning and reflection
+
+::: {.prompt title="Evaluation afterwards"}
+The [campaign/event] is over. The data: [results compared with the goals]. The team's experience: [notes]. Prepare a one-page evaluation: what worked, what did not, why (from the data and the notes, not from assumptions), and what we will change next time. No blame.
+:::
+
+::: {.prompt title="Improving a prompt"}
+I use this prompt: [prompt]. The output is not good because: [what the problem is]. Suggest an improved version, and explain which change solves what. If the problem is not in the prompt but in the input material, say so.
+:::
+
+## What to check
+
+- Is every prompt on a uniform card, with an owner and a version?
+- Do the prompts include keeping to sources, flagging gaps and marking uncertainty?
+- Is the library updated regularly in the light of experience?

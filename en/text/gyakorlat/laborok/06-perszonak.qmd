@@ -1,0 +1,90 @@
+# A persona from data, and the persona test {#sec-l-perszona}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- make a persona card with sources from anonymised data, following the nine fields;
+- separate statements that follow from the data from open questions;
+- pre-test a campaign message with a persona test, and treat the result as a suggestion;
+- argue why a machine persona is no substitute for real audience research.
+:::
+
+**Background:** [Chapter 6](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html) of the handbook (personas, synthetic respondents, persona test).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** A – University of Pannonia · **Channel:** Instagram, TikTok, Facebook (student recruitment)\
+**Deliverable:** an applicant and a parent persona card with sources, a persona test on a campaign post\
+**Roles:** client liaison, channel manager · **Skill:** `perszona-karbantartas`, `perszona-proba`\
+**International example in the handbook:** [the Nielsen Norman Group's recommendations on synthetic users](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+Large language models can speak convincingly “as a persona”. Research shows that they reproduce certain aggregate patterns well, but they flatten the diversity within groups and may reinforce stereotypes. In this exercise, therefore, we use the machine in two ways: we build a persona with it from data, and we use it for pre-testing. The decision, however, is checked with real people.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/perszona.html" title="Persona card and persona test" style="width:100%;height:1550px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/perszona.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Data.** Collect data about a target group: public statistics, a questionnaire, the organisation's own data, three or four short interviews. If you have no data of your own, use the public admissions data of the University of Pannonia (case A) and a short questionnaire on the decision about further study, completed by fellow students. No personal data may go into the machine.
+2. **Machine proposal.** Give the anonymised data to a language model and ask it to propose segments and characteristics, with a source for every statement (see the first sample prompt).
+3. **Card.** Complete the persona card in the app. Give a source for every field; whatever the data does not support goes under “open questions”. The app warns you about lines without a source.
+4. **Persona test.** Choose a real campaign message (post, poster, newsletter). Take it through the five questions: who is it for, what are they asking, what holds them back, where will it reach them, what do we measure. The `perszona-proba` skill follows the same order.
+5. **Real check.** Show the message to two real, human members of the target group. Where did their opinion agree with the result of the persona test, and where did it differ?
+
+::: {.hiba title="The synthetic respondent as evidence"}
+The answer of a language model “interviewed” as a persona is a hypothesis, not data. It cannot be cited as a research finding, and it is no substitute for asking the real target group, especially in the case of smaller groups that are under-represented in the training data.
+:::
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`perszona-karbantartas`.** Give the persona card you put together by hand to the perszona-karbantartas skill for “updating”, together with a new data source (for example, the summary of the short questionnaire after the open day). The skill proposes changes line by line, with sources. Accept or reject the proposals one by one, and give your reasons.
+
+::: {.prompt title="Sample prompt: perszona-karbantartas"}
+Use the perszona-karbantartas skill in update mode. Current card: [the nine fields of the applicant persona]. New data: [summary of the questionnaire after the open day, without personal data]. Propose changes line by line, each with its source. Do not touch anything that does not follow from the new data; mark contradictions as open questions.
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: persona proposal with sources"}
+The anonymised data below comes from a survey of [target group]: [data]. Propose no more than three segments. For each, give a one-sentence description, goals, obstacles and channels, and **after every statement indicate in brackets which data it follows from**. Do not include anything the data does not support; list it separately under the heading “open questions”.
+:::
+
+::: {.prompt title="Sample prompt: persona test"}
+Examine this campaign message through the eyes of the persona card below. Proceed in order: (1) who it is for; (2) which of the persona's questions it answers; (3) what may hold them back (length, tone, missing information); (4) whether it reaches the persona on this channel; (5) how we would measure the effect. At the end, give no more than three specific suggestions for improvement. Do not speak in the persona's name in the first person singular.
+
+[card] — [message]
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/06.html).
+:::
+
+## What to check
+
+- Does every statement on the card have a source, and is there a field for open questions?
+- Is the persona free of any data of a real person?
+- Did the persona test go through all five steps, and did it treat the result as a suggestion?
+- Have the machine's feedback and the real feedback been compared, and the lesson written down?
+
+::: {.onell}
+1. What is the role of the “open questions” field of the persona card?
+2. Why is it dangerous if machine personas flatten the differences within a group?
+3. What is the persona test good for, and what is it not?
+
+::: {.megoldas}
+1. It separates the statements supported by data from the assumptions, and marks out what has to be checked with real research.
+2. Because the communication is then tailored to the “average” member of the group, and precisely those whose situation is different are left out (minorities, particular life situations); this leads to distorted decisions and messages that exclude people.
+3. It is good for quick, cheap pre-testing, for filtering out obvious faults in the text; it is no substitute for asking the real audience, and its result is not research evidence.
+:::
+:::

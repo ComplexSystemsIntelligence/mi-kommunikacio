@@ -1,0 +1,238 @@
+# Chapter 11 – Personalisation, recommender systems and persuasion
+@ sec-szemelyre-szabas-ajanlo
+E: What is a recommender system?
++ An algorithm that uses a user's past behaviour and characteristics, together with the behaviour of others, to estimate what may interest them, and offers it in ranked order.
+- A search engine that gives a precise answer to the user's question.
+- A list of recommendations compiled by hand by the organisation.
+- An advertisement blocker.
+= The handbook by Ricci and colleagues is the basic work in the field.
+
+P: Match each type of recommender system with the way it works.
+~ content-based recommendation :: compares the features of the content with the user's past interests
+~ collaborative filtering :: draws conclusions from the choices of users who behave similarly
+~ hybrid system :: combines the two
+= Today hybrid systems are the most widespread.
+
+E: What do recommender systems typically optimise?
++ a measurable indicator: clicks, viewing time, reactions, purchases
+- the long-term wellbeing of the user
+- the diversity of society
+- the factual accuracy of the content
+= Several biases follow from this, and they matter for communication.
+
+T: Which are the biases of recommender systems that matter for communication?
++ popularity bias
++ engagement optimisation
++ cold start
+- perfect neutrality
+= The systems are not neutral: the chosen metric shapes what we see.
+
+E: What is popularity bias?
++ Content that is already popular gets even more exposure, while small players find it harder to become visible.
+- The system hides popular content.
+- Users follow only popular people.
+- The system recommends at random.
+= A phenomenon that is particularly important for cultural institutions and small organisations.
+
+E: What is the cold start problem?
++ There is little data on new content or a new user, so the system finds it hard to recommend.
+- Servers start up more slowly in winter.
+- Users do not click in the first few days.
+- Old content becomes outdated.
+= Content-based recommendation handles new content better.
+
+I+: According to the handbook, emotionally charged, divisive content often performs better on engagement metrics, so a recommender system may amplify it.
+= This is one of the risks of engagement optimisation.
+
+I-: Recommender systems are neutral: they show only what really interests the user.
+= The systems optimise a chosen metric, and biases follow from this.
+
+@ sec-szemelyre-szabas-buborek
+E: Who popularised the concept of the filter bubble?
++ Eli Pariser, with his 2011 book
+- Alan Cooper, in 1999
+- Shoshana Zuboff, in 2019
+- Claude Shannon, in 1949
+= According to Pariser, each of us lives in our own invisible information bubble.
+
+E: What is the present picture of the filter bubble in the literature?
++ Personalisation may contribute to a narrowing of horizons, but the strength of the effect is disputed, and users' own choices matter at least as much.
+- The filter bubble is demonstrably strong and uniform on every platform.
+- The filter bubble does not exist; research has refuted it.
+- The filter bubble is caused exclusively by users.
+= The effect differs between platforms and user groups.
+
+I+: According to the Facebook study by Bakshy and colleagues, users' own network of friends and click decisions narrowed the content they saw to a greater extent than the ranking algorithm did.
+= This qualifies the filter bubble hypothesis.
+
+E: What did the Courtyard of Lights crew notice about the programme recommender?
++ That the system recommended almost nothing but the popular main-stage events, while the smaller events were pushed into the background.
+- That nobody used the recommender.
+- That the recommender showed random events.
+- That the recommender leaked visitors' personal data.
+= This is a typical manifestation of popularity bias.
+
+E: Which solution on the recommender's side reduces the narrowing of horizons?
++ discovery: deliberately bringing less well-known content into the recommendations
+- increasing the weight of popularity further
+- doing away with user choice
+- hiding the recommendations
+= Diversity can also be taken into account in the ranking.
+
+I-: According to the handbook, the size of the filter bubble effect has been settled unambiguously by science.
+= The strength of the effect is disputed and differs between platforms.
+
+@ sec-szemelyre-szabas-meggyozes
+E: What did Matz and colleagues show before the age of language models?
++ Advertisements matched to personality estimated from social media behaviour brought more clicks and purchases than those that did not match.
+- Advertisements matched to personality are ineffective.
+- Users recognised and rejected psychological targeting.
+- Psychological targeting works only for political advertisements.
+= The study showed both the effectiveness and the dangers of psychological targeting.
+
+E: What did the experiment of Salvi and colleagues find?
++ With arguments adapted to a few pieces of sociodemographic data about the participant, the language model was more persuasive than the human in 64.4% of the unequally persuasive debate pairs.
+- The language model was never more persuasive than the human.
+- The model without personalisation was far more persuasive than the personalised one.
+- The participants recognised the machine in every case.
+= Without personalisation the model's advantage was smaller and not significant.
+
+S: In the experiment of Salvi and colleagues, in what percentage of the unequally persuasive debate pairs did the model using personalised arguments prove more persuasive than the human?
+> 64.4 ± 0.5 %
+= The advantage came from dialogue and from adapting the arguments to the individual.
+
+E: What did the large-scale experiment of Hackenburg and Margetts find?
++ The machine-written political messages were generally persuasive, but messages adapted to demographic and political data were not more persuasive overall.
+- Personalised messages were often more persuasive.
+- Machine-written messages were not persuasive at all.
+- The experiment was carried out with only ten participants.
+= More than eight thousand people took part in the experiment.
+
+E: What did the experiment of Costello, Pennycook and Rand show?
++ An evidence-based dialogue that responded to the participant's own arguments reduced belief in the conspiracy theory by about 20% on average, and the effect was still there two months later.
+- No dialogue has any influence on believers in conspiracy theories.
+- The dialogue strengthened belief in the conspiracy theory.
+- The effect disappeared after a day.
+= This is an example of machine persuasion for a good cause.
+
+S: According to Costello and colleagues, by what percentage did the dialogue reduce belief in the conspiracy theory on average?
+> 20 ± 2 %
+= The effect was still measurable two months later.
+
+I+: According to the handbook, the three experiments together suggest that the power of machine persuasion comes mainly from dialogue and from responding to individual arguments, and less from demographic targeting.
+= However, the studies were carried out in controlled settings and on particular issues.
+
+E: When does personalisation become manipulation according to the handbook?
++ When it exploits the recipient's vulnerability, or influences the recipient without their knowledge and against their interests.
+- When it shows information that matches the recipient's area of interest.
+- When it gives relevant information based on where the recipient lives.
+- All personalisation is manipulation.
+= Personalisation is not manipulation by definition; confusing relevance with manipulation is a mistake.
+
+I-: According to the handbook, every form of personalisation is manipulation.
+= Relevant information (for example, information on engineering programmes for someone who is interested) is not manipulation.
+
+@ sec-szemelyre-szabas-etika
+E: What does the GDPR require about processing personal data in connection with personalisation?
++ A legal basis is needed (for example consent or legitimate interest), and special rules apply to profiling.
+- Personal data may be used freely for marketing purposes.
+- Only financial data are protected.
+- The GDPR applies only to large companies.
+= Data protection largely determines the framework of personalisation.
+
+T: Which are the principles of responsible personalisation according to the handbook?
++ data minimisation
++ transparency
++ choice
++ no targeting of vulnerability
+- collecting as much data as possible for more precise targeting
+= The recipient knows that they are receiving a personalised message and can switch it off.
+
+E: What does the principle of data minimisation mean?
++ Collect only as much data as is needed to achieve the purpose.
+- Store the data in the cheapest possible storage.
+- Never delete the data.
+- Store the data only on paper.
+= It is also one of the basic principles of the GDPR.
+
+E: What was the university's personalised recruitment letter based on in the handbook's case?
++ Solely on what the applicant had provided when registering: their area of interest and place of residence.
+- On an analysis of the applicant's social media profile.
+- On purchased databases.
+- On the applicant's estimated personality.
+= Here transparency and data minimisation worked together.
+
+I+: One principle of responsible personalisation is that the recipient should be able to switch personalisation off.
+= This is the principle of choice.
+
+E: Which question is part of the ethical test of personalisation according to the handbook?
++ Would we be willing to say publicly that this is how we personalised the message?
+- How many clicks will it bring?
+- How much does the data collection cost?
+- Will it put us ahead of the competition?
+= The ethical test: does the recipient know, would we say so publicly, does it serve the recipient's interests.
+
+E: What is the method of responsible personalisation in one sentence?
++ Personalise what is relevant to the recipient, with the recipient's knowledge and with as little data as possible, and never build on their vulnerability.
+- Collect as much data as possible and target as precisely as possible.
+- Avoid personalisation in all cases.
+- Leave personalisation entirely to the algorithm.
+= In measurement, trust counts alongside the short-term metrics.
+
+I-: If a personalised campaign brings more clicks, this also justifies it ethically.
+= Clicks are a short-term metric; the ethical test examines the recipient's knowledge, whether we would stand by it publicly, and the recipient's interests.
+
+@ sec-szemelyre-szabas-ajanlo
+E: Which type of recommendation copes better with new content that nobody has chosen yet?
++ content-based recommendation, because new content can be recommended at once on the basis of its features
+- collaborative filtering
+- neither of them copes with it
+- the popularity ranking
+= Collaborative filtering needs earlier choices.
+
+@ sec-szemelyre-szabas-meggyozes
+I+: According to the handbook, the studies of machine persuasion were carried out in controlled settings and on particular issues, so they should be generalised with caution.
+= A real campaign environment may differ from this.
+
+@ sec-szemelyre-szabas-etika
+E: What does the ban on targeting vulnerability mean in personalisation?
++ Never target the recipient's anxiety, addiction, financial difficulty or other vulnerability.
+- Do not send messages to older people.
+- Do not use an emotional tone.
+- Do not personalise even relevant information intended for minors.
+= Personalisation that builds on vulnerability is manipulation.
+
+E: What has to be measured, alongside the short-term metrics, when assessing the effect of personalisation?
++ trust and the considerations of the organisation's mission
+- clicks only
+- cost only
+- nothing; personalisation is a success in itself
+= Responsible practice also reckons with the long-term effect.
+
+@ sec-szemelyre-szabas-elm
+E: According to the Elaboration Likelihood Model (ELM), what steers the recipient towards the central, deliberative route?
++ the motivation and ability to weigh things up, for example personal relevance
+- the attractiveness of the source
+- the sheer number of arguments
+- urgency
+= Personal relevance increases motivation; peripheral cues (attractiveness, majority, urgency) strengthen the peripheral route.
+I+: According to Susser, Roessler and Nissenbaum, manipulation works covertly and exploits vulnerabilities in decision-making.
+= The same data and algorithm can serve both information and manipulation; the difference lies in openness and in relying on the recipient's judgement.
+
+@ sec-szemelyre-szabas-adat
+E: Personalisation based on which data is the riskiest?
++ on sensitive characteristics inferred by a machine (e.g. mood, financial circumstances)
+- on the area of interest given at registration
+- on the topic of a newsletter subscription
+- on the language chosen by the recipient
+= Inferred data is hidden, may be wrong and may exploit a vulnerability.
+I+: Narayanan and Shmatikov showed that some of the “anonymous” Netflix ratings could be identified by comparing them with public ratings.
+= Taste in films proved to be a unique fingerprint; Netflix then called off the second competition.
+
+@ sec-szemelyre-szabas-etika
+E: What can a cultural institution learn from the BBC's public service recommenders?
++ The goal of the recommender must be derived from the mission, and diversity must be measured too.
+- The recommender should be tuned to maximise clicks.
+- The recommender should be left entirely to the data scientists.
+- The principles of the recommender should be treated as a trade secret.
+= Knowledge of public service values lies with the editors, expertise in recommender systems with the data scientists; the two have to be connected.

@@ -1,0 +1,14 @@
+{
+ "Szerep}\\\\kinek a nevében,\\\\milyen szakértelemmel": "Role}\\\\on whose behalf,\\\\with what expertise",
+ "Feladat}\\\\egyetlen cél,\\\\igével kezdve": "Task}\\\\a single goal,\\\\starting with a verb",
+ "Közönség}\\\\kinek szól, mit tud,\\\\mit vár": "Audience}\\\\who it is for, what\\\\they know, expect",
+ "Háttéranyag}\\\\tények, adatok, idézetek\\\\-- csak ezekből": "Background}\\\\facts, data, quotes\\\\-- only from these",
+ "Minta}\\\\egy-két példa a hangra\\\\és a formára": "Sample}\\\\one or two examples of\\\\voice and form",
+ "Forma}\\\\hossz, szerkezet,\\\\csatorna": "Form}\\\\length, structure,\\\\channel",
+ "Korlátozások}\\\\ne találj ki adatot;\\\\jelezd a hiányt": "Constraints}\\\\do not invent data;\\\\flag what is missing",
+ "keret · relevancia": "frame · relation",
+ "tartalom · mennyiség": "content · quantity",
+ "alak · mód": "shape · manner",
+ "biztonsági háló · minőség": "safety net · quality",
+ "\\node[sotetdoboz=26mm, minimum height=13mm] (p) at ([xshift=-36mm]m.west) {A PROMPT};": "\\node[sotetdoboz=26mm, minimum height=13mm] (p) at ([xshift=-36mm]m.west) {THE PROMPT};"
+}

@@ -1,0 +1,16 @@
+{
+ "CÉL: a felvételi kommunikáció javítása\\\\a középiskolások szempontjából": "GOAL: improve admissions communication\\\\from the pupils' point of view",
+ "K1} Eljutnak-e az üzenetek\\\\a célcsoporthoz": "Q1} Do the messages reach\\\\the target group",
+ "K2} Megértik és hasznosnak\\\\tartják-e": "Q2} Do they understand them\\\\and find them useful",
+ "K3} Cselekszenek-e": "Q3} Do they act",
+ "elérés a 16--19\\\\évesek körében": "reach among\\\\16--19-year-olds",
+ "megjelenések\\\\száma csatornánként": "number of items\\\\per channel",
+ "olvasási idő a\\\\nyílt napi oldalon": "reading time on the\\\\open day page",
+ "chatbotkérdések\\\\témái": "topics of chatbot\\\\questions",
+ "nyílt napi\\\\regisztrációk": "open day\\\\registrations",
+ "jelentkezések\\\\(önbevallás: honnan": "applications\\\\(self-reported source",
+ "\\node[font=\\cimbetu\\small, text=peSotet, anchor=east] at (-9.3,0) {cél};": "\\node[font=\\cimbetu\\small, text=peSotet, anchor=east] at (-9.3,0) {goal};",
+ "kérdések": "questions",
+ "mutatók": "metrics",
+ "lájkok száma\\\\-- melyik kérdést szolgálja": "number of likes\\\\-- which question"
+}

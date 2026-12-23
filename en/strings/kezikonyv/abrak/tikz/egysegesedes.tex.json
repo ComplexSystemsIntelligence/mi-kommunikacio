@@ -1,0 +1,11 @@
+{
+ "\\begin{axis}[width=13cm, height=6.2cm, axis lines=left, xmin=0, xmax=10, ymin=0, ymax=0.62,": "\\begin{axis}[width=13cm, height=6.2cm, axis lines=left, xmin=0, xmax=10, ymin=0, ymax=0.82,",
+ "gyengébb},{átlagos},{kiemelkedő, egyedi": "weaker},{average},{outstanding, unique",
+ "a szövegek minősége és egyedisége (szemléltető skála)}, ylabel={gyakoriság": "quality and distinctiveness of texts (illustrative scale)}, ylabel={frequency",
+ "legend style={draw=none, font=\\footnotesize, at={(0.02,0.98)}, anchor=north west}]": "legend style={draw=none, font=\\footnotesize, at={(0.02,0.98)}, anchor=north west}, legend cell align=left]",
+ "csak emberi írás: szélesebb eloszlás": "human writing only: wider distribution",
+ "gépi segítséggel: jobb átlag, szűkebb eloszlás": "with machine help: better mean, narrower spread",
+ "215) -- (axis cs:5.5": "225) to[bend left=30] (axis cs:5.45",
+ "egyéni nyereség:\\\\magasabb átlag": "individual gain:\\\\higher average",
+ "8.1,0.11) {kollektív veszteség:\\\\kevesebb egyedi szöveg": "7.9,0.13) {collective loss:\\\\fewer unique texts"
+}

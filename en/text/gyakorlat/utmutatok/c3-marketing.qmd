@@ -1,0 +1,82 @@
+# C3. Marketing and communication with AI: a campaign from start to finish {#sec-c3 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- take a campaign from the goal to measurement with AI support, with a human decision at every step;
+- make a message set, a topic card and content for each channel from factual material that can be checked;
+- plan a content calendar and versions of an advertisement suitable for an A/B test;
+- respond to comments on social media following the response rules, and recognise a crisis signal;
+- measure the results of the campaign and bring the lessons back into the work.
+:::
+
+The guide follows the example of a small business, **Sourdough House** (case C, a fictional artisan bakery in Veszprém): the bakery is advertising its new wholemeal bread and the Saturday tasting that goes with it. The steps can be applied in the same way to the campaign of a university, a festival or a civil society organisation. For every step we name the [skill](../projektek/skillkonyvtar.qmd) that goes with it.
+
+![The workflow of a campaign with AI support. The skills that go with each step are in purple; the lessons of the measurement go back to the starting point.](../abrak/gen/marketing-folyamat.svg){#fig-marketing width=100%}
+
+## 1. Goal and audience
+
+Begin with the question ([Exercise 4](../laborok/04-informacioigeny.qmd)): what do we want to achieve, and how will we see that we have succeeded? The goal of Sourdough House: within three months, 40 pre-orders a week for the new bread and 60 participants at the tasting. Describe the audience with personas ([Exercise 6](../laborok/06-perszonak.qmd)), from data: customer feedback, order data from the online shop (without personal data) and the statistics of the social media pages.
+
+::: {.prompt title="Sample prompt: making goals measurable"}
+Small business: [description]. Campaign: [what we are advertising]. This is what we would like to achieve: [goal in your own words]. From this, formulate no more than three measurable goals (metric, baseline value, target value, deadline), and for each one say what data we will measure it from. If you do not know the baseline value, write “to be measured”.
+:::
+
+## 2. Message
+
+The message set answers three questions: **why** we do it (value), **what** we offer (offer) and **how** we prove it (facts, stories, faces). Each individual piece of content, in turn, starts with a topic card that asks seven questions: the point, significance, person, evidence, impact, channel, action. The `uzenetkeszlet` and `temakartya` skills follow this structure.
+
+::: {.prompt title="Sample prompt: topic card from factual material"}
+From the factual material below, fill in the topic card in seven points: (1) the point in one sentence; (2) why it matters to [persona]; (3) who carries the story; (4) what evidence supports it; (5) what it changes; (6) which channels it suits; (7) what we expect of the reader. Work only from the factual material; where you cannot fill something in, write “MISSING”.
+
+Factual material: [the baker's account of the bread, the origin of the flour, the time of the tasting, price]
+:::
+
+## 3. Production and channel adaptation
+
+One story, many formats: a lasting article on the website, a picture and a short caption on Instagram, a post for the local community on Facebook, one promise to one reader in the newsletter. Some channel rules that have proved themselves in most organisations: one post serves one message and one target group; the story and the evidence come before the announcement; the website is the base, and everything leads there; let there be a face. For the text you can use the prompt structure of [Exercise 8](../laborok/08-promptepites.qmd), and for the image the image prompt of [Exercise 7](../laborok/07-vizualis.qmd).
+
+::: {.prompt title="Sample prompt: channel adaptation"}
+From the approved topic card, make versions: (a) an Instagram caption of no more than 60 words, the first line being a hook; (b) a Facebook post for the local community, 80–100 words; (c) a newsletter block with a title and two sentences; (d) an outline of a website article with a title, a two-sentence lead and subheadings. Voice: following the attached brand voice guide. The same call to action at the end of every version: [CTA]. At the end, list the factual statements and their sources.
+:::
+
+**Content calendar.** Ask for a rolling draft calendar of six to eight weeks that also watches the content mix (for example people and stories, product and expertise, event, service and deadline), and flags where there is no person responsible or no material.
+
+**Versions of an advertisement.** For an A/B test change one element at a time (headline, image or call to action), and fix the versions before the measurement ([Exercise 16](../laborok/16-kpi-ab-teszt.qmd)).
+
+## 4. Checking
+
+Before publication, five layers: **fact** (every statement from a source), **voice** (brand voice guide, [Exercise 2](../laborok/02-hangorzes.qmd)), **persona** (persona test), **visual identity and accessibility** (colours, contrast, alt text, captions on the video), **law** (likeness and consent, copyright, labelling of machine-made content). The `perszona-proba`, `hangorzo` and `arculat-ellenorzes` skills help with these.
+
+## 5. Publication and community management
+
+Handling comments and messages requires **response rules** set in advance: who replies to what, within what time, and when they pass it on. The `kozossegkezeles` skill sorts incoming messages into six types.
+
+| Type | What to do |
+|:--|:--|
+| question | reply from an official source, with a link to the source; if there is no source: pass it on |
+| praise | thanks, personally if possible |
+| complaint | acknowledgement, fact, next step, no promises; name the person in charge; personal data only through a private channel |
+| criticism | a factual reply or pass it on; we do not get into arguments |
+| **crisis signal** | **we do not reply straight away; pass it on under the crisis procedure, immediately** (accident, security matter, serious accusation, negative press interest, fake content) |
+| spam, offensive | the channel manager decides whether to hide or delete it |
+
+: Response rules on social media channels {#tbl-valaszadas}
+
+The reply is always sent by a person. In a crisis the machine can prepare a summary of the facts, media monitoring and a draft statement for the decision maker, but it does not speak in the organisation's name ([Chapter 9 of the handbook](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html#sec-generativ-media-valsag)).
+
+::: {.prompt title="Sample prompt: suggested reply to a comment"}
+The comment below arrived on the [channel] page of [organisation]: [comment]. Classify it (question, praise, complaint, criticism, crisis signal, spam/offensive). If it is a crisis signal, do not suggest a reply; just write “PASS ON” and give the reason in one sentence. Otherwise suggest a reply of no more than 40 words in the brand voice, using only facts from the attached FAQ; if the answer is not there, suggest passing it on.
+:::
+
+## 6. Measurement and learning
+
+Measure the goals at every level of the KPI system, not just reach ([Exercise 16](../laborok/16-kpi-ab-teszt.qmd)). In a small business, the number of pre-orders can be supplemented by a simple question when people order: “where did you hear about us?” Every two weeks make a report from the platform exports ([workshop, notebook 3](../muhely/03-riport-dashboard.qmd); `kampanyriport` and `ketheti-riport` skills), and decide: what works gets more space; what does not, we phase out. The lesson goes back into the personas, the brand voice guide and the skills.
+
+## What to check
+
+- Are the goals measurable, with a baseline value and a deadline?
+- Was all the content made from a topic card and checked factual material?
+- Did the check before publication cover all five layers?
+- Are there response rules, including the immediate passing on of a crisis signal?
+- Does the measurement look at outcomes too, and does the lesson go back into the work?

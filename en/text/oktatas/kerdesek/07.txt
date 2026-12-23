@@ -1,0 +1,257 @@
+# Chapter 7 – Visual communication and multimodal AI
+@ sec-vizualis-mukodes
+E: On what principle do most of today's image models work?
++ on the diffusion principle
+- as a rule-based drawing program
+- by piecing together pictures retrieved from a database
+- by filling in hand-drawn templates
+= During training, noise is gradually added to pictures, and the model learns the reverse step.
+
+E: Where does a diffusion model start from when generating?
++ from pure noise, which it turns step by step into a picture, guided by the text description
+- from an existing photograph
+- from an empty white canvas on which it draws lines
+- from the user's sketch
+= This is the reverse of the “denoising” learnt during training.
+
+I+: According to the handbook, an image model does not “draw” but produces a probable picture.
+= What it saw often in the training images it does well, what it saw rarely it does worse.
+
+E: What may happen if the training images for a concept (for example “professor”) showed mainly one kind of person?
++ The model repeats this pattern and gives a stereotyped picture.
+- The model chooses at random, so the picture will be balanced.
+- The model refuses to make the picture.
+- The model uses the user's photograph.
+= Diversity has to be asked for deliberately in the prompt.
+
+I-: An image model knows reality, so it depicts a specific building or a real person authentically.
+= The model does not know reality; it may render a specific place or person with invented details.
+
+@ sec-vizualis-felhasznalas
+P: Match each use of visual AI with its purpose.
+~ mood image (moodboard) :: direction and ideas for the graphic designer or photographer
+~ suggesting alternative text :: accessibility for visually impaired users
+~ illustration for an abstract topic :: illustration where there is no reality to photograph
+~ tagging an image library :: making a large collection of pictures searchable
+= Visual AI either produces pictures (generative) or interprets them (analytical).
+
+T: Which of these are generative uses of visual AI?
++ sketches, mood images
++ illustration for an abstract topic
++ extending or resizing an existing picture for different channels
+- checking logo use against the visual identity
+= Checking the visual identity is an analytical use.
+
+E: What was the problem with the machine-made illustration (c) in the Courtyard of Lights case “three routes to a poster”?
++ The children's faces looked somewhat artificial, and a non-existent castle was visible in the background, which could be misleading.
+- It took too long to produce.
+- It was not colourful enough.
+- It was too expensive.
+= The machine-made illustration was fast and atmospheric, but raised a problem of authenticity.
+
+E: What was the weakness of the template-based version (b) in the Courtyard of Lights case?
++ It was in line with the visual identity, but looked just like similar pictures of other festivals.
+- It contained serious breaches of the visual identity.
+- It could not be used on social media.
+- It led to a copyright lawsuit.
+= The homogenising effect of templates appears in visual communication too.
+
+T: What belongs in a good image prompt according to the handbook?
++ subject and content
++ style and mood
++ composition and free space for text
++ format and aspect ratio to suit the channel
++ exclusions
+- the name of a living artist to specify the style
+= Referring to the style of a living creator is legally and ethically risky.
+
+I+: According to the handbook, visual AI is most useful where there is no reality to photograph, for example in illustrating an abstract topic or a research procedure.
+= A real person, place or event is better shown in a photograph.
+
+E: Why is it worth having the image prompt leave space for a caption rather than having the model produce the caption itself?
++ Because image models often write faulty or meaningless text into pictures, and text embedded in an image also harms accessibility.
+- Because captions on pictures are always forbidden.
+- Because the models do not know letters.
+- Because a caption increases the file size of the picture.
+= The caption should be added afterwards, in the organisation's typeface.
+
+@ sec-vizualis-ertekeles
+T: Which are the five angles for evaluating a machine-made picture?
++ quality and errors
++ fit with the visual identity
++ authenticity and misleading content
++ legal risk
++ accessibility and diversity
+- the name and price of the model
+= All five angles should be examined before publication.
+
+E: What did Nightingale and Farid's experiment show?
++ Participants told machine-made faces from real ones only at chance level, and even judged the machine-made faces slightly more trustworthy.
+- Participants easily recognised the machine-made faces.
+- Participants found the machine-made faces repellent.
+- The experiment examined only pictures of animals.
+= A photorealistic machine-made picture is therefore a serious risk to credibility.
+
+E: What is the C2PA specification for?
++ For a file to carry, in a verifiable way, data on how it was created and modified, including whether AI made it.
+- For compressing pictures.
+- For automatic colour correction of pictures.
+- For collecting copyright fees.
+= Coalition for Content Provenance and Authenticity: the standard for certifying provenance.
+
+I+: Most legal systems, including Hungary's, tie copyright protection to the intellectual activity of a human creator.
+= Content created purely by a prompt therefore typically enjoys no protection.
+
+E: What did the 2025 report of the US Copyright Office conclude?
++ Content created purely by a prompt is not protected by copyright; a human creative contribution, however, may be protectable.
+- Every machine-made picture is the property of whoever wrote the prompt.
+- Machine-made pictures are owned by the developer of the model.
+- It is forbidden to use machine-made pictures for commercial purposes.
+= The situation differs from country to country and is changing fast.
+
+E: Why is an image prompt of the type “make it in the style of…” risky?
++ Because imitating the style of living creators appropriates their work, and evoking a brand's visual elements may cause a trade mark problem.
+- Because models do not understand such a request.
+- Because such pictures are always of poor quality.
+- Because regulation forbids any indication of style.
+= It is better to describe the style by its characteristics (colours, technique, mood).
+
+E: What does WCAG 2.2 require for non-text content?
++ All non-text content must have a text alternative that serves the same purpose.
+- Images may be at most 100 kilobytes.
+- A video must also be made for every picture.
+- Pictures must be published in black and white.
+= Screen readers read the alternative text aloud to visually impaired users.
+
+E: What should good alternative text be like?
++ It conveys concisely the role of the picture in its context.
+- It lists every detail of the picture.
+- It should always begin with “A picture showing”.
+- It should repeat the whole text of the post.
+= The machine may suggest alternative text; a human adapts it to the role of the picture.
+
+I-: Detailed alternative text must be written for a decorative picture too.
+= For a decorative picture an empty alt is correct, so that the screen reader does not burden the user needlessly.
+
+E: When is labelling a machine-made picture especially important?
++ When the picture is photorealistic and the viewer may take it for a real event, place or person.
+- When the picture is a drawn illustration of an abstract topic.
+- When the picture is made for internal use only.
+- Never, because machine-made pictures need no labelling.
+= A photorealistic machine-made picture should never pass for real documentation.
+
+E: What does the university newsroom do before every publication in the handbook's case A?
++ With the help of a skill it draws up a list of departures from the visual identity and accessibility requirements in the posts.
+- It makes every picture with an image generator.
+- It has the posts checked by an external agency.
+- It checks nothing.
+= The skill examines the logo version, clear space, colours, contrast, alternative text and captions.
+
+I+: According to the handbook, a machine-made picture easily turns out “generic” rather than the organisation's own, which is why fit with the visual identity is a separate evaluation criterion.
+= Templates and the machine average homogenise the visual voice too.
+
+E: What is the method of using visual AI critically in one sentence?
++ A machine-made picture is a probable picture, not documentation; use it where there is no reality to photograph, and evaluate it from five angles before publication.
+- Always use machine-made pictures, because they are cheaper.
+- Never use a machine-made picture.
+- Evaluate a machine-made picture only for quality.
+= The method: goal, prompt, evaluation, labelling, alternative text.
+
+T: Which are typical errors of machine-made pictures that need checking before publication?
++ distorted hands and faces
++ faulty or meaningless captions
++ impossible perspective
++ a non-existent building or object
+= The “quality and errors” angle looks out for these.
+
+I-: The copyright position of machine-made pictures is identical and constant in every country.
+= It differs from country to country and is changing fast.
+
+E: What is one limitation of C2PA data?
++ Their absence does not prove forgery, and the data can also be removed.
+- They work only on printed pictures.
+- They are valid only in the United States.
+- They prevent the picture from being shared.
+= Provenance certification works on the basis of the data that are there.
+
+E: Which analytical use helps accessibility?
++ describing pictures and suggesting alternative text
+- generating mood images
+- making background textures
+- designing logo variants
+= A human adapts the machine suggestion to the role of the picture.
+
+E: Why does diversity have to be asked for deliberately in an image prompt?
++ Because the model repeats the patterns of the training data and may otherwise give stereotyped pictures.
+- Because regulation prescribes a quota for every picture.
+- Because this is the only way models give a colour picture.
+- Because a diverse picture always performs better.
+= Representational bias is a known risk of visual AI.
+
+@ sec-vizualis-mukodes
+I+: During training a diffusion model learns how to produce a less noisy picture from a noisy one.
+= It repeats this reverse step when generating.
+
+@ sec-vizualis-felhasznalas
+E: What are visual AI's mood images (moodboards) for in communication work?
++ As ideas and direction for the graphic designer or photographer, not as finished material.
+- For direct publication as documentation.
+- For replacing the organisation's logo.
+- As legal evidence.
+= In the role of a sketch a machine-made picture is low-risk and useful.
+
+E: What was the strength of version (a), made by the graphic designer with the festival's own photos, in the Courtyard of Lights case?
++ It was authentic and suited the festival, though it took more time.
+- It was the fastest.
+- It contained the most machine-made elements.
+- It was the cheapest.
+= Comparing the three routes shows the trade-off between time, authenticity and uniqueness.
+
+@ sec-vizualis-ertekeles
+E: To which evaluation angle does the question “Can a real person or a protected brand be recognised in it?” belong?
++ legal risk
+- quality and errors
+- fit with the visual identity
+- accessibility
+= Legal risk concerns authorship and usability too.
+
+E: To which evaluation angle does the question “Does the picture show something that does not exist, which the viewer may take for real?” belong?
++ authenticity and misleading content
+- fit with the visual identity
+- legal risk
+- quality and errors
+= This is the main risk of photorealistic machine-made pictures.
+
+@ sec-vizualis-keretezes
+E: In Rodriguez and Dimitrova's model, at which level do we examine what world view a picture reinforces?
++ ideological
+- denotative
+- stylistic
+- connotative
+= The fourth, ideological level asks whom the picture shows and whom it does not, and whose interests it serves.
+I+: Errors appearing at the higher levels of visual framing are the hardest to notice.
+= A denotative error (a non-existent place) is easy to notice, a suggested world view much harder.
+I-: Framing theory is suitable only for analysing texts.
+= Rodriguez and Dimitrova developed a four-level framing model precisely for pictures.
+
+@ sec-vizualis-sztereotipiak
+E: What did Bloomberg's 2023 analysis of an image generator's depiction of occupations show?
++ The model distorted the proportions by gender and skin colour more strongly than real labour statistics.
+- The model reproduced the proportions of labour statistics exactly.
+- The model showed bias only for crime-related keywords.
+- The bias disappeared entirely when the prompt was rephrased.
+= According to the analysis of more than five thousand pictures, the model did not mirror real inequalities but exaggerated them.
+I+: According to Bianchi and colleagues, even prompts that mention no demographic characteristic can yield stereotyped pictures.
+= The stereotype comes from the training data, not from the wording of the prompt, so a neutral request does not protect against it either.
+
+@ sec-vizualis-hitelesseg
+E: In which case should a real photograph be used instead of a machine-made picture?
++ When the picture depicts a real event that the viewer may take for reality.
+- When the picture illustrates an abstract concept.
+- When the picture is a labelled, stylised illustration.
+- When the picture is part of an internal draft.
+= A machine-made picture can never document a real event: this is the most important limit of authenticity.
+
+@ sec-vizualis-szerzoi-jog
+I+: In the Thaler case in 2025 a US court confirmed that no copyright arises without a human author.
+= According to the federal appeals court, copyright presupposes a human author.

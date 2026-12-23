@@ -1,0 +1,86 @@
+# How far has the team got? AI maturity self-assessment {#sec-l-erettseg}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- assess the AI maturity of a communication team in seven dimensions, on the basis of evidence;
+- recognise and interpret the imbalance of the profile;
+- derive from the profile a development proposal that consists of small steps and is tied to the communication goals;
+- deal consciously with the limitations of the assessment (self-reporting, group pressure, choice of framework).
+:::
+
+**Background:** [Chapter 5](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/05-mi-erettseg.html) of the handbook (AI maturity: a comparison of the MITRE, Gartner and OWASP AIMA frameworks).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** C – Sourdough House · **Channel:** all channels\
+**Deliverable:** an AI maturity diagnosis and an audit of the bakery's channels, with no more than three next steps\
+**Roles:** editor-in-chief, ethics and legal lead · **Skill:** `mi-erettseg-diagnozis`, `media-audit`\
+**International example in the handbook:** [the University of Michigan's own AI environment](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/05-mi-erettseg.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+A maturity model is not a ranking but a mirror: it shows in which areas the team is ahead and where it lags behind. A typical pattern in communication teams is that the use of tools advances quickly while rules, the shared knowledge base and measurement fall behind. This imbalance is the source of the risk.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/mi-erettseg.html" title="AI maturity self-assessment" style="width:100%;height:1500px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/mi-erettseg.html)
+
+In the app you score the seven dimensions (strategy and purpose; organisation and responsibility; people and knowledge; data and knowledge base; tools and technology; responsible use; measurement and learning) on a five-point scale. It asks for evidence for every score and shows the profile on a radar chart.
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Sample profile.** Load the built-in example (the three-person marketing team of Sourdough House, case C). Which dimension stands out from the profile? What may be the consequence?
+2. **Your own assessment.** Choose a real team (a workplace, a student organisation, a club, a university communication unit). If possible, fill it in together with two or three members, each of you first separately and then jointly. Write evidence for every score (document, practice, example).
+3. **Differences.** Where did the individual assessments differ most? What does this show about the team's shared picture of itself?
+4. **Imbalance.** Name the two weakest dimensions of the profile, and describe the risk if the strong dimensions go on developing and the weak ones do not.
+5. **Next steps.** Formulate no more than three development steps. Each should be linked to a communication goal, be small and make a noticeable difference, and have an owner and a way of checking it. The `mi-erettseg-diagnozis` skill helps you to word the proposals on the basis of the profile.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`media-audit`.** To go with the maturity diagnosis, carry out an audit of the channels of Sourdough House (Instagram, Google business profile, online shop, newsletter, shop window). The audit provides the evidence for the diagnosis: if the bakery “regularly measures” its newsletter, the measurement has to show up in the audit.
+
+::: {.prompt title="Sample prompt: media-audit"}
+Use the media-audit skill. Channels: [description, screenshots and last ten posts of the Sourdough House channels, attached]. Audit them by the common set of criteria (owner, regularity, content mix, visual identity, voice, accessibility, measurement). Output: a one-page summary, a detailed table, the three most important things to do. Write in a constructive tone; mark anything that cannot be judged from the attached material.
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: interpreting the profile"}
+The AI maturity profile of a communication team (1–5): [dimensions and scores, with evidence]. Interpret the profile: what is the greatest imbalance, and what risk does it carry? Suggest no more than three next steps that are linked to the team's communication goals ([goals]), are small and make a noticeable difference within a month or two. Do not suggest buying a new tool if the weak point is not the tool. Where there is too little evidence for a conclusion, say so.
+:::
+
+::: {.prompt title="Sample prompt: questions for the joint assessment"}
+For each dimension, write two conversation-starting questions for a workshop on the AI maturity of a communication team. The questions should ask about specific practice (“When did you last use…, and who looked it over?”), not opinion (“How important do you think…”).
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/05.html).
+:::
+
+## What to check
+
+- Is there evidence for every score?
+- Does the assessment reflect the points of view of several roles?
+- Do the proposals respond to the weak points of the profile, and are they linked to the communication goals?
+- Are the steps small and assigned to an owner, and can their results be checked?
+
+::: {.onell}
+1. Why does the imbalance of the profile say more than the average level?
+2. What is the difference between the aims of the MITRE and the OWASP AIMA frameworks?
+3. Why is it important that team members first make their assessments separately?
+
+::: {.megoldas}
+1. Because the average may conceal the fact that one area (the use of tools, for example) is far ahead of the rules or the measurement it requires; this difference causes the practical risks.
+2. The MITRE model measures comprehensive organisational maturity in several pillars, to support dialogue among leaders and strategy; OWASP AIMA concentrates on the detailed practices of responsible and secure use of AI.
+3. To avoid group pressure and the anchoring effect (the first number spoken influences the rest), and to make real differences of opinion visible.
+:::
+:::

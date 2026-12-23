@@ -1,0 +1,127 @@
+# Preface {.unnumbered}
+
+Think about how a piece of news reaches you today. Many people no longer read a university's press release on its website: an artificial intelligence built into a search engine sums it up for them in three sentences. The organisers of a festival write the text of the programme booklet with a language model, and visitors ask a chatbot when the bus leaves. The owner of a bakery writes a prompt on Monday morning to get the week's social media content ready, and in the evening looks at a dashboard to see which post brought in customers. What the three situations have in common is that a machine has entered the path of communication. This machine rewrites, adds to, filters or summarises the message, or shapes it from the moment it is born. This book is about how you can communicate consciously, responsibly and effectively in this situation.
+
+In communication, artificial intelligence is a tool, a mediator and an actor at the same time. It is a **tool** when it produces text, images, sound or analysis for you or with you. It is a **mediator** when your messages reach your audience through the filter of search engines, recommender systems and assistants. It is an **actor** when, as a chatbot or an agent, it makes contact with people itself. You need to understand all three roles. Not as a programmer, but as a professional who knows what to ask, what to request, what to check, and where the limits lie.
+
+![Students on a university campus between classes. The news they read now often reaches them through machines. Photo: [Dennis Ludlow - Sharkshock](https://commons.wikimedia.org/wiki/File:Students_walking_through_UNC_campus.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](fotok/01-kozosseg.jpg){#fig-foto-01-kozosseg width=100%}
+
+## Who is this book for?
+
+If you are studying communication and media at master's level, this book was made for you, for the course “Data Science and Artificial Intelligence as a Communication Technology”. It will serve you just as well if you are already a practising communicator, PR professional, marketer, journalist, editor or head of communication at an institution, and you would like not only to use AI but also to understand it and direct it.
+
+You do not need to know how to program. Where data analysis or code comes up, you get two routes: a ready-made Colab notebook that you can run, and a solution based purely on prompts. Comparing the two shows when you can trust which. The methodological details of data science come in Part VII, at the end of the volume. By then you will already see which communication questions they answer.
+
+## The approach of the book: through the eyes of the audience {#sec-szemlelet}
+
+Most books about AI start from the tool: what the model can do, and where to find which button. This book starts from the other end. Communication works when someone on the other side understands it, believes it, remembers it and does something as well. That is why every chapter asks the same thing: what does the given technique mean to the person you are talking to?
+
+The best thinkers of modern marketing and communication agree on this to a surprising degree, even if they place the emphasis differently. Nancy Duarte started from presentations and came to the conclusion that in great speeches the audience is the hero, while the speaker is the mentor who gives tools and encouragement for the hero's journey [@duarte2010resonate]. Seth Godin defines marketing as helping people to change voluntarily, which you achieve by solving the other person's real problem, on their own terms [@godin2018marketing]. In *Marketing 5.0*, Philip Kotler and his co-authors place technology expressly at the service of people [@kotler2021marketing5]. And James Grunig showed as early as the 1980s that excellent organisational communication is two-way: it listens, and it changes itself on the basis of what it hears [@grunig1984managing].
+
+From these ideas we have distilled eight principles (Figure [-@fig-elvek]). They are not dogmas but questions that you can ask yourself before every message. In the chapters of the book, boxes labelled **Principle in practice** show where and how they work, while the **Dilemma** boxes bring situations from the three running cases in which two good principles pull in two directions.
+
+![The eight principles of modern communication. At the centre is the world of the audience: what it sees, hears, hopes for and fears. Every principle adjusts the message to this.](abrak/gen/elvek.svg){#fig-elvek width=100%}
+
+1. **The audience is the hero.** You are not at the centre of the story, and neither is your organisation. The audience has a journey, and you provide tools for it. In the age of AI this is doubly true: if the machine knows only your point of view, it will echo only that [@duarte2010resonate].
+2. **Know their worldview.** Before you try to convince someone, understand how they see the world now: what they fear, what they long for, whom they believe. Clayton Christensen approaches the same thing from the side of the *job*: people do not buy a product, they “hire” something for a job that needs doing [@christensen2016jobs].
+3. **Choose who you are talking to.** According to Godin, start with the smallest viable audience, and serve them so well that they pass the word on [@godin2018marketing]. Byron Sharp's data, on the other hand, show that brands grow mainly by reaching many occasional buyers [@sharp2010brands]. This tension cannot be resolved once and for all, so the book treats it as a dilemma.
+4. **Earn attention.** Attention is not something you are owed, it is a gift. In permission-based communication the message is anticipated, personal and relevant, and every broken promise takes you back to the starting point [@godin1999permission].
+5. **One big idea.** Behind every important message there should be a complete sentence that states your position and also what is at stake. Duarte calls this the big idea. According to the research of the Heath brothers, the messages that stick best are simple, unexpected, concrete, credible, emotional and embedded in a story [@duarte2010resonate; @heath2007stick].
+6. **Be worth talking about.** Godin's purple cow, something strikingly special, spreads by itself, while the safe, grey message remains invisible [@godin2003purple]. Jonah Berger has also shown what makes content worth passing on: the status that sharing confers, triggers, emotion, visibility, practical value and story [@berger2013contagious].
+7. **Belonging.** People change because they want to belong somewhere. In Godin's words: people like us do things like this. Marshall Ganz's method of community organising builds the same thing up from a triple story: your own story, our shared story, and the urgent power of the story of now [@godin2018marketing; @godin2008tribes; @ganz2011public].
+8. **Long term, smart measurement.** A click is quick to measure; trust is slow to build. Les Binet and Peter Field showed on data from several hundred campaigns that the best results come from a balance between long-term brand building and short-term activation [@binet2013long]. Godin puts the same thing at the level of strategy: communication is an infinite game, in which the aim is not to win a round but to stay in the game [@godin2024strategy; @carse1986games].
+
+With AI the principles do not lose their validity; they become sharper. The machine writes ten versions in a few minutes, but it cannot decide for you who the hero is, what the big idea is, and which promise you can keep. That remains your job.
+
+## What does the book offer?
+
+You will learn four things.
+
+1. **To understand the change.** Through the concept of AI-mediated communication, current experimental research and the trends, you will see how the machine is transforming language, trust, attention and the public sphere. We also discuss why it tends to make our voices uniform, and what you can do to preserve your distinctiveness.
+2. **To ask and to plan.** Exploring communication information needs, assessing AI maturity and knowing the audience from data help to ensure that using the tools is not an end in itself but answers a real communication question.
+3. **To create and to engage.** From the chapters on creating text, images, sound and video, on chatbots, personalisation and engagement, you will learn how people and machines can work together, and what always remains a human task.
+4. **To measure and to decide responsibly.** The chapters on agents, on ethics and regulation, on text analysis and on measurement show how you can build AI into your work so that the result is verifiable, transparent and lawful.
+
+## How the book is organised
+
+The book consists of seven parts and a closing chapter (Figure [-@fig-szerkezet]). Part I is about how communication is changing in the age of AI: the machine's role as a mediator, the homogenisation of voices, and how messages reach the reader today. Part II examines what questions you are looking for answers to, and how well prepared your organisation is for this. Part III discusses getting to know the audience, including the possibilities and limits of synthetic personas. Part IV is about co-creation, in which people and machines work together: image, text, sound, video and dialogue. Part V explores the questions of personalisation, persuasion and engagement. Part VI deals with agents, ethics and regulation. Part VII presents the communicator's data science toolkit: text and discourse analysis, and measurement. The closing chapter sums up and looks ahead to the coming years.
+
+![The structure of the book. The seven parts follow the arc of communication work: from understanding and asking, through creating and engaging, to responsible decisions and to measurement, from which new questions arise.](abrak/gen/konyv-szerkezet.svg){#fig-szerkezet width=100%}
+
+Every chapter begins with a small map of the parts, which shows where you are. A story follows, then the learning outcomes and a short roadmap. At the end of the chapter you will find a summary of the methods, **thought-provoking questions**, **research questions**, self-check questions (with solutions) and selected further reading. The research questions can also grow into a master's assignment, a paper for a student research competition or a thesis.
+
+## Three running cases
+
+You get to know the methods not in the abstract but through the stories of three actors whom you meet again from chapter to chapter. A university that has to speak at the same time to the seventeen-year-old applicant, the parent, the industrial partner and its own staff, and whose news is now passed on by machines as well. A festival that a fake video tries to have cancelled two days before the opening. And a family bakery where, after a month of machine-made posts, nobody recognises the head baker's voice any more, while an AI assistant is unexpectedly sending new customers to the shop. The first actor is a real institution, which we present solely on the basis of public information and generalised working methods. The other two are fictional, but their situations will be familiar if you have ever worked in communication. You will find a detailed description of them in Appendix [-@sec-esetek].
+
+The dilemmas almost always appear in these cases. For each of them it is worth choosing an organisation of your own as well, and thinking it through chapter by chapter: what would you do in their place?
+
+::: {.eset eset="A" title="A – University of Pannonia: the communication of a regional university"}
+A university with several campuses, based in Veszprém, Hungary. Its communication speaks at the same time to prospective and current students, parents, staff, industrial partners, the region and an international audience. In this case you follow the exploration of information needs, the assessment of AI maturity, the personas, the working routine of the media newsroom, the chatbot and the measurement. The practice of the newsroom is also presented in detail in the case study of the Practical guide.
+:::
+
+::: {.eset eset="B" title="B – Courtyard of Lights Festival: a fictional regional cultural festival"}
+A two-day summer music and arts festival in a small town in Transdanubia, in western Hungary, with a small permanent staff and many volunteers. In this case you see visual creation, generative media, the planning of engagement and participation, personalised programme recommendations, and crisis communication in the event of a fake video.
+:::
+
+::: {.eset eset="C" title="C – Sourdough House: a fictional family bakery and brand"}
+A family bakery with three shops and an online shop, few people and a tight marketing budget. In this case you see the preservation of the brand voice, visibility in generative search engines, writing, the handling of customer comments, campaign measurement and the A/B test.
+:::
+
+![Sourdough bread. Sourdough House is a fictional bakery, but its questions are real: how can a small workshop keep its own voice if the machine speaks for it too? Photo: [Tomascastelazo](https://commons.wikimedia.org/wiki/File:Home_made_sour_dough_bread.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](fotok/c-kenyer.jpg){#fig-foto-c-kenyer width=100%}
+
+## Selected reading paths
+
+You can also read the chapters on their own. Some suggested paths:
+
+| Path | Recommended chapters |
+|:--|:--|
+| A quick introduction to AI-based communication | 1, 2, 3, 8, 14, 17 |
+| For strategic leaders | 1, 4, 5, 13, 14, 16, 17 |
+| For content creators and editors | 2, 3, 7, 8, 9, 15 |
+| Marketing and campaigns | 3, 6, 11, 12, 16 |
+| Research methodology and data | 6, 15, 16, and the research questions in every chapter |
+| Responsible AI and regulation | 2, 9, 11, 13, 14, Appendix C |
+
+: Suggested reading paths {#tbl-utvonalak}
+
+## The practical guide
+
+The handbook has a companion volume: the [*Practical guide*](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/). In it, every chapter has a task that is guided step by step, an app that runs in the browser and sample prompts. It also shows you how a document, slide deck, spreadsheet, poster, short film or dashboard is actually made in an AI assistant, and how you can turn your proven working methods into reusable skills. It contains a data science workshop with Colab notebooks and analyses made from prompts, a guide to “vibe coding” (programming with instructions in natural language) and to marketing, a project bank, an idea bank, the case study of a university media newsroom, and a library of 35 skills. In the text of the handbook, boxes labelled **Exercise** show which task goes with the given section. Slide decks for classes and self-check quizzes have also been made for the chapters; you can find these on the *Teaching materials* page of the book's website.
+
+## Notation and terminology
+
+The book uses the established English terms of the field and explains them where they first occur. Where usage has not yet settled, we choose the most widespread form and say so. You will find the complete English–Hungarian glossary in Appendix [-@sec-fogalomtar]. The meaning of the highlighted boxes:
+
+- **Story:** a real case at the beginning of the chapter, from which the topic unfolds.
+- **Principle in practice:** one of the eight principles of communication, applied to the topic at hand.
+- **Dilemma:** a situation from the running cases in which two good considerations pull in two directions, and you have to decide.
+- **Good practice from around the world:** an organisation that has handled the topic in an exemplary way.
+
+- **Learning outcomes:** what you will know by the end of the chapter.
+- **Key concept:** a precise definition.
+- **Running case (A, B, C):** the current step in the three cases.
+- **Worked example:** a task carried through step by step.
+- **Common pitfall:** a typical mistake that is often seen in practice.
+- **Looking further:** an advanced or neighbouring topic.
+- **Sample prompt:** a tested instruction that you can adapt to your own situation.
+- **Thought-provoking questions:** points raised for discussion.
+- **Research questions:** questions suitable for scientific investigation.
+- **Exercise:** the related task in the practical guide.
+- **Check yourself:** questions with solutions that can be opened.
+
+::: {.kitekintes title="About the tools and the present"}
+The principles of the book do not depend on any tool. The worked examples were made with Claude, but the sample prompts can also be used in ChatGPT and Gemini. The tools, the models and the regulation change quickly: the book records the state of affairs in December 2026, and gives a source for every statement about the present. Always check the names, prices and features of specific services in the provider's current information.
+:::
+
+::: {.kitekintes title="About the use of AI in making this book"}
+The author produced the text, figures, apps and notebooks of the book with the help of an AI assistant (Claude), under the author's own direction and editing, so the book is itself an example of the way of working it describes. The author took every scientific statement and reference from a checked source. The details of the items with a DOI in the bibliography were checked on the websites of the publishers or of the primary repositories.
+:::
+
+## Background and acknowledgements
+
+The book was written for the course “Data Science and Artificial Intelligence as a Communication Technology” in the master's programme in communication and media studies at the University of Pannonia. Its topics follow the accredited description of the course. Some of the working methods in the practical part are generalised and published versions of the internal guide “Claude in Communication”, developed together with the University of Pannonia media newsroom. I thank the members of the newsroom for the work we did together and for their feedback.
+
+## Corrections and feedback
+
+The book is an open publication that is continuously improved. If you find an error or an inaccuracy, or have a suggestion, let us know through the “Report an error or suggestion” link on the pages of the web version. Every edition receives its own DOI, so it can be cited precisely.

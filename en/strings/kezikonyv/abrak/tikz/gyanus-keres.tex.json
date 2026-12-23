@@ -1,0 +1,13 @@
+{
+ "kérés érkezik}\\\\üzenet, hívás, videó": "a request arrives}\\\\message, call, video",
+ "pénz, adat vagy\\\\nyilvános nyilatkozat?\\\\sürgetés, titoktartás": "money, data or a\\\\public statement?\\\\urgency, secrecy",
+ "szokásos eljárás": "usual procedure",
+ "\\draw[nyil] (q) -- node[above, font=\\scriptsize]{nem} (n);": "\\draw[nyil] (q) -- node[above, font=\\scriptsize]{no} (n);",
+ "sávon kívüli ellenőrzés}\\\\ismert számon visszahívás": "out-of-band check}\\\\call back on a known number",
+ "igen": "yes",
+ "ellenőrző kérdés}\\\\csak a valódi személy tudja": "challenge question}\\\\only the real person knows",
+ "megerősítve": "confirmed",
+ "végrehajtás}\\\\kétszemélyes jóváhagyással": "carry out}\\\\with two-person approval",
+ "bejelentés}\\\\biztonság, kommunikáció": "report it}\\\\security, communications",
+ "\\draw[nyil] (m) -- node[right, font=\\scriptsize]{nem} (b);": "\\draw[nyil] (m) -- node[right, font=\\scriptsize]{no} (b);"
+}

@@ -40,6 +40,9 @@ book:
       - text: "Órai anyagok"
         href: https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/
     right:
+      # nyelvváltó: az en/build.py link lépése oldalanként a párjára állítja
+      - text: "English"
+        href: https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/
       - text: "Összes tankönyv"
         href: https://complexsystemsintelligence.github.io/#textbooks
   sidebar:

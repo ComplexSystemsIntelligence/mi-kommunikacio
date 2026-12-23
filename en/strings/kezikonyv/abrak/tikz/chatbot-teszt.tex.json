@@ -1,0 +1,8 @@
+{
+ "tesztkészlet}\\\\valós kérdések +\\\\nehéz esetek": "test set}\\\\real questions +\\\\hard cases",
+ "futtatás}\\\\minden kérdés,\\\\minden változat": "run}\\\\every question,\\\\every version",
+ "mérés}\\\\helyesség, forráshűség,\\\\átadás, megoldás": "measurement}\\\\correctness, faithfulness,\\\\handover, resolution",
+ "javítás}\\\\tudásbázis, szabályok,\\\\javítási lépcső": "improvement}\\\\knowledge base, rules,\\\\repair ladder",
+ "bevezetés után:\\\\naplóelemzés": "after launch:\\\\log analysis",
+ "vörös csapat:} provokáció,\\\\szerepből kiléptetés,\\\\vitatott téma": "red team:} provocation,\\\\breaking the role,\\\\contested topics"
+}

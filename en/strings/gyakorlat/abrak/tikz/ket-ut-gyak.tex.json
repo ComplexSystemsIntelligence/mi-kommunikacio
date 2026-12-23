@@ -1,0 +1,11 @@
+{
+ "adat és kérdés}\\\\exportok, szövegek,\\\\a döntés, amit segít": "data and question}\\\\exports, texts,\\\\the decision at hand",
+ "1. út: Colab-notebook}\\\\kód futtatja a kontrollált\\\\modellt; a lépések rögzítve": "Route 1: Colab notebook}\\\\code runs the controlled\\\\model; steps recorded",
+ "2. út: prompt}\\\\a nyelvi modell elemez,\\\\dashboardot, riportot ír": "Route 2: prompt}\\\\the language model analyses,\\\\writes dashboards, reports",
+ "ellenőrzés}\\\\számok visszaszámolása,\\\\kézi minta, egyezés": "check}\\\\recalculate figures,\\\\hand sample, agreement",
+ "riport és döntés}\\\\módszer, korlátok,\\\\értelmezés": "report and decision}\\\\method, limitations,\\\\interpretation",
+ "a prompt kódot is írhat,\\\\amely a notebookba kerül": "the prompt can also write\\\\code for the notebook",
+ "új kérdés, frissebb adat: a kör újraindul": "new question, fresher data: the cycle starts again",
+ "megismételhető, auditálható, olcsó nagy adaton": "repeatable, auditable, cheap on large data",
+ "gyors, rugalmas, mintapéldákkal használható": "fast, flexible, usable with a few examples"
+}

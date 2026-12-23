@@ -1,0 +1,75 @@
+# Recommender systems and horizons: simulation and recommendation log {#sec-l-ajanlo}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- show with a simulation how the feedback loop of a recommender system can narrow the horizon;
+- interpret the effect of the simulation's parameters (exploration, strength of personalisation, initial interests);
+- document your own recommendation environment on a platform of your choice for a week;
+- argue for and against in the filter bubble debate, with a knowledge of the research evidence.
+:::
+
+**Background:** [Chapter 11](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html) of the handbook (personalisation, recommender systems, filter bubble).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** B – Courtyard of Lights Festival · **Channel:** website, programme recommender\
+**Deliverable:** a plan for a programme recommender with an exploration element and a justification\
+**Roles:** data and measurement lead · **Skill:** `perszona-proba`\
+**International example in the handbook:** [the BBC's public service recommender](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+The idea of the filter bubble [@pariser2011] is intuitive, but the empirical picture is mixed: users' own decisions often narrow the horizon more strongly than the algorithm itself. The simulation does not model reality; it makes a mechanism tangible.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/ajanlo-szimulator.html" title="Recommender system simulator" style="width:100%;height:1250px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/ajanlo-szimulator.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Baseline run.** Run the simulator with the default settings. How does the horizon (the diversity of the topics shown to the user) change over the rounds?
+2. **Parameters.** Change the proportion of exploration and the strength of personalisation one at a time. Which has the stronger effect? Is there a setting at which the horizon does not narrow?
+3. **Recommendation log.** For a week, watch the recommendations of a platform of your choice for ten minutes a day (news feed, video recommender, music service). Note down the topics and what you clicked on. In the middle of the week, deliberately click on a topic that is unusual for you. What changed?
+4. **Transparency.** Find out what the platform reveals about the criteria of its recommendations (the EU's Digital Services Act, the DSA, requires every online platform to disclose the main parameters of its recommender system, and very large platforms to offer at least one option that is not based on profiling). Is this information easy to understand?
+5. **The lesson for communication.** Write half a page on what the narrowing of the horizon means for the communication of a cultural institution or a university: how can it reach people whom the recommender system does not place in the “target group”?
+
+[Notebook 5 of the workshop](../muhely/05-ajanlorendszer-colab.qmd) shows at code level how recommendation works inside.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: analysing the log"}
+I kept a log of recommendations for a week (below). Analyse it: how did the share of the topics change from day to day, and is there any visible effect of my deliberate click in the middle of the week? Separate what the log shows from what cannot be established from it (one user, one week, not a controlled experiment).
+:::
+
+::: {.prompt title="Sample prompt: arguments for the filter bubble debate"}
+Summarise the most important empirical findings for and against the filter bubble hypothesis, with authors and years. Mention only studies that you know for certain exist; if you are uncertain, say so. Describe separately what research says about the relative roles of user choice and the algorithm.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/11-szemelyre-szabas.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/11.html).
+:::
+
+## What to check
+
+- Did you interpret the result of the simulation at the level of the mechanism, without generalising it to reality?
+- Are the daily entries in the log comparable, and is the deliberate intervention documented?
+- Does the lesson for communication contain a specific suggestion?
+
+::: {.onell}
+1. What is the feedback loop in a recommender system?
+2. What did the study by Bakshy and colleagues [-@bakshy2015] show about Facebook?
+3. By what means can the narrowing of the horizon be reduced on the recommender's side?
+
+::: {.megoldas}
+1. The system learns from the reactions to its own recommendations; what it does not show is not clicked on, so its weight falls further, and the recommendation reinforces itself.
+2. That the share of ideologically different content seen by users was reduced more by the composition of their own circle of friends and by their own decisions about what to click than by the algorithm that ranks the news feed.
+3. Exploration (including random or rarely shown content), a diversity criterion in the ranking, and a choice offered to the user (for example, a view that is not personalised).
+:::
+:::

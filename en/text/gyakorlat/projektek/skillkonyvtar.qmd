@@ -1,0 +1,59 @@
+# Skill library {#sec-skillek .unnumbered}
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain what a skill is and how it differs from a prompt and from project instructions;
+- install the skills of the library and adapt them to your own organisation;
+- make a skill of your own from a recurring piece of communication work, test it and maintain it.
+:::
+
+A **skill** is the written-down method of a recurring piece of work: a folder containing a `SKILL.md` file (name, description, steps, rules) and supplementary material (`references/`: fields, examples, the organisation's own rules). The model always sees the short description of the skill, and loads its full content when the user's request matches it. A prompt is a one-off request; project instructions apply to every conversation in a project; a skill, by contrast, is the know-how of a *type of work*, which can be called up in any conversation and shared across a team. The format was introduced by Anthropic for Claude, and today other tools too (for example the business versions of ChatGPT and several coding assistants) accept skills with a similar structure.
+
+![The structure and path of a skill: folder, compression, installation, use, and then a new version based on experience.](../abrak/gen/skill-anatomia.svg){#fig-skill width=100%}
+
+## The library
+
+The library contains 35 skills. Fourteen are generalised versions of the sample skills made for the media newsroom and the media monitoring of the University of Pannonia ([case study](esettanulmany.qmd)): in place of organisation-specific content there are reference files marked **TO BE COMPLETED**. Fifteen are new skills made for the exercises; one of these, `arculati-kartya`, also contains a completed sample that shows how an organisation's visual identity is built into a skill (with the visual identity summary of the fictional Courtyard of Lights Festival). They all follow the same common rules: they work from sources, flag what is missing, do not publish, do not process personal data and mark uncertainty. The six skills of the “Work in the assistant” group sum up methods that have proved themselves in everyday work: slide deck, short film, big idea, inbox, website and task list. How to use these is shown in the part [Claude in practice](../claude/d6-skillek.qmd).
+
+**All the skills in one package:** [mi-kommunikacio-skillek.zip](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/skillek/zip/mi-kommunikacio-skillek.zip) · **Source:** [the `gyakorlat/skillek` folder of the repository](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/gyakorlat/skillek)
+
+{{< include ../skillek/_tabla.md >}}
+
+: The skill library {#tbl-skillek}
+
+## Where do we practise the individual skills?
+
+Each of the twenty-nine skills that belong to the exercises is used in at least one exercise, in a realistic newsroom assignment, with sample prompts and a deliverable that can be checked. The full allocation is shown in the table of assignments of [the practice newsroom](../szerkesztoseg.qmd); Figure [-@fig-megbizas], the path of an assignment, marks which skill speeds up which phase of the work.
+
+## Installation
+
+**Claude (web and desktop app).** In the settings, code execution and file creation must be switched on (with an organisational account the administrator enables skills). Then, where skills are managed (*Customize → Skills*), choose the option to upload a skill, select the skill's ZIP file and switch it on. With an organisational account the administrator can distribute the skill to the whole team, so everyone uses the same version.
+
+**Claude Code.** Copy the skill's folder into `~/.claude/skills/` (personal) or into the project's `.claude/skills/` folder (team).
+
+**Other tools.** The business versions of several providers accept skills in a similar format; the help pages of the tool describe how to upload them. If the tool does not support skills, the content of `SKILL.md` can also be used as project instructions or as a prompt.
+
+**Customisation.** Before installation, fill in the TO BE COMPLETED files of the `references/` folder with the organisation's approved material (brand voice, personas, visual identity summary, response rules, metrics). After making changes, compress the skill's *folder* again: the root of the ZIP should contain the folder, with `SKILL.md` inside it. Do not copy confidential material into the skill; refer to it, and use the skill only in an approved institutional environment.
+
+## Making your own skill
+
+1. **Need.** Which piece of work recurs every week, and which one gives uneven quality? (For example rewriting posts for different channels, a report, replies to comments.)
+2. **Outline.** Write down: name; description (what it does and *when* it should be used, because the model decides on this basis); steps; rules; form of the output; reference files.
+3. **Test with three cases:** a typical one, a borderline one, and a request for which the skill must *not* start. Compare the result with the work done by hand.
+4. **Review.** Two colleagues and the owner of the skill; corrections.
+5. **Version.** Version number and date at the end of `SKILL.md`, a change log, all stored in one shared place.
+6. **Lesson.** Errors and ideas go into the next version; skills need regular review, just as channels do.
+
+::: {.prompt title="Sample prompt: skill outline from a recurring piece of work"}
+Every week I do this work: [description, two or three real examples with the input and a good output]. Make a skill outline from it: (1) a name in lower case, with hyphens; (2) a description of no more than 300 characters that says what it does and for what requests it should be used; (3) numbered steps; (4) rules (keeping to sources, flagging gaps, prohibitions); (5) the form of the output; (6) what reference files are needed and what should be in them. Do not invent organisational rules: where one is missing, write “TO BE COMPLETED”.
+:::
+
+## Six ground rules for shared skills
+
+1. **It works from sources:** it does not invent facts; it flags what is missing.
+2. **A person approves:** nothing is published automatically.
+3. **One skill, one owner:** version and change log.
+4. **No secrets in the package:** no keys, passwords or personal data.
+5. **It builds on a shared background:** visual identity, strategy, personas, by reference.
+6. **Regular review:** we review the skills as well.

@@ -1,0 +1,248 @@
+# Writing with large language models {#sec-szovegiras}
+
+![](../abrak/gen/terkep-08.svg){width=100%}
+
+::: {.tortenet title="Seventy-seven articles"}
+In January 2023 a search engine optimisation specialist noticed something odd: for months CNET, one of the best-known American technology news sites, had been publishing short articles explaining basic financial concepts under the byline “CNET Money Staff”. That the author was in fact an in-house text-generation system could be discovered only by those who hovered the mouse over the author's name. Journalists at Futurism took a look at one of the articles, which explained compound interest, and found an error in the very first example: according to the text, someone who deposits ten thousand dollars at three per cent interest *earns* 10,300 dollars in a year, when in reality it is three hundred.
+
+The editors then went through every machine-written article. Of the seventy-seven, forty-one had to be corrected: a few in substance, the rest because of incomplete company names, transposed numbers or imprecise wording. Some correction notes said that sentences that were “not entirely original” had been replaced [@verge2023cnet]. The site suspended the experiment.
+
+The lesson is not that the machine writes badly. The articles were fluent, well edited and believable, and that is precisely what made them dangerous. The errors slipped through where the workflow assumed that a fluent text is also a correct text, and where readers did not know whose work they were reading. This chapter is about how to reap the benefits of machine writing while the facts, the responsibility and the voice remain in human hands.
+:::
+
+Writing is the backbone of communication work, and it is also the area that large language models have transformed fastest and most deeply. Press release, post, newsletter, speech, reply, summary, grant application: the machine can draft any of them in a few seconds. In the previous chapters we saw that this help is not neutral: the machine makes voices more uniform, it can shift opinions, and the audience may receive it with suspicion. This chapter concentrates on the practical side. It shows how a language model works, what its limitations are, how to prompt well, what levels of collaboration there are between human and machine, and when the machine's contribution has to be labelled.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain in plain terms how large language models work and what their main limitations are (hallucination, currency, context);
+- apply the most important prompting techniques (role and context, examples, breaking the task into steps, self-checking);
+- distinguish the levels of human–machine collaboration, and choose between them deliberately;
+- design a writing workflow in which the facts, the responsibility and the voice remain in human hands;
+- decide on labelling the contribution of AI on the basis of genre and context.
+:::
+
+We begin with how the models work, because without an understanding of the limitations, prompting remains no more than a bag of tricks. The classic model of the writing process will then show you where the machine helps and where it does not, and what the experiments say about this. The techniques of prompting are followed by the levels of collaboration and the workflow. After that we look at what the machine cannot decide for you: what the big idea is, and along what arc you lead your audience through it. Finally, we turn to questions of labelling and ethics.
+
+## How does a large language model work? {#sec-szovegiras-mukodes}
+
+A large language model (LLM) is a neural network that has been trained on an enormous amount of text to predict, from a given context, the next **token**, that is, the next word or part of a word. Today's models are built on the transformer architecture, whose key is the **attention** mechanism: when processing each word, the model “looks at” which other words in the context are important [@vaswani2017]. When generating text, the model proceeds token by token: it computes the probability of the possible next tokens, chooses one of them, appends it to the text and repeats the process (Figure [-@fig-llm-mukodes]).
+
+![Outline of how a large language model works. From the context, the model computes the probability distribution of the next token, chooses from it, appends the choice to the text and starts again. The randomness of the choice is controlled by the sampling settings.](../abrak/gen/llm-mukodes.svg){#fig-llm-mukodes width=100%}
+
+After pre-training alone, the models are fine-tuned in further steps: to follow instructions, to hold a dialogue and, on the basis of human feedback, to give helpful and safe answers. This is what turns the model into an “assistant” that answers questions and carries out tasks. The essence of how it works does not change, however: the model produces probable text; it does not look up facts in a database.
+
+### The three main limitations {#sec-szovegiras-korlatok}
+
+**Hallucination.** The model may confidently state something untrue: invented data, a non-existent source, a wrong quotation, an incorrect date. The literature calls this **hallucination** and regards it as one of the best-documented problems of language generation [@ji2023hallucination]. The cause lies in how the model works: it looks for a probable continuation, and a statement that sounds plausible but is false can also be probable. Hallucination is particularly dangerous where accuracy is essential: names, numbers, dates, quotations, legal and health claims.
+
+**Currency.** The model's knowledge extends to the date on which its training data was closed. It knows what has happened since only if the system supplements the model with a search engine, attached documents or some other source (Chapter [-@sec-chatbotok]).
+
+**Context.** The model can “keep in view” only a limited amount of text at a time (this is the **context window**). The context window of today's models is large, and even the text of several books may fit into it, but the models often pay less attention to details in the middle of very long materials. Moreover, all the model knows about the organisation is what we give it in the prompt or in the attached materials.
+
+::: {.hiba title="Accepting references blindly"}
+On request, language models also provide references, and these often look entirely plausible: an existing journal, a well-known author, a believable title. They may nevertheless be invented. Never let a reference, a figure or a quotation into a communication piece, a press release or a study unless a human has checked it in the original source. Every reference in this book has been checked in this way.
+:::
+
+## Writing as a process: where does the machine help? {#sec-szovegiras-folyamat}
+
+Cognitive psychology regards writing not as a single activity but as a system of interlocking subprocesses. According to the highly influential model of Flower and Hayes, the writer alternates between three main processes [@hayes1981]. During **planning**, writers set goals, gather ideas from long-term memory and from sources, and organise them. **Translating**, as the authors call it, turns ideas into sentences. During **reviewing**, the writer rereads and improves the text. The three processes are directed by an internal **monitor**, which decides when each of them is needed; the processes run not one after the other but repeatedly, nested in each other. Two further components of the model are the **task environment** (the assignment, the audience and the text written so far) and the writer's **long-term memory** (knowledge of the topic, the audience and the genre).
+
+The model is still useful today because it shows precisely where the contributions of machine and human differ (Figure [-@fig-iras-folyamat]). A language model is strongest in translating: it turns ideas into text quickly, fluently and in line with the norms of the genre. It also helps well with some parts of planning (gathering ideas, suggesting a structure) and with the surface layers of reviewing (grammar, shortening, clarity). What it lacks are the two “external” components of the model: the machine does not know the task environment (what the organisation wants to achieve, what really happened, who the audience is), and it has no knowledge of its own about the reality of the organisation. In the CNET case it was exactly these two components that were missing: the translating was excellent, but the checking of facts, that is, the deep layer of reviewing, and the monitoring did not work.
+
+![The cognitive process model of writing [@hayes1981] and the machine's contribution. The language model is strong in translating and helps with planning and surface-level reviewing; knowledge of the task environment, knowledge of the organisation, fact-checking and monitoring remain human tasks.](../abrak/gen/iras-folyamat.svg){#fig-iras-folyamat width=100%}
+
+### What do the experiments show? {#sec-szovegiras-bizonyitekok}
+
+By now there are controlled experiments on the effects of machine writing as well. In Noy and Zhang's preregistered experiment, 453 professionals with degrees (marketers, grant writers, consultants, data analysts, HR professionals) carried out 20–30-minute writing tasks typical of their occupation; half of the participants were given access to a chatbot [@noy2023]. Those who used the machine finished in 40 per cent less time on average, and independent evaluators rated their texts 18 per cent better. The differences between participants narrowed: weaker writers improved the most. The authors themselves pointed out the limitation: the tasks did not require precise factual knowledge, or familiarity with the organisation's goals and audience. In other words, they left out exactly the two components that, according to the cognitive model, the machine cannot supply.
+
+In the CoAuthor dataset, Lee, Liang and Yang recorded, keystroke by keystroke, more than a thousand writing sessions in which writers could accept, modify or reject the suggestions of a language model [@lee2022coauthor]. The data show that co-writing is not simply a matter of speed: the machine's suggestions shape the direction the text takes, and a considerable share of writers do accept them. We saw in the first chapter that this comes at a price: texts written with machine help may be better individually, but taken together they are more alike [@doshi2024], and authors feel less ownership of the text, while they often publish it under their own name all the same [@draxler2024ghostwriter] (Chapter [-@sec-aimc]).
+
+| Question | What do we know? | Source |
+|---|---|---|
+| Does the machine make writing faster? | Yes, considerably, for well-defined writing tasks | @noy2023 |
+| Does quality improve? | Surface quality does, mainly for weaker writers | @noy2023 |
+| Who directs the text? | The machine's suggestions substantially shape the direction of the text | @lee2022coauthor |
+| What happens in the aggregate? | Individual texts are better, but more alike | @doshi2024 |
+| Whose text is it? | Authors feel less ownership, but publish it under their own name | @draxler2024ghostwriter |
+
+: Summary of experimental findings on machine writing. {#tbl-szovegiras-bizonyitekok}
+
+## Prompting techniques {#sec-szovegiras-promptolas}
+
+The communicative foundations of prompt writing were discussed in Chapter 3 (Chapter [-@sec-gepen-at], Grice's maxims). Here we sum up the techniques that are most often used and have also been studied in the literature.
+
+1. **Role and context.** At the beginning of the prompt, state on whose behalf, in what situation and for whom the model is writing. Attach the organisation's background material (brand voice, fact sheet, personas), or make it available in the knowledge base of a project ([Guide C1](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c1-munkakornyezet.html)).
+2. **Examples (*few-shot*).** Two or three good examples of the desired output improve the result a great deal. The ability of large language models to grasp a task from a few examples was demonstrated systematically by Brown and colleagues [@brown2020fewshot]. In communication, the examples may come from the voice corpus (Chapter [-@sec-egyediseg]).
+3. **Breaking the task into steps.** For a complex task, ask the model to proceed step by step, or divide the task into several successive prompts (outline, then elaboration, then shortening, then checking). Step-by-step reasoning can improve the results of tasks that require several steps [@wei2022cot].
+4. **Formal requirements.** Specify the length, the structure, the channel and the form of the output (for example a table, a bulleted list, with a headline and a lead).
+5. **Constraints and flagging gaps.** Say what is not allowed (invented data, certain expressions), and ask the model to mark gaps and uncertainties (for example: [MISSING: …], [TO BE CHECKED]).
+6. **Self-checking.** Ask the model to list, after the text, the claims that need to be checked, or to compare the text with the attached fact sheet.
+7. **Iteration.** The first answer is rarely the best. Give specific feedback (“shorter, fewer adjectives, put the main point in the first sentence”) and ask for a new version.
+
+::: {.prompt title="Sample prompt: press release from a fact sheet"}
+Role: you are a press officer at {{organisation}}.
+
+Task: write a press release of no more than 300 words from the attached fact sheet.
+
+Structure: headline (no more than 12 words, including the name of the organisation); lead (the six questions: who, what, when, where, why, how); two explanatory paragraphs; one quotation from the attached quotations, verbatim; a closing with the contact person's details.
+
+Rules: use only claims that appear in the fact sheet; do not rephrase or invent quotations; where data is missing: [MISSING: …]; avoid the banned expressions in the brand voice guide.
+
+Finally: list separately all the names, numbers and dates that appear in the text, together with the corresponding line of the fact sheet, so that they can be checked.
+
+Fact sheet: {{attached}} · Quotations: {{attached}} · Brand voice guide: {{attached}}
+:::
+
+## Levels of collaboration {#sec-szovegiras-szintek}
+
+Human and machine can write together at different levels, depending on who provides the content, who writes the text and who is responsible for it (Figure [-@fig-egyuttmukodes]).
+
+![Levels of human–machine collaboration in writing. From left to right the machine's role in creating the text grows, but at every level a human is responsible for the content, the facts and publication.](../abrak/gen/egyuttmukodes.svg){#fig-egyuttmukodes width=100%}
+
+1. **Human writes, machine corrects.** The text is written by a human; the machine improves spelling, grammar and clarity, shortens or translates.
+2. **Human outlines, machine elaborates.** The human sets down the main point, the structure and the facts, the machine turns this into text, and the human edits it.
+3. **Machine drafts, human rewrites.** The machine writes a draft from a fact sheet, and the human reworks it in substance, drawing on their own voice and knowledge.
+4. **Machine writes, human approves.** The machine writes a finished text, and the human checks and approves it. This level is recommended only for well-defined, repetitive, low-risk genres (such as versions for different channels, metadata, routine notices), with a strict checking procedure.
+
+The choice of level depends on the genre, the risk and how personal the text is. A routine event notice may well be produced at level 4. A message of condolence, a statement in a crisis or a leader's speech, on the other hand, must stay at level 1 or 2. Here the audience rightly expects real human thought and responsibility behind the text.
+
+::: {.eset eset="C" title="C – Sourdough House: replying to a complaint"}
+In a Google review, a customer complains that the sourdough bread was raw inside. The owner asks the machine to write a reply. It produces a polite but generic text (“We are sorry for the inconvenience, quality is important to us…”). The owner does not send it. Instead, they call the baker, and it turns out that the oven temperature had been fluctuating that day. The owner then writes the reply in person: they apologise, say what happened and offer a fresh loaf. The machine is used only to check the spelling of the owner's text. Several regular customers add positive comments below the reply. The lesson of the case: in handling complaints, individuality and fact (what really happened) are worth more than perfect wording.
+:::
+
+### Workflow and checking {#sec-szovegiras-ellenorzes}
+
+Checking a text written with machine help is not simple proofreading, nor a last step tacked on to the end of the process. Figure [-@fig-szovegiras-munkafolyamat] shows a workflow in which the human is present both at the beginning (fact sheet, level, prompt) and at the end (checking, labelling, approval), while the machine works in the middle. Checking consists of four layers.
+
+![Workflow for a text written with machine help. The fact sheet and the level of collaboration are determined by a human; the draft goes through the four layers of checking, and if it gets stuck at any of them, it goes back for revision. Publication is preceded by a decision on labelling and by human approval.](../abrak/gen/szovegiras-munkafolyamat.svg){#fig-szovegiras-munkafolyamat width=100%}
+
+
+1. **Fact check:** does every name, number, date, quotation and claim match the source?
+2. **Voice check:** does the text speak in the organisation's voice, is it free of machine-like phrases (Chapter [-@sec-egyediseg])?
+3. **Purpose check:** does it answer the persona's question, does it suit the channel (Chapter [-@sec-perszonak])?
+4. **Risk check:** could it offend or mislead anyone, does it raise a legal or ethical problem?
+
+Research shows that machine assistance improves the work of less experienced authors the most [@noy2023; @brynjolfsson2025]. This is an opportunity for communication teams: beginners can reach acceptable quality sooner. But it also carries a risk. Junior colleagues who do not learn the basics of the profession cannot judge when the machine is writing badly. When language models had only just begun to spread, Pavlik was already warning that journalism and media education has to integrate these tools deliberately, not by banning them but by teaching their critical use [@pavlik2023].
+
+::: {.jogyakorlat title="Human – machine – human: the news agencies' rule"}
+Newsrooms were the first to lay down in public guidelines how language models may be used. In 2023 Cools and Diakopoulos compared several dozen such guidelines, and in almost all of them they found the same principle: meaningful human oversight before publication [@cools2023guidelines]. The most concise wording came from the Dutch national news agency, ANP: the machine may be used to support editing, provided that a human makes the final check afterwards. They describe the workflow as **human > machine > human**. A human decides on the task and supplies the material, the machine does its work, and a human checks the result and takes responsibility for it.
+
+The Guardian's 2023 principles sum up the same idea in three points. Generative AI is used only with human oversight, and only where it serves the quality of the work and the mission of the paper. And if a piece contains significant machine-generated content, a senior editor must approve it, and this is not concealed from the reader [@guardian2023ai].
+
+**What can a university or corporate communication team adopt from this?**
+
+- The guidelines should neither ban nor permit in general, but describe the workflow: who supplies the material, who checks, who approves.
+- Human checking should be a named responsibility, not “someone will look it over”.
+- The rule on labelling should be laid down in advance, not decided case by case.
+:::
+
+## The big idea and the story arc {#sec-szovegiras-iv}
+
+A language model words things superbly, but it cannot decide for you what you want to say. If you do not make this decision, the machine fills the gap with the most probable content, and the text will be fluent but nobody will remember it. So before every important text, two questions are worth settling: what is the big idea, and along what arc do you lead the audience through it?
+
+![The audience at a professional event. They are the heroes: if the text is not about their journey, their attention runs out within minutes. Photo: [Tzim78](https://commons.wikimedia.org/wiki/File:Lecture_Audience_at_the_2025_New_Jersey_Film_Expo.jpg), Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).](../fotok/08-eloadas.jpg){#fig-foto-08-eloadas width=100%}
+
+::: {.fogalom title="Big idea"}
+A single complete sentence that states your position on the topic, and also what is at stake for the audience if they accept or reject it. According to Nancy Duarte it has three requirements: it must express your own point of view, not a general topic; it must contain the stakes, that is, why the audience should care; and it must be a complete sentence, with a subject and a predicate [@duarte2010resonate].
+:::
+
+An example makes the difference clear. “The university's sustainability research” is a topic. “If the region's businesses do not start working with our researchers now, the green investments of the next decade will pass Transdanubia by” is already a big idea. You can argue with it, but you know exactly what it claims and why it matters. (Transdanubia is the western part of Hungary, the university's home region.) This is what you have to give the machine as well; otherwise the first draft will be about the topic, not about your position.
+
+By analysing great speeches, Duarte also showed that effective presentations do not proceed in a straight line from introduction to conclusion. Instead, they alternate between two states: *what is*, the audience's present situation, and *what could be*, a better state that can be reached by accepting the big idea (Figure [-@fig-sparkline]). The tension between the two is what sustains attention. At the end there is a call to action and a picture of what the new state will be like if the audience takes the step [@duarte2010resonate]. The same structure works in a three-minute video, a newsletter or a five-slide presentation.
+
+![The story arc after Duarte. A good presentation alternates between the present and the possible future; this tension sustains attention. After the call to action, a picture of the future closes the arc.](../abrak/gen/sparkline.svg){#fig-sparkline width=100%}
+
+Besides the arc you need a moment that the audience remembers and passes on. Duarte calls it a memorable moment: it can be a surprising number, a powerful picture, a repeatable sentence or a short scene. According to Chip and Dan Heath's research, what such messages have in common is that they are simple, unexpected, concrete and credible, they stir emotions, and they are embedded in a story [@heath2007stick]. A machine-made draft almost never contains such a moment, because the machine avoids the unexpected. You have to put it in yourself, usually from your own material: a real quotation, a photo, an observation made on the spot.
+
+::: {.prompt title="Testing the big idea"}
+I would like to strengthen the draft of the text below. Do not rewrite it.
+
+1. State in one sentence what you think the big idea of the text is. If there is none, say so.
+2. What is at stake for the audience? If this is not clear from the text, point it out.
+3. Mark the parts where the text speaks about the present (what is) and the parts where it speaks about the possible future (what could be). Do they alternate?
+4. Is there a memorable moment (a surprising fact, picture, quotation, scene)? Do not invent a new one, just tell me if it is missing.
+5. What action does the text call for, and is this call clear?
+
+Audience: [who it is for]. Purpose: [what they should do afterwards].
+
+Text: [pasted here]
+:::
+
+The prompt deliberately does not ask for a rewrite. Here the machine is a critical reader, not an author: it shows where a decision is missing, but the decision is yours to make.
+
+## Labelling and ethics {#sec-szovegiras-jeloles}
+
+Does a text have to be labelled if it was written with machine help? The answer depends on the genre, the context and the extent of the intervention, and it is partly a legal question too (Chapter [-@sec-etika]). In practice, three questions help you to decide.
+
+1. **Does it matter to the audience that a human wrote it?** In a personal letter, an opinion piece or a message from a leader, it does. In an event notice, less so.
+2. **How large is the machine's role?** Spelling correction needs no labelling. A text written by a machine and merely approved by a human does.
+3. **What do the regulations and the organisation's own policy require?** The EU AI Act makes labelling mandatory in certain cases, in particular for machine-generated texts that inform the public on matters of public interest, unless a human has reviewed the text and taken editorial responsibility for it [@aiact2024]. Many universities and employers have also drawn up policies of their own.
+
+According to an experiment by Hohenstein and colleagues, audiences judge people more negatively if they suspect them of using AI [@hohenstein2023]. This is not an argument for secrecy. It is secrecy that makes the suspicion strong. Transparent, consistent labelling and the acceptance of responsibility build trust in the long run.
+
+::: {.dilemma title="Dilemma: data or a student's story? (A – University of Pannonia)"}
+Suppose you use a language model to prepare two draft scripts for the university's admissions video. The first goes through the most important facts: degree programmes, scholarships, employment data, halls of residence. It is accurate and passed the machine check without a single error. The second follows one day in the life of a single student, from the morning train to the evening lab, and the facts appear only at the end, in captions. The first draft has no big idea; the second does, but the student has to be willing to show their face and share their story.
+
+Which one would you choose? How would you put the big idea of the second version into one sentence, together with its stakes? What would you watch for so that the story, once polished by the machine, does not lose the student's own voice, and what has to be cleared with the student before the video is made?
+:::
+
+::: {.osszefoglalo}
+**The method of machine writing in one sentence:** keep the main point, the facts and the responsibility in human hands, give the machine a role, material, examples and rules, and check the finished text in four layers.
+
+1. **Choosing the level:** by genre, risk and how personal the text is.
+2. **Prompt:** role and context, examples, steps, form, constraints, flagging gaps, self-checking.
+3. **Iteration:** specific feedback, new version.
+4. **Checking:** fact, voice, purpose, risk.
+5. **Labelling:** according to the audience's expectations, the machine's role and the regulations.
+:::
+
+::: {.vita}
+1. If the communication team writes a leader's speech with the help of a machine and the leader delivers it, whose speech is it? Is the situation different from that of a traditional speechwriter?
+2. Research shows that beginners benefit most from machine assistance. If this is so, how will beginners learn the profession?
+3. CNET's articles were flawlessly fluent, yet the errors slipped through. Why is it harder to notice an error in a well-written text than in a badly written one?
+4. Is it deception if an organisation does not label the machine's contribution to a text that a human has carefully reworked?
+5. Is there a genre of communication in which machine writing should be rejected on principle?
+:::
+
+::: {.kutatas}
+1. How do the pick-up rate and the tone of Hungarian institutional press releases change after machine assistance is introduced? *(Before-and-after comparison with media monitoring data.)*
+2. Which checking steps filter out the factual errors of machine-written texts most effectively in a communication team? *(Controlled experiment with planted errors.)*
+3. How does the writing competence of communication students develop if they use the machine at different levels of collaboration? *(Quasi-experimental design with several groups over a semester.)*
+4. What proportion of language models' Hungarian-language outputs on institutional topics contain hallucinations, and how far does an attached fact sheet reduce this? *(Systematic generation and fact-checking.)*
+:::
+
+::: {.onell}
+1. What is a token, and what does a language model predict?
+2. What is hallucination, and why does it occur?
+3. Which technique is called *few-shot* prompting?
+4. Which level of collaboration would you recommend for a statement in a crisis, and why?
+5. Which components of Flower and Hayes's model can a language model not supply?
+6. What does the “human > machine > human” workflow mean?
+
+::: {.megoldas}
+1. A token is a word or part of a word; the model computes the probability distribution of the next token from the context and chooses from it.
+2. The model confidently states something untrue (invented data, source, quotation). It occurs because the model produces probable text rather than looking up facts, and a statement that sounds believable but is false can also be probable.
+3. When we give a few examples of the desired output in the prompt, and the model understands the task from these.
+4. Level 1 or 2 (human writes, machine corrects; or human outlines, machine elaborates), because in a crisis the audience expects real human responsibility and thought, and the risks related to accuracy, tone and legal consequences are high.
+5. Knowledge of the task environment (purpose, audience, what really happened), knowledge of the organisation, fact-checking as the deep layer of reviewing, and the monitoring that directs the process.
+6. A human defines the task and supplies the material, the machine does its work, then a human checks the result and takes responsibility for publication.
+:::
+:::
+
+::: {.forras}
+- Vaswani and colleagues [-@vaswani2017], the foundational paper of the transformer architecture.
+- Ji and colleagues [-@ji2023hallucination], a comprehensive survey of the phenomenon of hallucination.
+- Bender and colleagues [-@bender2021], a much-cited critical study of the risks of large language models.
+- Pavlik [-@pavlik2023] on the relationship between generative AI and media and journalism education.
+- Flower and Hayes [-@hayes1981] on the cognitive process model of writing; Noy and Zhang [-@noy2023] and Lee and colleagues [-@lee2022coauthor] on the experimental study of machine writing.
+- Cools and Diakopoulos [-@cools2023guidelines] on the comparison of newsroom AI guidelines.
+:::
+
+::: {.labor}
+In [Exercise 8 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/08-promptepites.html) you use the prompt builder app to prepare three versions of a text on the same topic (written on your own, edited with machine help, prompt-engineered) and compare them critically. The `prompt-epito` and `csatornara-szabas` skills will help you.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/08-szovegiras.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/08-szovegiras.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/08.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

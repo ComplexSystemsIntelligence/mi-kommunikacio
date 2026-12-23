@@ -1,0 +1,237 @@
+# Messages through the machine {#sec-gepen-at}
+
+![](../abrak/gen/terkep-03.svg){width=100%}
+
+::: {.tortenet title="Glue on the pizza"}
+In May 2024 Google switched on its new search feature for all users in the United States: from now on a summary written by artificial intelligence, the *AI Overview*, answered questions above the list of results. Within a few days social media was full of screenshots. Asked how to stop the cheese from sliding off a pizza, the summary suggested mixing a little non-toxic glue into the tomato sauce. Asked how many rocks one should eat a day, it replied that according to geologists, at least one small one.
+
+The sources soon came to light. The glue advice came from an eleven-year-old Reddit comment that its author had obviously meant as a joke. The rock-eating turned out to come from a 2021 article in the satirical paper *The Onion*, which another site had republished, and the machine had treated that copy as a credible source [@register2024overviews]. A few days later Google acknowledged that the system had taken absurd questions too seriously and relied too heavily on user forums, and it tightened the filtering.
+
+The story has a less amusing lesson. The machine did not “lie”: it faithfully passed on something that someone had written. But along the way it lost what every human reader senses at once: that the source is joking. For you, this is the point. Our messages increasingly reach the audience through such a machine reader, which understands many things accurately but often misses the tone, the irony, the context and the credibility of the source.
+:::
+
+![Morning coffee, phone in hand. The answer increasingly arrives in a machine summary, and many people do not click through to the original source at all. Photo: [www.Pixel.la Free Stock Photos](https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg), Wikimedia Commons, [public domain (CC0)](http://creativecommons.org/publicdomain/zero/1.0/deed.en).](../fotok/03-telefon.jpg){#fig-foto-03-telefon width=100%}
+
+In the previous two chapters the machine stood on the sender's side: it helped with the writing and shaped the voice as it did so. In this chapter we look at the same chain from two other directions. One is the **prompt**: writing an instruction for a machine is itself an act of communication, and the same rules apply to it as to any good message. The other is the **machine reader**: our messages increasingly reach people through search engines, summarisers and assistants. People then see a version rewritten and shortened by the machine, and click through to the original source less and less often. The chapter is about how to communicate *with the machine*, and how to communicate *through the machine*.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- analyse the prompt as an act of communication, and write better prompts using the principles of cooperative communication;
+- show, with real examples and international measurements, how a message can be distorted in machine summarising and mediation;
+- explain, with the theory of information seeking, why users click on sources less and less often, and what this means for organisations;
+- explain the aim and main tools of generative engine optimisation (GEO);
+- design an organisation's content so that a machine reader can also interpret it accurately;
+- prepare a simple visibility log that shows what generative search engines say about the organisation.
+:::
+
+We begin with the prompt, because it is the starting point of all further work with the machine: with the theory of cooperative communication and the structure of the prompt. Then you look at what happens to a message when a machine summarises it or passes it on: what international measurements show, and why audience behaviour changes in the meantime. Finally we turn to the practical question: how to write so that the machine reader understands you well too, how to check regularly what it says about you, and which international good practices help with this.
+
+## The prompt as an act of communication {#sec-gepen-at-prompt}
+
+::: {.fogalom title="Prompt"}
+A **prompt** is the natural-language instruction, question or context that we give to a generative model and on the basis of which the model produces its answer. Its parts may include the role, the task, the context and background material, samples, formal requirements and constraints.
+:::
+
+Prompt writing is often taught as a technical skill (“prompt engineering”), although in essence it is a communication task. You have to explain to someone who knows nothing about your situation what you want, why, for whom and in what form. The philosopher of language Paul Grice formulated four principles (*maxims*) of cooperative conversation [@grice1989]. They describe a good prompt surprisingly well too.
+
+| Grice's maxim | In conversation | In the prompt |
+|:--|:--|:--|
+| Quantity | Give as much information as is needed, no more and no less. | State the goal, the audience, the background material and the form; do not cram in irrelevant details. |
+| Quality | Do not say what you believe to be false or lack evidence for. | Pass on only verified facts; ask the model to indicate when it is unsure and not to invent data. |
+| Relation | Stay relevant. | One prompt, one task; break multi-step work into steps. |
+| Manner | Be clear, unambiguous and orderly. | Structure the prompt (role, task, material, form), and give a sample of the output you want. |
+
+: Grice's cooperative maxims in prompt writing {#tbl-grice-prompt}
+
+The parallel has an important limit, however. Grice's maxims assume that the partners in a conversation have shared intentions and shared knowledge. The language model has no intentions of its own, and it does not know what it does not know. The prompt therefore has to say things that you would not need to say to a person: that it must not invent a source, that it should flag what is missing, that it must not leave out an essential constraint. Chapter [-@sec-szovegiras] deals in detail with prompting techniques, samples and breaking work into steps.
+
+### The structure of the prompt {#sec-gepen-at-felepites}
+
+The literature on prompting techniques is by now extremely extensive: the systematic survey by Schulhoff and colleagues collected dozens of named techniques [@schulhoff2024prompt]. For communication work a simple framework of seven elements is enough, which puts Grice's maxims into practice (Figure [-@fig-prompt-anatomia]). Not every prompt has to contain all seven, but for an important text it is worth thinking through each of them.
+
+![The seven elements of a good prompt. The role and the task provide the frame, the audience and the background material the content, the sample and the form the shape, and the constraints the safety net. Each element is linked to one of Grice's maxims.](../abrak/gen/prompt-anatomia.svg){#fig-prompt-anatomia width=100%}
+
+1. **Role:** on whose behalf and with what expertise the machine should write.
+2. **Task:** a single, clearly worded goal that starts with a verb.
+3. **Audience:** who the text is for, what they already know, what they expect.
+4. **Background material:** the facts, data and quotations from which the machine may work, and only from those.
+5. **Sample:** one or two examples of the voice and form you want.
+6. **Form:** length, structure, channel, formatting.
+7. **Constraints:** what it must not do (invent data, use certain expressions) and what it must flag (gaps, uncertainty).
+
+::: {.pelda title="The same request in two ways"}
+**Weak prompt:** “Write a post about the festival.”
+
+**Better prompt:** “You are a communications officer at the Courtyard of Lights Festival. Using the attached programme, write an Instagram post of no more than 60 words about Saturday's children's events. Target audience: local families with young children. Tone: direct and informal, with a single exclamation mark. Use only the times and venues given in the attached programme; if any is missing, write: [MISSING]. At the end, suggest a short alternative text (alt text) for the image.”
+
+The second prompt satisfies the four maxims. It gives the role, the task, the audience, the form and the tone (quantity and manner). It rules out invented data (quality). It concentrates on a single task (relation).
+:::
+
+## When the machine passes the message on {#sec-gepen-at-tovabbitas}
+
+Chapter [-@sec-aimc] has already discussed the filter and summariser role in AI-mediated communication. In this role the machine does not change the sender's original message, and yet the recipient gets a different one, because they see only the version that the machine has shortened, rewritten or merged with other sources. In such cases you lose control over what the audience finally reads.
+
+### Distortion in summarising {#sec-gepen-at-torzulas}
+
+The phenomenon is not theoretical. At the end of 2024 the AI-based notification summaries of a widely used smartphone system produced false “headlines” from the alerts of several news providers, among them the BBC. One of them, for example, claimed that the suspect in a high-profile murder case had died by suicide, although this had not happened. In January 2025 the manufacturer suspended the feature for news and entertainment apps, and marked the remaining summaries in italics so that they could be told apart from the original notification [@techcrunch2025apple]. What is instructive about the case is that the summary appeared under the news provider's name. The audience could take as the provider's error something that the provider had not done.
+
+The problem is not an isolated one. In October 2025 the European Broadcasting Union (EBU) and the BBC published the largest international study to that date of how the leading AI assistants answer questions about the news [@ebu2025integrity]. Journalists from 22 public service media organisations in 18 countries evaluated more than three thousand answers in 14 languages. They found at least one significant problem in 45% of the answers, serious sourcing errors (missing, misleading or incorrect references) in 31%, and major inaccuracy, such as invented details or outdated information, in 20%. The errors occurred regardless of language, country and platform.
+
+In the same year researchers at Columbia University's Tow Center tested eight generative search engines: they gave them excerpts from news articles and asked in which publication, when and under what headline the original article had appeared [@jazwinska2025tow]. Collectively the search engines gave a wrong answer to more than 60% of the questions, often with an invented or incorrect reference, and rarely indicated when they were unsure. In many cases they named as the source a republished or copied version and not the original publisher. The error is therefore not only that the machine summarises badly, but also that it *directs credit to the wrong place* (Figure [-@fig-gepi-tovabbitas]).
+
+![Results of three large international measurements of how machines pass on messages. A substantial proportion of AI answers about the news contain inaccuracies or sourcing errors, and users click on the original source less often when a summary appears.](../abrak/gen/gepi-tovabbitas.svg){#fig-gepi-tovabbitas width=100%}
+
+::: {.hiba title="“The machine will summarise it properly”"}
+Many organisations assume that if the information on their website is accurate, search engines and assistants will pass it on accurately. The measurements show otherwise. The machine can merge two different news items, rely on an outdated page, mix up dates, and name the wrong source as well. An accurate original text is a necessary but not a sufficient condition. We have to check regularly what machines say about us, and try to make our content hard to misunderstand.
+:::
+
+### Why does the audience not click through? {#sec-gepen-at-tallozas}
+
+The machine summary changes the audience's behaviour as well as the message. In 2025 the Pew Research Center analysed the browsing data of nine hundred American adults [@pew2025aisummary]. For searches in which a machine summary appeared, users clicked on one of the results in 8% of visits; without a summary they did so in 15%. They clicked on the sources cited in the summary in only 1% of visits. Users also ended their browsing session more often after pages that contained a summary.
+
+The phenomenon can be explained with the theory of **information foraging**. Pirolli and Card modelled how people look for information on the behaviour of animals searching for food: at every step they weigh up whether further searching is worth the time and attention [@pirolli1999]. The key concept of the theory is **information scent**: the cues by which a person judges whether they will find what they are looking for behind a link. The machine summary short-circuits this weighing-up: if the answer is already there on the screen, the “cost” of clicking further exceeds its expected benefit. The user is therefore not lazy but behaving rationally.
+
+For you this has three consequences. First, for many people the machine summary *itself* becomes the organisation's message, so its accuracy matters more than ever. Second, traffic to the website is in itself less and less a measure of the effect of communication (Chapter [-@sec-meres]). Third, those who do click through have to receive much more than the summary gave them, otherwise they have no reason to come back.
+
+### The machine reader as a target audience {#sec-gepen-at-gepi-olvaso}
+
+Today you have to write for two readers: the human and the machine. The machine reader (a search engine, summariser, assistant or agent) notices different things in a text from a human. It does not sense the mood; it picks up clearly stated claims, structure, dates, numbers, sources and contradictions. A well-written but vague article full of allusions may be a pleasure for a human reader, while a machine summariser can easily misunderstand it. The two considerations are not mutually exclusive, but they have to be balanced deliberately. Figure [-@fig-ket-olvaso] sums up what the human and the machine reader perceive in the same text.
+
+![Two readers, one text. The human reader also perceives mood, irony and context; the machine reader mainly processes explicit claims, structure, dates and sources, and assembles its own version from these.](../abrak/gen/ket-olvaso.svg){#fig-ket-olvaso width=100%}
+
+::: {.eset eset="B" title="B – Courtyard of Lights: the wrong time"}
+Two pages have remained on the festival's website: last year's programme and this year's. A visitor asks an AI assistant when Saturday's main concert starts. The assistant confidently gives last year's time and cites the festival's website. The visitor misses the concert and complains on the festival's social media page. The lesson for the staff: old content has to be clearly marked (for example with an “archive” label and the year in the title) or removed. And in this year's programme the date and the year have to be written next to every time.
+:::
+
+## Generative engine optimisation {#sec-gepen-at-geo}
+
+The aim of traditional search engine optimisation (SEO) is to get a page as high as possible in the list of results. Generative search engines and assistants, however, do not give a list but an answer assembled from several sources, in which a source either appears or does not, and if it does, it appears with a certain weight and in a certain wording.
+
+::: {.fogalom title="Generative engine optimisation (GEO)"}
+**Generative engine optimisation** (GEO) is the set of procedures by which the visibility and accurate presentation of content can be improved in the answers assembled by generative search engines and AI assistants [@aggarwal2024geo].
+:::
+
+Aggarwal and colleagues introduced the concept and were the first to measure its effect systematically [@aggarwal2024geo]. On a large benchmark containing many kinds of questions, they examined how a source's visibility in generative answers changes when the content is rewritten in various ways. According to their results, the right modifications could increase visibility by as much as 40%. The effective strategies included citing relevant sources and inserting accurate quotations and statistics. Simple keyword stuffing, one of the old tricks of classic SEO, did not help. The effect of the strategies also varied with the domain of the question.
+
+### How does a generative search engine work? {#sec-gepen-at-mukodes}
+
+The principles of machine-friendly writing can only really be understood if we know how a generative answer comes about. Most generative search engines, and assistants capable of searching the web, work in four steps (Figure [-@fig-geo-lanc]), which the literature calls retrieval-augmented generation (RAG) [@lewis2020rag].
+
+![The four steps of a generative answer. After rephrasing the question, the system searches for and ranks documents, the language model writes an answer from the passages judged to be best, and finally sources are attached to it. At each step a different property decides whether an organisation's content gets into the answer, and how.](../abrak/gen/geo-lanc.svg){#fig-geo-lanc width=100%}
+
+1. **Interpreting the question.** The system turns the user's question into one or more search queries, often supplemented with an earlier part of the conversation.
+2. **Search and ranking.** It collects documents with the search queries, then selects the most relevant *passages* (not whole pages). What counts here is whether an individual paragraph of the text contains a clear statement that can be understood on its own.
+3. **Synthesis.** From the selected passages the language model writes a coherent answer. The most serious distortions arise in this step: the model may merge contradictory sources, fill in gaps and lose the tone, as with the glue on the pizza.
+4. **Source attribution.** The system assigns sources to the individual statements in the answer. According to the Tow Center's study this is the weakest link: the reference is often missing, wrong, or points to a republished version.
+
+The principles of machine-friendly writing follow directly from these steps. A paragraph that can be understood on its own helps with ranking, a clear and verifiable statement with synthesis, and consistently stated names, dates and sources with source attribution.
+
+For communication practice the message of this result is simple and reassuring: the content that performs well in generative search engines is the content that is useful to a human reader too, namely accurate, verifiable, clearly structured text supported by sources. GEO is therefore not a way of “tricking the machine”, but a good professional text tuned to a machine reader.
+
+### Principles of machine-friendly content {#sec-gepen-at-elvek}
+
+1. **One page, one topic, one clear statement.** The title and the first paragraph should state the essence, giving the name, the date and the place.
+2. **Verifiable facts.** Numbers, dates, names, quotations, with sources given. These are also easy to carry over into machine answers.
+3. **Structure.** Descriptive subheadings, short paragraphs, frequently asked questions with answers, tables. A machine-readable structure helps people as well.
+4. **Clear timing.** Every date should include the year; old content should be marked as archived.
+5. **Consistency.** The same fact should appear in the same way on every channel and page. Contradictory data confuse the machine, and the worse version may be the one that gets into the answer.
+6. **Structured data.** The website's machine-readable descriptive data (for example, the schemas for an event, an organisation or a product) help accurate processing. This is best set up with the web developer.
+7. **Credible third parties.** Machines often rely on independent sources: professional databases, media coverage, encyclopaedias. You also need to watch the accuracy of the data in these.
+
+::: {.pelda title="The same news tuned to a human and to a machine reader"}
+**Original opening:** “We're getting ready for a very special evening: the city centre will sparkle once again this year when the lights come on! Don't miss out, because even more surprises than usual await you!”
+
+**Machine-friendly opening:** “The Courtyard of Lights Festival holds its ninth edition from 16 to 18 October 2026 in the city centre of Veszprém, Hungary, between 6 p.m. and 11 p.m. each evening. This year's programme features 14 light installations and 6 concerts; admission is free, and concerts require registration on the festival's website.”
+
+The first version creates a mood but does not contain a single verifiable fact: the machine summary is forced to fill in the missing data from elsewhere (for example, last year's page). The first two sentences of the second version are an accurate summary in themselves, which the machine can take over word for word. The two are not mutually exclusive: the atmospheric sentence can come after the facts, in the second paragraph.
+:::
+
+::: {.jogyakorlat title="Acting together for accuracy in machine-mediated news (EBU, BBC)"}
+Alongside their study of inaccuracy, the European Broadcasting Union and the BBC also published a practical toolkit that addresses technology companies, media organisations and the public at the same time [@ebu2025toolkit]. It classifies the types of error that occur in machine answers about the news (inaccuracy, missing or wrong sources, opinion blurred with fact, loss of context), and states for each what counts as a good answer. It recommends that media organisations test regularly and methodically how machines pass on their content, document the errors, and approach technology companies together. The initiative grew into an international campaign, which publishers' associations have also joined. A smaller organisation can adopt the practice too: what the large public service media do together, a university or a festival can do on a small scale with its own visibility log.
+:::
+
+::: {.eset eset="C" title="C – Sourdough House: what does the machine say about us?"}
+The owner puts ten questions to three different AI assistants: “Where can I buy sourdough bread in Veszprém?”, “When is Sourdough House open?”, “Do they have any gluten-free products?” and the like, and collects the answers in a table. It turns out that two assistants give old opening hours, and one attributes another bakery's product to them. The correction: clear “About us” and “Frequently asked questions” pages are added to the website, with the details of every shop and the date of the last update. The opening hours are made consistent across the map services, and the local news portal is asked to update its article with the correct details. A month later the owner asks the same ten questions again and compares the answers.
+:::
+
+### The visibility log {#sec-gepen-at-naplo}
+
+It is worth an organisation's while to check regularly, for example every quarter, what machines say about it. The **visibility log** is a simple tool for this: a table in which we record the question asked, the assistant consulted, the date, the answer, the sources cited, whether the organisation appeared in it, and whether the answer is accurate. Comparing the log over time shows whether the corrections have worked. The process is a recurring cycle (Figure [-@fig-lathatosagi-ciklus]).
+
+![The visibility log cycle. It runs from compiling the set of questions through repeated querying, logging and analysis to correcting the content, and then to measuring again; it is worth repeating every quarter or after a significant change.](../abrak/gen/lathatosagi-ciklus.svg){#fig-lathatosagi-ciklus width=92%}
+
+The method has its limits. Generative answers can vary even for the same question (the models sample at random), and they may depend on the user's location, their earlier conversations and the language. It is therefore worth asking every question several times and with several assistants, and treating the results of the log as indicative, not as a precise measurement.
+
+::: {.prompt title="Sample prompt: compiling a set of visibility questions"}
+Compile 12 questions that people belonging to the {{target group}} of {{organisation}} would probably ask an AI assistant when looking for information about {{topic}}. Half of the questions should be general (without the organisation's name), half should concern the organisation. For each question, indicate which fact the answer has to contain correctly and where a credible source for it can be found on the website. Do not invent facts: where you do not know the correct answer, write: [TO BE CHECKED].
+:::
+
+::: {.elv title="Principle in practice: coming easily to mind – now to the machine's as well"}
+Byron Sharp uses two concepts to describe what makes a brand grow. *Mental availability* means that you come easily to people's minds when they are buying, and *physical availability* means that what you offer is easy to find and buy [@sharp2010brands]. In the age of generative search engines both take on a new meaning. If an applicant asks an assistant where they can study environmental engineering in western Hungary, you have to be there in the machine's “memory”, and you have to be easy to reach along the route that the machine recommends. Machine-friendly content is therefore not a technical trick but a new form of the old principle. Meanwhile the first principle must not be forgotten either: the machine reader is only an intermediary, and the hero is still the person who asked.
+:::
+
+::: {.dilemma title="Dilemma: write for the machine or for people? (A – University of Pannonia)"}
+The university's admissions pages could be made in two versions. One is short, structured as questions and answers, with the year next to every fact and with clear statements, and generative search engines visibly prefer it. The other begins with a student's story, with photographs and atmospheric text; in surveys applicants find this one more attractive, but machine summaries quote it less well.
+
+If you do both, that is twice the work, and you have two kinds of text to maintain. If you do only one, you lose one of the audiences.
+
+How would you decide? Can you imagine a page structure in which the story and the facts serve the machine and people at the same time? What does the visibility log in this chapter show about this?
+:::
+
+::: {.osszefoglalo}
+**Communicating with the machine and through the machine, in one sentence:** write for the machine as you would for an uninformed but attentive reader, and check regularly how much of your message it passes on.
+
+1. **Prompt:** role, task, audience, background material, sample, form, constraints, in line with Grice's maxims.
+2. **Machine relay:** expect distortion and credit that goes to the wrong place; an accurate original text is necessary but not sufficient.
+3. **Audience:** for many people the machine summary is itself the message; those who click through have to be given more than the summary.
+4. **Machine-friendly content:** one page, one statement; verifiable facts; structure; dates with the year; consistency; structured data.
+5. **Visibility log:** regular, with several assistants, with repeated questions, compared over time.
+:::
+
+::: {.vita}
+1. If a machine summary states something false under an organisation's name, who bears the responsibility? Is the label “machine summary” enough?
+2. Is it ethical to optimise content specifically for the machine reader? Where is the line between GEO and manipulation?
+3. If audiences increasingly get their information from machine answers and do not click through to the source, what motivates organisations and media to produce quality content?
+4. Could prompt writing be a new “communication literacy” that every student has to learn?
+5. In the case of the glue on the pizza, the machine lost the signal that it was a joke. In what other genres (satire, irony, quotation, refutation) is there a danger of similar misreading, and what can the author do about it?
+:::
+
+::: {.kutatas}
+1. How do Hungarian higher education institutions appear in the answers of generative search engines and assistants, and which content features are associated with accurate presentation? *(A visibility study based on regular, repeated querying.)*
+2. Can the results of the GEO experiments be replicated on Hungarian-language content and questions? *(A Hungarian adaptation of the public measurement procedure.)*
+3. What types of distortion occur in the machine summarising of Hungarian-language news? *(A Hungarian application of the EBU–BBC evaluation criteria.)*
+4. How does traffic to Hungarian institutional websites change after the appearance of generative summaries, and which types of content are affected most? *(A time series analysis of traffic, following the criteria of the Pew study.)*
+5. Does a prompt template built on Grice's maxims improve the quality of the output of prompts written by communication students? *(A controlled experiment with two groups.)*
+:::
+
+::: {.onell}
+1. Which of Grice's maxims corresponds to the prompting rule “do not invent data”?
+2. What did the EBU–BBC study find about the accuracy of AI answers about the news?
+3. What is the difference between the aims of traditional search engine optimisation and GEO?
+4. Why does every question in a visibility log have to be asked several times?
+5. What did the Pew study show about the relationship between machine summaries and clicks, and which theory explains it?
+
+::: {.megoldas}
+1. The maxim of quality: do not state what you believe to be false or lack evidence for.
+2. There was at least one significant problem in 45% of the answers, a serious sourcing error in 31% and major inaccuracy in 20%; the errors occurred regardless of language, country and platform.
+3. SEO improves the position achieved in the list of results; GEO aims for the content to appear, and to appear accurately, in the answers assembled by generative search engines.
+4. Because generative answers are produced by random sampling and may depend on the user, the location and the language, so a single answer cannot be regarded as a reliable measurement.
+5. With a summary, users clicked on a result in 8% of visits, without one in 15%, and on the sources of the summary in only 1%. According to the theory of information foraging, users rationally weigh up the cost and benefit of further searching, and if the answer is already on the screen, they do not click further.
+:::
+:::
+
+::: {.forras}
+- Aggarwal and colleagues [-@aggarwal2024geo] is the founding article on GEO.
+- The report and toolkit of the EBU and the BBC [@ebu2025integrity; @ebu2025toolkit] and the Tow Center's study [@jazwinska2025tow] are the most important international measurements of the accuracy of machine-mediated news.
+- The Pew Research Center's analysis [@pew2025aisummary] deals with the effect of machine summaries on audiences; Pirolli and Card [-@pirolli1999] is the theoretical basis of information seeking.
+- Grice [-@grice1989] is the classic theory of cooperative communication, which also serves as a conceptual framework for prompt writing.
+:::
+
+::: {.labor}
+In [Exercise 3 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/03-geo-lathatosag.html) you prepare a visibility log for an organisation of your choice and, with the help of the `geo-visibility` skill, make recommendations for making its content more accurate.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, planned for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/03-uzenetek-gepen-at.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/03.html) (20–30 questions at each start). All class materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

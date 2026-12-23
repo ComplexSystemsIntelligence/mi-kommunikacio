@@ -1,0 +1,357 @@
+# AI-mediated communication {#sec-aimc}
+
+![](../abrak/gen/terkep-01.svg){width=100%}
+
+::: {.tortenet title="The footnote that gave everything away"}
+On 16 February 2023, three days after the shooting at Michigan State University that killed three students and wounded five, the office for equity, diversity and inclusion at Vanderbilt University's college of education in Nashville sent a message to the college's students and staff. Its five paragraphs, almost three hundred words, spoke of the importance of community, of caring for one another and of an inclusive environment. The text was flawless, courteous and entirely empty. And at the very bottom, in small print, sat a line that someone had obviously meant to delete before sending: the text was a paraphrase from OpenAI's ChatGPT language model [@cbs2023vanderbilt].
+
+The student newspaper ran the story the same day, and within days the national press had picked it up. One final-year student, whose younger sister attended Michigan State, called it outrageous that a machine had written their condolences. The next day the college's associate dean apologised and temporarily stepped back from their duties, while the dean wrote that the message had not gone through the college's usual multi-layered review. There is a particular irony in the fact that a day earlier the university's vice-provost had already sent a letter in a personal voice, to which nobody objected.
+
+What actually went wrong? There was no error in the content of the message. Had a tired administrator written the same boilerplate, a few people might have shrugged. The scandal came from the discovery that a machine had written it. The value of a condolence does not lie in its sentences; it lies in the fact that someone gave it time, attention and feeling. The footnote destroyed that signal, and with it the whole point of the letter.
+:::
+
+![Ink, pen, a handwritten letter. The value of a condolence is the attention put into it, and the recipient looks for that attention in machine-written text too. Photo: [Tool Dude8mm](https://commons.wikimedia.org/wiki/File:Bird_Feather_Feather_Paper_pen_Bird_feather_made_into_dipping_pen,_inkwell,_paper,_handwritten_letter,_inkblots,_etc._2505306_Edited_2020.jpg), Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).](../fotok/01-level.jpg){#fig-foto-01-level width=100%}
+
+The Vanderbilt case shows a new communication situation in its pure form. The message passed between people: a university office was addressing its own community. Yet a machine had worded the text, and recognising this changed what the message meant to its recipients. For decades communication theory assumed that a person writes the message, a channel carries it and another person reads it. Research on computer-mediated communication (CMC) had already qualified this in the 1990s: the channel is not neutral, because it shapes what we say and how we say it. With the arrival of large language models, a new player has joined the chain. Today the machine does more than carry the message. It modifies it, adds to it and even writes it, and more and more often it speaks on an organisation's behalf by itself.
+
+This chapter lays the conceptual and methodological foundations for understanding that change. Every later chapter builds on this framework: from the homogenisation of voice (Chapter [-@sec-egyediseg]) through generative search engines (Chapter [-@sec-gepen-at]) and chatbots (Chapter [-@sec-chatbotok]) to agents (Chapter [-@sec-agensek]).
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- define AI-mediated communication and distinguish it from human–computer interaction and from human–machine communication;
+- place the phenomenon within four traditions of communication theory (the Shannon–Weaver model, CMC theories, the computer as a social actor, human–machine communication) and explain what each of them adds;
+- describe the machine's four roles in the communication chain (editor, co-author, filter, actor) and the degrees of intervention, with a real international example for each;
+- summarise and critically assess what experimental research shows about the effects on trust, responsibility, authorship, opinions, creativity and productivity;
+- carry out a mediation chain analysis on a specific communication process, and justify where a human voice and human responsibility must remain;
+- interpret international trends and good practice in the field, supported by sources.
+:::
+
+We proceed in five steps. First you can follow, briefly, how the machine got from the spell checker to the agent that speaks for an organisation, because today's situation only really makes sense in the light of its history. Then you meet the theoretical background: the four research traditions from which the concept of AI-mediated communication grew. In the third step we organise the machine's roles and the degrees of its intervention, using real cases. In the fourth you go through the experimental evidence, because hopes and fears are often mixed up with facts in professional debates. Finally you get a method of analysis that you can use in practice, international good practice, and a look at the trends of the coming years. A dilemma awaits you at the end of the chapter: decide what you would do in the place of the Courtyard of Lights.
+
+## How did we get here? {#sec-aimc-tortenet}
+
+AI-mediated communication did not begin in November 2022 with the release of ChatGPT. The machine has been sitting quietly in our correspondence for a decade, only in so modest a role at first that we hardly noticed it (Figure [-@fig-aimc-idovonal]).
+
+![A short history of AI-mediated communication. The machine's role has deepened from making suggestions to writing whole texts and then to acting independently, while audiences, too, increasingly get their information through machines.](../abrak/gen/aimc-idovonal.svg){#fig-aimc-idovonal width=100%}
+
+In November 2015 Google introduced *Smart Reply* in its Inbox email app: three short suggested answers appeared below an incoming message, and any of them could be sent with a single tap. In a paper published a year later, the developers reported that the system was already assisting with about a tenth of the replies sent on mobile [@kannan2016smartreply]. It was the first mass experiment in letting an algorithm have a say in what we write to one another. The suggestions were short and polite (“Thank you!”, “OK, Wednesday works.”), and that very politeness later became one of the starting points for research.
+
+In 2018 Gmail introduced sentence completion (*Smart Compose*), which offered a continuation of the sentence in grey letters as you typed. With this the machine moved from choosing an answer to co-authoring the sentence. Within a few years large language models (GPT-3 from 2020, ChatGPT from November 2022) brought the technology to the point where a short instruction yields a complete letter, press release or campaign text. Writing assistants were built into office suites in 2023 and generative summaries into search engines in 2024. From 2025 came agents that carry out multi-step tasks independently: they gather sources, write and send emails, and arrange appointments.
+
+The other side of the story belongs to the audience. According to the Reuters Institute's 2026 *Digital News Report*, 10% of respondents were already using an AI chatbot weekly to follow the news, compared with only 7% a year earlier; among the under-35s the figure is 16% [@egan2026dnr]. The machine is therefore writing in place of the sender and reading in place of the recipient at the same time. It has appeared at both ends of the communication chain.
+
+## Theoretical background: where four traditions meet {#sec-aimc-elmelet}
+
+The concept of AI-mediated communication was born at the intersection of four research traditions (Figure [-@fig-aimc-elmeletek]). Each adds something different to our understanding, and each asks you, as a communicator, a different question.
+
+![The theoretical roots of AI-mediated communication. Four traditions, four questions: how does the message get through, how does the channel shape it, how do we respond to the machine as a social actor, and when does the machine itself become a communicator?](../abrak/gen/aimc-elmeletek.svg){#fig-aimc-elmeletek width=100%}
+
+### The path of the message: the Shannon–Weaver model {#sec-aimc-modell}
+
+In the classic model of Shannon and Weaver, the message travels from the source through the encoder, the channel and the decoder to its destination, distorted by noise along the way [@shannon1949]. The model was made for telecommunications engineering and deliberately did not deal with meaning. Communication studies nevertheless used it as a starting point for decades, because it shows clearly that the path of the message is not the same as the message, and that something can be lost or distorted at every step.
+
+AI mediation rewrites this model at two points. First, encoding (turning thought into text) passes partly to the machine. Between the sender's intention and the outgoing message there is now a further transforming step. This step is not noise: it is a purposeful intervention, made in the sender's interest but not fully under the sender's control. Second, decoding also becomes partly mechanical when the recipient reads a summary, an extract or a chatbot's answer in place of the original message. In the language of the model, new encoders and decoders have appeared at both ends of the channel, and they have “interpretations” of their own.
+
+### The channel is not neutral: CMC theories {#sec-aimc-cmc}
+
+In the 1990s research on computer-mediated communication examined what happens when people interact by email, on forums and in chat. An early assumption was that the text channel is “poorer” than meeting in person and therefore leads to more impersonal communication. Joseph Walther's hyperpersonal model turned this around. It showed that in certain situations mediated communication can be *more intimate* than face-to-face communication, because the sender can carefully edit their self-presentation, while the recipient fills in the missing cues with their own idealised ideas [@walther1996].
+
+In the age of AI this insight takes on special significance. If senders no longer just edit their self-presentation but have a machine optimise it, the hyperpersonal effect may grow stronger: the text becomes more attractive, more confident and more polite than the sender really is. Suspicious recipients, on the other hand, correct in exactly the opposite direction and treat the whole message as lacking credibility. The main lesson of the CMC tradition is therefore that *the properties of the channel become part of the meaning*. In AI mediation the most important new property of the channel is that it can also write.
+
+### The machine as a social actor: the CASA paradigm and the machine heuristic {#sec-aimc-casa}
+
+At Stanford University in the 1990s, Clifford Nass and colleagues carried out a surprising series of experiments. They showed that people apply the rules of social behaviour to computers too: they give a politer rating to the machine they have worked on than to another one; they find a machine described as a “teammate” more likeable; they attach gender stereotypes to machines with female or male voices. All this while firmly denying that they regard the machine as human. The authors called the phenomenon a *mindless* social response, and the line of research is known in the literature as the “computers are social actors” (CASA) paradigm [@nass2000mindless].
+
+S. Shyam Sundar took this idea further, towards credibility. According to his MAIN model, the cues of digital interfaces (modality, agency, interactivity, navigability) trigger quick, rule-of-thumb judgements about the credibility of the source [@sundar2008main]. For communication the most important of these is the **machine heuristic**: the ingrained assumption that machines are more objective, more accurate and more trustworthy than people. In one experiment participants were more willing to give their credit card details to a machine booking agent than to a human one, and the stronger this assumption was in them, the more willing they were [@sundar2019machine].
+
+The machine heuristic cuts both ways. Where the audience expects impartiality (data, timetables, administration), a machine source may even increase trust. Where it expects care, empathy and personal commitment (condolence, apology, celebration), the presence of the machine weakens the very signal the recipient longs for. The Vanderbilt case belongs squarely in this second group.
+
+### The machine as communicator: human–machine communication {#sec-aimc-hmc}
+
+The fourth tradition is research on human–machine communication (HMC). As Andrea Guzman and Seth Lewis argue in their agenda-setting article, for a century communication theory was built on the exchange of messages between people and regarded technology as a channel. Conversational assistants, chatbots and text-generating systems, however, no longer merely mediate: they *communicate themselves*. Researchers must therefore also examine how these systems are designed as communicators, how people perceive them, and what kind of relationship develops with them [@guzman2020hmc].
+
+In practice the boundary between AI-mediated communication and human–machine communication is blurred. If someone chats with a general-purpose chatbot for fun, that is human–machine communication. If the university's chatbot answers an applicant on the university's behalf, the machine represents an institutional communicator: the situation is AI-mediated communication, in which the machine nevertheless also appears as a conversation partner in its own right. The actor role in the next section captures this dual nature.
+
+### The synthesis: the concept of AI-mediated communication {#sec-aimc-fogalom}
+
+::: {.fogalom title="AI-mediated communication"}
+**AI-mediated communication** (AI-MC) is communication between people in which an intelligent agent modifies, augments or generates messages on behalf of a communicator in order to accomplish that communicator's communication goals [@hancock2020aimc].
+:::
+
+Three elements of the definition matter. The first is that we are talking about communication **between people**: behind the machine there is always a sender (a person or an organisation) and a recipient. The second is that the machine acts **on behalf of the communicator**: the spell checker, the sentence completer, the suggested reply and the assistant that writes the whole letter all serve the sender's intention, at least in principle. The third is the **degree of intervention**, which ranges from modification (spelling, tone) through augmentation (a suggested continuation of a sentence) to full generation (a finished press release).
+
+The article by Hancock, Naaman and Levy became the founding work of the field because it pointed out that the established theories of CMC (on impression formation, trust, relationship building and linguistic accommodation) all assumed that the channel does not write into the message. If the machine does write into it, these theories have to be thought through again [@hancock2020aimc]. The question is no longer only what the sender meant to say, but also how much of that intention has survived, how much is now the machine's, and how the recipient interprets all this. The authors' research agenda set out five areas: effects on language, self-presentation and impression formation, effects on relationships, trust, and questions of regulation and ethics. The part of this chapter that deals with evidence follows this division.
+
+| Tradition | Central question | What is the machine? | What does the communicator learn from it? |
+|:---|:---|:---|:---|
+| Shannon–Weaver model | How does the message get through, and where is it distorted? | a new encoder and decoder in the chain | at every machine step, check what has changed |
+| CMC theories | How does the channel shape meaning? | a channel that writes and edits | machine optimisation can strengthen self-presentation, and can also undermine it |
+| CASA, machine heuristic | How do we respond to the machine? | a social actor, an “objective” source | whether a machine source adds or removes credibility depends on the genre |
+| Human–machine communication | When does the machine itself communicate? | a conversation partner | a machine that speaks for the organisation is the organisation's voice and responsibility |
+
+: The four theoretical traditions and their lessons for AI-mediated communication {#tbl-aimc-elmeletek}
+
+## The machine's roles and the degrees of intervention {#sec-aimc-szerepek}
+
+After the theoretical framework, let us look with a practical eye at where and how the machine appears in a communication chain. It can turn up at several points, and at each of them it plays a different role (Figure [-@fig-aimc-szerepek]).
+
+![The machine's four roles in AI-mediated communication. On the sender's side it appears as editor and co-author, in the channel as a filter, on the recipient's side as a summariser and answerer; as an actor it engages with the audience independently.](../abrak/gen/aimc-szerepek.svg){#fig-aimc-szerepek width=100%}
+
+**Editor.** The machine modifies a message that has already been written: it corrects spelling, adjusts tone, shortens, translates. The content remains the sender's, while the form is partly the machine's. This is the oldest and least disputed role, but it is not harmless. Tools that tune the tone to be “more professional”, for example, consistently iron out the individual, unusual turns of a text, and so gradually make all of an organisation's letters resemble one another. Chapter [-@sec-egyediseg] discusses this in detail.
+
+**Co-author.** The machine makes suggestions during writing: it continues sentences, offers variants, drafts outlines. The sender selects and edits, but part of the line of thought already comes from the machine's suggestions. Google's 2024 Olympic commercial shows the limits of this role well.
+
+::: {.tortenet title="Dear Sydney"}
+In the first week of the 2024 Paris Olympics, Google's commercial *Dear Sydney* ran during the American broadcasts. A father talks about his little girl, who adores the hurdler Sydney McLaughlin-Levrone and would like to write a letter to her idol. The father says he is good with words, but this letter has to be perfect, so he asks the Gemini assistant to help his daughter write it. The commercial had done well in advance testing. Viewers nevertheless protested fiercely. They objected that a child's first fan letter, a personal gesture of love and enthusiasm, was being reduced to a task for a machine, and that the commercial seemed to invite parents to hand over even the thinking they do for their child. Within a week Google had withdrawn it from the Olympic coverage [@axios2024dearsydney].
+:::
+
+The lesson of the story is not that a co-authoring machine is bad. The same tool is of real help in writing the summary of a grant application or drafting a professional letter that is hard to word. The problem is a *clash between genre and role*: the value of a fan letter comes from the child's own clumsy but authentic voice, which the machine seemed to be replacing, not improving.
+
+**Filter and summariser.** The machine stands in the channel or on the recipient's side: it ranks, recommends, summarises, highlights. The sender's message does not change, but the recipient sees only the shortened version that the machine has selected. The risk was demonstrated at the end of 2024 by Apple's notification summaries, which misrepresented alerts from several news agencies and papers, and among other things displayed a false claim in the BBC's name. After the BBC's complaint, Apple suspended the summarising of news in January 2025 [@techcrunch2025apple]. The BBC had written nothing wrong, and yet the public read false news under its name. The filter role is therefore especially delicate for the sender, who often pays for the error with their reputation although they did not commit it.
+
+**Actor.** The machine engages with the audience independently on an organisation's behalf: it answers as a chatbot, sends emails as an agent, classifies comments. The sender no longer writes the individual messages, but provides rules, a tone and limits. The legal weight of this role was made clear by the Canadian Moffatt case: in 2024 a British Columbia dispute resolution tribunal ruled that Air Canada was liable for what its chatbot had wrongly told a bereaved passenger about discounted fares, and could not argue that the chatbot was a “separate entity” [@moffatt2024]. In the actor role the machine is the organisation's voice, and the organisation's responsibility.
+
+The four roles are not mutually exclusive. A university news story, for example, may come about like this: the editor writes it with a language model (co-author), then shortens it for social media with another tool (editor). A student learns of it from a summary built into a search engine (filter), and the university's chatbot answers their question about it (actor). For you this means that writing the message is no longer enough. You also have to think through where a machine intervenes in the chain, and what it does there.
+
+::: {.eset eset="A" title="A – The journey of a university news story"}
+A research group receives international recognition. A member of the newsroom uses a language model to write the story from the researchers' short summary, then uses the same tool to produce the Facebook, Instagram and LinkedIn versions. The article uploaded to the website is condensed into two sentences by a generative search engine for someone asking about the university's research results. And a secondary school pupil asks the university's chatbot which programme the award-winning professor teaches on. A machine has intervened in the chain four times, in four different roles. The newsroom has to pay attention to all four points: the accuracy of the text (co-author), the tone of the channel versions (editor), making sure that the first paragraph of the article is an accurate summary in itself (filter), and making sure that the chatbot works from up-to-date data (actor).
+:::
+
+### The depth and visibility of intervention {#sec-aimc-beavatkozas}
+
+Besides the roles, it is worth introducing a second consideration: *how deeply* the machine intervenes, and *how visible* this is to the recipient (Figure [-@fig-aimc-beavatkozas]). Together, the two determine the size of the risk.
+
+![Degrees of machine intervention. From correction to independent action, the machine's influence over the content of the message grows, and with it the weight of the question of responsibility. Seen from the recipient's side, visibility generally decreases: people recognise a machine actor, but rarely a machine co-author.](../abrak/gen/aimc-beavatkozas.svg){#fig-aimc-beavatkozas width=100%}
+
+The four degrees of intervention:
+
+1. **Correction.** The machine changes the form of a human text (spelling, grammar, layout). Content and voice are preserved.
+2. **Suggestion.** The machine offers options (a suggested reply, a sentence continuation, headline variants), but the choice and the final wording are human.
+3. **Generation.** From a short instruction the machine writes a complete text, which a person approves and perhaps reworks.
+4. **Independent action.** The machine communicates or acts in real time on the organisation's behalf without human approval (chatbot, agent).
+
+Visibility does not grow along with the degrees; it typically moves the other way. Users generally know that a chatbot is a machine, but they rarely know that a letter began as a machine draft. The riskiest situations are therefore at the third degree: the machine is already writing the content, while the recipient assumes a human text. If this comes to light, as in the Vanderbilt case, the more personal the genre, the greater the loss of trust.
+
+## What do the experiments show? {#sec-aimc-bizonyitekok}
+
+In recent years research on AI-mediated communication has moved from speculation towards experimental evidence. Well-documented results are now available on six groups of questions, and they can be interpreted directly for communication practice (Table [-@tbl-aimc-bizonyitekok]).
+
+### Trust and suspicion {#sec-aimc-bizalom}
+
+The first influential experiment dates from 2019. In three experiments Jakesch and colleagues examined how people judge the self-descriptions of Airbnb hosts when they believe that a machine wrote them [@jakesch2019aimc]. The result was nuanced. When participants were told that *every* profile had been written by a machine, they did not trust the hosts any less. When, however, they saw a mixed set, in which some profiles were written by people and others by machine, they placed less trust in the owners of the profiles that were labelled as machine-written or suspected of being so. After the film *Blade Runner*, the authors named the phenomenon the **replicant effect**. Meanwhile participants made up their own theories about what gives a machine away: they took spelling mistakes to be human, and disjointed or meaningless text to be mechanical.
+
+Later, in two randomised experiments, Hohenstein and colleagues examined the social effects of suggested replies [@hohenstein2023]. Algorithmic suggestions speeded up communication and increased the proportion of words with positive emotion, and the conversation partners felt closer to each other and saw each other as more cooperative. At the same time, anyone *suspected* by their partner of using machine suggestions was judged more negatively, regardless of whether they had really used them.
+
+Together the two studies point to an important regularity: **audiences respond not to the actual use of AI but to what they assume about it**, and the assumption depends on how common or exceptional machine involvement is in the given environment. In a world where everybody uses a writing assistant, machine help may become part of the familiar background. In the transitional period, however, when some people use it and others do not, suspicion is a penalty in itself.
+
+### The dilemma of labelling {#sec-aimc-jeloles}
+
+If suspicion carries a penalty, open labelling looks like the obvious solution. Research shows, however, that labelling is not neutral either. In two preregistered experiments with almost five thousand American and British participants, Altay and Gilardi examined how the label “AI-generated” affects news headlines [@altay2024labels]. Participants considered the labelled headlines less accurate and were less willing to share them, whether the headline was true or false and whether or not a machine had really written it. The effect was three times smaller than that of a “false” label, but clearly measurable. According to the authors, the reason is that people take the label to mean *full automation without human oversight*.
+
+In the United States, Toff and Simon carried out a similar study with real news articles written by a machine. They found that audiences considered news labelled as machine-made less trustworthy, even though they did not judge the articles themselves to be less accurate or more biased [@toff2025disclosure]. The title of their paper quotes a participant's remark: could they not simply stop using it?
+
+For communication practice, a subtle but essential conclusion follows. The question is not whether to label but **what** to say. A statement that also explains the *proportion and order* of machine and human work (“the first version of this text was produced by an AI writing assistant; the facts and the final text were checked by our editors”) gives a more accurate picture than a bare label, and does not suggest full automation. Chapter [-@sec-etika] deals with the legal side of labelling, the transparency obligations of the EU AI Act.
+
+### Responsibility: the machine as a moral crumple zone {#sec-aimc-felelosseg}
+
+Who is to blame if a machine-assisted conversation goes wrong? In an experiment by Hohenstein and Jung, participants solved a task with a partner over a chat program that offered suggested replies [@hohenstein2020crumple]. After unsuccessful conversations participants shifted part of the responsibility onto the machine and blamed their partner less. Taking the crumple zone of cars as their model, the authors called the machine a **moral crumple zone**: an element that absorbs the force of the impact and so protects the participants.
+
+For an organisation that communicates, the phenomenon cuts both ways. On the one hand it can ease conflicts. On the other it offers a convenient way out: “the system made a mistake”. The lesson of the Moffatt case, however, is that neither courts nor the public accept this excuse. The organisation is responsible for its machine, so responsibility has to be fixed in advance, at the beginning of the process.
+
+### Authorship: the AI ghostwriter effect {#sec-aimc-szerzoseg}
+
+Draxler and colleagues examined whom people regard as the author when they write a text with the help of a language model [@draxler2024ghostwriter]. Participants did not feel that the machine-written text was their own, and yet they entered their own name in the author field and did not mention the machine's involvement. The authors called this the **AI ghostwriter effect**. The more influence participants had over how the text took shape, the more they felt it was theirs.
+
+This echoes an old practice of the communication profession, ghostwriting: for centuries leaders' speeches and organisations' statements have been signed by someone other than the person who worded them. The difference is that a ghostwriter is a human being who knows the client and takes responsibility for the text. The machine does not know the client and takes responsibility for nothing. The lesson: a machine text only truly becomes the sender's if the sender has a real say in it, rewrites it, adds to it and stands behind every sentence.
+
+### Opinion: latent persuasion {#sec-aimc-jakesch}
+
+In an online experiment Jakesch and colleagues examined how a co-writing language model affects what participants write and think [@jakesch2023]. Participants wrote their opinion on a social issue, some of them with a writing assistant that deliberately leaned towards one position. In the texts of those who wrote with such an assistant, the position favoured by the model appeared more often, and in a later attitude survey their opinions had shifted in that direction too. The authors call this **latent persuasion**: the effect arises not through open argument but through suggestions embedded in the process of writing.
+
+As a communication professional, you are affected on two sides. As a writer you should know that a co-writing model can influence your line of thought as well as your style. It is therefore worth putting down the essential claims, the core of the message, in your own words *before* you involve the model. And as a decision-maker in an organisation you should see that the built-in emphases of a widely used writing assistant can affect the whole of the organisation's communication.
+
+### Creativity and diversity {#sec-aimc-kreativitas}
+
+In an experiment by Doshi and Hauser, about three hundred participants wrote a very short story; some of them received ideas from a language model [@doshi2024]. Independent evaluators judged the stories written with AI ideas to be more creative, better written and more enjoyable, especially those by less creative writers. At the same time, the machine-assisted stories resembled one another more than those written by people alone. The authors describe the result as a social dilemma: the individual is better off, while the community as a whole produces a narrower range of novelty.
+
+This result is one of the most important warnings to the communication profession. An organisation that has the same model generate all of its campaign ideas and all of its slogans may achieve a better average, but can lose what sets it apart from its competitors. And if every organisation does the same, the voice of the whole market becomes homogenised. Chapter [-@sec-egyediseg] is about how to counterbalance this.
+
+### Productivity and quality: the jagged frontier {#sec-aimc-termelekenyseg}
+
+Economic research has measured the effect of machine help on productivity (Figure [-@fig-aimc-termelekenyseg]). In a preregistered experiment by Noy and Zhang, qualified professionals (including marketers and grant writers) carried out writing tasks suited to their occupation, half of them with randomly assigned access to a language model [@noy2023]. On average those who used the model finished in about 40% less time, independent evaluators judged the quality of their work to be 18% better, and the differences in performance between participants decreased. In a customer service setting, Brynjolfsson, Li and Raymond used data on more than five thousand agents to show that an AI assistant supporting conversations increased the number of issues resolved per hour by 14% on average; the effect was largest for novice and less skilled agents and barely measurable for the most experienced [@brynjolfsson2025].
+
+![Measured effects of machine help in three large experiments. In tasks inside the jagged frontier the gain is substantial, whereas in the task outside it the proportion of correct solutions fell.](../abrak/gen/aimc-termelekenyseg.svg){#fig-aimc-termelekenyseg width=100%}
+
+The most instructive study was carried out by Dell'Acqua and colleagues with 758 consultants at the Boston Consulting Group [@dellacqua2023jagged]. The consultants worked on realistic tasks designed by experts and were randomly assigned to one of three conditions: no artificial intelligence, GPT-4, or GPT-4 with a short introduction to prompt writing. In eighteen tasks that fell *inside* the frontier of the model's capabilities (product ideas, market segmentation, campaign copy, persuasive argument), those using the model completed 12.2% more tasks, worked 25.1% faster, and had their work judged about 40% better in quality. In a carefully chosen task that fell *outside* the frontier, however, and required quantitative data to be compared with interview excerpts, those using the model were 19 percentage points less likely to reach the correct solution than those who worked without it. What is more, the wrong answers were more convincing and better written.
+
+The authors called this the **jagged technological frontier**: of the tasks that look similarly hard to human eyes, some lie within the machine's capabilities and others lie outside them, and this cannot be seen from the outside. In communication work this is a very concrete danger. The machine writes an excellent press release, but it may summarise the contradictory results of a satisfaction survey badly, and the fluent text hides the error.
+
+| Topic | Study | Design | Main result | What does it mean in practice? |
+|:---|:---|:---|:---|:---|
+| Trust | Jakesch et al. (2019) | 3 experiments, Airbnb profiles | in a mixed environment, authors suspected of using a machine are trusted less | in the transitional period suspicion is a penalty in itself |
+| Relationship | Hohenstein et al. (2023) | 2 randomised experiments | more positive language, closer relationship; suspicion worsens the judgement | the machine shifts the tone; suspicion has a separate effect |
+| Labelling | Altay and Gilardi (2024) | 2 preregistered experiments, N ≈ 5,000 | the label reduces credibility, even for true news | state the proportion of machine and human work, do not just label |
+| Responsibility | Hohenstein and Jung (2020) | laboratory experiment with chat | in case of failure, part of the responsibility falls on the machine | the person responsible must be named in advance |
+| Authorship | Draxler et al. (2024) | 2 experiments | people do not feel the text is theirs, yet sign it as authors | without real human intervention there is no real authorship |
+| Opinion | Jakesch et al. (2023) | online experiment, biased writing assistant | both the text and the opinion shift | the core of the message must be fixed before the machine is involved |
+| Creativity | Doshi and Hauser (2024) | online experiment, short stories | better individually, more uniform collectively | a distinctive voice needs deliberate protection |
+| Productivity | Noy and Zhang (2023); Brynjolfsson et al. (2025); Dell'Acqua et al. (2023) | randomised and field experiments | faster, better work inside the frontier; worse outside it | decide task by task where the machine helps |
+
+: Overview of the experimental evidence on AI-mediated communication {#tbl-aimc-bizonyitekok}
+
+::: {.hiba title="Generalising the productivity result"}
+A common mistake is to project the experimental productivity results (“40% faster”) onto communication work as a whole. The experiments measured short, self-contained writing tasks. A significant part of communication work, however, is building relationships, coordinating, weighing things up and taking responsibility, which the machine does not speed up; at most it supports them. Moreover, checking a text that was finished faster also takes time, and according to the Dell'Acqua experiment the machine even lowers quality in tasks outside the frontier. Time savings are always best measured on your own workflow, over the complete sequence of work (writing, checking, approval).
+:::
+
+## The audience's side {#sec-aimc-kozonseg}
+
+AI mediation is changing the way audiences obtain information as well as the work of senders. The Reuters Institute's 2025 *Digital News Report*, based on data from almost a hundred thousand respondents in 48 markets, was the first to ask whether people use AI chatbots to follow the news [@newman2025dnr]. A year later the proportion of weekly users had risen from 7% to 10%, and to 16% among the under-35s, while only 1% of respondents named a chatbot as their main source of news [@egan2026dnr]. In a representative survey of six countries, the same institute also showed that weekly use of generative AI tools rose from 18% to 34% between 2024 and 2025 [@simon2025genai].
+
+Audiences have nevertheless remained sceptical about the use of AI in making news, and have been more ready to accept solutions in which people also take part [@newman2025dnr]. Taken together, the two tendencies mean that audiences increasingly meet the messages of institutions, brands and media through a machine, but still view machine *production* with suspicion. Two tasks follow for you. The “machine reader” (the search engine, the summariser, the assistant) is becoming just as important a target audience as the human reader (Chapter [-@sec-gepen-at]), and machine involvement has to be communicated transparently to the human audience.
+
+::: {.eset eset="C" title="C – Sourdough House: how do people know about us?"}
+The owner of the bakery asks regular customers where they heard about the online shop's new sourdough breads. Half of the answers are the usual ones: Instagram, a recommendation, the shop window. A few people, however, say that they asked an AI assistant where to buy good sourdough bread nearby, and it recommended Sourdough House. The owner does not know why it chose them, or what the machine said about them. One link in the mediation chain has become invisible to the owner: as a filter and recommender, the machine decides who reaches them. This leads to the practical question of Chapter [-@sec-gepen-at]: how can you find out, and influence, what generative search engines say about you?
+:::
+
+## Method: analysing the mediation chain {#sec-aimc-modszer}
+
+What we have covered so far adds up to a practical method with which any communication process (the path of a newsletter, a customer service channel, a campaign) can be examined. The method has six steps (Figure [-@fig-aimc-elemzes]).
+
+![The process of mediation chain analysis. Moving from mapping to naming the person responsible, you can decide for every point of machine intervention whether it stays, with what checks, and whether the recipient needs to know about it.](../abrak/gen/aimc-elemzes.svg){#fig-aimc-elemzes width=100%}
+
+**1. Mapping the chain.** Follow the path of the message from the birth of the intention to the recipient's reaction. Write down every step: who words it, who edits it, with which tool, on which channel it goes out, on what interface it is read, who answers the questions. Do not forget the recipient's side either: search engines, summarisers, translation tools, chatbots.
+
+**2. Identifying the machine points and roles.** At every step ask: is there a machine here, and if so, in which role (editor, co-author, filter, actor) and at which degree (correction, suggestion, generation, independent action)?
+
+**3. Assessing the genre and the stakes.** How personal is the message, and what is the price of a mistake? Figure [-@fig-aimc-mufaj] offers a simple genre map for this: the horizontal axis shows the emotional stakes (how far the recipient expects personal care), the vertical axis the factual risk (how much damage an error causes).
+
+![Genre map for the extent of machine involvement. The higher the emotional stakes, the more a human voice is needed; the greater the factual risk, the stricter the human checking. The examples place the cases of this chapter on the map.](../abrak/gen/aimc-mufaj.svg){#fig-aimc-mufaj width=100%}
+
+**4. Weighing gains and losses.** What does communication gain from the machine's mediation (speed, variants, languages, availability), and what may it lose (accuracy, an individual voice, credibility, the signal of care)? Bear the jagged frontier in mind: in which part of the task is the machine reliable, and in which is it not?
+
+**5. Deciding on labelling.** Does the recipient need to know about the machine's role? Is it a legal obligation (Chapter [-@sec-etika])? If it is, or if it is worthwhile, *how* will you say it so that the proportion of machine and human work is also clear?
+
+**6. Naming the person responsible.** Who answers for the message if the machine makes a mistake? Who approves it, who monitors the chatbot's answers, who makes the correction if an error becomes public? The person responsible must be recorded by name and in advance, not looked for after the error.
+
+It is worth recording the result of the method in a simple **mediation log**, which contains, step by step, the machine point, the role, the degree, the risk, the way it is checked, the labelling and the person responsible. A log of this kind can serve as the practical basis of an organisation's AI policy.
+
+::: {.eset eset="B" title="B – Courtyard of Lights: the festival's mediation chain"}
+Using the mediation log, the communication team of the Courtyard of Lights Festival goes through the messages of the weeks before the opening. The text of the programme booklet is written from a machine draft (generation, low emotional stakes, medium factual risk: the dates and venues have to be right), so a colleague checks the facts against the programme plan. The machine suggests ten versions of the newsletter's subject line (suggestion, low risk). On social media a chatbot answers questions about tickets (independent action): it may work only from the official ticket information, and must pass every financial question on to a person. Finally, the team also records what it will never entrust to a machine: a statement after an accident or a cancellation, should there be one, and the personal thank-you letters sent to the performers. How far-sighted that decision was becomes clear from the story of the fake cancellation video in Chapter [-@sec-generativ-media].
+:::
+
+::: {.prompt title="Mapping a mediation chain with a language model"}
+I would like to map the mediation chain of a communication process. The process: [short description, for example “producing and sending out the university admissions newsletter”].
+
+1. List the steps of the process from the intention to the recipient's reaction, including the tools used on the recipient's side (search engine, summariser, chatbot).
+2. For each step, indicate whether a machine is typically involved, in what role (editor, co-author, filter, actor) and at what degree (correction, suggestion, generation, independent action).
+3. Estimate the emotional stakes and the factual risk of each step (low, medium, high), and justify your estimate in one sentence.
+4. Create a table with the following columns: step, machine role, degree, risk, recommended check, whether labelling is needed, role responsible.
+
+Where you do not have enough information about the process, do not invent details. Mark the item with a question mark and write down what I should ask my colleagues.
+:::
+
+## International good practice {#sec-aimc-jogyakorlat}
+
+From the international experience of the past three years, several practices have emerged that also agree with the experimental results. In the communication profession the use of generative AI quickly became general: according to Muck Rack's surveys in the United States, the proportion of users among PR professionals rose from 28% in March 2023 to 64% within a year, and by early 2026 had stabilised at around 76% [@muckrack2026ai]. The question, then, is no longer whether they use it but how.
+
+::: {.jogyakorlat title="Machine text as an unverified source (Associated Press)"}
+In August 2023 the American news agency Associated Press was among the first to publish its newsroom rules on the use of generative AI [@ap2023standards]. Staff may experiment with the tools cautiously, but they do not create publishable content with them, nor do they use them to alter elements of photographs, videos or audio. The central idea of the rules is that every output of a machine tool must be treated as *unverified source material*, subject to the same sourcing rules as any other unchecked information. The strength of this approach is that it builds no new set of rules; it extends the profession's proven culture of verification to the machine.
+:::
+
+::: {.jogyakorlat title="Balancing automation and human contact (Klarna)"}
+In February 2024 the Swedish financial services company Klarna reported that in its first month its AI assistant had held 2.3 million conversations in 35 languages, handled two thirds of customer service chats, and cut resolution time from 11 minutes to under 2 minutes. According to the company it did the work of 700 full-time employees, with customer satisfaction on a par with that of human agents [@klarna2024ai]. A year later the company changed course. Its chief executive acknowledged that cost had been too dominant a consideration and that this had come at the expense of service quality, so they began to hire human customer service agents again, to ensure that customers can always speak to a person as well [@cxdive2025klarna]. The machine assistant has stayed and still handles routine questions. The lesson is not that automation failed. It is that simple, repetitive questions and complex, emotionally charged situations call for different solutions, and the transition between the two has to be provided for at the design stage.
+:::
+
+The following practical principles emerge from the research and the cases:
+
+1. **The genre decides, not the tool.** Condolences, apologies, crisis statements, personal recognition and thanks call for a human voice. Here the machine may at most correct the spelling (Vanderbilt, *Dear Sydney*).
+2. **Machine output is source material, not finished text.** Every factual claim must be checked just like information from an unknown source (Associated Press).
+3. **The core of the message is human.** Put down the essential claims and the organisation's position before involving the machine, so that latent persuasion does not divert them.
+4. **A label should state the proportion.** Instead of a bare “made by AI” label, describe what the machine did and what the person did (Altay and Gilardi, Toff and Simon).
+5. **There should always be a human route.** Alongside a machine actor, users must be able to turn to a person, especially in complex or emotionally charged situations (Klarna, Moffatt).
+6. **The person responsible is known by name.** The organisation is responsible for every message of its machine, so approval, supervision and error correction must be assigned in advance.
+7. **The frontier has to be drawn task by task.** Where the machine is reliable (drafts, variants, translation), use it with confidence; where it is not (summarising contradictory data, fine judgement), human work is needed (Dell'Acqua and colleagues).
+
+## Trends {#sec-aimc-trendek}
+
+The field is changing fast, but some directions are already clearly visible and have lasting consequences for communication work.
+
+1. **Mediation is deepening.** From the roles of editor and co-author the machine is moving more and more into those of filter and actor. Agents (Chapter [-@sec-agensek]) independently carry out multi-step tasks: they gather sources, write drafts, coordinate and schedule. With this the fourth degree of intervention, independent action, is becoming general.
+2. **Audiences read through machines too.** The role of chatbots and generative search engines in news consumption is growing slowly but steadily, and faster among young people [@egan2026dnr]. Visibility depends increasingly on what the machine says about us (Chapter [-@sec-gepen-at]).
+3. **Multimodality is becoming general.** Text, images, sound and video are made in the same workflow, and the quality of synthetic media has reached the level at which people can no longer reliably tell it from the real thing (Chapter [-@sec-generativ-media]).
+4. **Text is becoming homogenised.** A significant part of written communication is now produced with the involvement of language models, and this leaves linguistic traces. In a large corpus of scientific texts, for example, it can be shown that the frequency of certain “machine-like” style words jumped suddenly after language models became widespread [@kobak2025]. According to the results of Doshi and Hauser, this may also narrow the diversity of content [@doshi2024].
+5. **Regulation is arriving.** The European Union's AI Act made the transparency obligations that matter most for communication applicable from August 2026 (Chapter [-@sec-etika] and Appendix C).
+6. **Trust is gaining in value.** As producing content becomes cheaper, whatever cannot be mass-produced becomes more valuable: a credible source, a verified fact, a human face, a real community. Klarna's change of course is one of the first conspicuous signs of this.
+
+::: {.elv title="Principle in practice: the audience is the hero, and decides what counts as a human gesture"}
+The condolence letter at the beginning of the chapter failed because the sender put their own work at the centre: they wanted to send it quickly and without mistakes. What the recipients looked for in it was that someone had given them time. In Duarte's terms, the audience is the hero, and you are the mentor who gives them something for their journey [@duarte2010resonate]. If the machine enters the chain, always ask: what does it mean in the recipient's eyes that a machine wrote this? Where the value of the genre is human attention (condolence, thanks, apology), the machine can help with the draft at most. Where the value is quick and accurate information (opening hours, a deadline), the machine shortens the hero's journey. This is also connected to the fourth principle: the trust that such a letter loses is rebuilt far more slowly than the time saved in writing it [@godin1999permission].
+:::
+
+::: {.dilemma title="Dilemma: a thank-you letter to three hundred volunteers (B – Courtyard of Lights)"}
+After the Courtyard of Lights festival you would like to thank three hundred volunteers. The staff consists of four people, and everyone is exhausted. One idea: from the volunteers' schedule and the shift log, the language model writes each of them a personalised letter that mentions which stage they worked at and what happened during their shift. The other idea: a single short letter to everyone, in the festival director's own words, with a photo signed by hand.
+
+The first version *seems* more personal, the second is a more personal *gesture*. Without a label the first may be misleading, but with one it feels odd. The second says less about the individual, but there is nothing to explain away.
+
+Which would you choose, and why? Is there a third way, for example a joint letter with a handwritten sentence from each team leader? How would you handle it if a volunteer asked: did a machine write this?
+:::
+
+::: {.osszefoglalo}
+**Analysing AI-mediated communication in one sentence:** follow the path of the message from sender to recipient, and at every point ask whether there is a machine, in what role and how deeply it intervenes, what the genre requires, and who is responsible for it.
+
+1. **Map the chain** from the intention to the recipient's reaction, including the tools on the recipient's side.
+2. **Identify the role and the degree:** editor, co-author, filter or actor; correction, suggestion, generation or independent action.
+3. **Assess the genre and the stakes:** how high are the emotional stakes and the factual risk?
+4. **Weigh the effect** with the jagged frontier in mind: what does communication gain, and what does it lose?
+5. **Decide on labelling,** and if you label, state the proportion of machine and human work.
+6. **Record the person responsible** by name and in advance, and provide a human route for the recipient.
+:::
+
+::: {.vita}
+1. If a machine wrote an institution's letter, but a member of staff read and approved it, whose letter is it? Does the answer change if the letter is a condolence?
+2. In the Vanderbilt case the scandal was caused by the footnote. Would it have been better if the footnote had been deleted? What does this question say about the relationship between labelling and credibility?
+3. According to the experiments, machine-suggested replies make language more positive. Is this good for public communication, or does it cover up real conflicts?
+4. If audiences increasingly get their information from machine summaries, whose responsibility is it that the summary is accurate: the sender's, the platform's or the reader's?
+5. According to Doshi and Hauser, individuals are better off with machine ideas, but the community produces more uniform content. What organisational or professional rules could resolve this dilemma?
+6. How long can the “assistive tool” metaphor hold if the machine communicates independently in the role of actor?
+:::
+
+::: {.kutatas}
+1. How does the judgement of an institutional message (credibility, likeability, intention to act) change if recipients know or suspect that a machine wrote it? Does the effect differ between the genres of news, appeal and personal letter? *(Experimental design: randomly assigned labelled and unlabelled versions, by genre.)*
+2. Does it reduce the trust-lowering effect of labelling if the statement also describes the proportion of machine and human work? *(An extension of Altay and Gilardi's design with several versions of the label.)*
+3. In what proportion and in which roles do machines appear in the communication chains of Hungarian universities and public institutions? *(Interviews and document analysis by the four roles and the four degrees.)*
+4. Can the vocabulary change and homogenisation that accompany the spread of language models be detected in Hungarian-language institutional announcements? *(Corpus analysis comparing texts from before 2020 and after 2023, using the methods of Chapter [-@sec-szovegelemzes].)*
+5. Where does the jagged frontier run between communication tasks? *(A replication of the Dell'Acqua design with communication professionals, for example with a pair of tasks: writing a press release and summarising contradictory survey data.)*
+:::
+
+::: {.onell}
+1. How does AI-mediated communication differ from human–machine communication? Give an example of each.
+2. Name the machine's four roles and the four degrees of intervention. Why is the third degree the riskiest?
+3. What is the replicant effect, and under what conditions does it occur?
+4. Why is a “made by AI” label not enough to preserve trust?
+5. What is meant by the jagged technological frontier, and why is it dangerous in communication work?
+
+::: {.megoldas}
+1. In AI-mediated communication the machine modifies, augments or generates the message on behalf of a person or an organisation and for their goals, and the communication ultimately takes place between people (for example, the university's chatbot answers an applicant on the university's behalf). In human–machine communication the machine does not represent another person but is itself the conversation partner (for example, someone chats with a general-purpose chatbot for fun).
+2. Roles: editor, co-author, filter and summariser, actor. Degrees: correction, suggestion, generation, independent action. At the third degree the machine is already writing the content, while the recipient typically assumes a human text; if the machine origin comes to light, the more personal the genre, the greater the loss of trust.
+3. The replicant effect means that authors who are labelled as using a machine, or suspected of it, are trusted less. According to Jakesch and colleagues it occurs when the environment is mixed, that is, when some texts were written by people and others by machine; when all of them were written by machine, the effect did not appear.
+4. Because audiences take the label to mean full automation without human oversight, and so find even true, human-written content less credible. It is more accurate if the statement also explains the proportion and order of machine and human work.
+5. That of the tasks that are similarly hard to human eyes, some lie within the machine's capabilities and others lie outside them, and this cannot be seen from the outside. Beyond the frontier the machine gives worse results, but the text remains fluent and convincing, so the error can stay hidden (19 percentage points fewer correct solutions in the experiment by Dell'Acqua and colleagues).
+:::
+:::
+
+::: {.forras}
+- Hancock, Naaman and Levy [-@hancock2020aimc] is the conceptual foundation of the field; Guzman and Lewis [-@guzman2020hmc] is the research agenda of human–machine communication.
+- Nass and Moon [-@nass2000mindless] and Sundar [-@sundar2008main] are the classics on social responses to machines and on the machine heuristic.
+- Jakesch and colleagues [-@jakesch2019aimc; -@jakesch2023], Hohenstein and colleagues [-@hohenstein2023; -@hohenstein2020crumple], and Altay and Gilardi [-@altay2024labels] are the most important experiments on trust, responsibility and labelling.
+- Doshi and Hauser [-@doshi2024] and Dell'Acqua and colleagues [-@dellacqua2023jagged] are the two key studies on creativity and productivity.
+- The Reuters Institute's annual reports [@egan2026dnr; @simon2025genai] are the most reliable international sources on audiences' use of AI.
+:::
+
+::: {.labor}
+In [Exercise 1 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/01-kozvetitesi-lanc.html) you use the mediation chain analyser to map the path of a message of your own or of your choice, and mark where, in what role and how deeply a machine intervenes.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, planned for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/01-mi-kozvetitett-kommunikacio.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/01-mi-kozvetitett-kommunikacio.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/01.html) (20–30 questions at each start). All class materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

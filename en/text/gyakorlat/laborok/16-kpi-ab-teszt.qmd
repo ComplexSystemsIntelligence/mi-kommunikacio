@@ -1,0 +1,74 @@
+# A measurement system for a campaign: KPI pyramid and A/B test {#sec-l-kpi}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- design a five-level measurement system for a campaign (input, output, outtake, outcome, impact) with baselines and targets;
+- plan an A/B test: hypothesis, primary metric, sample size, random assignment, fixed duration;
+- evaluate a completed A/B test with a confidence interval;
+- prepare a checked report from the measurement results in which the calculation is done by code.
+:::
+
+**Background:** [Chapter 16](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html) of the handbook (measurement, impact and campaign optimisation). Its code-level counterparts are [Notebook 3](../muhely/03-riport-dashboard.qmd) and [Notebook 4](../muhely/04-ab-teszt-elorejelzes.qmd) of the workshop.
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** C – Sourdough House and B – Courtyard of Lights Festival · **Channel:** newsletter; ticket page\
+**Deliverable:** a KPI system, the evaluation of an A/B test and a fortnightly report\
+**Roles:** data and measurement lead · **Skill:** `kampanyriport`, `ketheti-riport`\
+**International example in the handbook:** [the letter experiment of the UK tax authority](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+According to the Barcelona Principles 3.0 [@amec2020barcelona], measurement starts from the goal and is directed at outcomes and impact, not only at outputs, and advertising value equivalency (AVE) is not a measure of the value of communication. In this exercise you build a measurement system for a real or fictional campaign.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/kpi-ab.html" title="KPI pyramid and A/B test evaluator" style="width:100%;height:1600px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/kpi-ab.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Goal.** Choose a campaign: the ticket sales campaign of the Courtyard of Lights Festival (case B), the launch of a new product of Sourdough House (case C), or an open day of the University of Pannonia (case A). Formulate the business or institutional goal of the campaign in one sentence.
+2. **KPI system.** Add at least one metric per level to the KPI pyramid, with a baseline, a target and a data source. The app tells you if a level is empty or if you have only output metrics.
+3. **Plan of an A/B test.** Plan an A/B test for one element of the campaign (newsletter subject line, advertisement image, call-to-action text). Write down the hypothesis and the primary metric, and use the sample size estimator to determine how many people are needed per group.
+4. **Evaluation.** Evaluate the built-in example (A: 440 opens out of 2,000, B: 520 opens out of 2,000), then a result of your own or a fictional one. Put it into two sentences for a manager who is not a statistician.
+5. **Report from a prompt.** On the basis of [page 3 of the workshop](../muhely/03-riport-dashboard.qmd), have a language model make a report from the campaign's exports, and check every number in it. The `kampanyriport` and `ketheti-riport` skills have the metrics calculated in code.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: outline of a KPI system"}
+Campaign: [description]. Goal: [goal]. Propose a five-level measurement system (input, output, outtake, outcome, impact), with one or two metrics per level. For each metric, give the definition, the data source and the decision it supports. Do not suggest advertising value equivalency (AVE). If the metric at a level is difficult to measure, describe what approximation is possible.
+:::
+
+::: {.prompt title="Sample prompt: evaluating an A/B test with an explanation"}
+A/B test: version A [x_A] conversions out of [n_A], version B [x_B] conversions out of [n_B]. Calculate the difference, the 95% confidence interval and the p-value, show the formulas, and run it in code. Then describe the result in two sentences for a manager in such a way that the uncertainty is understandable too.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/16.html).
+:::
+
+## What to check
+
+- Is there a metric at every level, with a baseline, a target and a data source?
+- Does the plan of the A/B test fix the hypothesis, the primary metric and the sample size before the test?
+- Does the evaluation report the result with a confidence interval?
+- Has every number in the report made from a prompt been checked?
+
+::: {.onell}
+1. What is the difference between an output-level and an outcome-level metric?
+2. Why is advertising value equivalency (AVE) not recommended?
+3. Why does the duration of the test have to be fixed in advance?
+
+::: {.megoldas}
+1. An output metric measures what the organisation published or delivered (posts, reach, media appearances); an outcome metric measures the change that takes place in the audience (knowledge, attitude, intention, behaviour, such as an application or a ticket purchase).
+2. Because it measures the advertising price of the media appearance, not the effect of the communication; it ignores the content, the tone and the audience, and the Barcelona Principles expressly reject it.
+3. Because if we watch the result continuously and stop at the first significant moment, the rate of false alarms increases several times over (to nearly 20% instead of the 5% level, according to the simulation in Notebook 4 of the workshop).
+:::
+:::

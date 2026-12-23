@@ -1,0 +1,209 @@
+# AI maturity in the communication organisation {#sec-erettseg}
+
+![](../abrak/gen/terkep-05.svg){width=100%}
+
+::: {.tortenet title="When the source code ended up in the chat window"}
+In the spring of 2023, engineers in one of the largest divisions of South Korea's Samsung quickly discovered how much time ChatGPT could save them. One of them wanted help with repairing a faulty database and pasted confidential source code into the chat window. Another uploaded the material of an entire meeting so that the machine could turn it into minutes. Nobody meant any harm; they simply wanted to get their work done faster. But the data had now left the company and was sitting on the servers of an external provider.
+
+A few weeks later, in May 2023, Samsung sent out a memo banning generative AI services on company devices and networks, and warned of disciplinary action [@techcrunch2023samsung]. According to an internal survey, about two thirds of the employees themselves regarded the tools as a security risk. The ban, however, was meant to be temporary: the company had meanwhile begun to develop AI tools of its own, so that its people could use the technology in a safe environment.
+
+The Samsung story is not about irresponsible engineers. It is about an organisation that *was not prepared* for what its employees were already doing. The use of the tools had run ahead of the rules, the knowledge and the secure infrastructure. This is exactly the kind of imbalance that maturity models make visible before it causes trouble.
+:::
+
+![A community workshop in a village in Bangladesh. An organisation finds out where it stands when the people concerned think it through together and every voice counts. Photo: [Afifa Afrin](https://commons.wikimedia.org/wiki/File:Workshop_and_meeting_in_Bangladeshi_village_conducted_by_NGOs_03.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).](../fotok/05-muhely.jpg){#fig-foto-05-muhely width=100%}
+
+AI is not a switch that an organisation flips once, after which everything works differently. It is a path of development, and organisations stand at different points along it. In one communication team, a few people experiment with their own accounts and no rules. In another there are shared tools, a shared knowledge base and a fixed approval procedure. In a third, AI is already built into every step of measurement, planning and production. The same project succeeds in one place and fails in another because the organisation was not ready for it. This chapter introduces maturity models, which help you to assess where an organisation stands and in which direction it should move.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain the phenomenon of “shadow AI” and its risks, and give reasons why a ban is not the solution;
+- explain where maturity models come from, what they are for, and what their limits are;
+- compare three widely used AI maturity frameworks (Gartner, MITRE, OWASP AIMA);
+- assess the AI maturity of a communication organisation along the dimensions of strategy, organisation, people, data, technology, responsible use and results;
+- derive the next steps from the outcome of the assessment;
+- recognise why technology is not the most common bottleneck.
+:::
+
+We first look at the phenomenon that makes a maturity assessment urgent today: employees often start to use AI before the organisation is ready for it. You will then clarify what a maturity model measures and what it does not, because these models can easily turn into self-justifying score production. Next you will compare three widely used frameworks. Finally, you will get a set of assessment criteria tailored to communication organisations, which is also the basis of the self-assessment app in the Practical guide.
+
+## Shadow AI: when employees run ahead of the organisation {#sec-erettseg-arnyek}
+
+The Samsung case is not an exception but a symptom of the typical situation. According to a 2024 survey by Microsoft and LinkedIn covering 31 countries, three quarters of knowledge workers had already used AI at work, and 78% of AI users had brought their own tools to work, tools their employer had not provided [@microsoft2024wti]. Fewer than half of the users had received training from their employer, and many were reluctant to admit that they used AI even for their most important tasks. At the same time, a large share of leaders felt that their organisation had neither a plan nor a vision for introducing AI.
+
+::: {.fogalom title="Shadow AI"}
+**Shadow AI** is the totality of AI tools that employees use without the knowledge, approval or rules of the organisation. It is a new version of “shadow IT”, long familiar in information technology, and it became a mass phenomenon with free generative AI tools that anyone can open in a browser.
+:::
+
+Shadow AI carries three risks (Figure [-@fig-arnyek-mi]). The first is **data leakage**: confidential documents, personal data or information not yet made public end up with external providers. The second is **blurred quality and responsibility**: nobody knows which text was written by a machine, who checked it and who answers for it. The third is **wasted learning**: individual employees discover useful solutions, but the knowledge is never shared and the organisation does not develop.
+
+![How shadow AI arises. The use of tools grows quickly, while organisational capabilities (rules, knowledge, secure tools) follow more slowly; the gap between the two is the territory of shadow AI. A ban does not end the use, it only pushes it further into the shadows; the gap can be closed by letting the capabilities catch up.](../abrak/gen/arnyek-mi.svg){#fig-arnyek-mi width=95%}
+
+Bans rarely work for long: employees carry on from home or on their own phones, and the use merely becomes better hidden. Samsung, too, intended its ban to be temporary, until it could offer secure internal tools. The lasting solution is for the organisation to *catch up* with its employees: to provide secure tools, clear rules and training, and to turn the individual knowledge that already exists into shared knowledge. To do so, it must know where it stands. This is what maturity models are for.
+
+::: {.jogyakorlat title="A secure tool of its own for the whole university (University of Michigan)"}
+In the summer of 2023, on the recommendation of an internal expert committee, the University of Michigan decided to provide its own generative AI service to every student, teacher and member of staff by the start of the academic year [@educause2024umich]. Three services were launched in August: a general chat interface, a tool with which users could build an assistant from their own documents, and a development environment. Three considerations guided the decision: equitable access (the tools should not be reserved for those with a paid subscription), accessibility (the interface should work with a screen reader) and privacy (shared data should not end up in the training data of the models). The university did not ban the existing demand but *channelled* it, steering the use into a secure and regulated framework. The practice can be transferred to a communication organisation as well: employees who have a good, approved tool are less likely to turn to their own accounts.
+:::
+
+## What does a maturity model measure? {#sec-erettseg-mit}
+
+::: {.fogalom title="Maturity model"}
+A **maturity model** describes how developed an organisation's capabilities are, in levels that build on one another and in content dimensions. Its purpose is to let the organisation assess its current position, set the desired target state, and derive an order of development from the gaps between the two.
+:::
+
+Maturity models spread from software development. The Capability Maturity Model (CMM), developed at the Software Engineering Institute of Carnegie Mellon University, described in the early 1990s how a development organisation progresses in five levels from chaotic operation based on individual heroics to measured and continuously improved processes [@paulk1993cmm]. The CMMI family of models later grew out of it, and today there is a maturity model for almost every organisational capability. What they have in common is that they distinguish **levels** (from rudimentary to optimised) and **dimensions** (strategy, organisation, data, technology and so on). They also share a weakness, one the literature has long warned about: it is often not clear enough what the levels are based on, and the models easily become an end in themselves [@roglinger2012]. An organisation starts producing documents for the sake of a higher score instead of building real capability. A maturity assessment is therefore useful when it **starts a conversation** in the organisation: what can we do, what can we not do, what is holding us back? A questionnaire filled in once a year is no substitute for this.
+
+::: {.hiba title="Maturity as a competition"}
+Maturity is not a competition, and there is no need to aim for the highest level in every dimension. A communication team of three does not need the same AI governance system as a large corporation. The authors of the MITRE model themselves stress that not every organisation has to reach the top level in every area [@mitre2023aimm]. The aim is for the organisation to be at a level that suits its own tasks, without the dimensions being badly out of balance. It is risky, for example, when the technology is advanced but the rules of responsible use are missing.
+:::
+
+## Three frameworks compared {#sec-erettseg-keretek}
+
+### The Gartner model {#sec-erettseg-gartner}
+
+The AI maturity model of the research and advisory firm Gartner uses a five-level scale. It runs from *awareness* through active experimentation, operational use and systemic application to the *transformational* level, and the assessment covers seven areas [@gartner2025aimm]. The model takes a leadership perspective: it asks how deeply AI is built into the organisation's strategy and value creation. Its advantage is a scale that is easy to communicate; its limitation is that the detailed assessment tool is available to subscribers only.
+
+### The MITRE model {#sec-erettseg-mitre}
+
+The AI maturity model of the research organisation MITRE and the associated organisational assessment tool are public and documented in detail [@mitre2023aimm]. The model rests on six pillars: ethical, equitable and responsible use; strategy and resources; organisation; technology enablers; data; and performance and application. The pillars break down into twenty dimensions in total, and the levels are described by a five-point scale from *initial* to *optimized*. Its strength is that it treats responsible use as a pillar in its own right, on an equal footing with the others, and that it recommends carrying out the assessment as a team effort involving several roles.
+
+### OWASP AIMA {#sec-erettseg-owasp}
+
+Version 1.0 of the *AI Maturity Assessment* (AIMA) of the open security community OWASP was published in August 2025 [@owasp2025aima]. It builds on OWASP's earlier maturity model for software security and divides the full life cycle of AI into eight assessment domains. These include responsible AI, governance, data management and privacy, together with the life-cycle domains of design, implementation, verification and operations. The model approaches the subject from the angle of security, reliability and compliance, so it is intended primarily for organisations that develop or operate AI systems. For a communication team, the domains of responsible AI, governance and privacy are directly useful.
+
+::: {.kitekintes title="A clarification of the course syllabus"}
+The planning documents of this course speak of the five domains of OWASP AIMA. Version 1.0, however, defines eight assessment domains [@owasp2025aima]. With rapidly changing frameworks, always work from the current official version.
+:::
+
+| Aspect | Gartner | MITRE | OWASP AIMA |
+|:--|:--|:--|:--|
+| Perspective | Leadership, value creation | Organisational, comprehensive | Security, compliance |
+| Structure | 5 levels, 7 areas | 5 levels, 6 pillars, 20 dimensions | 8 domains, with levels |
+| Responsible use | One area among several | A pillar in its own right | A domain in its own right (responsible AI) |
+| Availability | Partly by subscription | Public | Open |
+| For a communication team | For dialogue with leadership | For a comprehensive self-assessment | For the details of responsible use and privacy |
+
+: Three AI maturity frameworks compared {#tbl-erettseg-keretek}
+
+## Assessment in a communication organisation {#sec-erettseg-felmeres}
+
+None of the three frameworks was made for communication organisations. The self-assessment app in the Practical guide therefore uses a simplified set of criteria, which builds on the pillars of the MITRE model but is adapted to the specifics of communication work (Figure [-@fig-erettseg]). It examines seven dimensions, each on a five-point scale.
+
+![An AI maturity profile in seven dimensions, using the example of a fictional communication team. The imbalance of the profile says more than the average level: here the use of tools is ahead of the rules of responsible use and of measurement.](../abrak/gen/erettseg-profil.svg){#fig-erettseg width=82%}
+
+1. **Strategy and purpose:** is there a stated idea of what the team uses AI for, and is it linked to the communication strategy?
+2. **Organisation and responsibility:** who decides on tools, who answers for content made with AI, is there an approval procedure?
+3. **People and knowledge:** how well do team members understand the tools and their limits, is there training and knowledge sharing?
+4. **Data and knowledge base:** are the shared background materials (brand voice, personas, fact sheets) available in a form that machines can use as well?
+5. **Tools and technology:** are there shared tools approved by the organisation, or does everyone use their own account?
+6. **Responsible use:** are there rules on data protection, labelling, copyright and checking?
+7. **Measurement and learning:** does the team measure what the use of AI brings (time, quality, results), and does it learn from it?
+
+| Level | Name | Typical of a communication team |
+|:--:|:--|:--|
+| 1 | Initial | Individual, occasional experiments with private accounts and no rules. |
+| 2 | Exploring | A few tools used together, first shared prompts, informal rules. |
+| 3 | Defined | Approved tools, written rules, shared knowledge base, fixed approval procedure. |
+| 4 | Managed | Shared skills and workflows, regular measurement, named owners, training plan. |
+| 5 | Optimising | AI is a natural part of planning, production and measurement; continuous learning and renewal. |
+
+: The maturity levels, described for a communication team {#tbl-erettseg-szintek}
+
+Moving from one level to the next typically depends not on yet another tool but on a specific organisational step (Figure [-@fig-erettsegi-ut]). Shared experimentation takes a team from the first level to the second; written rules and approved tools to the third; measurement and named owners to the fourth; and an established routine of continuous learning to the fifth.
+
+![The maturity staircase: the move between levels is typically driven by organisational steps, not by new tools. Shadow AI is most typical of the first two levels.](../abrak/gen/erettsegi-ut.svg){#fig-erettsegi-ut width=100%}
+
+::: {.eset eset="A" title="A – The profile of the university newsroom"}
+The university newsroom carries out the assessment together, at an editorial meeting. The tools score highest (3): the team uses a shared, approved AI workspace. Data and the knowledge base (3) are also in good shape: the personas, the brand basics and the editorial principles are kept in shared storage where the AI tools can reach them. Measurement (2) and responsible use (2), on the other hand, lag behind: there are no written rules yet on labelling and checking, and nobody measures how much time the team saves. The next step is therefore not another tool but a short policy (labelling, checking, data protection) and a simple measurement log. The working routine of the newsroom is presented in the case study of the Practical guide.
+:::
+
+::: {.eset eset="C" title="C – The bakery and maturity"}
+Sourdough House depends on the communication work of a single person, the owner. Most of the maturity model makes no sense here: there is no need for an approval procedure or a training plan. Two dimensions, however, matter even in a small business. One is data and the knowledge base (the brand voice guide and the voice corpus, Chapter [-@sec-egyediseg]); the other is responsible use (protecting customers' data, labelling machine-made images). In these two the owner moves from level 2 to level 3, and leaves the rest alone.
+:::
+
+### From the assessment to the next step {#sec-erettseg-lepesek}
+
+The result of the assessment is a profile, not a number. Three questions help you to derive the next steps from it:
+
+1. **Where is the imbalance greatest?** If the use of tools is far ahead of responsible use or knowledge, that is where risk arises.
+2. **Which dimension stands most in the way of our communication goals?** This is best decided on the basis of the most important questions of the information needs map (Chapter [-@sec-informacioigeny]).
+3. **What is the smallest step that makes a noticeable difference?** A shared collection of prompts, a one-page policy or a monthly knowledge-sharing session is often worth more than a big project.
+
+The literature and practical experience agree that technology is rarely the bottleneck in introducing AI. Much more often the obstacles are organisational culture, lack of knowledge, disorderly data and unclear responsibilities [@davenport2022allin; @mitre2023aimm]. For a head of communications, it follows that introducing AI is primarily a task of change management and communication, not an IT project.
+
+::: {.prompt title="Sample prompt: preparing a maturity discussion"}
+I am preparing the AI maturity assessment of a communication team of {{team size}} people, using the attached seven dimensions and five-point scale.
+
+1. For each dimension, write two open questions that we can ask at the team meeting to bring out the reality behind the score.
+2. For each dimension, give one example of the evidence (document, practice, data) that would support level 3.
+3. Do not suggest tools or products; the aim of the assessment is to understand the situation.
+:::
+
+::: {.elv title="Principle in practice: belonging – the internal audience is an audience too"}
+Introducing AI is a communication task inside the organisation as well, and the same principles apply to it as to external campaigns. In his book *This Is Strategy*, Godin pays particular attention to the fact that a strategy cannot be forced on people: it works when they join it of their own accord, because they see what they gain from it and with whom it lets them belong [@godin2024strategy]. Shadow AI shows precisely that the employees have already joined, only without the organisation. A good maturity assessment is therefore an invitation rather than an inspection: it shows who is already working skilfully with the tools and gives them room to show the others. The feeling that “people like us do things like this” comes across more strongly from an internal collection of good practices than from any policy [@godin2018marketing].
+:::
+
+::: {.dilemma title="Dilemma: a policy or a volunteer circle? (B – Courtyard of Lights)"}
+It turns out that some of the volunteers on the Courtyard of Lights crew use language models from their own accounts, and that they have even pasted parts of the performers' contracts into them. The director wants a binding policy at once: only the approved tool, only for approved tasks. The head of communications would rather start a volunteer “AI circle”, in which the most skilful volunteers demonstrate good practices and the group writes the rules together.
+
+The policy is quick and clear, but it easily breeds resistance or hidden use. The volunteer circle is slower, and until it delivers, the risk remains.
+
+What would you do first, and what later? Which data security step cannot be left to joint deliberation? How would you measure, six months from now, which path has proved right?
+:::
+
+::: {.osszefoglalo}
+**The method of maturity assessment in one sentence:** draw up the team's profile in the seven dimensions together and on the basis of evidence, look for the imbalance, and choose the smallest step that will be felt.
+
+1. **Choosing a framework:** depending on the purpose (dialogue with leadership, comprehensive self-assessment, details of responsible use).
+2. **Joint assessment:** involving several roles, based on evidence, not on individual scoring.
+3. **Profile:** seven dimensions, a five-point scale; what matters is the imbalance.
+4. **Next step:** tied to the communication goals, with the smallest noticeable change.
+5. **Repetition:** every few months, to track the change.
+:::
+
+::: {.vita}
+1. Can the AI maturity of a communication team be measured at all, or does an assessment inevitably reward what is visible and documentable?
+2. Was Samsung's ban the right decision? What would an organisation at a higher level of maturity have done differently?
+3. If employees conceal their use of AI, which leadership and communication tools can bring it into the open?
+4. Can an organisation be “too mature”, that is, rely too heavily on AI in its communication?
+5. If employees use AI with their own accounts and without rules, and achieve good results, why should this be regulated?
+:::
+
+::: {.kutatas}
+1. What AI maturity profiles do the communication teams of Hungarian universities and public institutions have, and which dimensions go together with successful adoption? *(Questionnaire survey and interviews along the seven dimensions.)*
+2. To what extent do team members' individual maturity ratings agree, and what explains the differences? *(Study of inter-rater agreement.)*
+3. How far can AI maturity models designed for large companies be applied to small organisations and micro-enterprises? *(Comparative case studies.)*
+:::
+
+::: {.onell}
+1. What is a maturity model good for, and what is it not good for?
+2. Name the six pillars of the MITRE AI maturity model.
+3. How many assessment domains does OWASP AIMA 1.0 define, and from what angle does it approach the subject?
+4. Why does the imbalance of the profile say more than the average level?
+5. What is shadow AI, and which three risks does it carry?
+6. What were the three guiding considerations behind the University of Michigan's own AI service?
+
+::: {.megoldas}
+1. It is good for assessing the organisation's position, starting a conversation and working out an order of development; it is not good for collecting scores for their own sake or for competition between organisations.
+2. Ethical, equitable and responsible use; strategy and resources; organisation; technology enablers; data; performance and application.
+3. Eight; from the angle of security, reliability and compliance.
+4. Because risk arises where some dimensions (for example tools) are far ahead of others (for example responsible use or knowledge).
+5. The totality of AI tools that employees use without the knowledge, approval or rules of the organisation; its risks are data leakage, blurred quality and responsibility, and wasted organisational learning.
+6. Equitable access, accessibility and privacy.
+:::
+:::
+
+::: {.forras}
+- The MITRE model and assessment tool [@mitre2023aimm] are public, and are a good starting point for the self-assessment of communication teams as well.
+- OWASP AIMA [@owasp2025aima] offers criteria for the details of responsible and secure AI use.
+- The Microsoft and LinkedIn survey [@microsoft2024wti] shows how widespread shadow AI is, and the University of Michigan case study [@educause2024umich] presents a good practice for channelling it; Paulk and colleagues [-@paulk1993cmm] describe the ancestor of maturity models, while Röglinger and colleagues [-@roglinger2012] offer a critique of them.
+- The NIST AI Risk Management Framework [@nist2023airmf] is a comprehensive and internationally accepted framework for managing risk.
+:::
+
+::: {.labor}
+In [Exercise 5 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/05-mi-erettseg.html) you draw up the profile of an organisation with the maturity self-assessment app, and formulate the next steps with the help of the `mi-erettseg-diagnozis` skill.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/05-mi-erettseg.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/05.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

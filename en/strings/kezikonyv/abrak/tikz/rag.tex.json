@@ -1,0 +1,9 @@
+{
+ "kérdés}\\\\„Meddig lehet\\\\jelentkezni": "question}\\\\“What is the\\\\deadline to apply",
+ "visszakeresés}\\\\releváns részletek\\\\a tudásbázisból": "retrieval}\\\\relevant passages from\\\\the knowledge base",
+ "tudásbázis}\\\\felvételi tájékoztató,\\\\szabályzatok, GYIK": "knowledge base}\\\\admissions guide,\\\\regulations, FAQ",
+ "nyelvi modell\\\\a részletekből\\\\fogalmaz": "language model\\\\words it from\\\\the passages",
+ "válasz forrással}\\\\„… a tájékoztató\\\\3. pontja szerint": "answer with source}\\\\“… under point 3\\\\of the guide",
+ "nincs forrás}\\\\nem találgat:\\\\emberhez irányít": "no source}\\\\no guessing:\\\\refers to a human",
+ "a chatbot minősége\\\\a tudásbázis minőségén múlik": "chatbot quality depends on\\\\knowledge base quality"
+}

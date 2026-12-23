@@ -1,0 +1,285 @@
+# Chapter 2 – Homogenised voice, preserved distinctiveness
+@ sec-egyediseg-miert
+E: What does a large language model essentially learn?
++ Which word or word fragment is most likely to come next in a given context.
+- A verified database of facts about the world.
+- The personal style of individual authors.
+- The rules of grammar as an explicit list of rules.
+= Generation selects from this probability distribution, and this produces the pull towards the average.
+
+T: Which are the mechanisms described in the handbook by which a language model homogenises?
++ the pull towards the average
++ the reinforcement of the dominant pattern
++ the self-reinforcing loop
+- the prohibition of random word choice
+= Together the three mechanisms narrow linguistic, cultural and stylistic diversity.
+
+E: What did Shumailov and colleagues call model collapse?
++ When models are trained indiscriminately on their own earlier outputs, the rare elements of the original distribution gradually disappear.
+- When a model serves too many users and the service goes down.
+- When a model suddenly forgets its training data.
+- When two models talking to each other create a meaningless language.
+= Machine texts get back onto the internet and into the training data of the next models: this is the self-reinforcing loop.
+
+E: What does the reinforcement of the dominant pattern mean?
++ Languages, cultures and styles that predominate in the training data will be over-represented in the output as well.
+- The most popular model drives the others out of the market.
+- The model answers the most frequent questions faster.
+- The model always answers in the user's mother tongue.
+= Chiefly English-language, Western patterns come to predominate.
+
+P: Match each level of homogenisation with its characteristic.
+~ individual level :: one author's texts become more alike
+~ collective level :: the texts of many authors move closer to one another
+~ cultural level :: distinctive local details fade
+= The handbook understands homogenisation at several levels.
+
+I+: According to the handbook, homogenisation may affect not only style but also the diversity of topics, structures and opinions.
+= The concept covers a decline in stylistic, thematic and opinion diversity alike.
+
+I-: Model collapse means that the model forgets the frequent elements and amplifies the rare ones.
+= Quite the opposite: the rare, unusual elements of the distribution, its “tails”, disappear.
+
+@ sec-egyediseg-bizonyitekok
+E: What did Doshi and Hauser's experiment find about stories written with machine ideas?
++ Evaluators judged them more creative and better written, but they were also more similar to one another than those written by people alone.
+- Evaluators judged them worse in every respect.
+- There was no difference between stories written with and without machine help.
+- Machine ideas improved only the work of the most creative writers.
+= The effect was especially strong for the less creative writers.
+
+E: Why do Doshi and Hauser call the result a social dilemma?
++ Because individual writers are better off with the machine, while the community as a whole produces a narrower range of novelty.
+- Because the writers could not agree on a common story.
+- Because the use of the machine sparked an ethical debate among the participants.
+- Because social media algorithms penalised machine texts.
+= The sum of individually rational decisions leads to a collectively unfavourable outcome.
+
+E: What did Agarwal, Naaman and Vashistha's cross-cultural experiment show?
++ A writing assistant trained on Western data brought the texts of the two groups closer together, chiefly at the expense of the Indian style of writing.
+- The Indian participants gained more in efficiency than the Americans.
+- The assistant amplified culturally distinctive details.
+- The texts of the two groups moved further apart under the machine's influence.
+= The Indian participants gained less in efficiency because they more often had to correct suggestions that did not fit.
+
+I+: In the experiment by Agarwal and colleagues the time savings were unequal too: the Indian participants gained less because they more often had to correct the suggestions.
+= Correcting culturally ill-fitting suggestions took time.
+
+E: What lesson does the research by Agarwal and colleagues hold for a Hungarian organisation?
++ Hungarian language and culture make up a small share of the training data, so machine text easily ends up sounding like a literal translation and bland.
+- Language models cannot be used for Hungarian texts at all.
+- Machine texts in Hungarian are always better than those in English.
+- Cultural homogenisation affects only Asian languages.
+= English sentence structures and foreign phrases sound alien to the Hungarian reader.
+
+E: What did the study by Kobak and colleagues of more than fifteen million biomedical abstracts show?
++ After language models spread, the frequency of certain style words (for example delve, showcasing, underscore) rose suddenly, more strongly than under any earlier influence.
+- The length of scientific abstracts was halved.
+- The use of language models reduced the number of technical terms.
+- The pandemic caused a greater change in word use than language models did.
+= Not even the pandemic had previously caused such a strong shift in word use.
+
+S: According to the estimate by Kobak and colleagues, at least what per cent of the biomedical abstracts of 2024 were produced with the help of a language model?
+> 13.5 ± 0.5 %
+= The estimate was based on style words that had become excessively frequent.
+
+T: According to the handbook, which of these are characteristic traces of machine-written text in Hungarian?
++ overblown, ceremonious openings and endings
++ constant lists of three
++ literal translations from English
++ meaningless filler words, such as “crucial” or “holistic”
+- spelling mistakes and typos
+= The traces are not proof, but when they pile up, the text sounds machine-like.
+
+I-: The characteristic traces of machine text prove that a text was written by a machine.
+= A person can write like this too; the traces are only signals, not proof.
+
+E: Why should an organisational decision not be based on an “AI detector”?
++ Because such tools are unreliable: they often flag human text as machine-written, especially that of non-native writers, and are easy to get round.
+- Because the use of detectors is banned in every country.
+- Because detectors work only on English texts and are flawless on Hungarian ones.
+- Because detectors are too expensive.
+= The assessment of a colleague or student should never rest on a detector.
+
+E: What was the lesson of the “artisan passion” case at Sourdough House?
++ The flawless machine posts became bland: the head baker's own words and the local details disappeared from them.
+- The machine posts considerably increased the number of likes.
+- Regular customers did not notice the change.
+- The bakery had to give up using social media.
+= According to one regular customer, the posts had come to sound “like any other bakery's”.
+
+I+: According to the handbook, an opinionated writing-assistant model can also shift authors' viewpoints, so homogenisation is not merely a matter of style.
+= The experiment by Jakesch and colleagues showed this.
+
+@ sec-egyediseg-megorzes
+E: What is brand voice?
++ The constant, recognisable personality of an organisation's communication: its vocabulary, sentence length, directness, humour and way of addressing people.
+- The organisation's logo and colours.
+- The organisation's official slogan.
+- A collection of audio recordings of the leader.
+= The tone of voice is its version adapted to the situation.
+
+E: What is the difference between brand voice and tone?
++ The brand voice is constant; the tone is its version adapted to the situation.
+- The brand voice is written, the tone only spoken.
+- The tone belongs to the organisation, the brand voice to the leader.
+- There is no difference; the two terms are synonyms.
+= The same voice speaks in a different tone in a festive announcement and in a crisis.
+
+E: What is a good brand voice guide like according to the handbook?
++ A collection of concrete, checkable rules with examples, not a list of adjectives.
+- A long list of positive adjectives (“friendly, innovative, reliable”).
+- A description of the leader's personal style.
+- A page of slogan variants.
+= Voice traits with what they do not mean; vocabulary and avoid list; sentence rules; example pairs; tone scale.
+
+T: What belongs in a good brand voice guide?
++ three to five voice traits, each with what it does not mean
++ the organisation's own words and the expressions to avoid
++ rules on sentences and paragraphs, for example on how to address the reader
++ good and bad examples in pairs
+- the complete text corpus of competitors
+= These give the machine concrete guidance too.
+
+E: What is the voice corpus?
++ A curated collection of the organisation's best and most characteristic texts written by people, by channel and genre.
+- All the press articles published about the organisation.
+- Texts written about the organisation by a language model.
+- An archive of comments on the social media page.
+= The guide provides rules, the corpus samples; ten to thirty short texts for each channel.
+
+E: Why should machine texts not be put into the voice corpus?
++ Because the organisation would be teaching the machine on its own machine texts, and the voice would gradually shift towards the machine average.
+- Because machine texts are protected by copyright.
+- Because machine texts are too long.
+- Because the corpus may contain only printed texts.
+= This is a self-reinforcing loop similar to model collapse.
+
+E: What is the first step of the voice-preserving workflow?
++ Before involving the machine, the author puts down the core message and gathers their own material (facts, quotations, local details).
+- The machine produces the whole text, which the author approves.
+- The text is translated into English and back.
+- The editor chooses the cheapest model.
+= First the human, then the machine, finally editing for voice.
+
+E: What is the voice log for?
++ The editor notes recurring deviations, and these are added to the brand voice guide.
+- It records the speeches of the organisation's leader.
+- It collects social media reach data.
+- It deletes the list of words used by the machine.
+= Feedback makes the process one that learns.
+
+I+: Among the tools for preserving voice, the handbook also mentions deliberate deviation: now and then we choose a form that the machine would not choose of its own accord.
+= This keeps the communication from dissolving into the machine average.
+
+E: According to the handbook, how does a university deal with having to speak differently to different audiences?
++ It records common basic traits and provides a tone scale by target group and channel.
+- It allows each faculty a completely independent voice with no common elements.
+- It prescribes a single tone that is identical on every channel.
+- It leaves the voice to the language model.
+= An institution has more than one voice, but the common foundation makes it recognisable.
+
+I-: In the Sourdough House brand voice guide, the expression “with artisan passion” was included among the words that must be used.
+= On the contrary, it went to the top of the avoid list because it is a bland, machine-like phrase.
+
+E: What is the method of preserving voice in one sentence according to the handbook?
++ First put down what is yours (core message, facts, voice), then give the machine samples, and finally check the voice and learn from the deviations.
+- Always write without a machine.
+- Always use the latest model.
+- Check machine text only for spelling.
+= The five elements of the method: guide, corpus, human–machine–human workflow, voice log, deliberate deviation.
+
+@ sec-egyediseg-miert
+E: According to the handbook, why does fine-tuning also increase homogenisation?
++ Because it rewards helpful, rounded, polite answers, and this style recurs in every output.
+- Because during fine-tuning the model forgets English.
+- Because fine-tuning produces a unique model for every user.
+- Because fine-tuning makes the answers random.
+= The advantage of the probable continuation and the rewarded style pull together towards the average.
+
+@ sec-egyediseg-bizonyitekok
+I+: In Doshi and Hauser's experiment the effect of machine ideas was especially strong for the less creative writers.
+= On the individual side this is a levelling effect, but on the collective side diversity narrows.
+
+E: What should a communication organisation do in the light of the social dilemma?
++ In the short term it can enjoy the machine's advantages, but it must deliberately protect its own voice and unusual solutions.
+- It must give up using language models altogether.
+- It must write all its texts with the same model for the sake of consistency.
+- It must copy its competitors' texts.
+= If everyone writes with the same machine, the communication of organisations blurs together.
+
+@ sec-egyediseg-megorzes
+I+: According to the handbook, the brand voice must be put in writing, because the machine does not know what lives only in the heads of the staff.
+= The guide and the corpus make the voice usable by the machine too.
+
+E: Which is one of the voice traits in the Sourdough House brand voice guide?
++ “the baker is speaking, not marketing”
+- “always ceremonious and official”
+- “at least five exclamation marks in every post”
+- “prefer English expressions”
+= The four voice traits: the baker is speaking; concrete, not full of adjectives; local, not generic; sometimes self-mocking, never superior.
+
+@ sec-egyediseg-finomhangolas
+E: What did the study by Kirk and colleagues show about reinforcement learning from human feedback (RLHF)?
++ It significantly reduces the diversity of the model's outputs.
+- It increases the diversity of the model's outputs.
+- It has no effect on the style of the output.
+- It affects only the speed of the model.
+= Fine-tuning makes the model more helpful, but it increasingly gives the same kind of answer to similar questions.
+
+E: What was the lesson of the *delve* affair?
++ The machine style may reflect the way a particular community writes, and the suspicion of sounding machine-like can hit that community too.
+- The word *delve* is used only by machines.
+- Language models always speak at the statistical average of the language.
+- Native speakers of English write most machine texts.
+= According to Hern's hypothesis, the raters' way of writing may have been built into the model; *delve* thus became a “telltale sign” of machine text.
+
+@ sec-egyediseg-padmakumar
+E: In which condition of Padmakumar and He's experiment did the essays become more alike?
++ In essays written with the fine-tuned model (InstructGPT).
+- In essays written with the base model (GPT-3).
+- In essays written without machine help.
+- Equally in all three conditions.
+= Essays written with the base model did not differ appreciably from human essays; homogenisation depends on the type of model.
+
+@ sec-egyediseg-nyomok
+E: What did Liang and colleagues find about AI detectors?
++ They wrongly classified more than half of the essays by non-native writers as machine-written.
+- They recognise machine text flawlessly.
+- They get only native speakers' texts wrong.
+- They cannot be got round by rephrasing.
+= The detector penalises predictable text with a narrower vocabulary, so organisational decisions must not be based on it.
+
+I-: The result of the 2024 analysis of LinkedIn posts is completely reliable because it was produced with an accurate measuring instrument.
+= The analysis was carried out with a detector, so it should be treated with caution; the direction of the trend, however, matches the results measured on the scientific corpus.
+
+@ sec-egyediseg-elmelet
+E: According to Romaniuk, what are the two conditions of a distinctive brand asset?
++ Uniqueness (it is tied only to this brand) and fame (many people associate it with the brand).
+- It is cheap and easy to copy.
+- It can be produced by machine and replaced quickly.
+- It is official and neutral.
+= An organisation's voice can be such an asset too; the average machine voice is by definition not unique.
+
+E: Which dimension of Aaker's brand personality model is strong in a bakery that writes in the head baker's own words, with self-mockery?
++ sincerity
+- sophistication
+- ruggedness
+- excitement
+= A personal, concrete, self-mocking voice strengthens the dimension of sincerity.
+
+@ sec-egyediseg-meres
+E: Which indicator shows that an organisation's voice is blurring into the market average?
++ The average distance of its text embeddings from the texts of similar organisations is falling.
+- The share of its own vocabulary is rising.
+- The number of expressions from the avoid list is falling.
+- The variation in sentence length is rising.
+= Point clouds moving closer together in the embedding space are a sign of homogenisation.
+
+@ sec-egyediseg-megorzes
+E: What is the central distinction in Mailchimp's public style guide?
++ The voice is always the same; the tone changes with the situation.
+- Voice and tone mean the same thing.
+- The tone is constant and the voice changes.
+- Humour is always more important than clarity.
+= The voice is described by four concrete traits, and humour must never come at the expense of clarity.

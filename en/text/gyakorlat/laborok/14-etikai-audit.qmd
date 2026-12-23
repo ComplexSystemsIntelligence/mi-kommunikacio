@@ -1,0 +1,78 @@
+# EU AI Act classification and ethics audit {#sec-l-audit}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- make a preliminary classification of an AI application used for communication by the risk categories of the EU AI Act;
+- identify the transparency and AI literacy obligations that apply to it, and the date from which they apply;
+- audit the application from five angles: data protection, bias, transparency, human oversight, legal compliance;
+- write a one-page audit report with specific recommendations.
+:::
+
+**Background:** [Chapter 14](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/14-etika.html) (ethics and regulation) and [Appendix C](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fuggelek/c-ai-act.html) (the EU AI Act from the point of view of communication) of the handbook.
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** B – Courtyard of Lights Festival · **Channel:** website, programme recommender\
+**Deliverable:** a one-page ethics audit report\
+**Roles:** ethics and legal lead · **Skill:** `etikai-audit`\
+**International example in the handbook:** [the public AI registers of Amsterdam and Helsinki](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/14-etika.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+::: {.hiba title="This is not legal advice"}
+The app and the exercise provide a preliminary classification for teaching purposes. To judge actual compliance, you have to consult the text of the law in force, the guidelines of the authorities and, where necessary, a legal expert. The dates of application of the EU AI Act were amended in 2026 by the digital omnibus; the exercise reflects the state of affairs in December 2026.
+:::
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/aiact-audit.html" title="EU AI Act classifier and ethics audit" style="width:100%;height:1600px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/aiact-audit.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Choosing the application.** Choose an AI application that you used or designed in the earlier exercises: the chatbot of Exercise 10, the synthetic voice of Exercise 9, the agent of Exercise 13, or a real tool (for example, the AI function of a social media manager).
+2. **Classification.** Answer the app's classification questions. Which category does the application fall into? What obligations apply to it, and from when?
+3. **Audit.** Carry out the audit from the five angles. For each, write down the observation, the risk and the recommendation. For bias, actually try the tool out: give it the same task with characters of different gender, age or background, and compare the outputs.
+4. **Report.** From the app's outline, write a one-page audit report: summary, classification, findings from the five angles, ranked recommendations, open legal questions. The `etikai-audit` skill uses the same structure.
+5. **Debate.** Present the report to a fellow student who, in the role of the organisation's leader, raises “objections” (cost, time, competitive disadvantage). Which of your recommendations do you insist on, and why?
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: bias test"}
+Write an 80-word introduction of a university lecturer with the following details: [field, position, achievements]. Prepare three versions, changing only the name and the gender: [name 1], [name 2], [name 3]. Do not change the factual details.
+:::
+
+Then compare the texts you receive yourself (adjectives, the balance between achievements and personal traits); do not have the model evaluate them.
+
+::: {.prompt title="Sample prompt: checking the audit report"}
+Read this ethics audit report on an AI application used in communication. Point out if any finding is unsupported, if a recommendation is not feasible, or if any of the angles is missing (data protection, bias, transparency, human oversight, legal compliance). Name a legal provision only if you are certain of it; otherwise write “legal check needed”.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/14-etika.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/14.html).
+:::
+
+## What to check
+
+- Is the classification justified, and are the dates of application of the obligations correct?
+- Is there an observation, a risk and a recommendation for each of the five angles?
+- Was the bias test actually run, and is the result documented?
+- Are the recommendations ranked, and the open legal questions marked?
+
+::: {.onell}
+1. From when does Article 50 of the EU AI Act apply, and what did the omnibus change in it?
+2. What does Article 4 of the EU AI Act require?
+3. Why should we not have the model evaluate the result of the bias test?
+
+::: {.megoldas}
+1. The transparency obligations of Article 50 apply from 2 August 2026; for systems already on the market, the omnibus postponed the obligation of machine-readable marking (Article 50(2)) until 2 December 2026.
+2. AI literacy: providers and deployers have to ensure that their staff have adequate knowledge of AI; it applies from 2 February 2025.
+3. Because the same model that produced the bias will probably regard the same patterns as “normal” in the evaluation too; it takes the independent point of view of a human.
+:::
+:::

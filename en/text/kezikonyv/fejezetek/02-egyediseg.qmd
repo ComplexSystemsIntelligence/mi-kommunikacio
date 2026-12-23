@@ -1,0 +1,276 @@
+# Homogenised voice, preserved distinctiveness {#sec-egyediseg}
+
+![](../abrak/gen/terkep-02.svg){width=100%}
+
+::: {.tortenet title="A word that fell under suspicion"}
+In the spring of 2024 Paul Graham, the Silicon Valley investor and essayist, remarked on social media that when he sees the verb *delve* in an unsolicited pitch, he knows that ChatGPT wrote the email. The remark quickly made its way round the internet and took an unexpected turn. Many Nigerian users pointed out that where they live, *delve* is simply part of polished business English: that is how they learned it at school, and that is how they write a formal letter. They are not imitating the machine. It may well have happened the other way round.
+
+Alex Hern, technology journalist at the *Guardian*, then put forward a remarkable explanation [@hern2024delve]. In one step of the fine-tuning of large language models, people rate and rank the model's answers, and the companies that develop the models often outsource this work to countries where many people speak good English but wages are low, such as Nigeria and Kenya. If the raters rewarded answers close to their own way of writing, the model may have learned their polished turns of phrase. In that case the machine did not speak in some “average” of the language, but in the style of a particular community, which it then put in front of hundreds of millions of people. A few months later, readers trying to spot machine text found precisely this style suspicious, and with it the people for whom it was their natural voice.
+
+The *delve* affair contains every important element of this chapter. Language models make a characteristic, narrow style general. This style pulls everyone who writes with the machine closer to itself. And audiences quickly learn to recognise it, and lose their trust in it. The question, then, is how an organisation can keep its own voice while using a machine.
+:::
+
+If a university, a festival and a bakery write their social media posts with the same language model, the three texts can easily end up sounding the same. The same enthusiastic opening sentences, the same three-part lists, the same “discover” and “don't miss out”. An individual text may be better for it, but communication as a whole becomes greyer and, worst of all, brands lose what their audience recognises them by. This chapter examines what we know about the homogenising effect of machine writing, why it is dangerous for communication, and on what theory and methods an organisation can build in order to preserve its own voice.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain which technical mechanisms (probabilistic sampling, fine-tuning from human feedback, the self-reinforcing training loop) lead to the homogenisation of machine text;
+- present and critically assess the main experimental and corpus-based results on homogenisation;
+- distinguish the improvement in individual quality from the decline in collective diversity, and explain why the two together form a social dilemma;
+- recognise the characteristic linguistic traces of machine text, and justify why no organisational decision should be based on an AI detector;
+- create a brand voice guide and a voice corpus for an organisation, building on the theory of brand personality and distinctive brand assets;
+- design and measure a workflow in which the machine speeds things up but the organisation's voice remains.
+:::
+
+We proceed in four steps. First you will understand the mechanism, why a language model homogenises, because without this you would be defending yourself blindly. Then you go through the evidence: homogenisation of content, creativity, culture and opinion, and the linguistic traces of machine text. In the third step you get the theoretical background for the defence: what brand voice is, and why being distinguishable is an asset. We close with the practical method: the brand voice guide, the voice corpus, a voice-preserving workflow and the measurement of voice. At the end of the chapter, the dilemma of Sourdough House awaits: more posts, or a voice of its own?
+
+## Why does a language model homogenise? {#sec-egyediseg-miert}
+
+The homogenisation of machine text does not follow from a single cause. Three mechanisms are at work, each building on the last, and each narrows the range of possible texts at a different point (Figure [-@fig-egysegesedes-mechanizmus]).
+
+![The three mechanisms of homogenisation. From the wide distribution of human texts, the base model's probabilistic sampling pulls towards frequent continuations; fine-tuning with human feedback narrows the output further to a characteristic, “helpful” style; and if machine texts get back into the training data, the rare edges of the distribution gradually disappear. (Illustrative figure.)](../abrak/gen/egysegesedes-mechanizmus.svg){#fig-egysegesedes-mechanizmus width=100%}
+
+### First mechanism: the advantage of the probable continuation {#sec-egyediseg-mintavetel}
+
+In essence, a large language model learns which word or word fragment is most likely to follow in a given context (Chapter [-@sec-szovegiras]). When it generates text, it chooses from this probability distribution. The usual settings (a low “temperature”, sampling restricted to the most probable candidates) favour the more probable continuations and push back rare, surprising, individual turns of phrase. This is not a fault but a design decision: the probable continuation is generally meaningful, grammatical and easy to understand. For communication, however, it means that by default the machine writes what is *familiar*, not what is *remarkable*.
+
+### Second mechanism: the narrowing effect of fine-tuning {#sec-egyediseg-finomhangolas}
+
+After pre-training, the chat models in use today are fine-tuned with a procedure that learns from human feedback (*reinforcement learning from human feedback*, RLHF): people compare and rank the model's answers, and the model learns what kind of answer the raters like. This makes the model helpful, polite and safer. It also has a price. Examining the individual steps of fine-tuning, Kirk and colleagues showed that reinforcement learning from human feedback substantially reduces the diversity of outputs: the model gives more and more of the same kind of answer to similar questions [@kirk2024rlhf].
+
+Fine-tuning narrows, and it also *sets a direction*. The model learns the taste of the people who did the rating. This is how the characteristic tone that many call “AI style” comes about, slightly overeager, listing every consideration and often enthusiastic, and this is how the imprint of a particular community's vocabulary can end up in it, as the *delve* affair shows.
+
+### Third mechanism: the self-reinforcing loop {#sec-egyediseg-osszeomlas}
+
+Texts written by machines find their way back to the public internet and into the training data of the next models. Shumailov and colleagues showed that if models are trained indiscriminately on their own earlier outputs, the “tails” of the original distribution, that is, its rare and unusual elements, disappear from generation to generation, and the model ends up giving an ever narrower, more distorted picture of the world. They named this phenomenon **model collapse** [@shumailov2024]. The same loop can operate on a small scale in the communication profession: if an organisation uses its own machine texts as samples for the next machine texts, its voice moves closer to the machine average with each generation.
+
+::: {.fogalom title="Homogenisation"}
+**Homogenisation** is the process in which content produced with machine help becomes more alike than content that people produce on their own: the diversity of topics, arguments, structures, styles or opinions decreases. Its levels are the *individual* (one author's texts become more uniform), the *collective* (the texts of many authors move closer to one another) and the *cultural* (local ways of writing shift towards the dominant pattern).
+:::
+
+## Evidence {#sec-egyediseg-bizonyitekok}
+
+Homogenisation is no longer an assumption but a phenomenon demonstrated by several independent methods. The evidence falls into four groups (Table [-@tbl-egyediseg-bizonyitekok]).
+
+### Homogenisation of content: fine-tuning is the culprit {#sec-egyediseg-padmakumar}
+
+In a controlled experiment by Padmakumar and He, participants wrote argumentative essays in three situations: without machine help, with a base model (GPT-3) and with a model fine-tuned on human feedback (InstructGPT) [@padmakumar2024]. The essays written with the fine-tuned model resembled one another more, and had a less varied vocabulary and fewer unique ideas. Those written with the base model, however, did not differ substantially from those written by people alone. The difference arose mainly because the passages contributed by the fine-tuned model were more uniform.
+
+The result is important because it shows that homogenisation is not an inevitable companion of machine help; it depends on *which* model we use and *how*. According to the authors, the risk is that content shifts towards the peak of the distribution: towards good but colourless writing.
+
+### Creative homogenisation: a social dilemma {#sec-egyediseg-doshi}
+
+In an online experiment by Doshi and Hauser, participants wrote short stories, some of them with ideas from a language model [@doshi2024]. Independent evaluators judged the stories written with machine ideas to be more creative, better written and more enjoyable, especially those by less creative writers. At the same time, the stories produced with machine help also resembled one another more. The authors call this a **social dilemma**: individual writers are better off with the machine, but the community as a whole creates a narrower range of novelty (Figure [-@fig-egysegesedes]).
+
+![Schematic view of the tension between individual quality and collective diversity. The average quality of texts written with machine help rises, but their distribution becomes narrower: there are fewer weak texts, but also fewer unusual, individual ones. (Illustrative figure, not measured data.)](../abrak/gen/egysegesedes.svg){#fig-egysegesedes width=92%}
+
+For the communication profession this dilemma is very practical. In the short term, an individual communicator or organisation does well by writing its texts with a language model: it is faster and smoother, with fewer mistakes. If everyone does so, however, the texts blur into one another, and what is lost is precisely what captures attention: a distinguishable voice.
+
+### Cultural homogenisation {#sec-egyediseg-agarwal}
+
+In a cross-cultural experiment by Agarwal, Naaman and Vashistha, Indian and American participants wrote about culturally rooted topics (festivals, foods, public figures), some of them with a writing assistant trained on Western data [@agarwal2025]. The AI suggestions brought the texts of both groups closer together, but mainly at the expense of the Indian way of writing: Indian participants adopted Western stylistic features, and culturally distinctive details faded. The time savings were unequal too, because Indian participants more often had to correct suggestions that did not fit.
+
+For a Hungarian organisation, or any organisation that works in a smaller language, this research carries an additional lesson. The Hungarian language and culture make up a tiny proportion of the training data of the large models. Machine text in Hungarian therefore easily takes on the flavour of a literal translation: English sentence structures, foreign phrases and an enthusiasm that strikes the Hungarian reader as artificial. Local references, regional flavours, Hungarian humour and the community's own vocabulary, meanwhile, are lost. Here, preserving distinctiveness is also a matter of care for the language.
+
+::: {.eset eset="C" title="C – Sourdough House: the “artisan passion” trap"}
+For a month the owner of the bakery writes the posts with a language model. The texts are flawless and the number of likes does not change, but a regular customer remarks: “Your posts have been sounding like any other bakery's lately.” The owner compares the machine posts with the earlier ones. The old ones contained the head baker's own words (“the sourdough was lazy today, so there'll be bread in the afternoon”), local references (“at the market, third stall along”), and now and then a self-mocking remark. The new ones say “artisan passion”, “carefully selected ingredients” and “discover our world of flavours”. The texts have become better, but the voice has been lost.
+:::
+
+### Homogenisation of opinion {#sec-egyediseg-velemeny}
+
+In the previous chapter we saw that an opinionated co-writing model also shifts the position of the authors [@jakesch2023]. For an organisation that communicates, this means that homogenisation is not only a question of style. If all of an organisation's communication passes through the same model, the model's built-in emphases (what it considers important, what it leaves out, how it frames a question) can become the organisation's emphases, without anyone having decided so.
+
+| Level | Study | Design | Main result |
+|:---|:---|:---|:---|
+| Content | Padmakumar and He (2024) | argumentative essays in three situations | essays written with the fine-tuned model are more uniform, those written with the base model are not |
+| Creative | Doshi and Hauser (2024) | short stories with machine ideas | better one by one, more uniform together |
+| Cultural | Agarwal et al. (2025) | Indian and American writers | a shift towards the Western way of writing, mainly at the expense of Indian writers |
+| Opinion | Jakesch et al. (2023) | biased writing assistant | both the text and the opinion shift |
+| Linguistic traces | Kobak et al. (2025) | 15 million abstracts | characteristic style words suddenly become frequent |
+| Mechanism | Kirk et al. (2024) | analysis of the steps of fine-tuning | learning from human feedback reduces the diversity of the output |
+
+: Evidence for homogenisation by level {#tbl-egyediseg-bizonyitekok}
+
+### The traces of machine text {#sec-egyediseg-nyomok}
+
+Kobak and colleagues examined the vocabulary of more than fifteen million biomedical abstracts from between 2010 and 2024 [@kobak2025]. They showed that after language models became widespread, the frequency of certain style words rose suddenly, more strongly than under any earlier influence. *Delve* is one of these words, along with *showcasing* and *underscore*. Not even the pandemic had caused such a strong shift in word use. They estimate that at least 13.5% of the 2024 abstracts were produced with the involvement of a language model.
+
+On professional social media the phenomenon is even more conspicuous. In 2024 a company that develops an AI detection tool analysed almost nine thousand English-language LinkedIn posts of at least a hundred words, and found that by October 2024 more than half of the longer posts showed signs of machine involvement [@knibbs2024linkedin]. The figure should be treated with caution, because it was measured with a detector and, as we shall see below, detectors make mistakes. The direction of the trend, however, agrees with the results measured on the scientific corpus.
+
+Machine texts in Hungarian have characteristic traces too, and most of them will be familiar from other languages. They are not proof (a person may also write like this), but when they cluster, the text feels “machine-made”:
+
+- exaggerated, ceremonious openings and closings (“we invite you on an exciting journey”, “in conclusion, it can be said”);
+- constant three-part lists and parallel structures;
+- literal translations from English (the Hungarian equivalents of “this is a game-changing solution” and “we dig deep into the topic”);
+- filler words without meaning (“key”, “innovative”, “holistic”, “robust”);
+- a list of every consideration, without any weighting;
+- impersonal generalisation that avoids specific details.
+
+::: {.hiba title="Relying on AI detectors"}
+Checking whether a text is machine-made with an “AI detector” seems an obvious idea. Such tools, however, are unreliable. Liang and colleagues found that several widely used detectors classified more than half of the language exam essays by non-native writers of English as machine-made, while they recognised native speakers' essays almost without error; what is more, the detectors could be tricked by simple rephrasing [@liang2023detectors]. A detector penalises predictable text with a narrower vocabulary, in other words exactly those who write in a foreign language or more simply. Never base an organisational decision, such as the judgement of a colleague or a student, on a detector. To preserve distinctiveness you need a clear brand voice and good editorial work, not a detector.
+:::
+
+## Theoretical background: why is a distinguishable voice an asset? {#sec-egyediseg-elmelet}
+
+To defend ourselves we need to know what we are defending. Two theories from marketing and communication research provide a solid basis.
+
+### The brand as a personality {#sec-egyediseg-szemelyiseg}
+
+Jennifer Aaker's classic study showed that people attach human personality traits to brands as well, and that these traits fall into a few clearly separate dimensions: sincerity, excitement, competence, sophistication and ruggedness [@aaker1997]. Brand personality does not live in the logo or the colours; much of it lies in *how the brand speaks*. A bakery that addresses its customers in the head baker's words, with self-mockery, is strong in the dimension of sincerity. If the same bakery starts to talk about “artisan passion” and a “world of flavours”, its personality fades, because these phrases could belong to any brand.
+
+### Distinctive brand assets {#sec-egyediseg-megkulonboztetes}
+
+Jenni Romaniuk and the researchers of the Ehrenberg–Bass Institute draw attention to the decisive role that **distinctive brand assets** play in the growth of brands: the colours, shapes, sounds, characters and phrases by which the audience recognises the brand even without its name [@romaniuk2018]. An element is an asset if it is *unique* (linked to this brand only) and *famous* (many people associate it with the brand). An organisation's voice, a characteristic form of address, a recurring turn of phrase or its humour can be such an element.
+
+Homogenisation attacks precisely this asset. The average machine voice is by definition not unique: anyone who uses the same model gets the same phrases. If an organisation replaces its own phrases with average machine phrases, its communication becomes greyer and it also loses some of its recognisability. Preserving the brand voice is therefore not an aesthetic luxury but the protection of the brand's economic value (Figure [-@fig-markahang-retegek]).
+
+![The layers of brand voice. The constant voice traits give the organisation's communication its personality; on these rest its own vocabulary and avoid list, the rules on sentences and form, the tone adapted to the situation and, at the top, the text itself. The machine can help in the upper layers; the organisation has to define the lower ones.](../abrak/gen/markahang-retegek.svg){#fig-markahang-retegek width=100%}
+
+::: {.fogalom title="Brand voice"}
+**Brand voice** is the constant, recognisable personality of an organisation's communication: which words it uses and which it avoids, how long its sentences are, how informal or formal it is, when it uses humour, how it addresses its audience. **Tone** is the version of this adapted to the situation: the same voice takes a different tone in a festive announcement and in a crisis.
+:::
+
+## Preserving distinctiveness {#sec-egyediseg-megorzes}
+
+Homogenisation is not fate. An organisation can act to make sure that the machine strengthens its own voice and not that of the average. This takes four things: you have to know what the organisation's voice is; you have to pass it on to the machine; the workflow needs a point at which a person checks it; and you have to measure whether the voice survives.
+
+::: {.jogyakorlat title="Voice and tone in a public guide (Mailchimp)"}
+The email marketing company Mailchimp published its content style guide openly, under a free licence, and it became one of the most frequently cited models in the field [@mailchimp2023style]. The guide draws a sharp line between voice and tone: the voice is always the same, the tone changes with the situation. It describes the voice with four named traits (plainspoken, genuine, a “translator” that makes complex things understandable, and dry in its humour), and states for each what it does not mean. Humour, for example, must never come at the expense of clarity. Through examples, the guide shows how the same brand sounds after a successful campaign and in the case of a payment error. The strength of the approach is that the traits are concrete and can be checked, so both a new colleague and a language model know exactly what to follow.
+:::
+
+### Recording the brand voice {#sec-egyediseg-markahang}
+
+The brand voice has to be recorded in writing, because the machine does not know what lives only in colleagues' heads. A good brand voice guide is not a list of adjectives (“friendly, innovative, reliable”) but a collection of concrete rules that can be checked, with examples:
+
+1. **Three to five voice traits:** each with what it does *not* mean (“direct, but not overfamiliar”).
+2. **Vocabulary and avoid list:** the organisation's own words, which it uses, and the expressions to be avoided, such as the machine-like phrases listed above.
+3. **Rules on sentences and form:** average sentence length, form of address (in Hungarian, the informal or the formal “you”), punctuation, how numbers are written.
+4. **Example pairs:** the same message in the organisation's voice and in the average machine voice, side by side.
+5. **Tone scale:** announcement, call to action, reply to a complaint, crisis, with one sample for each.
+
+### The voice corpus {#sec-egyediseg-korpusz}
+
+The brand voice guide provides rules; the **voice corpus** provides samples. The voice corpus is a curated collection of the organisation's best and most characteristic texts written by people: ten to thirty short texts for each channel and genre. Language models learn better from examples than from rules. If we also attach two or three characteristic samples to the prompt (*few-shot* prompting, Chapter [-@sec-szovegiras]), the machine speaks much more in the organisation's voice. The corpus has to be updated regularly, and only texts written by people, or thoroughly reworked by people, may be selected for it. Otherwise the organisation “teaches” the machine on its own machine texts, and the same loop develops on a small scale as in model collapse.
+
+### A workflow that preserves the voice {#sec-egyediseg-folyamat}
+
+Figure [-@fig-hangorzes] shows a workflow in which the machine speeds things up but the essential decisions stay in human hands.
+
+![Voice-preserving workflow. The core message and your own material (facts, quotations, local details) are fixed before the machine is involved; the machine writes on the basis of the brand voice guide and the voice corpus; the editor notes deviations in the voice log, and the lessons are fed back into the guide.](../abrak/gen/hangorzes.svg){#fig-hangorzes width=100%}
+
+1. **The human first.** Before involving the machine, the author sets down the core message in one sentence and gathers their own material: facts, quotations, local details, personal observations. This is what the machine cannot invent, and this is what makes the text distinctive.
+2. **Then the machine.** The machine writes a draft from the core message, the author's own material, the brand voice guide and the samples in the voice corpus.
+3. **Editing for voice.** The editor checks the voice as well as the facts. They cross out the machine-like phrases, write the specifics back in, and ask: would one of our regular readers believe that we wrote this?
+4. **Voice log.** The editor notes which deviations they corrected. If a mistake recurs, it goes on the guide's avoid list.
+5. **Deliberate departure.** From time to time it is worth intentionally choosing a form that the machine would not suggest by itself: a short, one-sentence post, a report in a personal voice, a hand-drawn figure.
+
+A technical lesson also follows from the Padmakumar–He experiment: diversity can be increased on the machine's side as well. If we ask the model for several deliberately different versions at once (from different points of view, in different tones), or have it write in different “roles”, the outputs will be less uniform. The final choice and the rewriting, however, always belong to the editor.
+
+::: {.prompt title="Text that follows the brand voice"}
+Using the brand voice guide and the three sample texts below, write an Instagram post of no more than 80 words from the attached facts.
+
+- Use only the attached facts; if something is missing, write: [MISSING: …].
+- Avoid the expressions on the avoid list.
+- Follow the sentence length and form of address of the sample texts.
+- Produce three versions that are noticeably different from one another: one terse, one personal and one humorous.
+- At the end, on a separate line, list the sentences for which you are unsure whether they fit the voice.
+
+Brand voice guide: {{attached}} · Sample texts: {{attached}} · Facts: {{attached}}
+:::
+
+### Measuring the voice {#sec-egyediseg-meres}
+
+What cannot be measured is easily overlooked. The preservation of the voice can be tracked with simple indicators, for which the methods of Chapter [-@sec-szovegelemzes] provide the tools (Figure [-@fig-hangterkep]).
+
+- **Avoid-list density:** the number of expressions to be avoided per thousand words. If it rises, machine-like phrases are creeping back in.
+- **Share of own vocabulary:** the frequency of words characteristic of the organisation (local names, its own turns of phrase).
+- **Variation in sentence length:** sentences of equal length are typical of machine text; in human writing long and short sentences alternate.
+- **Similarity to competitors:** the average distance of the texts' embeddings from those of similar organisations. If the distance shrinks, the voice is merging into the market average.
+- **Reader recognition:** a simple blind test in which regular readers decide which text is the organisation's.
+
+![Voice map: the texts of the organisation and of four similar organisations in a two-dimensional embedding space, before and after the introduction of machine writing. If the organisation's cloud of points drifts towards the market average, the voice is becoming homogenised. (Illustrative figure.)](../abrak/gen/hangterkep.svg){#fig-hangterkep width=95%}
+
+::: {.eset eset="C" title="C – Sourdough House: winning the voice back"}
+In a single afternoon the owner and the head baker write the bakery's brand voice guide. It contains four voice traits: “the baker is speaking, not marketing”, “concrete, not full of adjectives”, “local, not generic”, “sometimes self-mocking, never superior”. Twelve expressions went on the avoid list, headed by “artisan passion”. For the voice corpus they picked fifteen characteristic pieces from the old posts. Since then the machine has written the drafts, but the head baker always adds a sentence about what happened in the bakery that day. Once a month they count the expressions from the avoid list in the published posts; by the third month the number had fallen to zero. The regular customer is satisfied: “It sounds like you're writing them again.”
+:::
+
+::: {.eset eset="A" title="A – One institution, many voices"}
+A university does not have one voice. A short video for applicants, a press release about a research result and a staff newsletter sound different, and so they should. The university's brand voice guide therefore sets down common basic traits (for example, “we can prove what we promise”, “the university of the region”) and adds a tone scale for each target group. The newsroom keeps a separate voice corpus for every channel. The machine is always given the corpus of the channel in question as a sample, not all of the university's texts; otherwise a post for applicants would also speak in the voice of the press releases.
+:::
+
+![Cows in a pasture. Nobody stops to photograph them. According to Godin, people notice the purple cow, not the familiar one. Photo: [vovkulak](https://commons.wikimedia.org/wiki/File:Ukraine,_Zaporizka,_Zaporizhzhya_-_%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%A5%D0%BE%D0%BC%D0%B8%D1%85%D0%B0_arroyo_(creek)_WMID2176626.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).](../fotok/02-tehen.jpg){#fig-foto-02-tehen width=100%}
+
+::: {.elv title="Principle in practice: be worth talking about – greyness is not neutral"}
+One of Godin's most frequently cited ideas is that the safe, familiar message is in fact the riskiest, because nobody notices it. In Godin's metaphor, among the brown cows grazing in the field it is the Purple Cow that gets noticed, and that people tell others about [@godin2003purple]. By its very nature a language model pulls towards the brown cow: it gives the most probable continuation, that is, what many people have already written. According to Jonah Berger's research, people pass on what shows them in a good light, arouses strong emotion and contains a memorable story [@berger2013contagious]. A homogenised voice meets none of these conditions. So if the machine helps with the writing, your job is whatever will make people talk about the message: the peculiar detail, the word of your own, the unexpected form.
+:::
+
+![Shaping bread dough. A bakery that makes things by hand also has a voice of its own, which the machine can only imitate. Photo: [Shixart1985](https://commons.wikimedia.org/wiki/File:Baker_woman%27s_hands_kneading_bread_dough.jpg), Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).](../fotok/02-pek.jpg){#fig-foto-02-pek width=100%}
+
+::: {.dilemma title="Dilemma: more posts or a voice of your own? (C – Sourdough House)"}
+For a month Sourdough House worked with machine posts. The result: content appeared every day and reach remained stable, but the number of shares fell by half, and a regular customer wrote that “it's as if you were a chain”. The head baker can write at most two posts a week by hand, and also takes the photographs.
+
+There are two ways forward. One: keep the daily machine post, but with a sample corpus matched to the voice and a strict avoid list. The other: two original posts a week from the head baker, with only short practical information written with machine help in between (opening hours, the day's selection).
+
+Which indicator would you treat as decisive: reach, shares or customer feedback? What would Godin say, and what would Byron Sharp, according to whom a brand must above all come easily to the customer's mind [@sharp2010brands]?
+:::
+
+::: {.osszefoglalo}
+**The method of preserving a voice in one sentence:** first set down what is yours (core message, facts, voice), then give the machine samples, and finally check and measure the voice, and learn from the deviations.
+
+1. **Understand the mechanism:** the probable continuation, fine-tuning and the self-reinforcing loop together pull towards the average.
+2. **Brand voice guide:** voice traits, vocabulary and avoid list, sentence rules, example pairs, tone scale.
+3. **Voice corpus:** 10–30 characteristic samples per channel, written by people, regularly updated, with no machine text.
+4. **Human–machine–human workflow:** core message and own material first, then a machine draft in several versions, and editing for voice at the end.
+5. **Voice log and measurement:** avoid-list density, own vocabulary, variation in sentence length, similarity to competitors.
+6. **Deliberate departure:** from time to time, a form that the machine would not choose by itself.
+:::
+
+::: {.vita}
+1. If readers judge texts written with machine help to be better, why is it a problem if they are more uniform? From whose point of view is it a problem?
+2. In the *delve* affair a community's natural style became the “telltale sign” of machine text. What questions of fairness arise if the suspicion of machine writing falls on certain ways of writing?
+3. Can an organisation deliberately accept a “machine-like” voice if its audience does not mind?
+4. Is a communication professional responsible for preserving the diversity of their own language, for example Hungarian? If so, what means do they have?
+5. The voice corpus is based on the organisation's old texts. Does it not preserve the past and hinder renewal?
+:::
+
+::: {.kutatas}
+1. Can the homogenisation of an organisation's voice be measured after the introduction of AI? *(A comparison of the style metrics and embeddings of texts from before and after the introduction, and of the similarity of the organisation's texts to those of its competitors.)*
+2. Do Hungarian readers distinguish machine text supported by a brand voice guide and a voice corpus from text written by people, and if so, on what basis? *(A blind comparison experiment.)*
+3. To what extent do structures translated literally from English appear in the Hungarian output of language models, and can they be reduced by prompting? *(Controlled generation and linguistic annotation.)*
+4. Does it reduce homogenisation if we ask the model for deliberately different versions? *(A replication of the Padmakumar–He design with Hungarian-language communication texts, with one condition asking for a single version and one asking for several.)*
+5. How does machine help affect the development of communication students' own writing voice over a semester? *(A longitudinal study with writing samples.)*
+:::
+
+::: {.onell}
+1. Name the three mechanisms of homogenisation.
+2. What did the experiment by Padmakumar and He show about the difference between the base model and the fine-tuned model?
+3. What do we mean by saying that the individual and collective effects of AI form a “social dilemma”?
+4. Why should no organisational decision be based on an AI detector?
+5. What is the difference between brand voice and tone, and why is a distinguishable voice an asset?
+6. Why should machine texts not be put into the voice corpus?
+
+::: {.megoldas}
+1. Preference for the probable continuation in sampling; fine-tuning from human feedback, which narrows the output and pushes it towards a characteristic style; and the self-reinforcing loop, in which machine texts get back into the training data (model collapse).
+2. Essays written with the fine-tuned model (InstructGPT) resembled one another more and were less varied, whereas those written with the base model (GPT-3) did not differ substantially from those written by people alone; homogenisation therefore depends on the type of model and how it is used.
+3. Individual authors are better off because their texts improve, but if everyone does the same, the texts as a whole become less diverse and less novelty is created.
+4. Because detectors are unreliable: they wrongly classify a large part of the texts of non-native writers as machine-made, and they can be tricked by simple rephrasing.
+5. Brand voice is the constant personality of the organisation's communication; tone is the version of it adapted to the situation. A distinguishable voice is a distinctive brand asset: it is unique and recognisable, and therefore part of the brand's value; the average machine voice, by contrast, could be anyone's.
+6. Because the organisation would then be teaching the machine on its own machine texts, and the voice would gradually shift towards the machine average, in a self-reinforcing loop similar to model collapse.
+:::
+:::
+
+::: {.forras}
+- Padmakumar and He [-@padmakumar2024], Doshi and Hauser [-@doshi2024], and Agarwal, Naaman and Vashistha [-@agarwal2025] are the key studies on homogenisation of content, creativity and culture.
+- Kirk and colleagues [-@kirk2024rlhf] describe the relationship between fine-tuning and diversity, Shumailov and colleagues [-@shumailov2024] model collapse.
+- Kobak and colleagues [-@kobak2025] demonstrate the linguistic traces of machine writing in a large corpus; Liang and colleagues [-@liang2023detectors] the biases of detectors.
+- Aaker [-@aaker1997] and Romaniuk [-@romaniuk2018] are the founding works of the theory of brand personality and distinctive brand assets; Mailchimp's public guide [@mailchimp2023style] is the practical model.
+:::
+
+::: {.labor}
+In [Exercise 2 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/02-hangorzes.html) you use the voice comparison app to compare a text of your own with a machine text, create a brand voice guide for an organisation of your choice, and try out the `voice-keeper` skill.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, planned for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/02-egyediseg.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/02.html) (20–30 questions at each start). All class materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

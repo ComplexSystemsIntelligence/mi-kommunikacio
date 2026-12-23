@@ -19,6 +19,7 @@ Három szereplő kísér végig: a **Pannon Egyetem**, amelynek egyszerre kell m
 | Olvasás és gyakorlás | |
 |:--|:--|
 | A webhely nyitóoldala | <https://complexsystemsintelligence.github.io/mi-kommunikacio/> |
+| Angol kiadás (English edition) | <https://complexsystemsintelligence.github.io/mi-kommunikacio/en/> – leírás és munkarend: [en/](en/README.md) |
 | Kézikönyv – webkönyv | <https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/> |
 | Kézikönyv – PDF, EPUB | [PDF](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.pdf) · [EPUB](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.epub) |
 | Gyakorlati útmutató – webkönyv, PDF | <https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/> · [PDF](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/mi-a-kommunikacioban-gyakorlat.pdf) |

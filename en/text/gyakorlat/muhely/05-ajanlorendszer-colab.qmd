@@ -1,0 +1,47 @@
+# M5. Recommender systems and the feedback loop {#sec-m-ajanlo .unnumbered}
+
+::: {.cel}
+By the end of this workshop session you will be able to
+
+- implement content-based and collaborative recommendation and evaluate them on held-out data;
+- derive the cold-start problem from the way the two methods work;
+- show by simulation how the catalogue shown by a greedy recommender narrows, and what exploration does against it;
+- write a plain-language notice about what the recommendations are based on.
+:::
+
+**Background:** [Chapter 11](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html) of the handbook. **Notebook:** [Open in Google Colab](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/05_ajanlorendszer.ipynb) · [view in the repository](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/05_ajanlorendszer.ipynb)
+
+## What does the notebook do?
+
+1. **Catalogue and users.** The 30 events of the Courtyard of Lights with tags (music, children, light painting, food, exhibition, movement, night-time, free), and 400 synthetic users with hidden taste profiles.
+2. **Three recommenders.** Popularity, content-based filtering (cosine similarity between tag profiles) and item–item collaborative filtering. The proportion of users whose held-out event appears in the top 5 (*hit rate@5*) is 0.51, 0.43 and 0.53 respectively in the version we ran.
+3. **Feedback loop.** Twenty rounds with a greedy recommender and with one that pays attention to diversity (one exploration slot). In the last round the greedy recommender shows 17% of the events to at least 1% of users, and the Gini coefficient of exposure is 0.83; with the exploring version coverage is 100% and the Gini coefficient 0.67.
+
+![Catalogue coverage and inequality of exposure over the rounds (output of the notebook).](../abrak/gen/nb-05.png){width=100%}
+
+## Tasks
+
+1. Increase the number of exploration slots to two. How do coverage and the users' total clicks change?
+2. Compare the notebook's result with the simulator of [Exercise 11](../laborok/11-ajanlorendszer.qmd): do they show the same phenomenon?
+3. Write a three-line, plain-language notice for the festival website about why the visitor is seeing these particular events.
+4. Argue in half a page: why might coverage matter more to a cultural institution or a university than the short-term number of clicks?
+
+::: {.prompt title="Sample prompt: explaining a recommendation to the user"}
+The recommender on a festival website works from the tags of the events the visitor has viewed before and from the choices of visitors with similar interests, and in every fifth position it also shows a less well-known event. Write a plain-language notice about this for the visitor, in no more than 60 words, and say how they can turn personalisation off.
+:::
+
+## What to check
+
+- Did you evaluate the recommender on held-out data?
+- Besides accuracy, did you also measure coverage and the inequality of exposure?
+- Can someone who knows nothing about recommender systems understand the notice?
+
+::: {.onell}
+1. Which method deals better with a new event, and which with a new user?
+2. What does the Gini coefficient measure in this simulation?
+
+::: {.megoldas}
+1. A new event is handled better by content-based filtering, because it can be recommended at once on the basis of its tags. Neither works well for a new user; here popularity, or a short question about their interests, helps.
+2. How unequally exposure (how many times the recommender showed them) is distributed among the events; 0 is a perfectly even distribution, 1 is one concentrated entirely on a single event.
+:::
+:::

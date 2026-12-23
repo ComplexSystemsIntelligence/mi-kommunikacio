@@ -1,0 +1,31 @@
+# The AI Act and communication {#sec-aiact-fuggelek}
+
+This appendix summarises those provisions of the EU's Artificial Intelligence Act (Regulation (EU) 2024/1689) that directly affect communication work, together with the amending regulation of 2026 (*Digital Omnibus on AI*) [@aiact2024; @omnibus2026]. The summary reflects the position in December 2026. It is not legal advice: the exact requirements must always be established from the text of the law in force, from the guidelines of the European Commission and, where necessary, with the help of a lawyer.
+
+## The most important provisions {#sec-aiact-rendelkezesek}
+
+| Provision | Content | Communication example | Applies from |
+|:--|:--|:--|:--|
+| Article 4 – AI literacy | Providers and deployers ensure that their staff have a sufficient level of AI literacy. | Training the communication team on the AI tools it uses and on their limitations. | 2 February 2025 |
+| Article 5 – Prohibited practices | Prohibited practices include manipulative techniques that cause significant harm, the exploitation of vulnerabilities, and emotion recognition in the workplace and in education. | Targeting that builds on anxiety; an emotion recognition camera at a university event. | 2 February 2025 |
+| Article 50(1) – Interaction | A system that communicates directly with people discloses that it is a machine, unless this is obvious. | The institution's chatbot says in its first message that it is a machine. | 2 August 2026 |
+| Article 50(2) – Machine-readable marking | Providers of systems that generate synthetic content ensure that the output is marked in a machine-readable format. | The provider of the image generator embeds a watermark or provenance data. | 2 August 2026; for systems placed on the market earlier, 2 December 2026 |
+| Article 50(3) – Emotion recognition | The deployer of an emotion recognition or biometric categorisation system informs the people exposed to it. | If such a system operates at an exhibition, visitors have to be informed. | 2 August 2026 |
+| Article 50(4) – Deepfakes and text on matters of public interest | Deepfakes, and machine-made text that informs the public on matters of public interest, have to be labelled, unless the text has undergone human review and someone holds editorial responsibility for it; the obligation is lighter for artistic, satirical and fictional works. | Labelling a video with a synthetic voice; labelling a machine-made news summary if there is no editorial review. | 2 August 2026 |
+| Annex III – High risk | For example, systems used in education (admission, assessment) and in employment. | AI that supports university admission decisions (not a communication matter, but it affects the institution). | 2 December 2027 (under the amendment) |
+
+: Main provisions of the AI Act that affect communication {#tbl-aiact-rendelkezesek}
+
+## What a communication organisation has to do {#sec-aiact-teendok}
+
+1. **Inventory.** Collect the AI tools and processes your team uses (text, image, audio, video, chatbot, analysis, agent).
+2. **Classification.** Classify every tool by risk category; most communication applications fall under the transparency obligations or into the minimal risk category.
+3. **Labelling practice.** Develop a uniform labelling rule for chatbots, synthetic media and machine-made texts, together with a procedure for editorial review.
+4. **AI literacy.** Provide training for the team, and document it.
+5. **Ruling out prohibited practices.** Put it on record that the team does not use manipulative techniques that exploit vulnerability, or emotion recognition in the workplace or in education.
+6. **Policy and person responsible.** A written AI policy (in line with the organisation's other policies) and a designated person responsible.
+7. **Review.** Follow changes in the regulation and the guidelines regularly.
+
+::: {.kitekintes title="Where can you find information?"}
+The official text of the regulation and of the amending regulation is available on EUR-Lex. The European Commission's AI Office publishes guidelines, frequently asked questions and codes of practice, including the guidelines of July 2026 on the application of Article 50. National supervisory authorities are responsible for implementation in the member states.
+:::

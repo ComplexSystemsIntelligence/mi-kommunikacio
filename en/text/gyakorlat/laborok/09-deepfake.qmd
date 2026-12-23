@@ -1,0 +1,86 @@
+# Faked content: recognition log and crisis procedure {#sec-l-deepfake}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- measure your own recognition rate for synthetic and real pictures, voices and videos, and interpret its limits;
+- apply verification procedures (source, official channel, provenance data, search) instead of relying on the human eye;
+- draw up a crisis communication procedure for an organisation in case of faked content;
+- describe the transparency obligations of the EU AI Act for synthetic content.
+:::
+
+**Background:** [Chapter 9](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html) of the handbook (generative media, deepfakes, crisis communication).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** B – Courtyard of Lights Festival and A – University of Pannonia · **Channel:** local press, Instagram; YouTube\
+**Deliverable:** a crisis procedure for a faked video, a labelling decision for a degree programme video with a synthetic voice, and its YouTube metadata\
+**Roles:** ethics and legal lead, channel manager · **Skill:** `szintetikus-media-jeloles`, `youtube-metaadat`\
+**International example in the handbook:** [the verification question of the Ferrari executive](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+Experiments show that people distinguish machine-made faces from real ones at chance level, and that they overestimate their own ability to recognise them. Defence therefore rests on procedures, not on a “good eye”.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/deepfake-naplo.html" title="Deepfake recognition log" style="width:100%;height:1300px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/deepfake-naplo.html)
+
+The log contains no pictures: you get the samples from a public educational source or from your instructor, and you record your decisions. The app calculates your hit rate and compares it with your confidence.
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Recognition.** For at least twenty samples handed out by the instructor (or chosen from a public educational collection), decide whether each is real or synthetic, and state how sure you are (1–5). The app shows the result after all the answers have been given.
+2. **Knowing yourself.** How far were you from chance level (50%)? Is there a connection between your confidence and the correct answers?
+3. **Verification.** Choose two samples about which you were uncertain, and try out the verification procedures on them: reverse image search, source and first appearance, provenance data (C2PA data, if any), official channel. Which one led to a result?
+4. **Crisis procedure.** Draw up a one-page procedure for the Courtyard of Lights Festival (case B) in case a fake video is spreading in the director's name. Follow the six steps in the handbook: detection, verification, decision, response, legal and platform steps, learning. Assign an owner, a time frame and a pre-written text template to every step.
+5. **Your own use.** Describe the conditions under which the festival *itself* would use a synthetic voice (for example, for multilingual programme announcements): consent, purpose limitation, labelling. The `szintetikus-media-jeloles` skill helps with the labelling decision.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`youtube-metaadat`.** For the degree programme video of case A (in two languages, with a synthetic voice), prepare YouTube metadata with the youtube-metaadat skill. The description should include the labelling that you decided on with the szintetikus-media-jeloles skill: the skill does not know this by itself, you have to provide it.
+
+::: {.prompt title="Sample prompt: youtube-metaadat"}
+Use the youtube-metaadat skill. Video: [transcript of the English presentation of the degree programme, attached]. Channel: the YouTube channel of the University of Pannonia, the playlist presenting degree programmes. Prepare a title, a description (including the label: “The English voice in this video is synthetic, created with the speaker’s consent.”), chapters, tags and suggestions for two Shorts clips. Take facts only from the transcript.
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: outline of a crisis procedure"}
+A fake video may be spreading in the name of a [organisation], in which its leader [false claim]. Prepare a one-page outline of a procedure in six steps (detection, verification, decision, response, legal and platform steps, learning). For each step: who is responsible, how much time is available, what has to be done. Provide a template for a rebuttal of no more than 50 words that states what is true and does not repeat the false claim. Do not cite specific legal provisions if you are not certain of them.
+:::
+
+::: {.prompt title="Sample prompt: labelling decision"}
+We would like to use a synthetic voice for [purpose], based on a sample of [whose] voice, on [channel]. List the questions that have to be clarified (consent, purpose limitation, method of labelling, provenance data) and the transparency obligations that may arise under Article 50 of the EU AI Act. Where applying the rule requires interpretation, indicate that a legal check is needed.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/09.html).
+:::
+
+## What to check
+
+- Did you interpret the recognition result together with your confidence?
+- Is the trial of the verification procedures documented (what, how, with what result)?
+- Does every step of the crisis procedure have an owner, a time frame and a text template?
+- Does the rebuttal avoid repeating the false claim unnecessarily?
+
+::: {.onell}
+1. Why can an organisation not rely on its employees' “good eye”?
+2. What is C2PA, and what can it do and not do?
+3. Why may it be a mistake to rebut a fake with a small reach in public?
+
+::: {.megoldas}
+1. Because experiments show that human recognition is around chance level, and confidence does not go hand in hand with accuracy; what is more, the models are constantly improving.
+2. An open standard that lets a file carry data on its creation and modifications in a verifiable way. It can prove the origin if the data is present; but its absence does not prove forgery, and the data can be removed.
+3. Because the rebuttal may bring the false content to a new audience and amplify its spread; in such cases it is often enough to ask the platform to remove it, and to be prepared in case it starts to spread after all.
+:::
+:::

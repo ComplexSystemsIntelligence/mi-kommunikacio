@@ -1,0 +1,10 @@
+{
+ "Cél}\\\\kinek, milyen gondra,\\\\mi a siker": "Goal}\\\\whose problem is it,\\\\what is success",
+ "Leírás}\\\\képernyők, adatok,\\\\szabályok, példák": "Description}\\\\screens, data,\\\\rules, examples",
+ "Első változat}\\\\a modell megírja,\\\\te kipróbálod": "First version}\\\\the model writes it,\\\\you try it",
+ "Javítás}\\\\egyszerre egy kérés,\\\\hibaüzenettel": "Fixing}\\\\one fix at a time,\\\\with error message",
+ "Ellenőrzés}\\\\adat, biztonság,\\\\akadálymentesség": "Check}\\\\data, security,\\\\accessibility",
+ "Közzététel}\\\\leírás, verzió,\\\\gazda": "Publication}\\\\description, version,\\\\owner",
+ "próba és javítás, amíg működik": "test and fix until it works",
+ "ha az ellenőrzés hibát talál, vissza a leíráshoz": "if the check finds a fault, back to the description"
+}

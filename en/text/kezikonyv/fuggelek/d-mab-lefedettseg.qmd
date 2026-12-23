@@ -1,0 +1,42 @@
+# Coverage of the course syllabus {#sec-mab}
+
+This appendix shows how the book covers the fourteen topics of the accredited syllabus of the course “Data Science and Artificial Intelligence as a Communication Technology”, and how it contributes to developing the competences set out in the course description, which come from the Hungarian training and outcome requirements for degree programmes (KKK). The course description lists the content as areas of knowledge, so the order of the chapters in the book may differ from the order of the syllabus.
+
+## Topics and chapters {#sec-mab-temakorok}
+
+| Syllabus | Topic | Handbook | Practical guide |
+|:--:|:--|:--|:--|
+| 1 | The communicator's information needs, CRISP-DM | Chapter 4 | Exercise 4 |
+| 2 | AI maturity models | Chapter 5 | Exercise 5 |
+| 3 | Synthetic personas, data-driven audience modelling | Chapter 6 | Exercise 6 |
+| 4 | Text and discourse analysis, media monitoring | Chapter 15 | Exercise 15; Workshop 1–2 |
+| 5 | Visual communication and multimodal AI | Chapter 7 | Exercise 7 |
+| 6 | AI-assisted writing, prompting | Chapter 8 (and Chapters 2–3) | Exercises 2, 3, 8 |
+| 7 | Generative media, deepfakes | Chapter 9 | Exercise 9 |
+| 8 | Chatbots and conversational AI | Chapter 10 | Exercise 10 |
+| 9 | Personalisation, recommender systems | Chapter 11 | Exercise 11; Workshop 5 |
+| 10 | Audience engagement, experience design, emotional AI | Chapter 12 | Exercise 12 |
+| 11 | Agents in communication | Chapter 13 (and Chapter 1) | Exercise 13 |
+| 12 | Measurement, analysis, optimisation | Chapter 16 | Exercise 16; Workshop 3–4 |
+| 13 | Ethics, responsible AI, disinformation, regulation | Chapter 14 (and Chapters 2, 9), Appendix C | Exercise 14 |
+| 14 | Integration, visions of the future, capstone project | Chapter 17 | capstone project |
+
+: The topics of the course syllabus in the chapters of the book {#tbl-mab-temakorok}
+
+## Competences {#sec-mab-kompetenciak}
+
+| KKK competence (8.1.1) | How does the book develop it? | Main chapters |
+|:--|:--|:--|
+| a) knowledge 11 – knowledge of methods | The communication methodology of data science and AI: CRISP-DM, maturity models, personas, text analysis, KPIs, experiments. | 4–6, 15–16 |
+| b) abilities 3 – independent analysis and synthesis | Information needs map, maturity profile, media coverage analysis, capstone project. | 4–5, 15, 17 |
+| b) abilities 4 – working with Hungarian and international sources | Every chapter builds on the international literature; the research questions require work with sources. | every chapter |
+| b) abilities 6 – critical techniques | Critical comparison of tools (image, text, controlled and prompted analysis), recognising deepfakes, validation. | 7–9, 15 |
+| b) abilities 12 – independent concepts | Engagement strategy, chatbot script, agent delegation plan, communication strategy in the capstone project. | 10, 12–13, 17 |
+| c) attitude 2 – openness to change | AI-mediated communication, trends, visions of the future, tensions. | 1–3, 17 |
+| d) autonomy 10 – representing ethical norms | Labelling, distinctiveness, data protection, AI Act, ethics audit, oversight. | 2, 9, 11, 13–14 |
+
+: Development of the KKK competences of the course description in the book {#tbl-mab-kompetenciak}
+
+## Assessment {#sec-mab-ertekeles}
+
+The course ends with an examination. The semester project (60%) is an AI maturity assessment and a data-driven communication strategy for a real organisation, which students present at the end of the semester (Chapter [-@sec-jovo], and the capstone project chapter of the Practical guide). The oral examination (40%) tests the key concepts of the syllabus and the connections between them. The self-check questions of the chapters, the quizzes in the teaching materials and the examination question bank of the Practical guide help students to prepare for it. AI tools are used in the course in accordance with the relevant rector's instruction of the university: content made with AI has to be labelled, and critical reflection is expected in every task.

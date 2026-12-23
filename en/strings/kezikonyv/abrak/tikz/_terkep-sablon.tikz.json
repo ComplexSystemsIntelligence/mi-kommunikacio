@@ -1,0 +1,9 @@
+{
+ "2pt, minimum height=9mm, text width=19.5mm": "1pt, minimum height=9mm, text width=22.4mm",
+ "Kommunikáció\\\\az MI korában},2/{Információigény\\\\és szervezet},3/{Közönség": "Communication\\\\in the age of AI},2/{Information needs\\\\and organisation},3/{Audience",
+ "Közös\\\\alkotás},5/{Bevonás és\\\\meggyőzés},6/{Autonómia és\\\\felelősség},7/{Adattudomány": "Creating\\\\together},5/{Engagement and\\\\persuasion},6/{Autonomy and\\\\responsibility},7/{Data science",
+ "\\node[\\stil] (s\\n) at ({(\\n-1)*2.26},0) {\\t};": "\\node[\\stil] (s\\n) at ({(\\n-1)*2.42},0) {\\t};",
+ "mérés és tanulás: az adatból új információigény és új kérdés lesz": "measurement and learning: data becomes a new information need and a new question",
+ "156mm, minimum height=4.6mm, inner sep=1pt] at ({3*2.26": "168mm, minimum height=4.6mm, inner sep=1pt] at ({3*2.42",
+ "szintézis: a teljes könyv összefoglalása és kitekintés": "synthesis: summary of the whole book and outlook"
+}

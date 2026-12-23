@@ -1,0 +1,218 @@
+# The communicator's information needs {#sec-informacioigeny}
+
+![](../abrak/gen/terkep-04.svg){width=100%}
+
+::: {.tortenet title="Three seconds that reshaped the media market"}
+In September 2016 the *Wall Street Journal* reported that for two years Facebook had substantially overestimated how long users watched video ads. The platform calculated average viewing time by counting only those views that lasted at least three seconds; shorter ones were left out of the denominator. The average therefore looked 60–80% higher than it really was. A later lawsuit by advertisers alleged an even more serious distortion of 150–900%; Facebook disputed the claims, but closed the case with a financial settlement in 2019 [@fortune2018fbvideo].
+
+The error did not stay within the advertising market. In those years several large online media companies and publishers announced a “pivot to video”: they cut written content and editors and hired video crews, because according to the platform's data, video was what audiences wanted. In retrospect many people have asked how far this strategic turn was built on a faulty metric [@niemanlab2018pivot]. The exact proportion cannot be determined even today, but the lesson is clear. The organisations did not ask themselves *what do we really want to know*, nor *where does the data come from that we are drawing this conclusion from*. A conveniently available but poorly understood metric took the place of the question.
+:::
+
+![Questions on sticky notes at a workshop. Exploring information needs starts with tools as simple as these: first the question, then the tool. Photo: [Jan Dittrich (WMDE)](https://commons.wikimedia.org/wiki/File:TechnicalWishlist_Workshop_Search_16-18_Munich_Participants6.jpg), Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).](../fotok/04-cetli.jpg){#fig-foto-04-cetli width=100%}
+
+Most AI training starts with the tools: which chatbot is good for what, how to generate images, which analytics platform is the cheapest. This book starts from the opposite direction. It first asks what the communicator wants to know, and for what decision they need that knowledge. The tool comes only after that. The reason is simple, and research supports it. In 2024 the RAND Corporation asked sixty-five experienced data scientists and engineers why AI projects fail; according to estimates in the literature, more than 80% of the projects do not reach their goal. The first and most common reason was not technical: those who commission the projects often misunderstand or poorly communicate what problem needs to be solved [@ryseff2024rand]. This chapter shows how a communication organisation's information needs can be explored, turned into questions and measurable indicators, and organised into a project along a proven process model for data analysis, CRISP-DM.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- distinguish the operational and research information needs of a communication organisation, and use Taylor's model to describe how a vague need becomes a formulated question;
+- assign communication questions to the levels of descriptive, diagnostic, predictive and prescriptive analytics;
+- prepare an information needs map of an organisation's communication, with the questions, the decisions linked to them and the data sources;
+- break communication goals down into measurable indicators with the goal–question–metric method;
+- apply the six phases of CRISP-DM to a communication project, and connect them with international practice in campaign planning;
+- recognise when a communication question can be answered without AI or data science.
+:::
+
+We move from the question towards the data and the process. First you clarify what types of information a communication organisation needs, and how a vague need matures into a precise question, because this determines which analysis and which tool can be considered. Then you get to know two practical instruments: the information needs map and the goal–question–metric method. Finally you apply the CRISP-DM process model to communication projects, and we connect it with the campaign planning practice of UK government communication, because this provides the frame for the data-driven work throughout the book.
+
+## Operational and research information needs {#sec-informacioigeny-tipusok}
+
+::: {.fogalom title="Information needs"}
+The **information needs** of communication are all the questions that a communication organisation has to answer in order to make its decisions: who its audiences are, what they think, what they respond to, what is happening in its environment, and how effective its communication has been. **Operational information needs** serve daily and weekly work (what to post, what to respond to, what worked last week). **Research information needs** concern strategic and long-term questions (how perceptions of the brand are changing, which messages affect a target group, why interest is declining).
+:::
+
+The two types are met at a different rhythm, in different depth and with different tools. Operational questions call for quick, recurring and preferably automated answers: a weekly report, media monitoring, comment classification. Research questions are rarer, but require deeper, methodologically sound investigation: a questionnaire, an experiment, content analysis, interviews. A common mistake in communication organisations is to try to answer research questions with operational data. They infer how the brand is perceived from the number of likes, for example, although there is only a loose connection between the two (Chapter [-@sec-meres]).
+
+### How does a question mature? Taylor's four levels {#sec-informacioigeny-taylor}
+
+In one of the most cited studies in information science, Robert S. Taylor examined how library users formulate their questions, and why the librarian so often has to “ask back” [@taylor1968]. He concluded that an information need exists at four levels (Figure [-@fig-taylor-szintek]):
+
+1. **Visceral level:** an unspoken, often inexpressible sense that something is missing (“something isn't right with the applicants”).
+2. **Conscious level:** a conscious but still vague description of the gap (“it seems as if fewer people are interested in us”).
+3. **Formalised level:** a precise, explicit wording of the question (“has the number of people registering for the open days fallen compared with the previous two years, and in which county?”).
+4. **Compromised level:** the question as we put it, adjusted to the system available (“export of the registration form, by county, 2024–2026”).
+
+![Taylor's four levels in a communication example. On the way from a vague sense of something missing to a question adjusted to the system, the question becomes more and more precise, but it can also become distorted; the prompt is the lowest, compromised level.](../abrak/gen/taylor-szintek.svg){#fig-taylor-szintek width=100%}
+
+After fifty years Taylor's model takes on special significance. When we write a prompt for a language model, we ask our question at the fourth, compromised level: in the way we think the machine will understand it. If we have skipped the step of formalising, the machine may give an excellent answer to the wrong question. This is also what the story of the Facebook metric is about: the organisations worked at the compromised level (“what do the platform's statistics show?”) and did not return to the formalised question (“does our audience really watch our videos, and for how long?”). The essence of exploring information needs is to take the question deliberately through all four levels, and to check at the end that the compromised version still asks what we originally wanted to know.
+
+### The four levels of analytics {#sec-informacioigeny-szintek}
+
+According to a widely used classification in the business analytics literature, questions fall into four levels depending on what we want to find out. The levels require more and more data, methodological knowledge and judgement, and can deliver greater and greater value.
+
+| Level | Question | Communication example | Typical tool |
+|:--|:--|:--|:--|
+| Descriptive | What happened? | How many times did we appear in the media last month? Which post received the most reactions? | Report, dashboard, media monitoring |
+| Diagnostic | Why did it happen? | Why has applicants' interest fallen? What caused the negative comments? | Text analysis, comparison, interview, experiment |
+| Predictive | What will happen? | How many visitors can we expect at the festival? Which content will perform well? | Predictive model, trend analysis |
+| Prescriptive | What should we do? | Which channel should get the larger part of the budget? When should we post? | Optimisation, A/B test, recommender system |
+
+: The four levels of analytics with communication examples {#tbl-elemzesi-szintek}
+
+Large language models can help at every level, but not equally. At the descriptive level (summarising, writing reports) they are good if they receive accurate data and do the calculations in code (Chapter [-@sec-meres]). At the diagnostic level they can offer useful ideas about possible causes, but they cannot prove causality: that takes an experiment or a careful comparison. At the predictive and prescriptive levels the language model is not reliable on its own. There you need a model built on real data, and human judgement.
+
+::: {.hiba title="Mistaking an explanation for causality"}
+If we show a language model the weekly report and ask why reach has fallen, we get a convincing, well-phrased explanation. This, however, is a hypothesis, not evidence. The model works from general patterns of possible causes, and does not know what really happened. Always treat such an explanation as an assumption to be checked, and look for the data that confirm or refute it.
+:::
+
+## The information needs map {#sec-informacioigeny-terkep}
+
+The information needs map is a simple but very effective tool with which a communication organisation can clarify what it wants to know and why. It is filled in at a workshop: the communication team (and preferably a representative of the leadership) write their questions on sticky notes, then arrange and rank them.
+
+Each row of the map contains one question and the following columns:
+
+1. **Question:** precisely worded (“On which channel do we reach 17–19-year-old applicants most effectively?”).
+2. **Decision:** what decision the answer supports (“how to divide the student recruitment budget between channels”). If there is no decision, the question may be interesting, but it is not a priority.
+3. **Type and level:** operational or research; descriptive, diagnostic, predictive or prescriptive.
+4. **Data source:** where the answer can come from (platform analytics, web analytics, media monitoring, questionnaire, internal system, external statistics).
+5. **Method and tool:** what analysis can answer it, and whether it needs AI.
+6. **Frequency and person responsible:** how often the answer is needed, and who sees to it.
+
+::: {.eset eset="A" title="A – The university's three most important questions"}
+At a workshop the university's communication team collects thirty-two questions. After ranking, these three come out on top. (1) “On which channel and with what content do we reach secondary school students facing the admissions process most effectively?” This is an operational and prescriptive question; its data sources are platform analytics, web analytics and what students report on enrolment. (2) “How are perceptions of the university changing in the regional press and on social media?” This is a research question, descriptive and diagnostic; its data sources are media monitoring and text analysis of the comments. (3) “What do applicants most often want to know, and where do they not find an answer?” This is an operational and descriptive question; its data sources are the chatbot logs, incoming emails and questions on social media. The third question later led to the redesign of the university's chatbot (Chapter [-@sec-chatbotok]).
+:::
+
+::: {.eset eset="B" title="B – The festival's questions"}
+The festival's small staff collects only eight questions, not thirty. The most important: “How many tickets will we sell, and when do we need to add another round of advertising?” This is a predictive and prescriptive question, whose data source is the daily series of ticket sales and the curve of previous years. The second: “What do visitors say about us after the festival?” This is a research question, whose data sources are the comments, the reviews and a short questionnaire.
+:::
+
+### From goal to question, from question to metric {#sec-informacioigeny-gqm}
+
+The questions on the information needs map often need a measure as well: what tells us whether the answer is favourable or unfavourable? A proven method for this is the **goal–question–metric** (GQM) approach, which Victor Basili and colleagues developed for measuring software quality, but which can be applied to any measurement in an organisation [@basili1994gqm]. The method works from the top down (Figure [-@fig-gqm-fa]).
+
+1. **Goal:** what the organisation wants to achieve, from whose viewpoint and with respect to what object (“improving admissions communication from the viewpoint of secondary school students”).
+2. **Questions:** what questions have to be answered to decide whether we have come closer to the goal (“do our messages reach the target group?”, “do they understand them?”, “do they act?”).
+3. **Metrics:** what data can answer the questions (reach among 16–19-year-olds; average reading time of the open day page; number of registrations).
+
+![The goal–question–metric tree for an admissions communication goal. Every metric serves a question, and every question serves the goal; what does not fit into the tree is not worth measuring.](../abrak/gen/gqm-fa.svg){#fig-gqm-fa width=100%}
+
+The greatest virtue of GQM is discipline: we measure only what is connected to a question and, through it, to a goal. This guards against two common mistakes in measuring communication. One is the rule of the convenient metric (we measure what the platform reports of its own accord), the other is the piling up of metrics (we measure everything measurable, and the essence is lost). Chapter [-@sec-meres] deals with measurement in detail; there the GQM tree will be the starting point for designing the system of metrics.
+
+### When do you not need AI? {#sec-informacioigeny-nem-kell}
+
+One of the most important benefits of the information needs map is that it shows how many questions need no AI, or even data science. Sometimes a telephone call, a short questionnaire, a conversation with a colleague or the platform's built-in report is enough. AI brings real value if the task requires processing **large volumes of unstructured data** (comments, articles, transcripts), if it involves **repetitive** work done in many versions (channel versions, translations, summaries), or if **patterns** have to be recognised in data that a person cannot survey. Where none of these applies, an AI project is an expensive detour.
+
+## CRISP-DM in communication projects {#sec-crispdm}
+
+A useful framework for communication data projects is CRISP-DM (*Cross-Industry Standard Process for Data Mining*), developed by a consortium of industrial partners around the turn of the millennium [@chapman2000crispdm]. The model divides a data analysis project into six phases, and emphasises that the process is cyclical and iterative: results often raise new questions, and you have to go back to an earlier phase. Although the model was made for data mining, in practice it remains one of the most widely used process models for data analysis, and it also works well for communication projects (Figure [-@fig-crispdm]).
+
+![The six phases of CRISP-DM applied to a communication project. The process begins with understanding the communication question, and after the result has been deployed it leads back to new questions.](../abrak/gen/crispdm.svg){#fig-crispdm width=86%}
+
+1. **Understanding the communication situation** (*business understanding*). What are the communication goal and the question? What decision does the answer support? What counts as success? In essence this phase unpacks one row of the information needs map.
+2. **Data understanding.** What data are available, of what quality, for what period, and with what limitations? (For example, platform analytics provide data only about your own channels; the media monitoring tool does not see every local portal.)
+3. **Data preparation.** Collecting, cleaning, standardising and labelling the data. In practice this phase takes up the largest part of the work.
+4. **Modelling.** Choosing and carrying out the analysis that suits the question: descriptive statistics, text analysis, forecasting, evaluating an experiment.
+5. **Evaluation.** Does the result answer the question? How reliable is it? What does it mean for the communication decision? This is where it is decided whether the result can be deployed or you have to go back.
+6. **Deployment.** Building the result into the work: a report, a dashboard, a scheduled analysis, a changed communication practice. After deployment you have to monitor whether the result remains valid over time.
+
+::: {.pelda title="CRISP-DM for a media coverage analysis"}
+1. **Business understanding:** “How has the tone of the university's coverage in the regional press developed over the past six months, and which topics drove the negative coverage?” Decision: media relations priorities for the next six months.
+2. **Data understanding:** the export of the media monitoring service (headline, date, source, text); limitation: paywalled content appears only with its headline.
+3. **Preparation:** merging repeated (syndicated) articles, marking items that have only a headline, manually labelling a sample of 100 articles (positive, neutral, negative; topic).
+4. **Modelling:** sentiment and topic analysis with two methods: a controlled model and a prompted language model (Chapter [-@sec-szovegelemzes]).
+5. **Evaluation:** comparing the two methods on the manually labelled sample; interpreting the topics with the newsroom.
+6. **Deployment:** a scheduled monthly analysis and a one-page report for the weekly editorial meeting.
+:::
+
+::: {.jogyakorlat title="Campaign planning in a common framework (UK government communication, OASIS)"}
+The Government Communication Service of the United Kingdom makes the OASIS framework mandatory for every government campaign, regardless of discipline, organisation and the size of the campaign [@gcs2024oasis]. The acronym covers five steps: *Objectives*, *Audience/Insight*, *Strategy/Ideas*, *Implementation* and *Scoring/Evaluation*. Objectives have to be specific, measurable, achievable, relevant and time-bound, and evaluation has to be built in at the planning stage: during and after the campaign, the outputs, the audience's reactions and the real outcomes must all be measured. The guide stresses that objectives and evaluation are the two most important elements of the framework, and that the lessons of every phase feed back into the planning of the next campaign. OASIS and CRISP-DM complement each other well (Figure [-@fig-oasis-crispdm]): OASIS organises the communication campaign, CRISP-DM the data analysis that serves it.
+:::
+
+![The relationship between the OASIS campaign planning framework and the CRISP-DM data analysis process. The campaign's objectives provide the question for the analysis, while audience insight and evaluation are carried out as data projects.](../abrak/gen/oasis-crispdm.svg){#fig-oasis-crispdm width=100%}
+
+### CRISP-DM and the AI assistant {#sec-crispdm-mi}
+
+Large language models can help in every phase of CRISP-DM, but the division of responsibility differs from phase to phase. In the business understanding phase they are good conversation partners: they help to make the question more precise and raise considerations that have been left out. In understanding and preparing the data they can speed up the work (for example, they interpret columns, suggest cleaning steps, write code), but the result has to be checked. In modelling, good practice is to have the machine do the calculations in code, not “in its head”, because a language model can make arithmetical errors. Evaluation and deployment, however, are fundamentally human tasks. The machine cannot judge whether a result is good enough for a communication decision, or whether the organisation is ready for the change.
+
+::: {.prompt title="Sample prompt: making a communication question more precise"}
+I am at the beginning of a communication analysis project. My question: “{{question}}”. The organisation: {{short description}}.
+
+1. Word the question in three more precise versions, in line with the “business understanding” phase of CRISP-DM (goal, decision, success criterion).
+2. For each version, list the data needed to answer it, and mark which data are probably available in a similar organisation.
+3. Indicate which version really requires AI or data analysis, and which can be answered more simply (for example, with a short questionnaire or a built-in report).
+4. Do not assume any data that I have not mentioned; where you are unsure, say so.
+:::
+
+::: {.eset eset="C" title="C – Sourdough House: is AI needed here?"}
+At first the owner of the bakery wants “the AI to tell us what to post”. While filling in the information needs map, it turns out that two questions are really of interest. (1) “Which of our products is worth posting about so that people also buy it in the online shop?” The answer comes from comparing the data of the online shop and Instagram, not from AI. (2) “What do customers write about us in their reviews?” With a few hundred reviews, a language model can indeed provide a useful summary. A simple spreadsheet is enough for the first question, a well-written prompt for the second.
+:::
+
+::: {.elv title="Principle in practice: know their worldview – there is a person behind the question"}
+The information needs map easily turns into a technical table, although every row in it is about a person who wants to decide something. Clayton Christensen and his co-authors describe this with the concept of *jobs to be done*: people are not looking for a product or for information, they want to get a job done in their lives, and they “hire” something to do it [@christensen2016jobs]. Applicants do not need a table for calculating admission points; they need the courage to decide. If you word the information need like this, the question itself shows what data are needed and which metric will mislead you. This is the essence of the second principle: first understand what the other person wants to achieve, and only then look for data and tools.
+:::
+
+::: {.dilemma title="Dilemma: do we measure what is easy or what matters? (A – University of Pannonia)"}
+Suppose the communication team can choose between two questions for the next six months. The first: which campaign channel brings the most clicks to the admissions page? The data for this are available immediately, and a dashboard can be ready in two days. The second: why do those who finally apply here choose the university, and why do those who only enquired not choose it? This takes interviews, a questionnaire and text analysis, and the result will be available only months later.
+
+The first question brings quick success, but may optimise in the wrong direction. The second is expensive, but supports a real decision.
+
+Which would you choose if you had capacity for only one? How would you argue your case to the leadership? Which question is closer to the job that the applicant wants to get done?
+:::
+
+::: {.osszefoglalo}
+**The method of exploring information needs in one sentence:** start with the question, not the tool; assign a decision, a level, a data source and a person responsible to every question, and only then decide whether it needs AI.
+
+1. **Collecting:** a workshop, questions on sticky notes.
+2. **Maturing:** take the question through Taylor's four levels, and check that the final version (prompt or query) still asks what you want to know.
+3. **Sorting:** operational or research; descriptive, diagnostic, predictive or prescriptive.
+4. **Ranking:** which question has a real decision behind it?
+5. **Map and metrics:** question, decision, type and level, data source, method and tool, frequency and person responsible; assign the measures according to the goal–question–metric tree.
+6. **Project:** you take the selected question through the six phases of CRISP-DM, with feedback at the end.
+:::
+
+::: {.vita}
+1. If a head of communication cannot say what they want to know, can a language model help, or does it only cover up the problem?
+2. How suitable is a data mining process model for describing the creative, hard-to-measure work of communication?
+3. Can a communication organisation have too much data? When does a data-driven approach weaken professional judgement?
+4. At the time of the “pivot to video”, organisations built a strategy on a metric reported by a platform. What questions should they have asked about the data before deciding?
+5. If the prompt is Taylor's compromised level, what is the danger when a communicator goes straight to the machine to word the question?
+:::
+
+::: {.kutatas}
+1. What information needs do heads of communication in Hungarian higher education and public institutions express, and how many of these can they actually meet? *(Interviews and document analysis in the structure of the information needs map.)*
+2. How accurately can a language model classify communication questions into the four levels of analytics? *(A classification experiment compared with expert labelling.)*
+3. In which phases of CRISP-DM do communication data projects most often get stuck? *(A comparative analysis of case studies.)*
+4. How much does a communication question become distorted when professionals word it as a prompt? *(An empirical study of Taylor's levels: a comparison of formalised questions and prompts written about the same problem.)*
+:::
+
+::: {.onell}
+1. What is the difference between operational and research information needs? Give an example of each.
+2. To which level of analytics does this question belong: “How many visitors can we expect at the festival?”
+3. Why is the “decision” column important in the information needs map?
+4. List the six phases of CRISP-DM.
+5. What are Taylor's four levels of information need, and to which does the prompt correspond?
+6. What is the essence of the goal–question–metric method, and what measurement mistake does it help to avoid?
+
+::: {.megoldas}
+1. Operational needs serve daily and weekly work (for example, which post worked last week); research needs concern strategic, long-term questions (for example, how perceptions of the brand are changing in a target group).
+2. The predictive level.
+3. Because it shows which question has a real decision behind it; a question that cannot be linked to a decision may be interesting, but is not a priority.
+4. Understanding the communication situation (business understanding), data understanding, data preparation, modelling, evaluation, deployment.
+5. The visceral, conscious, formalised and compromised levels; the prompt is the compromised level, that is, the form of the question adjusted to the system.
+6. It derives questions from the goal and metrics from the questions, so that we measure only what is connected to a goal; it guards against the rule of the convenient metric and the aimless piling up of metrics.
+:::
+:::
+
+::: {.forras}
+- Chapman and colleagues [-@chapman2000crispdm] is the original description of CRISP-DM, still freely available today.
+- Davenport and Bean [-@davenport2022allin] write about how organisations build AI into their decision-making; Ryseff and colleagues [-@ryseff2024rand] analyse why AI projects fail.
+- Taylor [-@taylor1968] is the classic model of information needs; Basili and colleagues [-@basili1994gqm] is the source of the goal–question–metric method; the UK government's OASIS guide [@gcs2024oasis] is an international model for campaign planning.
+:::
+
+::: {.labor}
+In [Exercise 4 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/04-informacioigeny.html) you use the information needs map app to prepare the map of an organisation of your choice, and take the most important question through the phases of CRISP-DM.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, planned for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/04-informacioigeny.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/04.html) (20–30 questions at each start). All class materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

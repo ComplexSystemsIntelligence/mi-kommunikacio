@@ -1,0 +1,79 @@
+# Idea bank: what can we use for what? {#sec-otlettar .unnumbered}
+
+::: {.cel}
+The idea bank helps you to
+
+- find out what AI support is possible for a communication task, and what checks it needs;
+- recognise what a machine is *not* worth using for;
+- find uses of your own with idea-generating prompts, and screen them soberly.
+:::
+
+The idea bank is not a list of tools: tools change quickly, tasks and pitfalls much more slowly. Each row is a communication task, the machine support that suits it, and what you have to watch out for along the way. The details are in the pages of the practical part and in the skills.
+
+## Ideas by task
+
+| Task | What can AI be used for? | What to watch out for | Where are the details? |
+|:--|:--|:--|:--|
+| Getting to know the audience | analysis of questionnaires and interviews, segment proposals, persona draft | citing sources; a synthetic respondent is not data | Exercise 6 |
+| Information needs | organising questions, CRISP-DM outline | the decision is human; no AI where a spreadsheet will do | Exercise 4 |
+| Messages | versions of the message set, organising the collection of evidence | only true promises that can be proved | C3, `uzenetkeszlet` |
+| Generating ideas | topic ideas, title versions, formats | the first ten ideas are the most average; ask for the unusual | below |
+| Writing | draft, rewrite, shortening, channel adaptation | checking fact, voice, purpose and risk | Exercise 8 |
+| Your own voice | improving style by a guide, list of banned expressions | homogenisation; deliberate deviation | Exercise 2 |
+| Translation, international content | raw translation, explaining cultural references | not word for word; a native-speaker editor | C4 |
+| Images, graphics | illustration, sketch, versions, alt text | authenticity, law, visual identity, labelling | Exercise 7 |
+| Video, audio | captions, transcript, metadata, script outline | synthetic voice only with consent | Exercise 9, `youtube-metaadat` |
+| Community management | classification, suggested replies, recurring questions | a crisis signal goes to a person at once; a person sends the reply | C3, `kozossegkezeles` |
+| Chatbot | FAQ assistant built on authoritative documents | the organisation is responsible for its answers | Exercise 10 |
+| Personalisation | newsletter versions, recommendations | transparency, data minimisation, no exploiting of vulnerability | Exercise 11 |
+| Engagement | visualising participants' ideas, translation, help with wording | moderation, rights; no emotion recognition | Exercise 12 |
+| Automation | weekly report draft, media monitoring, rolling the calendar forward | public steps only with approval | Exercise 13 |
+| Compliance | preliminary AI Act classification, audit draft | not legal advice | Exercise 14 |
+| Text analysis | sentiment and topic analysis | validation on a manually coded sample | Exercise 15, workshop |
+| Measurement | report, dashboard, A/B evaluation, forecast | calculation in code; checking every number | Exercise 16, workshop |
+| Small tools | calculator, search tool, interactive explainer | data protection, accessibility | C2 |
+| Knowledge sharing | project instructions, skill, prompt library, training material | owner and version; regular updates | C1, C4, skill library |
+
+: Ideas by task {#tbl-otletek}
+
+## What should we not use it for?
+
+- **Where authenticity is the point:** condolences, apologies, personal thanks, a leader speaking in a crisis. Here a draft and a check are the most that can be considered.
+- **Where there is no source to check against:** a recent event or an internal matter that the machine cannot know about.
+- **Where personal or confidential data would go into an unapproved tool.**
+- **Where the decision cannot be undone** and the machine would act on its own.
+- **Where the audience rightly expects a person to speak to them** and would not find out that this is not what happened.
+
+## Idea-generating prompts
+
+The first round of machine brainstorming brings the average, obvious ideas. A good idea-generating prompt therefore sets constraints, asks for the unusual and helps with the screening too.
+
+::: {.prompt title="Task inventory"}
+I work in the communication team of a [organisation]: [role, typical weekly tasks]. List which of my tasks a language model could help with, and for each one state: what the machine would do, what I would do, what checks are needed, and how great the risk is (low, medium, high). Also mark tasks for which you think a machine is not worth using, and give your reasons.
+:::
+
+::: {.prompt title="Unusual ideas with constraints"}
+Give me ten ideas for communicating [topic] to [audience]. Conditions: at least three ideas must not use social media; at least two must build on the participation of the audience; none of them may be something that an average [type of organisation] already does. Add one sentence to each idea: why it could work, and what its greatest risk is.
+:::
+
+::: {.prompt title="Screening ideas"}
+Here are fifteen campaign ideas: [list]. Assess them on three criteria (fit with the goal: [goal]; feasibility with [resources]; risk) on a scale of 1–5, with a one-sentence justification for each. Do not give a final ranking: pick out the three most promising ideas and tell me what information would be needed for the decision.
+:::
+
+::: {.prompt title="Analogies from other fields"}
+How would a museum, a sports club and a community library solve this communication problem: [problem]? One idea for each field, and what we could adopt from it in our own organisation ([organisation]).
+:::
+
+::: {.prompt title="Devil's advocate"}
+This is our campaign idea: [idea]. Be the devil's advocate: describe the three strongest counterarguments, the most likely misunderstanding on the part of the audience, and a scenario in which the idea backfires. Then suggest a change that reduces the most serious risk.
+:::
+
+::: {.prompt title="AI uses for an organisation"}
+Organisation: [description]. Its communication goals: [goals]. Its AI maturity: [short description or profile]. Suggest five uses of AI, of which at least two serve the engagement of the audience and at least one makes the team's internal work easier. For each: the data and tools needed, the human role, the measure of success, the ethical and legal questions. Do not suggest a step that is too big for the organisation's level of maturity.
+:::
+
+## What to check
+
+- Does the idea answer a real communication task, rather than starting from the tool?
+- Is it clear what the machine does, what people do, and who approves?
+- Are the method of checking and the risk named?

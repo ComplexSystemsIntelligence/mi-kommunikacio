@@ -1,0 +1,285 @@
+# Chapter 4 – The communicator's information needs
+@ sec-informacioigeny-tipusok
+E: What is a communication information need?
++ The set of questions that a communication organisation needs answers to in order to make its decisions.
+- All the data collected by the organisation.
+- The questions the press asks about the organisation.
+- Social media reach data.
+= Who its audiences are, what they think, what they respond to, what is happening in the environment and how successful the communication has been.
+
+E: Which question is an operational information need?
++ Which post performed best last week?
+- How will perceptions of the brand change in a target group over the coming years?
+- What values guide secondary school students in choosing a university?
+- How will generative search reshape the organisation's visibility in the long term?
+= Operational needs serve daily and weekly work, research needs serve strategic, long-term decisions.
+
+E: What kind of answer do operational questions typically require?
++ Quick, repeated and preferably automated: a weekly report, media monitoring, comment classification.
+- One-off research with in-depth interviews.
+- A longitudinal study lasting several years.
+- Exclusively analysis by external consultants.
+= The two types can be satisfied at a different rhythm, at a different depth and with different tools.
+
+P: Match each level of analytics with its question.
+~ descriptive :: what happened?
+~ diagnostic :: why did it happen?
+~ predictive :: what will happen?
+~ prescriptive :: what should we do?
+= The levels require ever more data, methodological knowledge and judgement.
+
+E: To which level of analytics does the question “How many visitors can we expect at the festival?” belong?
++ predictive
+- descriptive
+- diagnostic
+- prescriptive
+= An estimate about the future is a predictive question.
+
+E: To which level of analytics does the question “Why has the number of applicants to a programme fallen?” belong?
++ diagnostic
+- descriptive
+- predictive
+- prescriptive
+= It asks about the causes.
+
+E: To which level of analytics does the question “Which channel should we move the advertising budget to?” belong?
++ prescriptive
+- descriptive
+- diagnostic
+- predictive
+= The prescriptive level supports the choice between courses of action.
+
+I+: According to the handbook, language models do well at the descriptive level if they receive accurate data and do the calculations in code.
+= Summarising and report writing are their strengths, whereas calculation belongs in code.
+
+E: What should you do with a plausible-sounding explanation given by a language model for why reach has fallen?
++ Treat it as a hypothesis and test it with data or an experiment.
+- Regard it as evidence, because the model has learnt from a lot of data.
+- Report it to the leadership at once as a basis for decision.
+- Ignore it, because the model never offers useful ideas.
+= The model works from general patterns of causes and does not know what actually happened.
+
+I-: A language model's answer to a diagnostic question can be treated as evidence if it sounds convincing.
+= Persuasiveness is not evidence; the explanation is a hypothesis that has to be tested.
+
+T: What is true of the four levels of analytics?
++ The levels require ever more data and judgement.
++ The higher levels can give greater value.
+- The prescriptive level needs no human judgement.
+- The descriptive level always requires machine learning.
+= At the prescriptive level human deliberation matters most.
+
+@ sec-informacioigeny-terkep
+E: How is the information needs map prepared according to the handbook?
++ In a workshop: the team (and preferably a representative of the leadership) collect questions, then arrange and rank them.
+- The manager writes it alone.
+- A language model generates it from the organisation's website.
+- An external agency prepares it on the basis of a questionnaire.
+= Joint work secures both the range of questions and agreement.
+
+T: Which are the columns of the information needs map?
++ question
++ decision
++ type and level
++ data source, method and tool
++ frequency and person responsible
+- budget line
+= Each row is a question with the decision that belongs to it and the data needed for implementation.
+
+E: Why is the “decision” column important in the information needs map?
++ Because it shows which question has a real decision behind it; a question that cannot be linked to a decision may be interesting but is not a priority.
+- Because this is the only way the leadership will approve the map.
+- Because costs are calculated from the decision column.
+- Because it shows which language model to use.
+= The link to a decision separates the important question from the interesting one.
+
+E: How should a question be worded on the map?
++ Precisely, for example: “On which channel do we reach applicants aged 17–19 most effectively?”
+- In general terms, for example: “How can we be more successful?”
+- In keywords, for example: “TikTok, young people”.
+- With reference to a tool, for example: “What can the latest model do?”
+= Only a precise question shows what data and method it needs.
+
+E: What was the most important question of the Courtyard of Lights Festival in the case?
++ “How many tickets will we sell, and when do we need to add another round of advertising?”
+- “What colour should the poster be?”
+- “Which language model should we buy?”
+- “How many followers does our competitor have?”
+= This is a predictive and prescriptive question, built on the daily series of ticket sales and the curve of previous years.
+
+I+: According to the handbook, one of the most important benefits of the information needs map is that it shows that many questions need no AI, or even data science.
+= Sometimes a telephone call, a short questionnaire or the platform's built-in report is enough.
+
+I-: The purpose of the information needs map is to assign an AI solution to every question.
+= The map shows precisely where no AI is needed.
+
+E: How many questions did the university's communication team collect at the workshop in the handbook's case?
++ thirty-two
+- three
+- eight
+- more than a hundred
+= After ranking, three came out on top.
+
+E: What is the role of the “frequency and person responsible” column on the map?
++ It sets the rhythm at which the answer has to be produced and who is responsible for it.
+- It shows how many times the question was asked at the workshop.
+- It gives the order of importance of the questions.
+- It records the name of whoever worded the question.
+= Without a person responsible the question remains unanswered.
+
+@ sec-crispdm
+E: What is CRISP-DM?
++ A process model for data analysis projects divided into six phases, developed by a consortium of industrial partners around the turn of the millennium.
+- The name of a language model.
+- A data protection standard.
+- Social media analytics software.
+= Cross-Industry Standard Process for Data Mining (Chapman et al., 2000).
+
+T: Which are the phases of CRISP-DM?
++ understanding the communication situation (business goal)
++ understanding and preparing the data
++ modelling and evaluation
++ deployment
+- legal approval
+= The six phases: business understanding, data understanding, data preparation, modelling, evaluation, deployment.
+
+E: To which CRISP-DM phase does the question “What data are available, of what quality and for what period?” belong?
++ data understanding
+- understanding the communication situation
+- modelling
+- deployment
+= The data understanding phase maps the available data.
+
+E: What follows deployment in CRISP-DM?
++ Feedback: using the result leads back to new questions.
+- The project is closed for good and the data are deleted.
+- Buying a new model.
+- Forgetting the initial question.
+= The process is circular, and feedback makes it one that learns.
+
+I+: The CRISP-DM process is circular: the result of the evaluation may lead back to the understanding phase.
+= If the result does not answer the question, the question or the data have to be reconsidered.
+
+E: In which CRISP-DM phase is the language model the best conversation partner according to the handbook?
++ in the understanding phase: it helps to make the question more precise and raises considerations that have been left out
+- in the deployment phase: it decides on its own how the result is applied
+- in the evaluation phase: it replaces professional judgement
+- in none of them, it has no role in CRISP-DM
+= The division of responsibility differs from phase to phase; the decision remains human.
+
+E: What was the original request of the owner of Sourdough House, and what came to light while the map was being filled in?
++ The owner wanted “the AI to tell us what to post”, but it turned out that two specific questions were of interest, which do not necessarily need AI.
+- The owner wanted a chatbot, and it turned out that one was needed.
+- The owner wanted a new logo, and it turned out that the old one was good too.
+- The owner wanted an advertising budget, and it turned out that there was no need for one.
+= The benefit of the map is thinking that starts from the question rather than a request that starts from the tool.
+
+E: What is the question in the handbook's CRISP-DM example?
++ How has the tone of the university's regional press coverage changed over the past six months, and which topics drove the negative coverage?
+- Which programme is the most popular?
+- How many students live in halls of residence?
+- How much does a press conference cost?
+= The decision: the press relations priorities for the next semester.
+
+I-: CRISP-DM can be applied only to large, multi-year corporate data projects.
+= The handbook applies it to small communication projects too (for example media coverage analysis).
+
+E: What is the method of uncovering information needs in one sentence according to the handbook?
++ Start with the question, not the tool; assign a decision, level, data source and person responsible to each question, and only then decide whether it needs AI.
+- First choose the best AI tool, then look for a question for it.
+- Collect as much data as possible; the questions will emerge later.
+- Leave the wording of the questions to the language model.
+= The five steps of the method: collecting, sorting, ranking, map, project.
+
+E: What is the main criterion for ranking when preparing the information needs map?
++ Which question has a real decision behind it.
+- Which question was proposed by the most senior participant.
+- Which question is the shortest.
+- Which question has the most data.
+= Questions tied to a decision take priority.
+
+I+: In the university case the most important question was operational and prescriptive, and its data source was the platforms' data.
+= The effectiveness of channels and content is needed to allocate the student recruitment budget.
+
+E: Which does not belong to the data preparation phase of CRISP-DM?
++ presenting the result to the leadership
+- collecting the data
+- cleaning the data
+- standardising the data
+= Presenting the result belongs to the deployment phase.
+
+@ sec-informacioigeny-tipusok
+I+: A research information need concerns strategic, long-term questions and often calls for a one-off, deeper study.
+= For example: how perceptions of the brand are changing in a target group.
+
+@ sec-informacioigeny-terkep
+E: What does the handbook recommend for questions that cannot be linked to a decision?
++ They should be marked, because they may be interesting but are not priorities.
+- They should be deleted at once.
+- The most resources should be spent on them.
+- They should be left to the language model.
+= The link to a decision is the basis of ranking.
+
+@ sec-crispdm
+E: In which CRISP-DM phase is it settled whether the result really answers the original question?
++ in the evaluation phase
+- in data preparation
+- in modelling
+- in data understanding
+= If not, the process returns to the understanding phase.
+
+@ sec-informacioigeny
+E: According to the RAND study of 2024, what is the first and most frequent cause of failure of AI projects?
++ Those commissioning them misunderstand, or miscommunicate, what problem needs to be solved.
+- Computers are too slow.
+- Language models are too expensive.
+- Users reject AI.
+= According to estimates in the literature, more than 80% of AI projects do not achieve their goal; the first cause is not technical.
+
+E: What was the fault in Facebook's video metric uncovered in 2016?
++ It calculated average viewing time only from views of at least three seconds and therefore overestimated it.
+- It counted the number of viewers twice.
+- It took only mobile views into account.
+- It measured the length of advertisements instead of viewing time.
+= The metric showed the average as 60–80% higher; many organisations turned to video on the strength of it.
+
+@ sec-informacioigeny-taylor
+P: Match Taylor's levels of information need with the examples.
+~ visceral :: “something isn't right with the applicants”
+~ conscious :: “fewer people seem to be interested in us”
+~ formalised :: “has the number of open day registrations fallen over two years, and in which county?”
+~ compromised :: a prompt or a database query
+= The question becomes more and more precise from level to level, but also more and more adjusted to the system.
+
+I+: In Taylor's model, a prompt written for a language model corresponds to the compromised level.
+= The prompt is the form of the question adjusted to the system; if formalisation is skipped, the machine may give a good answer to the wrong question.
+
+@ sec-informacioigeny-gqm
+E: What is the essence of the goal–question–metric (GQM) method?
++ We derive questions from the goal and metrics from the questions, and measure only what is connected to a goal.
+- We collect every available metric and look for a goal for it afterwards.
+- We take the metrics from the platform's default report.
+- We word the questions after the metrics.
+= The method was developed by Basili and colleagues for measuring software quality, but it can be applied to any organisational measurement.
+
+E: Which measurement mistake does the GQM tree help to prevent?
++ the rule of the convenient metric and the aimless piling up of metrics
+- sampling error
+- the wrong order of questions in a questionnaire
+- too little data
+= What does not fit into the tree is not worth measuring.
+
+@ sec-crispdm
+E: What does the acronym OASIS stand for in UK government communication?
++ objectives, audience and insight, strategy and ideas, implementation, scoring and evaluation
+- operational, analytical, strategic, innovative, service-providing
+- online, auditory, textual, interactive, social
+- objective, data, model, evaluation, deployment
+= OASIS is mandatory for every UK government campaign; objectives and evaluation are its two most important elements.
+
+E: How do OASIS and CRISP-DM complement each other?
++ OASIS organises the communication campaign, CRISP-DM the data analysis that serves it.
+- Both describe the same thing in different words.
+- OASIS is one phase of CRISP-DM.
+- CRISP-DM can be used only after the campaign.
+= The campaign's objectives provide the question for the analysis, while audience insight and evaluation are carried out as data projects.

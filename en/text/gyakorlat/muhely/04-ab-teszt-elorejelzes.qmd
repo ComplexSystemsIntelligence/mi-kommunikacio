@@ -1,0 +1,48 @@
+# M4. A/B test and ticket sales forecast {#sec-m-ab .unnumbered}
+
+::: {.cel}
+By the end of this workshop session you will be able to
+
+- calculate a confidence interval and a two-sample z-test for the difference between two proportions, and put the result in plain language;
+- determine the required sample size before the test;
+- show by simulation why continuous “peeking” distorts the result;
+- make a simple, explainable forecast with an uncertainty band.
+:::
+
+**Background:** [Chapter 16](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html#sec-meres-ab) of the handbook. **Notebook:** [Open in Google Colab](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/04_ab_teszt_elorejelzes.ipynb) · [view in the repository](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/04_ab_teszt_elorejelzes.ipynb)
+
+## What does the notebook do?
+
+1. **A/B test.** Two subject lines for the newsletter of Sourdough House (case C), the example from Chapter 16 of the handbook: A had 440 opens out of 2,000 (22%), B 520 out of 2,000 (26%). The difference is 4.0 percentage points, the 95% confidence interval is 1.4–6.6 percentage points, $z = 2.96$, $p = 0.003$; the relative improvement is 18%.
+2. **Sample size.** To detect an improvement from 22% to 24% (5% significance level, 80% power) you need 6,950 recipients per group; for 26% you need 1,789.
+3. **Peeking.** 2,000 simulated tests in which there is in fact no effect: evaluated at the end, the false alarm rate is 5.2%; with ten looks along the way it is 19.8%.
+4. **Forecast.** From 50 days of known daily ticket sales, a log-linear trend and a weekend effect, with the uncertainty from a residual bootstrap: the expected final total is 6,114 tickets, with a 90% band of 5,853–6,369.
+
+![Ticket sales forecast with an uncertainty band (output of the notebook).](../abrak/gen/nb-04.png){width=85%}
+
+## Tasks
+
+1. Calculate in the notebook what the result of the A/B test would be with 400 recipients per group and the same proportions. How would you word the result then?
+2. Check in the app of [Exercise 16](../laborok/16-kpi-ab-teszt.qmd) whether you get the same interval.
+3. How likely is it that the Courtyard of Lights Festival (case B) will reach 6,000 tickets? Write it up in two versions: for a press release and for an internal executive summary.
+4. Ask a language model to make a forecast for the same data (the notebook prints the data), and compare the two results. What assumptions did the model make?
+
+::: {.prompt title="Sample prompt: a result for managers"}
+Result of an A/B test: [difference, interval, p-value]. In two sentences, tell a marketing manager what this means and what it does not mean. Avoid the word “significant”; translate the lower and upper ends of the interval into what we can expect in practice.
+:::
+
+## What to check
+
+- Did you fix the sample size and the length of the test in advance?
+- Did you report the result with an interval?
+- Are the assumptions of the forecast written down?
+
+::: {.onell}
+1. What does it mean that the confidence interval does not contain zero?
+2. Why do repeated looks increase the false alarm rate?
+
+::: {.megoldas}
+1. That the assumption that the two versions are equal can be rejected at the 5% level; beyond that, the interval also shows the likely size of the effect.
+2. Because every look gives random fluctuation another chance to cross the threshold; if we stop the first time this happens, these chances add up.
+:::
+:::

@@ -1,0 +1,241 @@
+# Chapter 16 – Measurement, analysis and optimisation
+@ sec-meres-alapelvek
+E: Which organisation maintains the Barcelona Principles?
++ AMEC, the international professional body for communication measurement
+- the European Commission
+- UNESCO
+- Google
+= Version 3.0 appeared in 2020, with seven principles.
+
+T: Which of the following are among the Barcelona Principles 3.0?
++ the starting point of measurement is setting goals
++ outcomes and impact must be measured, not only outputs
++ both qualitative and quantitative elements are needed
++ advertising value equivalent (AVE) is not the value of communication
+- the number of followers is the most important metric
+= The seven principles provide the framework for honest, transparent and reliable measurement.
+
+E: What does advertising value equivalent (AVE) calculate?
++ What a piece of press coverage would have cost if we had paid the advertising rate for it.
+- The real effect of communication on the audience.
+- The click-through rate of advertisements.
+- The organisation's advertising budget.
+= The profession now rejects it unanimously, because it does not measure the effect.
+
+I+: According to the Barcelona Principles, measurement must cover every relevant channel and must be honest, transparent and reliable.
+= These are the sixth and seventh principles.
+
+I-: According to the Barcelona Principles, advertising value equivalent (AVE) is a good metric of the value of media relations.
+= The fifth principle states expressly that AVE is not the value of communication.
+
+E: Why, according to the Barcelona Principles, must stakeholders, society and the organisation also be included in measurement?
++ Because the impact of communication appears not only within the organisation but also among stakeholders and in society.
+- Because measurement is cheaper that way.
+- Because regulation requires it.
+- Because more data is collected that way.
+= This is the third principle.
+
+@ sec-meres-kpi
+E: What is a good KPI according to the handbook?
++ It is linked to a specific goal, measurable, comparable with a baseline, and a change in it triggers a decision or an action.
+- Any metric that looks good in a report.
+- The number that is easiest to measure.
+- Always the number of followers.
+= KPI stands for key performance indicator.
+
+P: Match each KPI level with its question.
+~ input :: what did we put into it?
+~ output :: what did we produce, and whom did it reach?
+~ outtake :: what did the audience take in?
+~ outcome :: what changed in the audience's knowledge, attitudes and behaviour?
+~ impact :: what changed with respect to the organisation's goals?
+= The higher levels are closer to the goal but harder to measure.
+
+E: What happens as you move up the KPI levels?
++ They come closer and closer to the real goal, but are harder to measure, and it is harder to attribute the change to communication.
+- They become easier and easier to measure.
+- They move further and further from the goal.
+- Every level is equally measurable.
+= That is why measurement is needed at every level.
+
+E: Which KPI level does “number of press items, reach, views” belong to?
++ output
+- input
+- outcome
+- impact
+= Output measures what we produced and whom it reached.
+
+E: Which KPI level does “number of applications to a programme” belong to in a recruitment campaign?
++ outcome or impact
+- input
+- output
+- outtake
+= A change in the audience's behaviour that is close to the organisation's goal.
+
+E: What are “vanity metrics”?
++ Easily measured, good-looking numbers (followers, press items, likes) that by themselves do not show whether the communication has achieved its goal.
+- Measures of the personal popularity of leaders.
+- Falsified statistics.
+- Advertising costs.
+= The number of followers may grow while nothing moves towards the goal.
+
+I+: According to the handbook, a good KPI system contains a metric at every level, with a baseline and a target.
+= The example of the university recruitment campaign measures from input to impact.
+
+I-: The number of followers is by itself a good KPI for a recruitment campaign.
+= It is a vanity metric; applications or visits to the programme pages are closer to the goal.
+
+@ sec-meres-ab
+E: Why is the A/B test one of the strongest measurement tools in communication?
++ Because random assignment makes causal conclusions possible.
+- Because it always shows a large difference.
+- Because it needs no data.
+- Because a language model carries it out.
+= The two groups differ only in the element tested.
+
+T: Which are the steps of a good A/B test?
++ a hypothesis and a single main metric
++ determining the sample size in advance
++ random assignment and simultaneity
++ a fixed duration and evaluation
+- checking the result daily and stopping on the first significant day
+= Continuous “peeking” increases the rate of false alarms.
+
+E: In Sourdough House's subject line test, version A achieved 440 opens out of 2000 and version B 520 out of 2000. How large is the difference?
++ 4 percentage points
+- 80 percentage points
+- 18 percentage points
+- 0.4 percentage points
+= The difference between 22.0% and 26.0% is 4 percentage points; as a relative improvement, about 18%.
+
+S: In Sourdough House's subject line test, what is the open rate of version B in per cent?
+> 26 ± 0.1 %
+= 520 / 2000 = 0.26.
+
+S: In Sourdough House's subject line test, what is the lower limit of the 95% confidence interval of the difference in percentage points?
+> 1.4 ± 0.1 percentage points
+= The standard error of the difference is about 1.35 percentage points, so the interval is about 1.4–6.6 percentage points.
+
+E: What does it mean that the 95% confidence interval of the difference does not contain zero?
++ That the assumption that the two versions are equal can be rejected at the 5% level.
+- That version B is certainly better by 4 percentage points.
+- That the test is faulty.
+- That more samples are needed.
+= The interval also shows the likely size of the effect.
+
+E: What is the essence of the “more tests, more false findings” pitfall?
++ If we test many versions or metrics at once, chance makes it very likely that there will be a “significant” result among them even if there is no real difference.
+- If we run more tests, each will be more accurate.
+- If we run more tests, the audience becomes confused.
+- More tests are always more expensive.
+= Out of twenty independent tests, on average one is “significant” at the 5% level by chance.
+
+I+: A surprisingly large sample is needed to detect a realistic, small difference.
+= Detecting an improvement from 22% to 24% would take roughly seven thousand recipients per group.
+
+I-: The result of an A/B test should be evaluated by looking at it daily and stopping on the first significant day.
+= This multiplies the rate of false alarms; the duration of the test has to be fixed in advance.
+
+E: Which single main metric is it sensible to choose for a test of a newsletter subject line?
++ the open rate
+- the length of the newsletter
+- the name of the sender
+- the cost of the newsletter
+= The subject line mainly affects opening.
+
+@ sec-meres-elorejelzes
+E: What does predictive analytics answer in communication?
++ Mainly planning questions: how many visitors, tickets or applicants can be expected, and when to intervene.
+- What happened in the past.
+- Why something happened.
+- Who is responsible for an error.
+= It is the predictive one of the four levels of analytics.
+
+E: How should a forecast be communicated according to the handbook?
++ As a range, with the uncertainty stated, for example “with 90% probability between 9500 and 12000”.
+- As a single precise number.
+- Only in words, without numbers.
+- It does not need to be communicated at all.
+= A single number creates a false sense of certainty.
+
+I+: According to the handbook, language models by themselves are not reliable forecasters; a forecast has to be made in code, from data.
+= The model may write the code, but the code does the calculation.
+
+E: What did the Courtyard of Lights forecast show six weeks before the festival?
++ Sales stood at 80% of the previous year's level, and the final number of tickets would probably be 85–95% of capacity, so a targeted round of campaigning was launched.
+- The tickets had already sold out.
+- According to the forecast, the festival had to be cancelled.
+- The forecast did not support any decision.
+= Two weeks later the forecast was updated and the effect of the campaign was tracked.
+
+E: Why does a forecast have to be updated regularly?
++ Because new data arrive, and the effect of interventions (for example a campaign) can thus be tracked.
+- Because an old forecast is legally invalid.
+- Because the software expires.
+- Because the audience forgets it.
+= A forecast is a decision support tool, not a one-off prophecy.
+
+@ sec-meres-riport
+T: Which rules have to be followed if a report or dashboard is produced with a language model?
++ the calculation must be done in code
++ missing data: flag it, do not estimate
++ checking the period and the columns
++ no personal data in the report
+- the model should estimate the missing numbers
+= Calculation should be left to code, interpretation to a human.
+
+E: What should the report do if an export is missing or a metric cannot be calculated?
++ Say so (“n/a”), not estimate.
+- Estimate it from the earlier period, without flagging it.
+- Leave the metric out without a word.
+- Enter a round number.
+= An estimated number gives the decision maker a false picture.
+
+E: What is a good communication report like according to the handbook?
++ Short, aligned with the goals, comparing the metrics with the baseline and the target, and also giving interpretation and recommendations.
+- As long as possible, with as many charts as possible.
+- Containing only numbers, without interpretation.
+- Unchecked text written by a language model.
+= The report serves the decision.
+
+I+: Most of today's AI assistants can write and run code, so the numbers in a report can be calculated in code.
+= This is the basis of a reliable report.
+
+E: What is the method of communication measurement in one sentence?
++ Start from the goal, measure at every level, use an A/B test for causal questions, show the uncertainty of forecasts, and in the report entrust the calculation to code and the interpretation to a human.
+- Measure the number of followers, and that is enough.
+- Leave measurement entirely to the language model.
+- Use advertising value equivalent to evaluate press coverage.
+= The five elements of the method: goals, KPI system, A/B test, forecasting, report.
+
+@ sec-meres-kpi
+E: Which KPI level does “visits to programme pages and number of brochures downloaded” belong to in a recruitment campaign?
++ outtake
+- input
+- output
+- impact
+= Outtake measures what the audience has taken in.
+
+@ sec-meres-goodhart
+E: What does Goodhart's law state in Strathern's formulation?
++ When a measure becomes a target, it ceases to be a good measure.
+- What we do not measure we cannot improve.
+- More data always gives a more accurate measurement.
+- Metrics improve by themselves over time.
+= Optimising the metric may become detached from the real goal; the remedy is a system of metrics that counterbalance each other.
+I+: Bing tied its decisions not to revenue but to a composite yardstick that measures revenue together with user experience.
+= Revenue alone would have been a Goodhart trap: multiplying the advertisements would have increased it in the short term and destroyed the service in the long term.
+
+@ sec-meres-ab
+E: How much additional revenue did Bing's advertisement headline experiment bring?
++ about 12 per cent, which at the time was more than a hundred million dollars a year in the USA
+- about 1 per cent
+- about 50 per cent
+- none; the experiment was faulty
+= The idea waited months for its turn; the controlled experiment showed its value, and repeated replication confirmed it.
+E: What did the letter experiment of the UK tax authority show?
++ A sentence invoking the social norm substantially increased the payment rate.
+- A threatening tone was the most effective.
+- The wording of the letters did not affect payment.
+- Only a personal telephone call had an effect.
+= With more than two hundred thousand taxpayers involved; the descriptive norm was more effective than the injunctive norm.

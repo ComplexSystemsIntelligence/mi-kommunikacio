@@ -1,0 +1,9 @@
+{
+ "kérdés": "question",
+ "mit tesz hozzá a gép": "what does the machine add",
+ "Igazmondás}: igaz-e, nem kelt-e hamis benyomást?}/{hallucináció, kitalált forrás $\\rightarrow$ tényellenőrzés": "Truthfulness}: is it true, not misleading?}/{hallucination, invented sources $\\rightarrow$ fact-checking",
+ "Hitelesség}: vállaljuk-e, és az szól-e, aki mondja?}/{gépi közreműködés $\\rightarrow$ jelölés, felelős szerző": "Authenticity}: do we stand by it; is the sender real?}/{machine involvement $\\rightarrow$ labelling, named author",
+ "Tisztelet}: mérlegelő emberként kezeljük-e?}/{személyre szabás $\\rightarrow$ nyíltság, választhatóság": "Respect}: do we treat people as able to judge?}/{personalisation $\\rightarrow$ openness, choice",
+ "Méltányosság}: nem használunk-e ki hátrányt?}/{sebezhetőség célzása $\\rightarrow$ tilalom": "Equity}: are we exploiting a disadvantage?}/{targeting vulnerability $\\rightarrow$ ban",
+ "Társadalmi felelősség}: szolgálja-e a közjót?}/{tömeges tartalom, egységesedés $\\rightarrow$ mérték": "Social responsibility}: does it serve the common good?}/{mass content, homogenisation $\\rightarrow$ restraint"
+}

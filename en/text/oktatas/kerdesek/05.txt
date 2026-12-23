@@ -1,0 +1,266 @@
+# Chapter 5 – AI maturity in the communication organisation
+@ sec-erettseg-mit
+E: What does a maturity model describe?
++ How developed an organisation's capabilities are, in levels that build on one another and in content dimensions.
+- The age and experience of staff.
+- The organisation's financial position.
+- The history of a piece of software's versions.
+= Its purpose is to assess the current position, set the target state and determine the order of development.
+
+E: From which field did maturity models spread?
++ from software development (CMM, CMMI)
+- from medicine
+- from psychology
+- from financial auditing
+= Today there is a maturity model for almost every organisational capability.
+
+I+: According to the handbook, maturity level is not a competition, and there is no need to aim for the highest level in every dimension.
+= A team of three does not need the same governance system as a large corporation.
+
+I-: The purpose of a maturity model is to allow organisations to be ranked against one another by score.
+= The purpose is to assess your own position and set the order of development, not to collect points or compete for their own sake.
+
+T: What is a maturity model good for?
++ assessing the organisation's current position
++ starting a conversation in the team
++ working out an order of development
+- competition between organisations
+= A maturity model is a mirror, not a ranking.
+
+@ sec-erettseg-keretek
+E: How many levels does Gartner's AI maturity model have, and between which end points?
++ five levels, from awareness to the transformational level
+- three levels, from beginner to advanced
+- ten levels, from level zero to master level
+- two levels: there is AI or there is not
+= The model assesses seven areas and takes a leadership perspective.
+
+E: On how many pillars does the MITRE AI maturity model rest?
++ on six pillars
+- on three pillars
+- on eight pillars
+- on twelve pillars
+= The pillars break down into twenty dimensions in total.
+
+T: Which are pillars of the MITRE model?
++ ethical, equitable and responsible use
++ strategy and resources
++ data
++ performance and application
+- marketing and sales
+= The six pillars: responsible use; strategy and resources; organisation; technology enablers; data; performance and application.
+
+S: How many assessment domains does version 1.0 of OWASP AIMA define?
+> 8 ± 0
+= The planning materials for the course spoke of five areas, but version 1.0 defines eight.
+
+E: When was version 1.0 of OWASP AIMA published?
++ in August 2025
+- in 2019
+- in January 2023
+- it has not been published yet
+= It builds on OWASP's earlier software security maturity model.
+
+P: Match each framework with its perspective.
+~ Gartner :: leadership, value creation
+~ MITRE :: organisational, comprehensive
+~ OWASP AIMA :: security, compliance
+= The framework should be chosen according to the purpose.
+
+E: Which framework does the handbook recommend to a communication team for exploring the details of responsible use and data protection?
++ OWASP AIMA
+- the Gartner model
+- neither
+- CMMI
+= OWASP AIMA takes a security and compliance perspective and has a separate domain for responsible AI.
+
+E: Which framework is public and documented in detail, and recommended for a comprehensive self-assessment?
++ the MITRE model
+- the Gartner model, which is partly available by subscription
+- none of them is public
+- only CMM
+= The MITRE model and its assessment tool are public.
+
+I+: According to the handbook, with rapidly changing frameworks you should always rely on the current official version.
+= The number of OWASP AIMA domains is an example.
+
+I-: The Gartner model is entirely open and freely available.
+= According to the handbook's table it is partly available by subscription.
+
+@ sec-erettseg-felmeres
+E: In how many dimensions does the self-assessment app of the Practical guide measure maturity?
++ in seven dimensions, on a five-point scale
+- in three dimensions, on a ten-point scale
+- in twenty dimensions, on a two-point scale
+- with a single overall score
+= The simplified set of criteria builds on the MITRE pillars, with the specifics of communication work.
+
+T: Which are dimensions of the maturity assessment tailored to a communication team?
++ strategy and goals
++ organisation and responsibility
++ people and knowledge
++ data and knowledge base
++ responsible use
+- advertising budget
+= The seven dimensions: in addition to these, tools and technology, and measurement and learning.
+
+E: What does the “data and knowledge base” dimension examine?
++ Whether the shared background materials (brand voice, personas, fact base) are available in a machine-usable form too.
+- How many terabytes of data there are on the organisation's servers.
+- How fast the internet connection is.
+- How many followers the organisation has.
+= Without shared background materials the machine cannot work in the organisation's voice.
+
+E: What does the “responsible use” dimension examine?
++ Whether there are rules on data protection, labelling, copyright and checking.
+- How many members of staff use an AI tool.
+- How much money the organisation spends on AI.
+- How often the website is updated.
+= Responsible use often lags behind the use of tools.
+
+P: Match each maturity level with its characteristic.
+~ 1 – Initial :: individual, occasional experiments with private accounts and no rules
+~ 3 – Defined :: approved tools, written rules
+~ 5 – Optimising :: AI is a natural part of planning, production and measurement, with continuous learning
+= The levels are descriptions tailored to a communication team.
+
+E: Why does the imbalance of a profile say more than the average level?
++ Because risk arises where some dimensions (for example tools) are far ahead of others (for example responsible use).
+- Because calculating the average is mathematically wrong.
+- Because an unbalanced profile is always better.
+- Because imbalance is mandatory under the regulations.
+= The shape of the profile shows the direction of development.
+
+E: Which dimension received the highest score in the assessment of the university newsroom?
++ tools (3)
+- measurement and learning (5)
+- strategy (5)
+- responsible use (4)
+= The staff use a shared, approved AI workspace.
+
+E: Why is much of the maturity model pointless in the case of Sourdough House?
++ Because a single person does the communication, so no approval procedure or training plan is needed.
+- Because the bakery does not use a computer.
+- Because it is forbidden to apply a maturity model to small businesses.
+- Because the bakery's maturity is already at the maximum.
+= Two dimensions, however, matter even in a small business, for example data and the knowledge base.
+
+T: Which questions help to derive the next step from the profile?
++ Where is the imbalance greatest?
++ Which dimension stands most in the way of our communication goals?
++ What is the smallest step that makes a noticeable difference?
+- Which competitor is doing best?
+= The steps must be tied to communication goals.
+
+E: According to the handbook, what is the most frequent bottleneck in introducing AI?
++ Organisational culture, knowledge, disorderly data and unclear responsibility, rarely the technology.
+- Solely the price of the technology.
+- The language capabilities of the models.
+- The performance of computers.
+= The literature and practical experience agree on this.
+
+I+: According to the handbook, the maturity assessment is best carried out jointly, involving several roles and building on evidence.
+= Joint assessment and evidence give a more reliable picture than individual scoring.
+
+I-: According to the handbook, it is enough to carry out the maturity assessment once.
+= It should be repeated every few months so that change can be tracked.
+
+E: What can be a “smallest noticeable step” according to the handbook's examples?
++ a shared collection of prompts or a one-page policy
+- developing a new, custom language model
+- replacing the whole communication team
+- a software purchase costing several million forints
+= Small steps with a quickly felt effect build trust and practice.
+
+E: What is the method of maturity assessment in one sentence according to the handbook?
++ Draw up the team's profile in the seven dimensions jointly and on the basis of evidence, look for the imbalance, and choose the smallest step that will be felt.
+- Set the highest level as the target in every dimension.
+- Compare yourself with your competitors.
+- Leave the assessment to a language model.
+= The method: framework, joint assessment, profile, next step, repetition.
+
+E: To which dimension does the question “Who decides on the tools, who is responsible for content made with AI?” belong?
++ organisation and responsibility
+- people and knowledge
+- tools and technology
+- measurement and learning
+= The approval procedure also belongs to this dimension.
+
+E: To which dimension does the question “Is it measured what AI use brings in time, quality and results?” belong?
++ measurement and learning
+- strategy and goals
+- data and knowledge base
+- responsible use
+= Without measurement the team cannot learn from its experience.
+
+@ sec-erettseg-keretek
+E: Into how many dimensions do the six pillars of the MITRE model break down?
++ into twenty dimensions
+- into six dimensions
+- into forty dimensions
+- into two
+= The model uses five levels.
+
+@ sec-erettseg-felmeres
+E: To which dimension does the question “Are there shared tools approved by the organisation, or does everyone use their own account?” belong?
++ tools and technology
+- strategy and goals
+- people and knowledge
+- responsible use
+= The use of private accounts also means a data protection risk.
+
+E: To which dimension does the question “Is there a formulated idea of what the team uses AI for?” belong?
++ strategy and goals
+- organisation and responsibility
+- measurement and learning
+- data and knowledge base
+= The strategy has to be linked to the communication strategy.
+
+I+: In the profile of the handbook's fictional team, the use of tools is ahead of the rules of responsible use and of measurement.
+= This is a typical imbalance in communication teams.
+
+@ sec-erettseg-arnyek
+E: What is shadow AI?
++ The totality of AI tools that employees use without the knowledge, approval or rules of the organisation.
+- Dark-toned images made by AI.
+- The organisation's official but secret AI system.
+- Power cuts caused by AI.
+= A new version of shadow IT, which free generative AI tools have turned into a mass phenomenon.
+
+E: According to the 2024 survey by Microsoft and LinkedIn, what per cent of knowledge workers using AI brought their own tools to work?
++ 78%
+- 25%
+- 39%
+- 100%
+= Three quarters of knowledge workers used AI, and many received no training in it.
+
+E: What immediately preceded Samsung's ban in 2023?
++ Engineers uploaded confidential source code and meeting material to ChatGPT.
+- A hacker broke into the company's AI system.
+- ChatGPT published an advertisement in Samsung's name.
+- Employees refused to use AI.
+= The ban was meant to be temporary; meanwhile the company developed its own internal tools.
+
+P: Match each risk of shadow AI with its description.
+~ data leakage :: confidential data end up with an external provider
+~ blurred responsibility :: nobody knows what was written by a machine and who checked it
+~ wasted learning :: individual ideas do not become shared knowledge
+= The lasting solution is catching up: a secure tool, rules and training.
+
+@ sec-erettseg-mit
+E: From which model do maturity models derive?
++ From the Capability Maturity Model for software development (CMM)
+- From CRISP-DM
+- From the Gartner model
+- From OWASP AIMA
+= CMM, developed at Carnegie Mellon University, described the progress of development organisations in five levels.
+
+E: What were the three guiding considerations of the University of Michigan's own AI service?
++ equitable access, accessibility, data protection
+- speed, price, advertising
+- prohibition, control, punishment
+- spectacle, popularity, quickness
+= The university did not ban the existing demand but channelled it.
+
+I-: On the maturity staircase, the move between levels is typically driven by acquiring another, more advanced tool.
+= It is typically driven by organisational steps: joint experimentation, written rules, measurement and named owners, a learning routine.

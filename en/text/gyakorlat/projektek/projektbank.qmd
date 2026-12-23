@@ -1,0 +1,141 @@
+# Project bank {#sec-projektbank .unnumbered}
+
+::: {.cel}
+The project bank helps you to
+
+- choose an individual or group project during the semester that builds on the competences of the course;
+- set down the goal, the output and the points to check of the project clearly;
+- apply the results of the exercises, the workshop and the skills to a problem of a real or invented organisation.
+:::
+
+The projects belong to four types: **analytical** (knowledge from data), **strategic** (planning and preparing decisions), **creative** (producing an output, possibly with vibe coding) and **research** (a small-scale study of a scientific question). Every project can be carried out with a real organisation, if the organisation agrees and no personal data is processed; otherwise use one of the three running cases (the University of Pannonia, with public data; the Courtyard of Lights Festival; Sourdough House).
+
+Requirements common to every project: documented use of AI (which tool, with what prompt, what you checked), facts with sources, and a short reflection on what the machine added and what it did not.
+
+## Overview
+
+| # | Project | Type | Main competence | Related exercise |
+|:--:|:--|:--|:--|:--|
+| 1 | An organisation in the machine's mirror | analytical | measuring and improving GEO visibility | 3 |
+| 2 | Media coverage by two methods | analytical | text analysis, validation | 15, workshop |
+| 3 | Evaluating a campaign afterwards | analytical | KPIs, report, dashboard | 16, workshop |
+| 4 | Voice map | analytical | measuring your own and the machine's voice | 2 |
+| 5 | What the community's questions reveal | analytical | topic modelling, improving the FAQ | 10, 15 |
+| 6 | AI introduction proposal for a team | strategic | maturity, information needs | 4, 5 |
+| 7 | Brand voice guide and voice corpus | strategic | preserving the voice | 2 |
+| 8 | A persona system from data | strategic | audience research, persona test | 6 |
+| 9 | Crisis handbook for fake content | strategic | synthetic media, crisis communication | 9 |
+| 10 | Introducing an agent with an oversight memo | strategic | delegation map, oversight | 13 |
+| 11 | Ethics audit of a real tool | strategic | AI Act, GDPR, bias | 14 |
+| 12 | Chatbot prototype | creative | conversation design, RAG | 10 |
+| 13 | Interactive explainer with vibe coding | creative | vibe coding, plain language | C2 |
+| 14 | Participatory campaign with AI | creative | engagement, gamification | 12 |
+| 15 | Campaign pack for a small business | creative | marketing workflow | C3, 7, 8 |
+| 16 | Accessible content pack | creative | visual identity, WCAG 2.2 | 7 |
+| 17 | Homogenisation in practice | research | measuring homogenisation | 2 |
+| 18 | Can people tell? | research | AI labelling and trust | 1, 9 |
+| 19 | Testing synthetic respondents | research | validity of personas | 6 |
+| 20 | A recommendation diary as research | research | filter bubble, methodology | 11 |
+| 21 | The prompt as a message | research | Grice's maxims, prompt quality | 8 |
+
+: Overview of the project bank {#tbl-projektbank}
+
+## Analytical projects
+
+::: {.projekt title="1. An organisation in the machine's mirror"}
+**Question:** what do generative search engines say about a chosen organisation, and how accurately? **Task:** at least twenty questions, at least three assistants, at two points in time; error analysis; content proposals; if the organisation carries out any of them, a repeat measurement. **Output:** visibility report and a set of proposals. **Tools:** [Exercise 3](../laborok/03-geo-lathatosag.qmd), `geo-lathatosag` skill.
+:::
+
+::: {.projekt title="2. Media coverage by two methods"}
+**Question:** how did an organisation's image in the press change over a year? **Task:** at least 150 items of coverage; coding guide; two coders on a sample; controlled model (notebook) and prompted classification; comparison of the two. **Output:** a report on method and content. **Tools:** [Exercise 15](../laborok/15-sajtovisszhang.qmd), [Workshop 2](../muhely/02-szovegelemzes-colab.qmd), `sajtovisszhang-elemzes`.
+:::
+
+::: {.projekt title="3. Evaluating a campaign afterwards"}
+**Question:** did a completed campaign achieve its goals, and what can be learned from it? **Task:** a KPI system set down in retrospect; analysis of exports in code; dashboard; a prompted report and the checking of it. **Output:** dashboard and executive summary. **Tools:** [Exercise 16](../laborok/16-kpi-ab-teszt.qmd), [Workshop 3](../muhely/03-riport-dashboard.qmd), `kampanyriport`.
+:::
+
+::: {.projekt title="4. Voice map"}
+**Question:** how much does an organisation's own voice differ from the machine versions, channel by channel? **Task:** ten samples written by people for each channel; machine versions on the same topics; measurement with the voice comparison app; interpretation. **Output:** voice map and recommendations. **Tools:** [Exercise 2](../laborok/02-hangorzes.qmd), `hangorzo`.
+:::
+
+::: {.projekt title="5. What the community's questions reveal"}
+**Question:** what do people really ask an organisation, and do they find the answer? **Task:** at least 200 anonymised questions; topic modelling; comparison with the FAQ and the website; proposal. **Output:** question map and proposal for improving the FAQ. **Tools:** [Exercise 10](../laborok/10-chatbot.qmd) and [Exercise 15](../laborok/15-sajtovisszhang.qmd), `kozossegkezeles`.
+:::
+
+## Strategic projects
+
+::: {.projekt title="6. AI introduction proposal for a team"}
+**Task:** a maturity assessment with the team; an information needs map; a CRISP-DM outline of the most important question; three small steps, each with a person responsible and a method of checking. **Output:** one-page proposal and appendix. **Tools:** [Exercise 4](../laborok/04-informacioigeny.qmd), [Exercise 5](../laborok/05-mi-erettseg.qmd), `mi-erettseg-diagnozis`, `informacioigeny-terkep`.
+:::
+
+::: {.projekt title="7. Brand voice guide and voice corpus"}
+**Task:** analysis of the organisation's voice; a guide with voice traits, pairs of examples, a list of banned expressions and a tone scale; a corpus for each channel; filling in the `hangorzo` skill and trying it out on three tasks. **Output:** guide, corpus, customised skill.
+:::
+
+::: {.projekt title="8. A persona system from data"}
+**Task:** a questionnaire and at least five interviews; three or four persona cards with sources; a persona test on a real campaign; comparison with the opinions of real members of the target group. **Output:** cards, test record, lessons. **Tools:** [Exercise 6](../laborok/06-perszonak.qmd), `perszona-karbantartas`, `perszona-proba`.
+:::
+
+::: {.projekt title="9. Crisis handbook for fake content"}
+**Task:** risk assessment (who can be faked, and with what); a six-step procedure with people responsible; text templates; a tabletop exercise (simulation) with a scenario. **Output:** handbook and the lessons of the simulation. **Tools:** [Exercise 9](../laborok/09-deepfake.qmd), `szintetikus-media-jeloles`.
+:::
+
+::: {.projekt title="10. Introducing an agent with an oversight memo"}
+**Task:** breaking a recurring process (for example weekly media monitoring) down into steps; delegation map; oversight memo; if possible, a trial with a scheduled task and human approval. **Output:** memo and trial log. **Tools:** [Exercise 13](../laborok/13-agensek.qmd), [case study](esettanulmany.qmd), `agens-atadasi-terv`.
+:::
+
+::: {.projekt title="11. Ethics audit of a real tool"}
+**Task:** an audit of an AI tool used or planned in the organisation; bias test; review of the data protection documentation; report and recommendations. **Output:** audit report. **Tools:** [Exercise 14](../laborok/14-etikai-audit.qmd), `etikai-audit`.
+:::
+
+## Creative projects
+
+::: {.projekt title="12. Chatbot prototype"}
+**Task:** intents from real questions; an authoritative knowledge base; a script with sensitive cases; a prototype in an assistant's project or with a system prompt; testing with at least thirty questions, including some from real users. **Output:** prototype, script, test record. **Tools:** [Exercise 10](../laborok/10-chatbot.qmd), `chatbot-forgatokonyv`.
+:::
+
+::: {.projekt title="13. Interactive explainer with vibe coding"}
+**Task:** a one-page interactive explainer of a topic that is hard to understand (a research result, a regulation, a process); a user test with three people; an accessibility check. **Output:** HTML app, description, prompt log. **Tools:** [Guide C2](../utmutatok/c2-vibe-coding.qmd).
+:::
+
+::: {.projekt title="14. Participatory campaign with AI"}
+**Task:** an engagement strategy; two participatory elements in which AI helps the participant; rules; a small-scale trial and measurement of the depth of engagement. **Output:** plan, rules, results. **Tools:** [Exercise 12](../laborok/12-bevonas.qmd), `bevonodasi-terv`.
+:::
+
+::: {.projekt title="15. Campaign pack for a small business"}
+**Task:** the complete workflow of Guide C3 for a real or invented small business: goals, message set, topic cards, content for each channel, images, calendar, response rules, measurement plan. **Output:** campaign pack. **Tools:** [Guide C3](../utmutatok/c3-marketing.qmd).
+:::
+
+::: {.projekt title="16. Accessible content pack"}
+**Task:** an accessibility review of ten existing pieces of an organisation's content; improved versions; alt texts matched to the role of the image; captions; a short guide for the team. **Output:** improved pack and guide. **Tools:** `arculat-ellenorzes`, `vizualis-kritika`.
+:::
+
+## Research projects
+
+::: {.projekt title="17. Homogenisation in practice"}
+**Question:** are texts written with machine help more uniform within a group? **Design:** half of the group writes with a machine and half without, on the same task; similarity of pairs of texts (for example TF-IDF cosine) in the two groups; quality rated by blind assessors. **Background:** [Chapter 2](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/02-egyediseg.html) of the handbook.
+:::
+
+::: {.projekt title="18. Can people tell? AI labelling and trust"}
+**Question:** how does the perception of an organisation's message change if we label the machine's contribution? **Design:** an online experiment with two versions (labelled and unlabelled) and random assignment; credibility and trust scales. **Ethics:** informed consent, debriefing.
+:::
+
+::: {.projekt title="19. Testing synthetic respondents"}
+**Question:** how well do language models reproduce the real answers of a group of students? **Design:** a short questionnaire completed by real people, and the same questionnaire completed “synthetically” with persona prompts; comparison of the distributions and the variance. **Background:** @argyle2023; @wang2024flatten.
+:::
+
+::: {.projekt title="20. A recommendation diary as research"}
+**Question:** how does the diversity of a platform's recommendations change after a deliberate intervention? **Design:** a uniform two-week diary kept by several participants; an intervention in the second week; analysis. **Limitation:** a small sample and an uncontrolled environment, which must be stated in the report.
+:::
+
+::: {.projekt title="21. The prompt as a message"}
+**Question:** do prompts that follow Grice's maxims give better output? **Design:** short and structured prompts for the same task; blind assessment of the outputs for fact, voice and purpose; a count of factual errors.
+:::
+
+## What to check in every project
+
+- Are the goal and output of the project clear, and does it answer a real communication problem?
+- Do the facts have sources, and was the calculation done by code or in a spreadsheet that can be checked?
+- Is the use of AI documented: tool, prompt, checks?
+- Are personal data and copyright handled properly?
+- Does the reflection say what the machine added, what it did not, and what remained a human decision?

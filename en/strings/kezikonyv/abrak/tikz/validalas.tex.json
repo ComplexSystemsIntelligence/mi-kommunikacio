@@ -1,0 +1,15 @@
+{
+ "véletlen minta}\\\\pl. 100--200 szöveg": "random sample}\\\\e.g. 100--200 texts",
+ "két független kódoló}\\\\írásos útmutató szerint": "two independent coders}\\\\following a written guide",
+ "8.8,0) {kódolók\\\\egyezése\\\\elfogadható": "9.4,0) {coder\\\\agreement\\\\acceptable",
+ "8.8,2.4) {útmutató pontosítása": "9.4,2.4) {refine the guide",
+ "\\draw[nyil] (c) -- node[right, font=\\scriptsize]{nem} (cx); \\draw[nyil] (cx) -| (b);": "\\draw[nyil] (c) -- node[right, font=\\scriptsize]{no} (cx); \\draw[nyil] (cx) -| (b);",
+ "13.2,0) {\\textbf{kézi minta = mérce": "14.6,0) {\\textbf{hand sample\\\\= yardstick",
+ "igen": "yes",
+ "13.2,-2.6) {\\textbf{gépi besorolás}\\\\ugyanazon a mintán": "14.6,-2.6) {\\textbf{machine coding}\\\\of the same sample",
+ "8.8,-2.6) {egyezés\\\\(pontosság, F1)\\\\elég jó": "9.4,-2.6) {agreement\\\\(accuracy, F1)\\\\good enough",
+ "a teljes anyag}\\\\gépi elemzése": "machine analysis}\\\\of the full corpus",
+ "8.8,-5.0) {más módszer vagy\\\\jobb": "9.4,-5.0) {another method or\\\\a better",
+ "\\draw[nyil] (f) -- node[right, font=\\scriptsize]{nem} (h); \\draw[nyil] (h) -| (e);": "\\draw[nyil] (f) -- node[right, font=\\scriptsize]{no} (h); \\draw[nyil] (h) -| (e);",
+ "ismételt validálás}\\\\időnként, változáskor": "repeat validation}\\\\periodically, on change"
+}

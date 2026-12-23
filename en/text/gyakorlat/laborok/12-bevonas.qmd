@@ -1,0 +1,88 @@
+# An engagement strategy with AI-supported participation {#sec-l-bevonas}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- determine the desired level of engagement for an organisation (attention, interaction, participation, co-creation, community);
+- design at least two participatory elements in which AI lowers the threshold for taking part;
+- lay down the rules of participation in advance (moderation, labelling, rights, data protection);
+- choose metrics that measure the depth of engagement.
+:::
+
+**Background:** [Chapter 12](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/12-bevonas.html) of the handbook (engagement, gamification, emotional AI).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** B – Courtyard of Lights Festival and A – University of Pannonia · **Channel:** volunteer group, Instagram; staff newsletter\
+**Deliverable:** an engagement plan for the festival, an issue of the staff newsletter for the university\
+**Roles:** channel manager, client liaison · **Skill:** `bevonodasi-terv`, `munkatarsi-hirlevel`\
+**International example in the handbook:** [the Rijksmuseum's Rijksstudio platform](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/12-bevonas.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+Engagement is not the same as the number of interactions. A like is attention, a competition entry with the participant's own photo is already participation, and a programme written together is co-creation. Here AI does not replace the communicator but helps the participant: it translates, words and visualises their idea.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/bevonodasi-terv.html" title="Engagement plan sheet" style="width:100%;height:1450px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/bevonodasi-terv.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Starting point.** Choose an organisation and a target group (for example, the Courtyard of Lights and local secondary school students, or Sourdough House and its regulars). Record the goal, the persona and the current level of engagement on the strategy sheet.
+2. **Target level.** Decide to what level you would like to bring the target group, and why to that level in particular. What intrinsic motivation are you building on (self-expression, community, learning, recognition)?
+3. **Participatory elements.** Design at least two elements in which AI has a role (for example, participants visualise their own idea for a light installation with an image generator, and the best ones are built; or customers “invent” the bread of the month with a chatbot). For each element, state the form, the role of AI, the threshold for taking part and the reward.
+4. **Rules.** Write down the rules of moderation, labelling, copyright and rights of use, and data protection. Who owns the picture a participant has made with machine help?
+5. **Measurement.** Choose metrics for the depth of engagement (for example, the share of participants who return; the number and quality of the works submitted; the share of replies within the community), not only for reach.
+
+::: {.hiba title="Emotion recognition as a “measurement” of engagement"}
+It is tempting to “read off” from faces or voices how much the audience likes something. According to the scientific literature, a person's inner emotional state cannot be reliably inferred from facial expressions, and the EU AI Act prohibits emotion recognition in the workplace and in education (with medical and safety exceptions). Ask people for their opinion, do not read it off their faces.
+:::
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`munkatarsi-hirlevel`.** Engagement is not only for external audiences. Put together an issue of the staff newsletter for the university with the munkatarsi-hirlevel skill, following the four sections, in no more than about 500 words. Then consider: which section invites real participation (a question, signing up, a suggestion), and which only informs?
+
+::: {.prompt title="Sample prompt: munkatarsi-hirlevel"}
+Use the munkatarsi-hirlevel skill. News and events received in the past two weeks: [list, attached, without personal data]. Put together the issue of the newsletter in the four sections, in no more than about 500 words, following the editorial principles. At least one section should contain a specific opportunity to take part. Mark anything uncertain [TO BE CHECKED].
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: ideas for participation"}
+Organisation: [organisation]. Target group: [persona]. Current level: [level], goal: [level]. Suggest five forms of participation in which an AI tool lowers the threshold for the participants (rather than replacing the organisation's work). For each: what the participant has to do, what the machine's role is, what intrinsic motivation it builds on, and what risk it carries (rights, moderation, data protection).
+:::
+
+::: {.prompt title="Sample prompt: rules of participation"}
+Write easily understandable rules of participation, in no more than ten points, for a creative competition in which participants may also use AI tools. Cover the labelling of the machine's contribution, the rights of use, moderation and the handling of personal data. Do not invent legal text; where a lawyer is needed, say so.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/12-bevonas.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/12-bevonas.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/12.html).
+:::
+
+## What to check
+
+- Is the target level justified, and does it fit the persona's motivation?
+- Are there at least two participatory elements, and does AI help the participant?
+- Are the rules laid down in advance, with the legal questions marked?
+- Do the metrics measure the depth of engagement?
+
+::: {.onell}
+1. What is the difference between the levels of interaction and participation?
+2. Why is it worth building on intrinsic motivation?
+3. What does the EU AI Act say about emotion recognition?
+
+::: {.megoldas}
+1. Interaction is a one-off reaction that takes little effort (a like, a vote, a comment); participation requires the participant's own content, time or ideas (a competition, a submitted work, organising an event).
+2. Because the effect of an external reward (a prize, points) soon wears off, and may even crowd out intrinsic interest; research on gamification shows that the effect is lasting if the activity is meaningful to the participant in itself.
+3. It prohibits the use of emotion recognition systems in the workplace and in educational institutions (with medical and safety exceptions); in other areas emotion recognition may fall into the high-risk category, and a transparency obligation applies to it as well.
+:::
+:::

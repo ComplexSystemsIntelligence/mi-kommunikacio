@@ -1,0 +1,20 @@
+{
+ "\\fill[peHalvany] (0,0.55) rectangle (4.6,1.0); \\node[font=\\scriptsize\\bfseries, text=peKek] at (2.3,0.775) {javaslat};": "\\fill[peHalvany] (0,0.55) rectangle (4.6,1.0); \\node[font=\\scriptsize\\bfseries, text=peKek] at (2.3,0.775) {suggestion};",
+ "\\fill[peKozep!25] (4.6,0.55) rectangle (9.3,1.0); \\node[font=\\scriptsize\\bfseries, text=peSotet] at (6.95,0.775) {társszerzés, létrehozás};": "\\fill[peKozep!25] (4.6,0.55) rectangle (9.3,1.0); \\node[font=\\scriptsize\\bfseries, text=peSotet] at (6.95,0.775) {co-authoring, generation};",
+ "\\fill[peKiemelH] (9.3,0.55) rectangle (12.4,1.0); \\node[font=\\scriptsize\\bfseries, text=peKiemel!80!black] at (10.85,0.775) {szűrés, összefoglalás};": "\\fill[peKiemelH] (9.3,0.55) rectangle (12.4,1.0); \\node[font=\\scriptsize\\bfseries, text=peKiemel!80!black] at (10.85,0.775) {filtering, summarising};",
+ "\\fill[peLilaH] (12.4,0.55) rectangle (15.6,1.0); \\node[font=\\scriptsize\\bfseries, text=peLila] at (14.0,0.775) {önálló cselekvés};": "\\fill[peLilaH] (12.4,0.55) rectangle (15.6,1.0); \\node[font=\\scriptsize\\bfseries, text=peLila] at (14.0,0.775) {independent action};",
+ "\\node[felirat, anchor=east] at (-0.15,0.775) {a gép szerepe};": "\\node[felirat, anchor=east] at (-0.15,0.775) {machine's role};",
+ "\\node[esemeny, anchor=south] at (0.6,1.2) {\\textbf{Smart Reply}\\\\három gépi válasz-\\\\javaslat a levélben};": "\\node[esemeny, anchor=south] at (0.6,1.2) {\\textbf{Smart Reply}\\\\three suggested\\\\email replies};",
+ "\\node[esemeny, anchor=north] at (2.6,-0.85) {a mobilos válaszok\\\\\\textbf{mintegy tizede}\\\\gépi javaslatból};": "\\node[esemeny, anchor=north] at (2.6,-0.85) {\\textbf{about a tenth}\\\\of mobile replies\\\\from suggestions};",
+ "\\node[esemeny, anchor=south] at (4.6,1.2) {\\textbf{Smart Compose}\\\\mondatkiegészítés\\\\gépelés közben};": "\\node[esemeny, anchor=south] at (4.6,1.2) {\\textbf{Smart Compose}\\\\sentence completion\\\\while typing};",
+ "\\node[esemeny, anchor=north] at (6.6,-0.85) {\\textbf{GPT-3}\\\\rövid utasításból\\\\folyó szöveg};": "\\node[esemeny, anchor=north] at (6.6,-0.85) {\\textbf{GPT-3}\\\\running text from\\\\a short prompt};",
+ "\\node[esemeny, anchor=south, text width=30mm] at (8.3,1.2) {\\textbf{ChatGPT}\\\\a nyelvi modell\\\\mindenki kezében};": "\\node[esemeny, anchor=south, text width=30mm] at (8.3,1.2) {\\textbf{ChatGPT}\\\\the language model\\\\in everyone's hands};",
+ "\\node[esemeny, anchor=north] at (10.0,-0.85) {írássegédek az\\\\\\textbf{irodai programokban}};": "\\node[esemeny, anchor=north] at (10.0,-0.85) {writing assistants in\\\\\\textbf{office software}};",
+ "\\node[esemeny, anchor=south] at (11.7,1.2) {\\textbf{generatív össze-}\\\\\\textbf{foglalók} a keresőkben};": "\\node[esemeny, anchor=south] at (11.7,1.2) {\\textbf{generative}\\\\\\textbf{summaries}\\\\in search};",
+ "\\node[esemeny, anchor=north] at (13.4,-0.85) {\\textbf{ágensek}: levelet\\\\írnak, küldenek,\\\\egyeztetnek};": "\\node[esemeny, anchor=north] at (13.4,-0.85) {\\textbf{agents}: write,\\\\send emails,\\\\coordinate};",
+ "\\node[esemeny, anchor=south, text width=29mm] at (15.1,1.2) {a közönség \\textbf{10\\%-a}\\\\hetente chatbottól\\\\tájékozódik};": "\\node[esemeny, anchor=south, text width=29mm] at (15.1,1.2) {\\textbf{10\\%} of the public\\\\get news from\\\\chatbots weekly};",
+ "\\node[felirat, anchor=west, text=peSotet] at (0,-2.55) {\\textbf{feladó oldal:} a gép egyre többet ír};": "\\node[felirat, anchor=west, text=peSotet] at (0,-2.55) {\\textbf{sender side:} the machine writes ever more};",
+ "\\node[felirat, anchor=east, text=peLila] at (16.2,-2.55) {\\textbf{címzett oldal:} a gép egyre többet olvas};": "\\node[felirat, anchor=east, text=peLila] at (16.2,-2.55) {\\textbf{recipient side:} the machine reads ever more};",
+ "\\draw[nyilv, peSotet] (5.6,-2.55) -- (9.0,-2.55);": "\\draw[nyilv, peSotet] (5.9,-2.55) -- (8.0,-2.55);",
+ "\\draw[nyilv, peLila] (11.2,-2.55) -- (9.6,-2.55);": "\\draw[nyilv, peLila] (10.3,-2.55) -- (8.5,-2.55);"
+}

@@ -1,0 +1,207 @@
+# Engagement, experience design and emotional AI {#sec-bevonas}
+
+![](../abrak/gen/terkep-12.svg){width=100%}
+
+::: {.tortenet title="Boaty McBoatface"}
+In the spring of 2016 Britain's Natural Environment Research Council (NERC) had a charming idea: let the public suggest a name for the two-hundred-million-pound polar research ship it was having built. Among the entries to the online poll, one soon stood out, the joke suggestion of a former radio presenter: *Boaty McBoatface*. It spread like wildfire and won by a mile, with more than a hundred and twenty-four thousand votes.
+
+The research council was now in a difficult position. If the ship was given the joke name, a serious research institution would become a laughing stock; if it ignored the poll, the public would feel cheated. The final decision was a compromise: the ship was named after Sir David Attenborough, while the name *Boaty McBoatface* went to one of its remotely operated submarines [@bbc2016boaty]. The submarine later took part in real research expeditions in the waters around Antarctica.
+
+The story shows the basic dilemma of engagement. If we involve the audience in a real decision, the decision may slip out of our hands; if we involve them only in appearance, sooner or later they will notice. Good engagement therefore makes clear in advance what the audience really decides and what the organisation keeps for itself. AI does not resolve this dilemma but amplifies it: it has never been so easy to organise participation on a mass scale, and it has never been so easy merely to imitate it.
+:::
+
+![The audience at a concert. The joy of participation comes from the fact that the audience does not just watch but shapes the moment too. Photo: [Grey World](https://commons.wikimedia.org/wiki/File:Hands_up_for_the_band.jpg), Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).](../fotok/12-koncert.jpg){#fig-foto-12-koncert width=100%}
+
+Communication is not the one-way sending of messages. The audience does not simply receive the message: it reacts to it, passes it on, rewrites it, adds to it and, at best, becomes a creator itself. Participatory communication, experience design and gamification have long been part of the communicator's toolkit. AI extends them in several directions: it makes mass, personalised engagement of the audience possible, it makes interactive experiences possible, and it also brings technologies that try to recognise the audience's emotional state. This last area is the most disputed, both scientifically and legally. This chapter presents the theoretical frameworks of engagement, AI-supported forms of engagement, and the possibilities and limits of emotional AI.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- describe the levels of engagement from attention to co-creation and community;
+- present the AI-supported forms of participatory communication, gamification and immersive experiences, and assess the evidence on their effects;
+- assess critically how well founded emotion-recognising AI is scientifically;
+- apply the prohibitions and obligations of the EU AI Act concerning emotion recognition;
+- design a data-based engagement strategy for an organisation.
+:::
+
+You will first learn about the levels of engagement and their theoretical frameworks, because without these “engagement” easily remains an empty slogan. Then you will go through the AI-supported forms of engagement. After that we look at *why* anyone joins in at all: the ideas of permission, the tribe and belonging. Finally we turn to emotional AI, the most sensitive part of the chapter: here technological possibility is far ahead of both scientific grounding and social acceptance.
+
+## The levels of engagement {#sec-bevonas-szintek}
+
+In communication practice, “engagement” often simply means the number of reactions, shares and comments. Yet this metric lumps together many very different kinds of behaviour. A like and a carefully written opinion, a share and an offer to volunteer are all “engagement”, but they signal relationships of quite different depth. It is therefore worth distinguishing the levels of engagement (Figure [-@fig-bevonas-szintek]).
+
+![The levels of engagement from attention to community. Moving upwards, the audience's role and investment grow, but the number of people involved falls. AI offers a different tool at each level.](../abrak/gen/bevonas-szintek.svg){#fig-bevonas-szintek width=86%}
+
+1. **Attention:** the audience sees and reads the message.
+2. **Interaction:** it reacts, comments, asks questions, completes a quiz.
+3. **Participation:** it shares its own content, takes part in a challenge, votes, gives an opinion.
+4. **Co-creation:** it creates content, a product or an event together with the organisation.
+5. **Community:** it is attached in a lasting way, represents the organisation itself and helps others.
+
+The oldest and still widely cited model of the levels of engagement is Sherry Arnstein's **ladder of citizen participation**, which she developed to analyse the involvement of citizens in urban development decisions [@arnstein1969]. Arnstein distinguished eight rungs and sorted them into three groups (Figure [-@fig-arnstein]). On the lower rungs (manipulation, “therapy”) the participants are not involved but managed. On the middle rungs (informing, consultation, placation) they are given a hearing but have no real influence: Arnstein called this **tokenism**. Only on the upper rungs (partnership, delegated power, citizen control) do participants share in the decision. Half a century on, the ladder still puts a sharp question to every engagement campaign: does what the audience says really count, or does the campaign only create the appearance of participation? The Boaty McBoatface poll wavered on the border between consultation and partnership, and that is exactly what caused the trouble.
+
+![Arnstein's ladder of participation [@arnstein1969] applied to organisational communication. On the lower rungs there is no real participation; on the middle rungs the audience is given a hearing but has no influence (tokenism); only on the upper rungs does it share in the decision. AI can be used on any rung, and it makes tokenism cheaper too.](../abrak/gen/arnstein.svg){#fig-arnstein width=100%}
+
+Henry Jenkins used the concept of **participatory culture** to describe the media environment in which the audience does not merely consume but actively creates, spreads and reinterprets content [@jenkins2006]. For a communication organisation this means that the audience is not a target but a partner. The strongest communication is often that which the audience makes and passes on itself.
+
+## AI-supported engagement {#sec-bevonas-mi}
+
+### Participation and co-creation {#sec-bevonas-reszvetel}
+
+AI lowers the barrier to participation: people who could not have done so before can now create. With the help of a machine, visitors to a festival can make their own poster or short video, students at a university can draft a story of their own, and the customers of a bakery can share recipe ideas. The organisation's role in such cases is to provide the framework: the topic, the rules, the tools and the moderation. Content made by the audience can be more credible than the organisation's own, but it also carries risks: unlawful or offensive content, visuals that are foreign to the organisation's identity, the sameness of machine-made content (Chapter [-@sec-egyediseg]).
+
+### Gamification {#sec-bevonas-jatekositas}
+
+::: {.fogalom title="Gamification"}
+**Gamification** is the use of design elements known from games (points, badges, leaderboards, challenges, levels, a story) in non-game contexts [@deterding2011].
+:::
+
+Gamification is a popular engagement tool, but its effect is not automatic. According to a review of empirical studies by Hamari, Koivisto and Sarsa, gamification can have a positive effect overall, but this depends strongly on the context and the users, and part of the effect may fade as the novelty wears off [@hamari2014].
+
+The reason is explained by Ryan and Deci's **self-determination theory** [@ryan2000sdt]. According to the theory, lasting motivation that comes from within has three basic conditions: **autonomy** (I decide what I do), **competence** (I feel that I am improving and coping) and **relatedness** (others matter to me, and I matter to them). External rewards (points, badges, prizes) can increase participation in the short term, but if participants experience them as control, they can even weaken intrinsic motivation. Good gamification therefore builds not on collecting points but on the three basic needs (Figure [-@fig-onmeghatarozas]). AI can help here with personalised challenges, with difficulty that adapts dynamically (competence), with choices (autonomy) and with community tasks (relatedness).
+
+![Gamification from the perspective of self-determination theory [@ryan2000sdt]. Lasting engagement comes from the experience of autonomy, competence and relatedness; points, badges and leaderboards help only if they serve these and do not act as control.](../abrak/gen/onmeghatarozas.svg){#fig-onmeghatarozas width=100%}
+
+### Immersive and interactive experiences {#sec-bevonas-immerziv}
+
+Augmented reality (AR), virtual reality (VR) and interactive, conversational experiences (such as the “talking” guide of an exhibition or the chatbot of a museum object) offer new forms of engagement. Generative AI makes them cheaper to produce. The communication question here, too, is whether the experience serves the audience's goals and the organisation's message or is only a technological spectacle. An experience is effective if it answers a real question or offers something that could not be experienced in any other way.
+
+::: {.jogyakorlat title="Rijksstudio: the collection in the hands of the audience"}
+In 2012, towards the end of a long closure for renovation, the Rijksmuseum in Amsterdam launched its online platform Rijksstudio, on which it made 125 thousand items of its collection available in high resolution, free of charge and without copyright restrictions. The museum did not merely allow visitors to download, cut out and transform the images, put together their own collections from them, and design T-shirts, wallpaper and posters with them; it expressly encouraged them to do so. The museum's director argued that it was better for the public to have a good-quality image of Vermeer's *The Milkmaid* than a poor reproduction. The museum itself invited designers to create products from the collection, and in doing so set an example for the public. The platform kept growing over the years, and in 2024 it became part of a comprehensive online collection platform that already offers high-resolution images of some eight hundred thousand works of art [@rijks2024online].
+
+**What can a university or cultural institution take from this?**
+
+- Co-creation is not a campaign but a lasting opportunity: the organisation opens up a resource, and the audience decides for itself what to do with it.
+- The greatest obstacle is often not technology but legal and organisational caution; overcoming it is a decision for the leadership.
+- The organisation should lead by example and inspire the audience with its own creations.
+- Generative AI widens the same opportunity: people who could not design before can now create from the images of the collection with the help of a machine.
+:::
+
+::: {.eset eset="B" title="B – Courtyard of Lights: “Write your own festival!”"}
+The festival launches an engagement campaign before the summer. On a simple online platform, and with the help of a machine, visitors can write what the perfect festival day would be like for them, and they can also ask for an illustration to go with it. The best stories appear on the festival's social media page, and their authors win tickets. The crew sets rules in advance: machine-made illustrations are labelled, no real person may appear in them, and the texts submitted are moderated. The data from the campaign also helps to plan the programme. The stories reveal that many visitors would like more quiet places to rest and more family events, and the crew builds this into the plans for the following year. Engagement has thus become a planning tool as well as a communication tool.
+:::
+
+## Permission, tribe and belonging {#sec-bevonas-godin}
+
+The levels of engagement show *how far* the audience becomes involved. Seth Godin's work answers the question of *why* people would join in at all. Three of his ideas are especially useful when designing an engagement strategy.
+
+The first is **permission**. In 1999 Godin wrote that interruption advertising, which bursts in on us even when we have not asked for it, was becoming less and less effective, and that the future belonged to permission-based communication [@godin1999permission]. Permission is a staircase (Figure [-@fig-engedely]). First you give value in advance, for free. If it was useful, people allow you to speak to them regularly, and you keep this promise consistently. This can lead to joining: they take part in an event, they enter a community. And on the highest step they themselves talk about you and contribute content to the community. No step can be skipped, and a single broken promise can send you back to the bottom.
+
+![The staircase of permission, after Godin. Each step builds on the trust earned before: you give value in advance and keep your promise; this leads to joining and finally to passing it on.](../abrak/gen/engedely-letra.svg){#fig-engedely width=100%}
+
+The second is the **tribe**. For Godin, a tribe is a group of people connected by a shared idea and by each other, who have a way of communicating with one another [@godin2008tribes]. Two lessons follow. One is that engagement is not only a thread between the organisation and the audience but also one between members of the audience: a good form of participation connects people to each other as well. The other is that the leader of the tribe does not give orders but provides a platform. That is why Rijksstudio works: people show each other what they have created from the collection.
+
+![Volunteers at a city marathon. A shared goal and a shared experience bind them together: this is what turns a group into a tribe. Photo: [Augustas Didžgalvis](https://commons.wikimedia.org/wiki/File:Vilnius_Marathon_2015_volunteers_by_Augustas_Didzgalvis.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/12-onkentes.jpg){#fig-foto-12-onkentes width=100%}
+
+The third is **belonging**. In a later book Godin argues that people mostly change their behaviour because they want to fit in with those they wish to belong to, and because they are sensitive to their own standing in the group [@godin2018marketing]. Engagement is therefore strong when it makes participants feel better about themselves: more of an insider, more knowledgeable, a member of a community. This chimes well with the three basic needs of self-determination theory: autonomy, competence and relatedness.
+
+Marshall Ganz, who teaches the practice of community organising, adds a simple narrative structure to this [@ganz2011public]. The **story of self** shows why you are credible: what set you on your way, what decision you made. The **story of us** shows what connects you with the audience: what values and experiences you share. The **story of now** shows why action is needed at this very moment, and what the next concrete step is. A festival's call for volunteers, the launch of a university alumni programme or a bakery's community sourdough programme can all be built on the same structure.
+
+::: {.hiba title="Noise instead of permission"}
+Generative AI makes content temptingly cheap, so it is easy to send more messages than the audience has given permission for. If the newsletter arrives daily instead of weekly because the machine will write it, permission runs down. Measure unsubscriptions and the quality of the replies too, not only the number of messages sent.
+:::
+
+## Emotional AI: possibilities and limits {#sec-bevonas-erzelmi}
+
+::: {.fogalom title="Emotional AI"}
+**Emotional AI**, or **affective computing**, is the research and development of systems that recognise, interpret, simulate or influence human emotions [@picard1997]. Its applications in communication include the sentiment analysis of texts (Chapter [-@sec-szovegelemzes]), emotion recognition from voice and facial expression, and content adapted to a person's emotional state.
+:::
+
+Rosalind Picard's 1997 book laid the foundations of the field [@picard1997], and many applications have appeared since. In the communication industry, the promise of emotion recognition is tempting: to measure how the audience responds to an advertisement, a speech or a product on the basis of their “real” emotions rather than the ones they admit to. But this promise has serious scientific limits.
+
+### What does science say about facial expressions? {#sec-bevonas-barrett}
+
+Emotion recognition based on facial expressions rests on the assumption that emotions can be read from the face unambiguously and universally: a smile signals joy, a frown signals anger. In a comprehensive review of research in the field, Barrett and colleagues concluded that this assumption does not hold [@barrett2019]. Depending on the situation, the culture and the person, people show the same emotion with many different facial expressions, and the same facial expression can signal many different emotions. A person's inner emotional state therefore cannot be reliably inferred from facial expressions. According to the authors, technological applications often draw conclusions that science does not support.
+
+The scientific criticism has left its mark on the market as well. HireVue, one of the largest providers of automated assessment for video job interviews, used to analyse the movements of candidates' facial muscles (frowning, smiling) too. In January 2021 it announced that it had removed this component from its assessments. According to the company's head, visual analysis was adding less and less to the result and was not worth the public concern it had caused [@shrm2021hirevue].
+
+What follows for you is that the results of emotion recognition systems should be treated with great caution. A facial expression analysis tool may be able to measure how the facial muscles move. What it cannot tell is what the person feels. Sentiment analysis of text is a different case: there the audience puts its own opinion into words, and the machine classifies the tone of those words (Chapter [-@sec-szovegelemzes]). This can be inaccurate too, but it does not infer an inner state from a bodily sign.
+
+### Regulation {#sec-bevonas-szabalyozas}
+
+The EU AI Act pays special attention to emotion recognition [@aiact2024]. In workplaces and educational institutions, the use of emotion recognition AI systems is **prohibited**, except for medical or safety reasons. Emotion recognition systems outside this scope may fall into the high-risk category. Those who deploy emotion recognition or biometric categorisation systems must also inform the people concerned about the operation of the system (Article 50). A university communication team, for example, may not use a tool that tries to infer students' interest from their facial expressions in lectures or at the open day.
+
+::: {.hiba title="“Let's measure the audience's emotions with a camera”"}
+At events, exhibitions and in shops, the idea sometimes comes up of measuring visitors' reactions with a camera and emotion recognition software. This is scientifically unfounded (emotions cannot be reliably inferred from facial expressions), legally risky (prohibited in educational institutions and workplaces, and subject to an information obligation and data protection rules elsewhere), and it also destroys the audience's trust. If you are interested in the audience's opinion, ask them: a short questionnaire, a vote, a conversation, an analysis of comments.
+:::
+
+## Designing an engagement strategy {#sec-bevonas-strategia}
+
+A data-based engagement strategy consists of the following steps.
+
+1. **Goal:** which level of engagement do we want to reach, and why (for example, participation in planning the programme, community building among students)?
+2. **Audience:** which persona is it for, what motivates them, what holds them back (Chapter [-@sec-perszonak])?
+3. **Data:** what data do we base the plan on (past engagement data, a questionnaire, comment analysis), and what data do we collect during the engagement (the minimum, with a legal basis)?
+4. **Form:** what participatory element (a challenge, co-creation, a vote, a gamified element, an interactive experience), and what role does AI play in it?
+5. **Rules:** moderation, labelling, rights, data protection.
+6. **Measurement:** measuring the depth of engagement, not only its quantity (Chapter [-@sec-meres]).
+
+::: {.eset eset="A" title="A – Student ambassadors"}
+In its recruitment communication the university relies more and more on student ambassadors. These students make their own content and answer applicants' questions. The newsroom provides the framework: short training on accurate information and the responsible use of AI, a shared tone-of-voice guide, and a skill that helps to check answers against the official sources. Ambassadors may also write with the help of a machine, but the content remains their own: their own experience, their own voice. This is the most important value that applicants are looking for, and no machine can replace it.
+:::
+
+::: {.dilemma title="Dilemma: an open vote or a pre-selected list? (B – Courtyard of Lights)"}
+This year the Courtyard of Lights would like to choose the act for its closing concert by public vote. One plan is completely open: anyone can suggest anyone, and the machine only adds up the suggestions. Under the other plan the crew selects in advance five acts that the festival can also afford, and the audience can choose only from these.
+
+The open vote would bring stronger participation and more shares, but there is the Boaty McBoatface risk, and the winner could easily be an act that the festival is unable to invite. The pre-selected list is safe, but it puts the audience on a lower rung of the ladder of participation.
+
+Which would you choose? How would you word your promise so that you can also keep it? Which version suits the “tribe” of the Courtyard of Lights better, and what would Arnstein's ladder say about it?
+:::
+
+::: {.osszefoglalo}
+**The method of engagement strategy in one sentence:** define the level of engagement you want, give the audience's participation a framework, use AI to lower the barrier to entry, and measure the depth of engagement, not only its quantity.
+
+1. **Level:** attention, interaction, participation, co-creation, community.
+2. **Persona and motivation:** build on intrinsic motivation.
+3. **Form and the role of AI:** participation, gamification, interactive experience.
+4. **Rules:** moderation, labelling, rights, data protection.
+5. **Emotional AI:** with caution, knowing the scientific and legal limits; ask people for their opinion, do not read it from their faces.
+6. **Measurement:** the depth of engagement.
+:::
+
+::: {.vita}
+1. If the content that the audience makes with the help of a machine is more uniform than the organisation's own content, whose responsibility is it?
+2. Can gamification be manipulation? Where is the line between motivating people and exploiting their behaviour?
+3. If emotion recognition is scientifically unfounded, why is it still spreading? What does this say about how technological promises are communicated?
+4. How “entertaining” does a public institution have to be to engage its audience?
+5. Did NERC make the right decision in the Boaty McBoatface affair? Where was the poll on Arnstein's ladder, and where should it have been?
+:::
+
+::: {.kutatas}
+1. How does AI-supported co-creation influence participants' attachment to a cultural event? *(Comparison of participants and non-participants with a questionnaire.)*
+2. What is the relationship between social media engagement metrics and deeper engagement (volunteering, recommendation, returning) in the audience of a Hungarian organisation? *(Linking platform data and a questionnaire, with due regard to data protection.)*
+3. How familiar are Hungarian communication professionals with the scientific and legal limits of emotion recognition technologies? *(Questionnaire survey.)*
+:::
+
+::: {.onell}
+1. List the five levels of engagement.
+2. What is gamification, and what does its effect depend on?
+3. What did Barrett and colleagues establish about the relationship between facial expressions and emotions?
+4. Where does the EU AI Act prohibit the use of emotion recognition systems?
+5. What did Arnstein call tokenism?
+6. On which three basic needs does self-determination theory build?
+
+::: {.megoldas}
+1. Attention, interaction, participation, co-creation, community.
+2. The use of design elements known from games in non-game contexts; its effect depends strongly on the context and the users, and may weaken as the novelty wears off.
+3. People show the same emotion with many different facial expressions, and the same facial expression can signal many different emotions, so a person's inner emotional state cannot be reliably inferred from their facial expression.
+4. In workplaces and educational institutions, with the exception of uses for medical or safety reasons.
+5. The middle rungs of the ladder (informing, consultation, placation), where participants are given a hearing but have no real influence on the decision.
+6. Autonomy, competence and relatedness.
+:::
+:::
+
+::: {.forras}
+- Jenkins [-@jenkins2006]: the fundamental work on participatory culture.
+- Deterding and colleagues [-@deterding2011]: the conceptual definition of gamification; Hamari, Koivisto and Sarsa [-@hamari2014]: a review of the evidence on its effects.
+- Picard [-@picard1997]: the fundamental work on affective computing; Barrett and colleagues [-@barrett2019] on the scientific limits of emotion recognition.
+- Arnstein [-@arnstein1969] on the ladder of participation; Ryan and Deci [-@ryan2000sdt] on self-determination theory.
+:::
+
+::: {.labor}
+In [Exercise 12 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/12-bevonas.html) you use the engagement plan sheet to design an engagement strategy for an organisation, with at least two participatory elements and with the help of the `bevonodasi-terv` skill.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/12-bevonas.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/12-bevonas.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/12.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

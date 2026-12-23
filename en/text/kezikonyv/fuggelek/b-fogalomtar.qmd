@@ -1,0 +1,52 @@
+# English–Hungarian glossary {#sec-fogalomtar}
+
+The glossary gives the English form of the technical terms used in the book, their Hungarian equivalent and a short explanation. Where Hungarian professional usage has not yet settled, we have chosen the most widespread form.
+
+| English | Hungarian | Short explanation |
+|:--|:--|:--|
+| A/B test, online controlled experiment | A/B-teszt | Comparison of randomly assigned versions on a metric (Chapter [-@sec-meres]). |
+| affective computing | érzelmi MI, affektív számítástechnika | The field concerned with recognising and simulating emotions (Chapter [-@sec-bevonas]). |
+| AI agent | ágens (MI-ágens) | A system that is given a goal, uses tools and carries out steps on its own (Chapter [-@sec-agensek]). |
+| AI literacy | MI-jártasság | The knowledge needed to understand AI systems and use them responsibly (Chapter [-@sec-etika]). |
+| AI-mediated communication (AI-MC) | MI-közvetített kommunikáció | Communication between people in which a machine modifies, augments or generates the message (Chapter [-@sec-aimc]). |
+| algorithmic bias | algoritmikus torzítás | Results that are systematically unfair to particular groups (Chapter [-@sec-etika]). |
+| algorithmic fidelity | algoritmikus hűség | The extent to which a model reproduces the response patterns of a human group (Chapter [-@sec-perszonak]). |
+| alternative text, alt text | alt szöveg | A textual description of an image for screen readers (Chapter [-@sec-vizualis]). |
+| attention | figyelmi mechanizmus | The key element of the transformer, which weights the important parts of the context (Chapter [-@sec-szovegiras]). |
+| brand voice | márkahang | The constant personality of the organisation in its communication (Chapter [-@sec-egyediseg]). |
+| chatbot, conversational agent | chatbot | A program that conducts a dialogue (Chapter [-@sec-chatbotok]). |
+| context window | kontextusablak | The amount of text the model can process at one time (Chapter [-@sec-szovegiras]). |
+| Cross-Industry Standard Process for Data Mining (CRISP-DM) | CRISP-DM | A six-phase process model of data analysis (Chapter [-@sec-informacioigeny]). |
+| deepfake | deepfake | Image, audio or video content that appears genuine but was created or manipulated with AI (Chapter [-@sec-generativ-media]). |
+| delegation map | átadási térkép | A classification of tasks by risk and by how well they are governed by rules, to decide whether they can be entrusted to an agent (Chapter [-@sec-agensek]). |
+| diffusion model | diffúziós modell | A generative model that produces an image from noise step by step (Chapter [-@sec-vizualis]). |
+| engagement | bevonódás | The audience's active relationship with the content or the organisation (Chapter [-@sec-bevonas]). |
+| filter bubble | szűrőbuborék | The narrowing of a person's horizon as a result of personalisation (Chapter [-@sec-szemelyre-szabas]). |
+| gamification | játékosítás | The use of game elements in a non-game context (Chapter [-@sec-bevonas]). |
+| generative engine optimisation (GEO) | generatív keresőoptimalizálás | Improving visibility in the answers of generative search engines (Chapter [-@sec-gepen-at]). |
+| hallucination | hallucináció | A confident but untrue statement by a language model (Chapter [-@sec-szovegiras]). |
+| homogenisation | egységesedés | A decline in the diversity of content made with machine help (Chapter [-@sec-egyediseg]). |
+| information need | információigény | The set of questions that have to be answered in order to make decisions (Chapter [-@sec-informacioigeny]). |
+| intent | szándék | What the user wants to achieve with a message (Chapter [-@sec-chatbotok]). |
+| key performance indicator (KPI) | KPI | A key measure of performance (Chapter [-@sec-meres]). |
+| large language model (LLM) | nagy nyelvi modell | A neural network trained on an enormous amount of text that generates text (Chapter [-@sec-szovegiras]). |
+| liar's dividend | hazug osztalék | The possibility of dismissing genuine recordings as fake in the age of deepfakes (Chapter [-@sec-generativ-media]). |
+| maturity model | érettségi modell | A framework that describes how developed capabilities are, in levels and dimensions (Chapter [-@sec-erettseg]). |
+| model collapse | modellösszeomlás | The loss of quality in models trained on their own outputs (Chapter [-@sec-egyediseg]). |
+| outcome | kimenet (mérési szint) | A change that has taken place in the audience (a level of measurement) (Chapter [-@sec-meres]). |
+| outtake | átvétel (mérési szint) | What the audience has taken in from the message (a level of measurement) (Chapter [-@sec-meres]). |
+| participatory culture | részvételi kultúra | The active role of the audience in creating and distributing content (Chapter [-@sec-bevonas]). |
+| persona | perszóna | A data-based personification of an audience segment (Chapter [-@sec-perszonak]). |
+| prompt | prompt | The instruction and context given to a generative model (Chapter [-@sec-gepen-at]). |
+| prompt injection | promptinjekció | An instruction hidden in the content being processed that diverts the model (Chapter [-@sec-agensek]). |
+| recommender system | ajánlórendszer | An algorithm that ranks and recommends content or products (Chapter [-@sec-szemelyre-szabas]). |
+| retrieval-augmented generation (RAG) | visszakereséssel kiegészített generálás | The answer is based on passages retrieved from authoritative documents (Chapter [-@sec-chatbotok]). |
+| sentiment analysis | hangulatelemzés | Classification of the evaluative tone of a text (Chapter [-@sec-szovegelemzes]). |
+| silicon sample | szilíciumminta | A sample of respondents simulated with a language model (Chapter [-@sec-perszonak]). |
+| synthetic media | szintetikus média | Media content generated or transformed by machine (Chapter [-@sec-generativ-media]). |
+| token | token | A word or part of a word, the basic unit of a language model (Chapter [-@sec-szovegiras]). |
+| topic modelling | témafeltárás | Uncovering topics in a collection of texts without predefined categories (Chapter [-@sec-szovegelemzes]). |
+| validation | validálás | Comparison of an automatic analysis with a manually coded sample (Chapter [-@sec-szovegelemzes]). |
+| voice corpus | hangkorpusz | A collection of samples of the organisation's typical texts written by people (Chapter [-@sec-egyediseg]). |
+
+: English–Hungarian glossary {#tbl-fogalomtar}

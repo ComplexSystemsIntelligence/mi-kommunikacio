@@ -1,0 +1,55 @@
+# M2. Text analysis by two routes: controlled model and prompting {#sec-m-szoveg .unnumbered}
+
+::: {.cel}
+By the end of this workshop session you will be able to
+
+- classify a corpus of comments with a dictionary-based model and a trained model (TF-IDF + logistic regression), and evaluate them with cross-validation;
+- look into the weights of the trained model and interpret what it has learned;
+- do the same task with a language model prompted with examples, and compare the two results using Cohen's kappa;
+- decide which route is worth using for what.
+:::
+
+**Background:** [Chapter 15](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html) of the handbook. **Notebook:** [Open in Google Colab](https://colab.research.google.com/github/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/02_szovegelemzes.ipynb) · [view in the repository](https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/blob/main/gyakorlat/notebookok/02_szovegelemzes.ipynb)
+
+The notebook works on 800 invented social media comments about the Courtyard of Lights Festival (case B). The corpus deliberately contains difficult cases: negation (“it wasn't bad, quite the opposite”), irony (“great, we queued for an hour and a half”) and the “…, but …” structure. As in real manual coding, 4% of the labels are wrong.
+
+## What does the notebook do?
+
+1. **Corpus.** It generates the comments and the labels from sentence templates, with a fixed random seed.
+2. **Dictionary-based classification.** It counts positive and negative words, and reverses the sign of the word after “not”. In the version we ran, its accuracy is **69.2%**: it does not understand the “but” structure or irony.
+3. **Controlled model.** TF-IDF features (words and word pairs) and logistic regression, with five-fold cross-validation. Its accuracy is **94.6%**, which is practically the upper limit set by the 4% label error. The model's list of weights shows which expressions decide: at the top of the negative class, for example, are “but nowhere” and “price but”, so the model has learned that what counts is the part after “but”.
+4. **Prompted route.** The notebook prepares a few-shot prompt with six examples and thirty test sentences; when you paste the answer back, it calculates the agreement and the kappa.
+5. **Pre-trained language model (optional).** It runs a RoBERTa model fine-tuned on English social media posts (`cardiffnlp/twitter-roberta-base-sentiment-latest`) on the same texts; its three labels correspond directly to our three-point scale. (The Hungarian edition uses a fine-tuned huBERT model at this point [@laki2023sentiment].)
+
+![The confusion matrix of the trained model in cross-validation (output of the notebook).](../abrak/gen/nb-02.png){width=55%}
+
+## Tasks
+
+1. Run the whole notebook, and among the misclassified comments find five where it is the *label* that is wrong, not the model.
+2. Paste the prompt into a language model, paste the answer back, and compare the kappa with the result of the controlled model on the same thirty sentences.
+3. Run the prompt once more, on another day or with another model. How well do the two runs agree with each other?
+4. Write a paragraph on which route you would choose for a university's monthly media coverage analysis, and which for a quick one-off overview of social media.
+
+## The same without code
+
+If you would rather not run a notebook, the sentiment analysis app in [Exercise 15](../laborok/15-sajtovisszhang.qmd) carries out the same workflow (dictionary, prompt, manual coding, kappa) in the browser.
+
+::: {.prompt title="Sample prompt: modifying the notebook with a language model"}
+This is a cell of a Google Colab notebook that classifies texts with TF-IDF and logistic regression: [code of the cell]. Modify it so that it reads my own CSV file (columns: `text`, `label`) and at the end saves the misclassified texts to a separate file. Change only the lines that need changing, and explain what you modified.
+:::
+
+## What to check
+
+- Did you measure performance with cross-validation, on data independent of the training data?
+- Did you compare the prompted and the controlled model on the same sample?
+- Did you document the prompt, the model and the date of the run?
+
+::: {.onell}
+1. Why can the trained model not reach 100% accuracy on this corpus?
+2. What can we learn from the model's list of weights?
+
+::: {.megoldas}
+1. Because 4% of the labels are deliberately wrong; the model (correctly) learns the pattern, so in these cases it is “mistaken” compared with the wrong label.
+2. Which expressions pull the decision towards each class. This shows whether what the model has learned makes sense, and it can reveal errors in data collection or labelling.
+:::
+:::

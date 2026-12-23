@@ -1,0 +1,11 @@
+{
+ "temakartya": "topic-card",
+ "név, leírás (mikor kell használni": "name, description (when to use it",
+ "lépések, szabályok, kimenet": "steps, rules, output",
+ "mezők, példák, háttéranyag": "fields, examples, background",
+ "nem kötelező": "optional",
+ "\\\\a mappa\\\\tömörítve": "\\\\the folder,\\\\zipped",
+ "telepítés}\\\\Claude: Customize, Skills\\\\Claude Code: \\texttt{.claude/skills}\\\\más eszközök: saját mód": "installation}\\\\Claude: Customize, Skills\\\\Claude Code: \\texttt{.claude/skills}\\\\other tools: their own way",
+ "használat}\\\\a modell a leírás alapján\\\\maga tölti be, ha\\\\a kérés illik hozzá": "use}\\\\the model loads it itself,\\\\going by the description,\\\\when a request fits",
+ "próba három esettel (tipikus, határeset, amire nem szabad elindulnia) → javítás → új verzió": "trial with three cases (typical, borderline, one it must not fire on) → fix → new version"
+}

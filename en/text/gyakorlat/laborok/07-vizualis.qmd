@@ -1,0 +1,102 @@
+# Three routes to a picture: critical evaluation of visual AI {#sec-l-vizualis}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- solve the same visual communication task by three routes: human design, a template-based AI function and an image generator;
+- write a good image prompt (subject, style, composition, colours, format, exclusions, diversity);
+- evaluate the versions from five angles: quality, visual identity, authenticity, legal risk, accessibility;
+- decide on labelling and write the alt text of the picture.
+:::
+
+**Background:** [Chapter 7](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html) of the handbook (visual communication with AI).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** B – Courtyard of Lights Festival · **Channel:** poster, Instagram\
+**Deliverable:** a critique of a machine-made key visual, a check of visual identity and accessibility, a production brief for the final material\
+**Roles:** channel manager, ethics and legal lead · **Skill:** `vizualis-kritika`, `arculati-kartya`, `arculat-ellenorzes`, `gyartasi-brief`\
+**International example in the handbook:** [Dove's pledge to avoid machine-made images](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+A machine-made picture is a probable picture, not documentation: it shows what is “typical” of a description, not what happened. It is most useful where there is no reality to photograph (an abstract topic, a sketch, an illustration), and most risky where the viewer may take it for reality.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/vizualis-osszevet.html" title="Visual comparison sheet" style="width:100%;height:1250px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/vizualis-osszevet.html)
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Choosing the task.** Choose a realistic visual task: the social media image for the children's programme of the Courtyard of Lights Festival (case B), the announcement of a new bread at Sourdough House (case C), or the invitation to a university event.
+2. **Three versions.** (a) Make one version from a template with your own photo or graphics. (b) Make one with the AI function of a template-based design tool. (c) Make one with an image generator, using the prompt template below; go through at least two iterations and note down the prompts.
+3. **Evaluation.** Score all three versions on the comparison sheet (1–5) from the five angles, and write one sentence of justification for each score. Ask a fellow student to score them independently as well.
+4. **Visual identity.** Check the version judged best against the organisation's visual identity rules (the `arculat-ellenorzes` skill helps): colours, typefaces, use of the logo, contrast.
+5. **Labelling and alt text.** Decide whether the machine's contribution has to be labelled, and write the alt text of the picture so that it conveys the *role* of the picture in the given post, not only its content.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`arculati-kartya`.** Besides the critique and the brief, practise how a visual identity is built into a skill. Look at the `references/arculat.md` file of the `arculati-kartya` skill: it is the completed visual identity summary of the Courtyard of Lights Festival (colours with hex codes, typefaces, wordmark, prohibitions, compulsory texts). Have it make the Instagram card of the summer announcement, then have the card checked with the `arculat-ellenorzes` skill. Next, change one rule in the summary (for example, prohibit the coral colour in text), run it again, and observe how the output and the checklist change. Finally, write down what other visual identity rule should be recorded so that the card cannot depart from the festival's look ([the practice newsroom: Visual identity in the skill](../szerkesztoseg.qmd)).
+
+::: {.prompt title="Sample prompt: arculati-kartya"}
+Use the arculati-kartya skill. Topic card: [the topic card of the festival's summer announcement: headline, date, venue, call to action]. Format: Instagram post, 1080 × 1350. Use only the colours and typefaces in references/arculat.md; do not put machine-made pictures of people on the card. Output: SVG, alt text, checklist (colour, typeface, wordmark, contrast, labelling).
+:::
+
+**`vizualis-kritika`.** Have the machine-made version of the festival's key visual evaluated from the five angles with the vizualis-kritika skill, and compare it with your own evaluation in the app. Pay particular attention to stereotypes (who is in the picture and who is not) and to whether the picture misrepresents a real place.
+
+::: {.prompt title="Sample prompt: vizualis-kritika"}
+Use the vizualis-kritika skill. Picture: [the machine-made key visual, attached]. Use: the poster and Instagram post of the Courtyard of Lights Festival. Visual identity summary: [attached]. Evaluate it from five angles (quality and errors, visual identity, authenticity, legal risk, accessibility and diversity), and suggest labelling and alt text. If you see an element reminiscent of a real person, a real place or a protected work, point it out.
+:::
+
+**`gyartasi-brief`.** After the critique the team decides that the final poster will be the work of a graphic designer, and the machine-made picture is only a sketch. Write a production brief for the designer with the gyartasi-brief skill: what the poster has to achieve, who it is for, what is compulsory, what is prohibited, and when it is needed.
+
+::: {.prompt title="Sample prompt: gyartasi-brief"}
+Use the gyartasi-brief skill. Topic card: [the topic card of the festival's summer campaign]. Format: poster (B1) and Instagram versions. Producer: external graphic designer. The machine-made sketch is only a reference for atmosphere, not a model to copy. Output: a one-page brief (goal, audience, main message, compulsory elements, visual identity, prohibitions, accessibility, deadline, approver). Where information is missing: [MISSING: …].
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: image prompt"}
+Subject: families at an evening festival of lights, children with glowing lanterns in a small-town square.
+Style: warm-toned, slightly painterly digital illustration, not photorealistic.
+Composition: wide picture, the families in the middle of the square, two children in the foreground with their backs to us; empty space for the caption in the top third.
+Colours: deep blue night sky, amber and orange lights.
+Format: 4:5 aspect ratio, for social media.
+Exclusions: no text, logo, or recognisable real building or person.
+Diversity: families of different ages and compositions.
+:::
+
+::: {.prompt title="Sample prompt: alt text for the role of the picture"}
+This picture will appear in a [channel] post whose goal is: [goal]. The content of the picture: [description]. Write an alt text of no more than 125 characters that conveys the role the picture plays in the post. Do not start with “Picture of”, and do not repeat the text of the post.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/07-vizualis.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/07-vizualis.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/07.html).
+:::
+
+## What to check
+
+- Were all three routes applied to the same task, under comparable conditions?
+- Are the scores justified, and is there an independent second evaluation?
+- Do the points on authenticity and legal risk refer to specific elements (a non-existent building, a recognisable person, a protected style)?
+- Do the decision on labelling and the alt text fit the role of the picture?
+
+::: {.onell}
+1. Why is a machine-made picture not documentation?
+2. Name two typical faults in pictures that must be checked before publication.
+3. When is it particularly important to label a machine-made picture?
+
+::: {.megoldas}
+1. Because the model produces a picture typical of the description from the patterns in its training data; it does not record an event that happened or a place that exists.
+2. For example, distorted hands or faces, meaningless or incorrect text, impossible perspective, a non-existent building or object in the background.
+3. When the picture is photorealistic and the viewer may take it for a real event, place or person; in such cases there is a risk of deception and also (for deepfakes, under Article 50 of the EU AI Act) a legal obligation.
+:::
+:::

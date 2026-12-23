@@ -1,0 +1,10 @@
+{
+ "\"\"\"Szövegközi LaTeX-képletek átírása diára szedhető szakaszokká (alsó/felső index, görög betűk).": "\"\"\"Rewriting inline LaTeX formulas into runs that can be set on a slide (sub/superscripts, Greek letters).",
+ "A kiemelt (display) egyenletek natív OMML-ként kerülnek a diákra (lásd omml.py); ez a modul a": "Display equations go onto the slides as native OMML (see omml.py); this module handles the",
+ "mondatokba ágyazott rövid képleteket kezeli.": "short formulas embedded in sentences.",
+ "\"\"\"Egy {..} csoport vagy egyetlen token forrásszövege.\"\"\"": "\"\"\"Source text of a {..} group or of a single token.\"\"\"",
+ "\"\"\"Mátrix- és igazítási környezetek egysoros alakra: (a, b; c, d).\"\"\"": "\"\"\"Matrix and alignment environments in one-line form: (a, b; c, d).\"\"\"",
+ "\"\"\"LaTeX -> [(szöveg, stílus)]; a stílus 'sub'/'sup'/'i' kulcsokat tartalmazhat.\"\"\"": "\"\"\"LaTeX -> [(text, style)]; the style may contain the keys 'sub'/'sup'/'i'.\"\"\"",
+ "# a \"{,}\" tizedesvessző és a felesleges szóközök": "# superfluous spaces (\"{,}\" decimal commas of older sources are handled above)",
+ "\"\"\"Képlet egyszerű, egysoros Unicode-alakja (indexjelek nélkül).\"\"\"": "\"\"\"Simple one-line Unicode form of a formula (without index markers).\"\"\""
+}

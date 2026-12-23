@@ -1,0 +1,62 @@
+# D4. Short film and motion graphics {#sec-d4 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- develop a big idea into the script and scene plan of a 15–90 second film;
+- have the film made from your own material as motion graphics (animation) and export it in several aspect ratios;
+- tell an animated explainer film from a generative, photorealistic video, and know what has to be labelled in each case;
+- plan the film so that it can be understood without sound.
+:::
+
+Short video is the strongest format on social media, and this is exactly what most communication teams struggle with most: they have no people, time or editor for it. Here the machine can help in two quite different ways, and it is important not to confuse the two.
+
+One is **motion graphics from code**. In this case the machine builds an animation made up of scenes: moving captions, figures, numbers, your own photos and videos, with transitions and timing. This is excellent for explainer films, event announcements, data visualisation and short campaign spots, and since it contains no synthetic people or fake scenes, it raises no deepfake question. Claude has a separate motion graphics output for this (as of December 2026, in the team and enterprise plans), which exports to MP4. The resolution can be set at export, and you can also ask for a portrait or square version of the same animation, with the same texts, scenes and timing.
+
+The other is **generative video**: lifelike, photorealistic scenes, synthetic voices and faces made from a text description. This is done by separate tools, and according to [Chapter 9](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html) of the handbook, what matters most here is consent, purpose limitation and labelling. Synthesise the voice or face of a real person only with their written consent, and make sure that viewers always know they are watching a machine-made recording.
+
+![The path of a short film. The motion graphics are made from the script and your own material; a photorealistic scene, a synthetic voice or face is a separate decision, with consent and labelling.](../abrak/gen/film-folyamat.svg){#fig-film-folyamat width=100%}
+
+![A small crew at work on a shoot. A good short film can be made with your own footage and little equipment, provided there is a script. Photo: [Thukuk](https://commons.wikimedia.org/wiki/File:A_film_crew_in_Tanzania.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/d-forgatas.jpg){#fig-foto-d-forgatas width=100%}
+
+## The script decides
+
+The machine animates quickly, but without a script the film will be beautiful and empty. The structure of a short film is simple: the first two seconds grab the viewer, there is tension or a turn in the middle, and at the end comes one step that the viewer can take. The `film-forgatokonyv` skill arranges this in a scene table: time, picture, caption, sound and labelling for each scene.
+
+::: {.prompt title="A script for 30 seconds"}
+Write a script for a 30-second, 9:16 film for [channel].
+
+Big idea: [one sentence]. Audience: [who it is for]. Call to action: [one step].
+
+Structure: 5 scenes; the first 2 seconds should be a strong image or a question.
+
+For each scene: duration, what we see, caption (no more than 7 words), sound.
+
+The film should be understandable without sound: every key statement should appear in a caption.
+
+Use only the attached photos and videos; if there is no material for a scene, write: MATERIAL NEEDED, and what kind.
+
+Do not plan machine-made photorealistic scenes or a synthetic voice.
+:::
+
+::: {.prompt title="From script to motion graphics"}
+Create motion graphics on the basis of the approved script. Visual identity: according to the brand card.
+
+Captions: large, easily legible type in the bottom third of the picture, but not covering any faces.
+
+Instead of music, leave room for the voice; at the end, show the logo and the web address for 2 seconds.
+
+When you have finished, make 16:9 and 1:1 versions of the same film as well.
+:::
+
+::: {.pelda title="The invitation to the University of Pannonia open day (case A, imagined task)"}
+Suppose the newsroom is asked to make a 20-second portrait-format invitation film for the open day. The big idea: “One day is enough to find out that you belong here.” The script has five scenes: a student arrives on campus in the morning (own video), three quick cuts from the laboratories (own photos, with subtle movement), a caption with the date, a map of the venues (animated figure), and finally the web address for registration. The film contains no machine-made scene, only animated material of the newsroom's own. The consent of the student who appears in it is recorded in writing before the shoot, and the student is asked on which channels the film may be shown.
+:::
+
+## What to check
+
+- Does the film have a big idea and a single, feasible call to action?
+- Can it be understood without sound?
+- Is every photo, video and piece of music your own or legally cleared, with its source?
+- If it contains a synthetic voice, a synthetic face or a photorealistic machine-made scene, is there consent and a visible label?
+- Has every aspect ratio you need been made, and is the caption legible in all of them?

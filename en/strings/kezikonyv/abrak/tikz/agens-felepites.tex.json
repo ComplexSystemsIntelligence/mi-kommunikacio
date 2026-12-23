@@ -1,0 +1,11 @@
+{
+ "cél}\\\\„heti sajtószemle": "goal}\\\\“weekly press review",
+ "nyelvi modell:\\\\tervez, dönt,\\\\értelmez": "language model:\\\\plans, decides,\\\\interprets",
+ "memória}\\\\korábbi lépések,\\\\háttéranyagok": "memory}\\\\earlier steps,\\\\background material",
+ "eszközök}\\\\keresés, fájlok,\\\\táblázat, naptár,\\\\levél (csak jóváhagyással": "tools}\\\\search, files,\\\\spreadsheet, calendar,\\\\email (only with approval",
+ "emberi felügyelet}\\\\jóváhagyás a kockázatos\\\\és nyilvános lépés előtt": "human oversight}\\\\approval before risky\\\\and public steps",
+ "kimenet}\\\\javaslat, vázlat,\\\\riport": "output}\\\\proposal, draft,\\\\report",
+ "eszközhívás": "tool call",
+ "megfigyelés": "observation",
+ "gondolkodik → cselekszik → megfigyel → újra gondolkodik": "thinks → acts → observes → thinks again"
+}

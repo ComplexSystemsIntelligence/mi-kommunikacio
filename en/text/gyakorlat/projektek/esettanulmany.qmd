@@ -1,0 +1,111 @@
+# Open case study: AI in the work of a university media newsroom {#sec-esettanulmany .unnumbered}
+
+::: {.cel}
+After working through the case study you will be able to
+
+- describe how a decentralised organisation builds a shared communication knowledge base that AI can use too;
+- break communication work down into task sheets, and assign a sample prompt, a skill and a check to each;
+- plan a team's weekly rhythm in which AI prepares and people decide;
+- critically assess the conditions, risks and success criteria of a real introduction.
+:::
+
+The case study presents the work of the **University of Pannonia media newsroom**, which started in the autumn of 2026. It does so in an open form: without the locations of internal documents, confidential strategic material or data about individuals. The newsroom belongs to the author's own institution. The case study describes the way of working set out in an internal guide written for the newsroom, which provides sample prompts, skills and scheduled tasks for everyday work. Thirteen generalised skills of the skill library come from this work ([skill library](skillkonyvtar.qmd)).
+
+## The situation
+
+The communication of a university with several faculties and campuses is scattered by nature: faculties, campuses and central units run their own channels, each in its own rhythm. The channel and press audits carried out in the autumn of 2026 showed patterns that are common at Hungarian universities: many accounts, some of them with no owner; announcements outweighing stories; uneven use of the visual identity; little national coverage that mentions the university by name.
+
+The answer was a **media newsroom**: a coordinating body that is not an organisational unit and gives no orders, and in which the right to publish, and the responsibility for it, stay with the owner of the channel. The newsroom rests on five elements (direction, responsibility, operation, capacity, learning) and follows a chain of operation: goal → person responsible → content → channel → publication → measurement → learning. The AI tools follow the same logic: **they prepare, organise, draft and check, while decisions and publication are human**.
+
+## Four layers
+
+The shared work rests on four layers (Figure [-@fig-retegek]). The lower two change rarely and only with approval; the upper two are shaped by daily use. Skills give consistent results when they build on the same background: they do not “make up” a message but work from the approved shared material.
+
+![The four layers of shared knowledge. Experience from use flows back into the skills, the personas and the templates.](../abrak/gen/esettanulmany-retegek.svg){#fig-retegek width=88%}
+
+## Task sheets
+
+Communication work breaks down into seven areas and twenty-five task sheets. Every task sheet has the same structure: goal and background, sample prompt, a skill and a scheduled task where they are worthwhile, and finally checks and typical pitfalls.
+
+| Area | Task sheets (examples) | Skill |
+|:--|:--|:--|
+| **T** – Planning | T1 outline of the annual communication plan · T2 promise and message set with evidence · T3 rolling 6–8-week content and production calendar · T4 annual calendar and student recruitment production programme | `uzenetkeszlet` |
+| **P** – Personas | P1 new persona card from data · P2 quarterly refresh (“feeding”) of the personas from data · P3 persona test on every important text | `perszona-karbantartas`, `perszona-proba` |
+| **G** – Content production | G1 topic card from a news item · G2 national angle · G3 channel adaptation · G4 short video and YouTube metadata · G5 press release, monthly press pack · G6 staff newsletter · G7 content in English | `temakartya`, `orszagos-szog`, `csatornara-szabas`, `youtube-metaadat`, `munkatarsi-hirlevel` |
+| **A** – Visual identity | A1 visual identity and accessibility check | `arculat-ellenorzes` |
+| **C** – Channels and community | C1 inventory of accounts and access rights · C2 preparing the concept of a new channel · C3 replying to comments and messages | `kozossegkezeles` |
+| **M** – Coordination | M1 intake of requests and first screening · M2 task cards and decision log · M3 production brief · M4 list of experts and preparing speakers | `gyartasi-brief` |
+| **E** – Measurement and learning | E1 fortnightly report from platform exports · E2 quarterly media audit · E3 media monitoring and “where did you hear about us?” | `ketheti-riport`, `media-audit` |
+
+: The task sheets of the newsroom {#tbl-feladatlapok}
+
+Some principles that recur on the task sheets:
+
+- **The seven questions of the topic card** (the point, significance, person, evidence, impact, channel, action) are the starting point of all content; one card means one topic and one main message.
+- **We talk about the audience at four levels:** strategic key segment (a hypothesis that has to be validated), community, target group and persona (a specific decision pattern). Mixing up the levels is the most common mistake.
+- **The persona card is the AI's “reading glasses”:** it describes a decision situation, not a demographic average; every statement on it has a source; what we do not know is an open question; it is refreshed every quarter from measured data.
+- **Topic map and content mix:** a few university values (for example community, region, practice and career, science, internationality), and the recommended proportions of the news feed (people, results, events, services). The fortnightly report counts how the published content is distributed and flags deviations.
+- **Regular series:** a face, a fixed day, a recognisable title and template, one person responsible. AI speeds up the recurring parts of the series (question lists, script template, title and description); the face, the humour and the credibility are human.
+
+## The weekly rhythm
+
+The newsroom holds a short meeting every week, always with the same six agenda items. The preparation is done by a scheduled task on Monday morning that only reads and drafts: it has no right to publish, send or modify anything.
+
+| Agenda item | What does the machine prepare? |
+|:--|:--|
+| 1. Looking back: what was published, what worked? | an extract of the fortnightly report, outstanding and weak content |
+| 2. Calendar: finalising two weeks, rolling it forward | a calendar proposal; missing owners; approaching peak periods without a topic card |
+| 3. Topics received | topic cards from the submissions |
+| 4. National angle | screening for news value, outlines of press offers |
+| 5. Production and capacity | production briefs, capacity conflicts |
+| 6. Tasks, decisions | task cards and decision log after the meeting |
+
+: The weekly meeting and its machine preparation {#tbl-heti-ules}
+
+## Scheduled tasks
+
+| Task | Frequency | Output | Human step |
+|:--|:--|:--|:--|
+| preparing the weekly meeting | weekly, Monday morning | one document with the six items | the meeting decides |
+| proposal for rolling the calendar forward | weekly | proposal for the coming weeks | the calendar owner accepts it |
+| fortnightly report | every two weeks | report and summary | interpretation at the meeting |
+| staff newsletter draft | in the rhythm of the newsletter | draft | editing and sending are human |
+| media monitoring | weekly | list of coverage, tone | checking |
+| persona update proposal | quarterly | proposal with a source for each line | the card owner decides |
+| peak period watch | weekly | a warning eight weeks before the peak if there is no topic card | planning |
+
+: Scheduled tasks in the rhythm of the newsroom {#tbl-utemezett}
+
+The introduction is gradual: first the calendar proposal and the fortnightly report, then the newsletter draft, and the rest only once operation has settled down. Every scheduled task has an owner, its access rights are the minimum necessary (reading, and writing only to one designated folder), and every outward-facing step is forbidden ([Exercise 13](../laborok/13-agensek.qmd)).
+
+## Knowledge sharing and learning
+
+Knowledge lives in one place: the skills with a version number and a change log, the proven prompts with an owner and a status in a shared prompt library, the background material in a shared project. With an organisational account the administrator distributes the skills, so everyone uses the same version. At the end of the weekly meeting, five minutes go to one lesson and one improvement; every quarter the skills are reviewed too, just like the channels. The path of a skill: need → outline → test with three cases (a typical one, a borderline one, and one for which it must not start) → joint review → version → lesson.
+
+New colleagues and student editors are brought in on the same basis: access to the shared project and the skills, and then, with a mentor, a topic card, a persona test and a channel adaptation.
+
+## Ethical and legal framework
+
+- **Synthetic content:** machine-made images, audio and video are labelled in accordance with Article 50 of the AI Act; false depiction of a real person is forbidden.
+- **Likeness and consent:** photos and videos of students and staff only with their consent; in the case of minors, with parental consent.
+- **Personal data:** commenters, applicants and mailing lists only after consultation on data protection, in the institution's own environment.
+- **Confidential strategy:** may be used only in an approved institutional AI environment; we do not quote it externally.
+- **Responsibility:** whoever publishes material made with AI is responsible for it; we promise only what is true.
+- **Crisis:** the machine may prepare a summary of the facts, more frequent media monitoring and a draft statement for the decision maker; on its own it does not publish, and it neither accepts nor denies responsibility.
+
+## Success criteria
+
+The trial period can be considered a success if the weekly meeting pack is produced regularly, the skills have an owner and a version, the report is ready every two weeks, and colleagues feel that there is less duplicated work. For the metrics (engagement rates on social media, national coverage, proportion of accounts that are looked after) the newsroom recorded baseline values taken from the autumn audits and 12-month targets, with the explicit remark that the targets are proposals and that how people inside experience the change is at least as important.
+
+## Tasks
+
+1. **Layers.** Choose an organisation and describe what the four layers contain there. Which layer is missing or weak? What will this mean for its use of AI?
+2. **Task sheet.** Make a task sheet of your own in the structure above (goal, sample prompt, skill, check, pitfalls) for a piece of work that is not in the table (for example a report after an event).
+3. **Weekly pack.** Write the instructions of an organisation's Monday morning scheduled task: what it reads, what it writes, where to, and what it is forbidden to do. Check it against the criteria of [Exercise 13](../laborok/13-agensek.qmd).
+4. **Critique.** What are the risks when skills and scheduled tasks spread in a decentralised organisation (homogenisation, blurred responsibility, dependence on one provider)? How does the case study deal with them, and what remains open?
+
+::: {.vita}
+1. If all the newsroom's content is built on the same skills, how can the faculties and campuses keep their own voices?
+2. Where is the limit of the principle “the machine prepares, people decide” if people increasingly just approve what the machine proposes?
+3. What does “how people inside experience the change” mean as a metric, and can it be measured at all?
+:::

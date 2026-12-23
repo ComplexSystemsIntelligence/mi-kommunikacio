@@ -1,0 +1,14 @@
+{
+ "kérdés": "question",
+ "Kérdés-}\\\\\\textbf{értelmezés}\\\\keresőkifejezések": "Query}\\\\\\textbf{interpretation}\\\\search phrases",
+ "Keresés és}\\\\\\textbf{rangsorolás}\\\\a legjobb \\emph{részletek": "Retrieval and}\\\\\\textbf{ranking}\\\\the best \\emph{passages",
+ "Szintézis}\\\\a nyelvi modell\\\\választ ír": "Synthesis}\\\\the language model\\\\writes an answer",
+ "Forrás-}\\\\\\textbf{megjelölés}\\\\hivatkozások": "Source}\\\\\\textbf{attribution}\\\\citations",
+ "a közönség szavaival\\\\írt kérdések és válaszok": "questions and answers in\\\\the audience's words",
+ "önmagában érthető\\\\bekezdések, egyértelmű cím": "self-contained\\\\paragraphs, clear titles",
+ "ellenőrizhető tények;\\\\nincs ellentmondás": "verifiable facts;\\\\no contradictions",
+ "következetes név,\\\\dátum, eredeti forrás": "consistent names,\\\\dates, original source",
+ "itt keletkezik a legtöbb torzulás": "most distortion arises here",
+ "a leggyengébb láncszem": "the weakest link",
+ "mit tehet a szerző": "what can authors do"
+}

@@ -1,0 +1,175 @@
+# The practice newsroom {#sec-szerkesztoseg .unnumbered}
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- describe the roles, the weekly rhythm and the path of an assignment in a communication newsroom, and find your own place in it;
+- organise the channels of the organisations in the three running cases by audience, role, rhythm and metric;
+- treat the exercises as newsroom assignments: know for whom, for which channel and what deliverable you are preparing;
+- say which skill speeds up which phase of the work, and where you practise using it.
+:::
+
+You can do the exercises on their own, but they give truly realistic experience when we carry them out as the work of a functioning newsroom. This chapter describes an **imagined practice newsroom** in which students work during the semester. The newsroom works for three clients: the organisations in the three running cases of the book. We model the communication of the University of Pannonia (A) here only on the basis of features that are also publicly visible; the work of the university's real media newsroom is presented in the [open case study](projektek/esettanulmany.qmd). The Courtyard of Lights Festival (B) and Sourdough House (C) are fictional organisations.
+
+The chapter first describes the roles and the channels, then the weekly rhythm, weekly media monitoring and the path of an assignment. It shows how an organisation's visual identity is built into a skill, follows a worked assignment from start to finish, and finally sets out which assignment each of the sixteen exercises belongs to, and where each of the twenty-nine exercise skills of the skill library is used.
+
+## Roles
+
+The newsroom is small: five or six people who take on roles, and swap roles at least once during the semester. Every role carries a responsibility that a machine cannot take over.
+
+| Role | Task | What a machine cannot take over |
+|:--|:--|:--|
+| **Editor-in-chief** | leads the weekly meeting, ranks topics, approves | approving publication |
+| **Client liaison** (one for each organisation) | knows the client's goals, channels and voice | facts and quotations agreed with the client |
+| **Channel manager** | adapts content to the channel and schedules it | the voice of the dialogue with the community |
+| **Data and measurement lead** | exports, reports, experiments | interpreting the numbers and recommending a decision |
+| **AI and skill owner** | maintains the skills, prompts and agents | access rights and shutting things down |
+| **Ethics and legal lead** | labelling, consent, data protection, audit | stopping risky content |
+
+: The roles of the practice newsroom {#tbl-szerepek}
+
+## The channels of the three clients
+
+A channel is not just “a place where we post”: every channel has its own audience, role, rhythm and metric. Figure [-@fig-csatornaterkep] and the three tables arrange the clients' channels by four roles: **informs** (authoritative, searchable information), **engages** (participation, community), **sells or recruits** (conversion: application, ticket, order) and **holds a dialogue** (question, complaint, reply). The same topic calls for something different on every channel: this is what we practise in channel adaptation.
+
+![The channel map of the three clients. The colour of a channel marks its main role; the lines show how one channel leads people to another. In all three organisations it is the “informing” channels (website, business profile, programme page) that generative search engines and assistants read too.](abrak/gen/csatornaterkep.svg){#fig-csatornaterkep width=100%}
+
+### A – University of Pannonia
+
+| Channel | Main audience | Role | Rhythm | Main metric | Exercise |
+|:--|:--|:--|:--|:--|:--|
+| Website, news, degree programme pages | applicants, parents, partners, machine readers | informs | weekly | programme page visits, reading time | [1](laborok/01-kozvetitesi-lanc.qmd), [3](laborok/03-geo-lathatosag.qmd) |
+| Instagram | students, applicants | engages | 3–4 a week | saves, shares | [6](laborok/06-perszonak.qmd), [8](laborok/08-promptepites.qmd) |
+| TikTok, short video | 17–19-year-olds | engages | 1–2 a week | completion rate | [6](laborok/06-perszonak.qmd) |
+| Facebook | parents, region, alumni | informs, dialogue | 2–3 a week | clicks, comments | [6](laborok/06-perszonak.qmd) |
+| LinkedIn | industrial partners, researchers | informs | 1 a week | clicks, enquiries | [8](laborok/08-promptepites.qmd) |
+| YouTube | applicants, international audience | informs, recruits | monthly | watch time | [9](laborok/09-deepfake.qmd) |
+| Admissions chatbot | applicants | dialogue | continuous | correct answers, handovers | [10](laborok/10-chatbot.qmd) |
+| Staff newsletter | staff | informs, engages | every two weeks | opens, replies | [12](laborok/12-bevonas.qmd) |
+| Press | regional and national media | informs | monthly | coverage, tone | [15](laborok/15-sajtovisszhang.qmd) |
+
+: The channels of client A {#tbl-csatorna-a}
+
+### B – Courtyard of Lights Festival
+
+| Channel | Main audience | Role | Rhythm | Main metric | Exercise |
+|:--|:--|:--|:--|:--|:--|
+| Website, programme recommender | visitors | informs | following the programme | personal programmes saved | [11](laborok/11-ajanlorendszer.qmd), [14](laborok/14-etikai-audit.qmd) |
+| Ticket page | visitors | sells | continuous | ticket sales | [16](laborok/16-kpi-ab-teszt.qmd) |
+| Instagram | young adults | engages | daily at the peak | reach, shares | [7](laborok/07-vizualis.qmd), [12](laborok/12-bevonas.qmd) |
+| Facebook event | local people, families | informs, dialogue | weekly | “Interested” responses | [4](laborok/04-informacioigeny.qmd) |
+| Newsletter | ticket buyers | sells | every two weeks | clicks | [16](laborok/16-kpi-ab-teszt.qmd) |
+| Local radio, press | region | informs | before the peak | coverage | [9](laborok/09-deepfake.qmd) |
+| Volunteer group | volunteers | engages | weekly | participation | [12](laborok/12-bevonas.qmd) |
+
+: The channels of client B {#tbl-csatorna-b}
+
+### C – Sourdough House
+
+| Channel | Main audience | Role | Rhythm | Main metric | Exercise |
+|:--|:--|:--|:--|:--|:--|
+| Instagram | local customers | engages | 3 a week | saves, messages | [2](laborok/02-hangorzes.qmd) |
+| Google business profile, reviews | people searching, assistants | informs, dialogue | weekly | direction requests, reviews | [3](laborok/03-geo-lathatosag.qmd), [10](laborok/10-chatbot.qmd) |
+| Online shop and FAQ | people placing orders | sells, informs | continuous | pre-orders | [3](laborok/03-geo-lathatosag.qmd) |
+| Newsletter | regular customers | sells, engages | weekly | opens, clicks | [16](laborok/16-kpi-ab-teszt.qmd) |
+| Shop window, counter card | walk-in customers | informs | weekly | “where did you hear about us?” | [5](laborok/05-mi-erettseg.qmd) |
+
+: The channels of client C {#tbl-csatorna-c}
+
+## The weekly rhythm and the path of an assignment
+
+The newsroom meets once a week, in class. The meeting is supported by machine preparation; the decisions are human. An assignment always follows the same path (Figure [-@fig-megbizas]): the topic becomes a topic card, the card leads to a brief and to production, the content goes through four checks, the client approves it, the channel manager publishes it, the measurement lead measures, and the lesson goes back to the next weekly meeting. Every step has a skill that speeds it up, but none of them replaces the human decision.
+
+![The path of an assignment in the practice newsroom. The upper row is the workflow, the lower row the skills that belong to each step. Nothing is published without the four checks (fact, voice, purpose, risk) and the client's approval.](abrak/gen/megbizas-utja.svg){#fig-megbizas width=100%}
+
+| Part of the meeting | Question | Machine preparation |
+|:--|:--|:--|
+| Looking back | What was published, what worked? What did the press write about us? | `mediafigyeles`, `ketheti-riport`, `kampanyriport` |
+| Topics received | What is the point, and who is it for? | `temakartya`, `orszagos-szog` |
+| Channels | On which channel, in what form? | `csatornara-szabas`, `youtube-metaadat` |
+| Production | Who makes it, and what is needed? | `gyartasi-brief` |
+| Community | What did people ask, and what needs a reply? | `kozossegkezeles` |
+| Risk | Is labelling, an audit or consultation needed? | `szintetikus-media-jeloles`, `etikai-audit` |
+
+: The agenda of the weekly meeting and its machine preparation {#tbl-heti-gyakorlo}
+
+::: {.prompt title="Sample prompt: preparing the weekly meeting"}
+I am preparing the weekly meeting of the practice newsroom. Clients: University of Pannonia (A), Courtyard of Lights Festival (B), Sourdough House (C).
+
+Attached: a list of the content published last week, by channel; the topic proposals received; the calendar for the next two weeks; a summary of the comments received.
+
+Prepare a one-page briefing following the six parts of the meeting. For every client, state: what was published, what was missed, which topic has no topic card yet, which channel has no content in the next two weeks, and whether there is any item that needs labelling or legal consultation. Do not recommend publication; where data is missing: [MISSING: …].
+:::
+
+## Weekly media monitoring
+
+The look back at the weekly meeting starts with media monitoring: what have the press and online media written about the clients in the past week? Media monitoring is not about counting clicks. It is a weekly measurement of the organisation's public image, so it has to be done every week with the same scales and in the same structure (Figure [-@fig-mediafigyeles]). The `mediafigyeles` skill is a generalised version of the working method of a real university's weekly media monitoring: the sources, screening rules, rating scales and output template are fixed in the `references/` folder, so any member of the newsroom produces the same quality.
+
+![The process of weekly media monitoring. Every item is checked on the source page; screening removes items that merely share the name, and republished copies; the rating scales are the same from week to week. The organisation's own news items that received no coverage can lead to a new press offer at the next weekly meeting.](abrak/gen/mediafigyeles.svg){#fig-mediafigyeles width=100%}
+
+Media monitoring is connected to the work of the newsroom at three points. In the look back, the measurement lead presents the most important coverage of the week and the items of medium or high risk. The list of “own news without coverage” goes among the topics received: from these the `orszagos-szog` skill can prepare a press offer. And every quarter, the weekly items are turned into a validated media coverage analysis ([Exercise 15](laborok/15-sajtovisszhang.qmd)), with a manually coded sample.
+
+::: {.prompt title="Sample prompt: weekly media monitoring"}
+Use the mediafigyeles skill. Organisation: University of Pannonia. Period: the previous week, Monday to Sunday. The sources and keywords are in the file references/forrasok.md. Check every item on the source page, apply the screening rules, and prepare the summary following the template. If a source cannot be accessed, do not try to get round this: record it in the note on method. Calculate the numbers in code.
+:::
+
+## Visual identity in the skill
+
+Skills give consistent results when they build on the organisation's approved material. The most tangible example is visual identity. If the hex codes of the colours, the fonts, the position and clear space of the wordmark, the compulsory texts and the prohibitions are in a `references/arculat.md` file, the machine does not “make up” the visual identity but applies it, and the output can be checked against the same rules (Figure [-@fig-arculati-kartya]).
+
+![Elements of a visual identity in a skill. The completed visual identity summary (here that of the fictional Courtyard of Lights Festival) specifies colours, fonts, wordmark and compulsory texts; from these and from the topic card, the `arculati-kartya` skill makes a social media image card, with alt text and a checklist. The checking is done by the `arculat-ellenorzes` skill and by a person.](abrak/gen/arculati-kartya.svg){#fig-arculati-kartya width=100%}
+
+Three lessons apply to every organisation:
+
+- **The visual identity summary is an approved document.** The colours and rules that go into the skill are approved by the person responsible for the visual identity; the owner of the skill puts in only the approved version.
+- **A prohibition is just as important as a rule.** Pairs of text and background colours that are allowed or forbidden (for example coral text on a midnight blue background, which has a contrast of 4.1:1 and is not permitted) make the output checkable.
+- **The same summary feeds several skills.** `arculati-kartya` creates, `arculat-ellenorzes` checks, and `mediafigyeles` and `ketheti-riport` use the visual identity of the document. If the visual identity changes, it has to be updated in one place.
+
+## A worked assignment: the festival's summer announcement
+
+What does all this look like in a single assignment? At the weekly meeting the liaison for the Courtyard of Lights Festival (B) reports that the festival starts in two months, the line-up is final and ticket sales are opening.
+
+1. **Topic card.** The liaison fills in the card from the client's correspondence with the `temakartya` skill, and sends the open questions (exact starting time, accessible entrance) back to the client.
+2. **Decision at the meeting.** The editor-in-chief approves the topic. Using the channel map, the channel manager chooses three channels: Instagram, the Facebook event and the newsletter.
+3. **Production.** The `arculati-kartya` skill makes the Instagram card, and the `csatornara-szabas` skill the three versions of the text. The photos of the performers come from the client; because of the prohibitions, no machine-made images of people are produced.
+4. **Checking.** The `arculat-ellenorzes` skill gives a list of deviations (the wordmark is in the wrong place in the header of the newsletter), the ethics lead checks whether labelling is needed, and the `perszona-proba` skill reads the text through the eyes of the local family persona.
+5. **Approval and publication.** The client approves; the channel manager schedules publication.
+6. **Measurement.** Two weeks later `ketheti-riport` shows the ticket sales and the newsletter clicks, and `mediafigyeles` shows that the local press picked up the news. The lesson (the newsletter sold more tickets than Instagram) goes to the next weekly meeting.
+
+## The exercises as assignments
+
+Every exercise begins with a **newsroom assignment**: client, channel, deliverable and the skills used. The table shows the whole semester.
+
+| Exercise | Client | Channel | Deliverable | Skill |
+|:--|:--|:--|:--|:--|
+| [1](laborok/01-kozvetitesi-lanc.qmd) Mediation chain | A | website → search engines | map of a news item's path, with checkpoints | `mi-kozvetites-elemzes` |
+| [2](laborok/02-hangorzes.qmd) Preserving the voice | C | Instagram, newsletter | voice comparison, message set | `hangorzo`, `uzenetkeszlet` |
+| [3](laborok/03-geo-lathatosag.qmd) GEO visibility | A | website, degree programme pages | visibility log, content proposal | `geo-lathatosag` |
+| [4](laborok/04-informacioigeny.qmd) Information needs | B | Facebook event, ticket page | information needs map | `informacioigeny-terkep` |
+| [5](laborok/05-mi-erettseg.qmd) AI maturity | C | every channel | maturity assessment, audit of channels | `mi-erettseg-diagnozis`, `media-audit` |
+| [6](laborok/06-perszonak.qmd) Personas | A | Instagram, TikTok, Facebook | persona card, persona test | `perszona-karbantartas`, `perszona-proba` |
+| [7](laborok/07-vizualis.qmd) Visual creation | B | poster, Instagram | image critique, branded card, visual identity check, production brief | `vizualis-kritika`, `arculati-kartya`, `arculat-ellenorzes`, `gyartasi-brief` |
+| [8](laborok/08-promptepites.qmd) Prompt building | A, B, C | several channels | three versions, channel versions | `prompt-epito`, `temakartya`, `csatornara-szabas` |
+| [9](laborok/09-deepfake.qmd) Deepfake | B, A | press, YouTube | crisis procedure, labelling decision, video metadata | `szintetikus-media-jeloles`, `youtube-metaadat` |
+| [10](laborok/10-chatbot.qmd) Chatbot | A, C | chatbot, business profile | script, suggested replies | `chatbot-forgatokonyv`, `kozossegkezeles` |
+| [11](laborok/11-ajanlorendszer.qmd) Recommender system | B | programme recommender | recommender plan with an exploration element | `perszona-proba` |
+| [12](laborok/12-bevonas.qmd) Engagement | B, A | volunteer group, staff newsletter | engagement plan, newsletter issue | `bevonodasi-terv`, `munkatarsi-hirlevel` |
+| [13](laborok/13-agensek.qmd) Agents | A | the newsroom itself | delegation plan, oversight memo | `agens-atadasi-terv` |
+| [14](laborok/14-etikai-audit.qmd) Ethics audit | B | programme recommender | audit report | `etikai-audit` |
+| [15](laborok/15-sajtovisszhang.qmd) Media coverage and media monitoring | A | press | weekly media monitoring, media coverage report, press offer | `mediafigyeles`, `sajtovisszhang-elemzes`, `orszagos-szog` |
+| [16](laborok/16-kpi-ab-teszt.qmd) KPIs and A/B test | C, B | newsletter, ticket page | KPI system, test evaluation, report | `kampanyriport`, `ketheti-riport` |
+
+: The exercises as newsroom assignments {#tbl-megbizasok}
+
+By the end of the semester, then, **every one of the twenty-nine exercise skills of the skill library has been used at least once**, each in a realistic assignment, with a deliverable that can be checked. In the capstone project ([capstone project](projektek/zaroprojekt.qmd)) the team itself puts together the newsroom's channel map, weekly rhythm and set of skills for an organisation of its choice.
+
+::: {.hiba title="The newsroom that only produces"}
+With machine help it is easy to produce a lot of content, and a practice newsroom can easily turn into a “post factory”. The weekly look back prevents this: every meeting begins with what worked and what did not, and the measurement lead presents at least one outcome metric (applications, ticket purchases, pre-orders), not only reach. If there is something we cannot measure, let us say plainly that we do not know.
+:::
+
+## What to check
+
+- For every deliverable, did you name the client, the channel, the audience and the main metric?
+- Did you check the machine outputs in the four layers (fact, voice, purpose, risk), and document this?
+- Before publication, did you have the client's approval and, where necessary, the labelling?
+- At the weekly look back, did the lesson go into the plan for the following week?

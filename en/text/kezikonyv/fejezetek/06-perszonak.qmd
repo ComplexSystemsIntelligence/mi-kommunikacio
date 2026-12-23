@@ -1,0 +1,215 @@
+# Synthetic personas and data-driven audience modelling {#sec-perszonak}
+
+![](../abrak/gen/terkep-06.svg){width=100%}
+
+::: {.tortenet title="Two hundred thousand tastings, and what they did not show"}
+In the spring of 1985 Coca-Cola was in an awkward position: for fifteen years it had been slowly but steadily losing its market lead over its main competitor. The company set to work thoroughly. It ran blind tastings with almost two hundred thousand consumers, and the result was clear: most people preferred the new, slightly sweeter recipe, both to the old Coca-Cola and to the competitor. On 23 April 1985 the company announced that, after ninety-nine years, it was changing the recipe of the drink [@cocacola2012newcoke].
+
+What followed became one of the most famous cases in the history of marketing. Thousands of complaints came in by telephone every day, protest groups were formed, and some people stockpiled the old drink. Seventy-nine days later, on 11 July, the company brought back the original recipe under the name Coca-Cola Classic. According to the company's own retrospective account, there was one thing the tastings had not shown: the attachment consumers felt to their brand, which they would let nobody tamper with, not even its makers.
+
+Forty years on, the lesson has a new relevance. The tastings measured well what they were meant to measure (taste preference), but not the audience's real relationship with the product. Synthetic personas hold a similar trap: they answer whatever we ask them quickly, cheaply and in large quantities, and it is easy to forget that their answers come not from human experience but from the statistics of texts.
+:::
+
+![An afternoon crowd in a pedestrian street. Behind every face there is a different worldview, and a persona captures only one slice of this diversity. Photo: [John Robert McPherson](https://commons.wikimedia.org/wiki/File:Queen_Street_Mall_crowd_Queen_Street_Mall_Brisbane_P1300780.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/06-tomeg.jpg){#fig-foto-06-tomeg width=100%}
+
+One of the oldest rules of communication is to know who you are talking to. The persona, a fictional but data-based character that personifies a target group, has been an established tool of communication and product development for decades. AI is changing it from two directions. First, personas can now be built faster and from far more data. Second, large language models allow the persona to “speak”: you can ask it questions, it can comment on a message, it can simulate the reactions of a target group. This is an exciting possibility, but it also raises serious methodological and ethical questions. This chapter presents the classic and data-driven methods of building personas, the scientific debate on synthetic personas, the method of validation and the rules of responsible use.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain the role and structure of personas in communication work;
+- distinguish between intuitive, data-driven and synthetic personas;
+- present and critically evaluate the research findings for and against synthetic samples;
+- check the usability of a synthetic persona or sample with a simple validation procedure;
+- prepare a persona card that is based on data and cites its sources;
+- pre-test a text or campaign plan with a persona test, and know what has to be checked with the real target group.
+:::
+
+You will first get to know the concept and types of persona, because the synthetic persona can be understood only from within this tradition. You will then go through the scientific debate: how far can language models stand in for human groups? The practical methods come last: how to build a good persona card, and how to use a persona for pre-testing without mistaking it for research.
+
+## The concept and types of persona {#sec-perszonak-fogalom}
+
+::: {.fogalom title="Persona"}
+A **persona** is a fictional personification of an audience segment, based on real data: it has a name, a life situation, goals, questions, obstacles and habits of seeking information. Its purpose is to make the team think of “a real person” during planning and communication, not of an abstract statistical group.
+:::
+
+The persona method was popularised in software design by Alan Cooper in the late 1990s [@cooper1999], and marketing and communication have since adopted it widely. Pruitt and Adlin's book described the full life cycle of a persona, from creation through use to review and retirement [@pruitt2006]. This view is still important today. A persona is not a document you finish once, but a tool that needs maintenance and must be reviewed regularly in the light of new data.
+
+According to the data behind them and whether they can be made to “speak”, personas fall into three types (Figure [-@fig-perszona-tipusok]).
+
+![The three types of persona. The intuitive persona rests on the team's experience, the data-driven persona on measured data; the synthetic persona uses a language model to simulate the answers of a segment. Reliability depends on the data behind the persona, not on whether it can be made to speak.](../abrak/gen/perszona-tipusok.svg){#fig-perszona-tipusok width=100%}
+
+- **Intuitive persona.** Built quickly and cheaply from the team's experience and assumptions. It is useful for getting the thinking started, but it easily mirrors the team's prejudices.
+- **Data-driven persona.** Built on measured data: questionnaires, interviews, web analytics, platform data, enrolment or purchase data. Salminen and colleagues reviewed fifteen years of data-driven persona development on the basis of 77 studies [@salminen2021persona]. They concluded that the field became truly significant with the abundance of online user data and the progress of data science methods. They also warned that organisations should assess realistically whether they are ready to use data-driven personas.
+- **Synthetic persona.** A language model “plays” the persona: on the basis of the persona's description (and perhaps the data behind it), the model answers questions, comments on messages and simulates reactions. A synthetic persona can be an extension of a data-driven persona, but it can also be the “machine voice” of mere intuition. The difference between the two cases is enormous.
+
+## Can a machine stand in for the target group? {#sec-perszonak-vita}
+
+The debate about synthetic personas is really part of a broader scientific question: can large language models reliably simulate the opinions, decisions and behaviour of human groups? There is no simple answer today, because the research yields contradictory results.
+
+### The enthusiastic side: silicon samples {#sec-perszonak-argyle}
+
+In a highly influential study, Argyle and colleagues proposed that language models can be studied as proxies for certain human subgroups in social science research [@argyle2023]. They “conditioned” the model on the demographic and political characteristics of participants in real surveys, and compared the resulting **silicon samples** with the human answers. They found that, with suitable conditioning, GPT-3 approximated the response distributions of various subgroups well. Moreover, what the model knew was not a surface resemblance; it reflected intricate patterns of ideas, attitudes and social relationships. The authors called this **algorithmic fidelity**.
+
+### The critical side: misportrayal and flattening {#sec-perszonak-wang}
+
+Wang, Morgenstern and Dickerson, by contrast, used theoretical argument and a large empirical study with several thousand participants to show that language models that take on a demographic identity can **misportray** and **flatten** identity groups [@wang2024flatten]. By misportrayal they mean that the model tends to answer the way *others think* a member of the group would answer, rather than the way members of the group really do. Flattening means that the model shows far less variety within a group than there is in reality. According to the authors, these limitations follow from the way the models are currently trained, so newer models will not necessarily eliminate them. They draw particular attention to the harms that affect disadvantaged groups.
+
+The two positions are not necessarily mutually exclusive. For some tasks (such as estimating the average opinion of large, well-documented groups) synthetic samples may be usable. For others (such as simulating smaller or less documented groups, diversity within a group, or new situations) they are unreliable. If you work for a Hungarian audience, a separate question is how well Hungarian-speaking groups and the Hungarian cultural context are represented in the training data. The cultural homogenization discussed in Chapter 2 [@agarwal2025] applies here too.
+
+### Newer findings in the debate {#sec-perszonak-ujabb}
+
+Several later studies have qualified the optimism of Argyle and colleagues. Santurkar and colleagues compared the “opinions” of language models with those of sixty demographic groups on almost fifteen hundred questions from an American public opinion panel [@santurkar2023]. They found substantial divergence: the opinions of the models differed from those of the US population as a whole about as much as the voters of the two major parties differ from each other on climate change. The divergence persisted even when the model was explicitly asked to answer as a member of a given group. The models reflected the views of certain groups (such as people over 65 and the widowed) particularly poorly.
+
+Bisbee and colleagues examined whether synthetic answers can be used in place of real survey data [@bisbee2024]. The averages came surprisingly close to the real survey, but the spread of the synthetic answers was much smaller, the relationships between variables often differed from the real ones, the results were sensitive to small changes in the prompt, and the same question gave a different result over a period of three months. The authors say that this raises serious doubts about the quality, reliability and reproducibility of synthetic survey data.
+
+Together, the two studies point to an important pattern (Figure [-@fig-szintetikus-eloszlas]). A synthetic sample often **gets the average right but loses the diversity**: the extreme, the minority, the surprising answers. In a communication campaign, however, these are often the very ones that matter: the critical minority from which a crisis may start, or the surprising need that nobody had thought of.
+
+![Distribution of real and synthetic answers to a question on a five-point scale. The average of the synthetic sample is close to the real one, but its spread is smaller and minority opinions disappear from it. (Illustrative figure based on findings in the literature.)](../abrak/gen/szintetikus-eloszlas.svg){#fig-szintetikus-eloszlas width=92%}
+
+::: {.hiba title="The synthetic persona as research"}
+The gravest mistake is to treat the answers of a synthetic persona as real audience research. The “opinion” of a persona is the model's assumption about what such a person might think, not a measurement. A synthetic persona is good for **pre-testing**: it helps to filter out obvious mistakes, raises questions and puts variants to a quick test. It is not suited to predicting the effect of a campaign or the real opinion of a target group. Before important decisions, always check with real people.
+:::
+
+::: {.kitekintes title="On the claim of “95% agreement”"}
+In the trade press and in some vendors' materials you will often read that synthetic audiences agree with real surveys in as many as 90–95% of cases. The conditions of the studies behind such numbers (which questions, which groups, which metric, whose survey) are usually unknown, or the figures are a vendor's own measurements. Before you accept such a claim, ask who measured what, on whom, and with which metric. An average agreement may, for example, conceal the fact that differences within the group do not show up at all [@wang2024flatten].
+:::
+
+## A good persona card {#sec-perszonak-kartya}
+
+A persona card is useful when every statement on it has a source behind it, and when it indicates clearly what we do not know. The persona card in the Practical guide consists of the following fields:
+
+1. **Name and a one-sentence description** (an invented name, with no data of a real person).
+2. **Life situation:** age range, type of place of residence, circumstances of life, factors that influence the decision.
+3. **Goals and questions:** what the person wants to achieve, and what questions they have about us.
+4. **Obstacles:** what holds them back, what might put them off.
+5. **Decision stage:** how far they have got with the decision (in choosing a university, for example, the predisposition, search or choice stage of Hossler and Gallagher's classic model [@hossler1987]).
+6. **Channels:** where and how they get their information.
+7. **Metric:** what shows that we have reached and convinced them.
+8. **Sources:** the data source for every line (questionnaire, interview, report, date).
+9. **Open questions:** what the data does not support and still has to be checked.
+
+::: {.eset eset="A" title="A – The persona card of “Bence”"}
+One of the shared personas of the university newsroom is “Bence”, a secondary school student aged 17–18 who lives in a county town and is in the search stage, comparing two or three universities. Bence's most important questions are: “What work will I be able to do with this degree?”, “What is student life like?” and “How much does a place in the hall of residence cost?” There is a source behind every line of the card: an earlier questionnaire among applicants, the collection of questions from the open days, the self-reported data from enrolment. The “open questions” include, for example, how much Bence is influenced by family, because the existing data gives no answer to this. The newsroom updates the card every six months on the basis of the fortnightly reports and new surveys.
+:::
+
+### From data to persona, with a machine {#sec-perszonak-adatbol}
+
+A language model is well suited to drafting personas from large amounts of unstructured data (open-ended questionnaire answers, interview transcripts, comments, frequently asked questions). The process is as follows:
+
+1. Collect and anonymise the data (no personal data may be fed into the machine, Chapter [-@sec-etika]).
+2. The model proposes segments and characteristics based on the patterns it finds, with a reference to the source for every statement.
+3. A human checks the proposal: does it really follow from the data, or did the model “make it up”?
+4. Elements not supported by the data go under “open questions”.
+
+::: {.prompt title="Sample prompt: a persona card from data"}
+Using the attached, anonymised data ({{type of data}}), draft a persona card with the attached field structure.
+
+- For every statement, indicate which piece of data it follows from (item number or quotation).
+- Anything the data does not support goes into the “Open questions” field; do not fill it in with assumptions.
+- Do not use real names or identifiable data.
+- At the end, list what additional data would make the card more reliable.
+:::
+
+## Validation: how far can we trust a synthetic persona? {#sec-perszonak-validalas}
+
+When an organisation uses a synthetic persona or sample, the question is not whether it is “accurate” in general, but whether it is good enough *for the given purpose*. This can be checked with a simple four-step validation (Figure [-@fig-szintetikus-validalas]).
+
+![The four steps of validating a synthetic persona. Besides the average, the spread, the prompt sensitivity and the stability over time have to be checked as well; if any of them fails, the persona may be used only for generating ideas.](../abrak/gen/szintetikus-validalas.svg){#fig-szintetikus-validalas width=100%}
+
+1. **Comparison with real data.** Have real answers to at least a few questions (a short questionnaire, an earlier survey, interviews), and see whether the average *and* the spread of the synthetic answers are similar.
+2. **Diversity test.** Ask for many synthetic answers and see whether minority opinions appear. If all the answers are alike, the persona has been flattened.
+3. **Prompt sensitivity.** Rephrase the question in two or three ways. If the result changes substantially, the answer is a property of the prompt rather than of the target group.
+4. **Stability over time.** Repeat the exercise after a few weeks. Models are updated; what is true today may not be true tomorrow.
+
+A persona that passes all four tests is a good tool for pre-testing and generating ideas. If it fails any of them, it is fit only for collecting ideas, and you need to talk to real people before making a decision.
+
+::: {.jogyakorlat title="A complement, not a substitute (Nielsen Norman Group)"}
+The Nielsen Norman Group, one of the best-known international centres of expertise in user experience research, has compared synthetic users with real research participants in several studies [@nngroup2024synthetic]. The essence of its recommendation can be summed up in two sentences. Synthetic users can complement real research but cannot replace it. They can be used for desk research and for formulating hypotheses, but not as the basis for final decisions. In these studies the synthetic answers were often too smooth, too positive and too general, and they lacked the kind of contradictory, surprising detail that makes the accounts of real people valuable. In practice this means that a synthetic persona is useful *before* research (for sharpening the questions), and never *instead of* it.
+:::
+
+## The persona test: pre-testing, not research {#sec-perszonak-proba}
+
+The main practical benefit of a persona is that you can use it to try out a text, a post or a campaign plan before it reaches the audience. The **persona test** consists of five questions:
+
+1. **Who is it for?** One primary persona; if there are two, you need two versions.
+2. **What are they asking?** Which of the persona's questions does the text answer? If none, it is not for them.
+3. **What holds them back?** Length, tone, officialese, missing information.
+4. **Where will it reach them?** The persona's channel.
+5. **What do we measure?** The persona's metric.
+
+A human can carry out the persona test from the card too, but a language model makes it faster and more consistent. In this case the model reads the text “through Bence's eyes”, on the basis of the card. In good practice the model relies only on the statements on the card, and says so if something cannot be decided from it. The outcome of the test is always a suggestion, not a verdict. The most important claims must be checked with the real target group (with a few interviews, a quick questionnaire or an A/B test).
+
+::: {.eset eset="B" title="B – The festival and local families"}
+The festival crew uses two personas: the “local family” and the “music fan from the capital”. The persona test of a poster text aimed at families with small children shows that the text stresses the music programme, whereas the main question of the family persona is “is there shade, a toilet and something for the children?” The crew rewrites the text, but before printing it they also ask five parents in the parents' group of the local kindergarten. Two of them say that parking is their most important question. This was not on the persona card, so it is added to the open questions.
+:::
+
+::: {.elv title="Principle in practice: a worldview is not an average"}
+According to Godin, marketing begins with understanding how the person you want to reach sees the world now: what they believe, what they fear, whose opinion they care about [@godin2018marketing]. This is exactly where a synthetic persona is weak. It gives averages and probable answers, while a worldview often lies in the extremes, in peculiar fears and unspoken desires. Christensen's concept of the “job to be done” provides a good question for the persona card: in what situation, what progress is this person trying to make, and what is holding them back [@christensen2016jobs]? If this line on the card is empty, or contains only a machine's assumption, the persona is an ornament, not a working tool.
+:::
+
+::: {.dilemma title="Dilemma: a machine pre-test now, or a focus group in two weeks? (A – University of Pannonia)"}
+Suppose that the three slogan variants of the admissions campaign have to be sent to the printer on Friday. With synthetic personas you would know by the afternoon which variant the machine-made parent and student personas “like” better. A real focus group could be organised in two weeks, but by then you would have missed the printer's deadline and the campaign would be a week late.
+
+The machine pre-test is fast, but it may only measure which text looks more like what the model considers probable anyway. The focus group is more reliable, but expensive and slow.
+
+What would you do? Is there a combination that serves both the deadline and reliability, such as a machine pre-selection down to two variants, followed by a quick trial with a few real students? What would you write in the risk section of the campaign plan?
+:::
+
+::: {.osszefoglalo}
+**The method of persona work in one sentence:** build from data, give a source for every statement, mark what you do not know, use it for pre-testing, and check with real people before important decisions.
+
+1. **Data collection and anonymisation.**
+2. **Card:** nine fields, a source for every line, a separate field for open questions.
+3. **Machine assistance:** proposals for segments and characteristics with sources indicated, checked by a human.
+4. **Validation:** average and spread against real data, diversity test, prompt sensitivity, stability over time.
+5. **Persona test:** five questions; its outcome is a suggestion.
+6. **Real checking and maintenance:** interview, questionnaire, A/B test; regular updates.
+:::
+
+::: {.vita}
+1. If a synthetic persona can be “questioned” quickly and cheaply, will organisations become less willing to talk to real people?
+2. Coca-Cola's tastings with two hundred thousand real people did not reveal the attachment to the brand either. How much of this can a synthetic persona show, and what can it not?
+3. Is it ethical to model a disadvantaged group with a synthetic persona when the model has been shown to be capable of flattening the group?
+4. Whose voice speaks through a synthetic persona: that of the target group, of the model's training data, or of the communicator who wrote the prompt?
+5. Is an inaccurate persona that is used more valuable than an accurate survey gathering dust in a drawer?
+:::
+
+::: {.kutatas}
+1. How closely do synthetic personas reproduce the real answers of a Hungarian target group (such as university applicants), and where do they diverge from them most? *(The same questionnaire on a real and a synthetic sample, comparing the distributions and the within-group spread.)*
+2. Does the persona test improve the performance of communication texts as measured with the real target group? *(A/B test with pre-tested and untested versions.)*
+3. What biases do personas generated by language models show by gender, age, place of residence and social position? *(Content analysis of a large number of generated personas.)*
+:::
+
+::: {.onell}
+1. What is the difference between a data-driven and a synthetic persona?
+2. What do Argyle and colleagues mean by algorithmic fidelity?
+3. Which two limitations did Wang, Morgenstern and Dickerson demonstrate?
+4. List the five questions of the persona test.
+5. What did Bisbee and colleagues find about the average and the spread of synthetic survey answers?
+6. List the four steps of validating a synthetic persona.
+
+::: {.megoldas}
+1. A data-driven persona is a description based on measured data; a synthetic persona is “played” by a language model, which simulates its answers. A synthetic persona may be an extension of a data-driven persona, but it may also have no data behind it.
+2. That a suitably conditioned model can approximate the response distributions of various human subgroups in a fine-grained and demographically correlated way.
+3. Misportrayal (the model tends to reproduce outsiders' image of the group) and flattening (the disappearance of variety within the group).
+4. Who is it for? What are they asking? What holds them back? Where will it reach them? What do we measure?
+5. The averages came surprisingly close to the real survey, but the spread was much smaller, the relationships differed, and the results were sensitive to the prompt and changed over time.
+6. Comparison with real data (average and spread), diversity test, examination of prompt sensitivity, check of stability over time.
+:::
+:::
+
+::: {.forras}
+- Salminen and colleagues [-@salminen2021persona] provide a comprehensive literature review of data-driven persona development.
+- Argyle and colleagues [-@argyle2023] and Wang, Morgenstern and Dickerson [-@wang2024flatten] are the two poles of the debate on synthetic samples; it is worth reading them together.
+- Pruitt and Adlin [-@pruitt2006] on the life cycle of personas.
+- Santurkar and colleagues [-@santurkar2023] and Bisbee and colleagues [-@bisbee2024] on the limitations of synthetic opinions and survey data; the recommendation of the Nielsen Norman Group [@nngroup2024synthetic] on practical use.
+:::
+
+::: {.labor}
+In [Exercise 6 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/06-perszonak.html) you prepare a persona card from data, then pre-test a campaign message with a persona test, using the `perszona-karbantartas` and `perszona-proba` skills.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/06-perszonak.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/06.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

@@ -1,0 +1,12 @@
+{
+ "Feladó\\\\(ember vagy\\\\szervezet": "Sender\\\\(person or\\\\organisation",
+ "Címzett\\\\(közönség": "Recipient\\\\(audience",
+ "szerkesztő}\\\\javít, igazít, rövidít": "editor}\\\\corrects, adjusts, cuts",
+ "társszerző}\\\\javasol, vázol, ír": "co-author}\\\\suggests, drafts, writes",
+ "szűrő, összefoglaló}\\\\rangsorol, ajánl,\\\\összefoglal": "filter, summariser}\\\\ranks, recommends,\\\\summarises",
+ "szereplő}\\\\a szervezet nevében önállóan kommunikál\\\\(chatbot, ágens": "actor}\\\\communicates independently for the\\\\organisation (chatbot, agent",
+ "szabályok,\\\\hangnem,\\\\határok": "rules,\\\\tone,\\\\limits",
+ "a feladó oldalán": "on the sender's side",
+ "a csatornában": "in the channel",
+ "közvetlenül a közönségnek": "directly to the audience"
+}

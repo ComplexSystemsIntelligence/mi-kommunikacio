@@ -1,0 +1,8 @@
+{
+ "\\\\egyáltalán nem}, {2}, {3}, {4}, {5\\\\teljesen": "\\\\not at all}, {2}, {3}, {4}, {5\\\\completely",
+ "válaszok aránya": "share of answers",
+ "legend style={at={(0.02,0.97)}, anchor=north west, font=\\footnotesize, draw=none, fill=white},": "legend style={at={(0.02,0.97)}, anchor=north west, font=\\footnotesize, draw=none, fill=white}, legend cell align=left, legend image code/.code={\\draw[#1] (0cm,-0.09cm) rectangle (0.3cm,0.15cm);},",
+ "valódi válaszadók (átlag 3,2)}, {szintetikus minta (átlag 3,": "real respondents (mean 3.2)}, {synthetic sample (mean 3.",
+ "3,2.4) {a kisebbségi, elutasító\\\\vélemények szinte eltűnnek": "6,2.4) {minority, dissenting\\\\views almost vanish",
+ "] at (11.0,3.6) {kisebb szórás,\\\\egy csúcs": ", fill=white, inner sep=2pt] at (11.0,3.6) {smaller spread,\\\\one peak"
+}

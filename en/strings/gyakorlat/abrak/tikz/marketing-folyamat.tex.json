@@ -1,0 +1,16 @@
+{
+ "\\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=27mm, font=\\footnotesize, minimum height=15mm}, sk/.style={font=\\scriptsize\\ttfamily, text=peLila, align=center}]": "\\begin{tikzpicture}[x=1cm,y=1cm, b/.style={doboz=27mm, font=\\footnotesize, minimum height=15mm}, sk/.style={font=\\scriptsize\\ttfamily, text=peLila, align=center, anchor=south}]",
+ "Cél és közönség}\\\\információigény,\\\\perszónák": "Goal, audience}\\\\information needs,\\\\personas",
+ "Üzenet}\\\\ígéret, bizonyíték,\\\\témakártya": "Message}\\\\promise, proof,\\\\topic card",
+ "Gyártás}\\\\szöveg, kép, videó,\\\\csatornára szabás": "Production}\\\\text, image, video,\\\\channel adaptation",
+ "Ellenőrzés}\\\\tény, hang, arculat,\\\\perszóna, jog": "Check}\\\\facts, voice, brand,\\\\persona, law",
+ "Megjelenés}\\\\ütemezés,\\\\közösségkezelés": "Publication}\\\\scheduling,\\\\community\\\\management",
+ "Mérés}\\\\KPI, A/B-teszt,\\\\riport": "Measurement}\\\\KPI, A/B test,\\\\report",
+ "tanulás: ami hat, több helyet kap; a tapasztalat visszakerül a perszónákba és a skillekbe": "learning: what works gets more room; experience feeds back into the personas and skills",
+ "1.25) {perszona-karbantartas": "0.95) {persona-maintenance",
+ "1.25) {uzenetkeszlet\\\\temakartya": "0.95) {message-set\\\\topic-card",
+ "1.35) {csatornara-szabas\\\\prompt-epito · gyartasi": "0.95) {channel-adaptation\\\\prompt-coach\\\\production",
+ "1.35) {perszona-proba · hangorzo\\\\arculat-ellenorzes": "0.95) {persona-test\\\\voice-keeper\\\\brand-check",
+ "1.25) {kozossegkezeles": "0.95) {community-management",
+ "1.25) {kampanyriport\\\\ketheti-riport": "0.95) {campaign-report\\\\fortnightly-report"
+}

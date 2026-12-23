@@ -1,0 +1,12 @@
+{
+ "stílusok, fordulatok, érvek": "styles, phrasings, arguments",
+ "emberi szövegek": "human texts",
+ "ritka,\\\\egyéni": "rare,\\\\individual",
+ "3cm, title={\\cimbetu\\small 2. alapmodell": "6cm, title={\\cimbetu\\small 2. base model",
+ "valószínű\\\\folytatás": "likely\\\\continuation",
+ "3cm, title={\\cimbetu\\small 3. finomhangolás": "6cm, title={\\cimbetu\\small 3. fine-tuning",
+ "„segítőkész”\\\\stílus": "“helpful”\\\\style",
+ "3cm, title={\\cimbetu\\small 4. önerősítő kör": "6cm, title={\\cimbetu\\small 4. feedback loop",
+ "eltűnő\\\\szélek": "vanishing\\\\edges",
+ "mintavétel, b/c/RLHF, c/d/gépi szöveg\\\\a tanítóadatban": "sampling, b/c/RLHF, c/d/machine\\\\text in\\\\training"
+}

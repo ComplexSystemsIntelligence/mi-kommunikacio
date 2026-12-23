@@ -1,0 +1,7 @@
+{
+ "ráfordítás: tartalmak, idő, költség}/peSzurkeH, 1/Output/{megjelenés, elérés, megtekintés}/peHalvany, 2/Átvétel/{kattintás, olvasási idő, megértés}/peVilagos, 3/Kimenet/{tudás, attitűd, szándék, viselkedés}/peKozep, 4/Hatás/{beiratkozás, hírnév, bevétel, közösség": "resources: content, time, cost}/peSzurkeH, 1/Output/{coverage, reach, views}/peHalvany, 2/Outtake/{clicks, reading time, understanding}/peVilagos, 3/Outcome/{knowledge, attitude, intent, behaviour}/peKozep, 4/Impact/{enrolment, reputation, revenue, community",
+ "\\pgfmathsetmacro{\\w}{11.5-\\i*1.5}": "\\pgfmathsetmacro{\\w}{13.2-\\i*1.47}",
+ "6.6,-0.4) -- node[right, font=\\footnotesize, align=left] {közelebb\\\\a célhoz} (6.6": "7.1,-0.4) -- node[right, font=\\footnotesize, align=left] {closer to\\\\the goal} (7.1",
+ "6.6,-0.4) -- node[left, font=\\footnotesize, align=right] {nehezebben mérhető\\\\és tulajdonítható} (-6.6": "7.1,-0.4) -- node[left, font=\\footnotesize, align=right] {harder to measure\\\\and attribute} (-7.1",
+ "a hiúsági mutatók (követők, lájkok) jellemzően az output szinten maradnak": "vanity metrics (followers, likes) typically stay at the output level"
+}

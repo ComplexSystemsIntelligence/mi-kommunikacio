@@ -1,0 +1,215 @@
+# Text and discourse analysis, media monitoring {#sec-szovegelemzes}
+
+![](../abrak/gen/terkep-15.svg){width=100%}
+
+::: {.tortenet title="The flu that existed only in the search engine"}
+In 2008 Google announced that it could estimate the spread of influenza in real time from people's search habits. The idea was simple and convincing: people who are ill search for their symptoms and for remedies. From the frequency of search terms, Google Flu Trends indicated, weeks earlier than the data of the US public health agency, how many doctor's visits for flu-like symptoms could be expected. For years it was an emblem of the “big data” age.
+
+Then the model broke down. In the 2012–2013 flu season Google Flu Trends predicted more than twice as many doctor's visits for flu as the agency actually recorded. Lazer and colleagues analysed the failure in the journal *Science* [@lazer2014flu]. One cause was “big data hubris”: the assumption that a large quantity of data can replace careful measurement and comparison with traditional data. The other was the changing of the algorithms: the search engine itself was changing too, and people searched differently because of the search suggestions they were offered, for example, so over time the same term came to mean something else. In 2015 Google stopped publishing the estimates.
+
+The lesson applies to all text analysis: the text is a trace, not the phenomenon itself. What the frequency of a word, a tone or a topic really measures has to be checked separately every time against an independent yardstick, and checked again when the world or the tool changes.
+:::
+
+![Stacked volumes of a daily newspaper. Text analysis helps to turn such a mass into organised knowledge. Photo: [African Studies Centre Leiden](https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Library_-_South_African_newspaper_stack_of_Die_Burger_-_2012.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/15-ujsag.jpg){#fig-foto-15-ujsag width=100%}
+
+As a communication professional you work with texts, and texts are where you get your information: press articles, comments, reviews, answers to open survey questions, letters, interview transcripts. There are often more of them than a person can read. The methods of text analysis make it possible to turn these large collections into organised knowledge: what tone people use when they write about us, which topics occupy the audience, how a discourse changes. This is the first chapter of Part VII, which covers the data science toolkit for communication. It presents the main methods of text analysis from the classic procedures to large language models and, as its central question, examines when a controlled model is reliable and when prompted analysis is.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- explain the principles and limits of the “text as data” approach;
+- compare lexicon-based, machine learning and language-model-based sentiment analysis;
+- present the methods of topic modelling (LDA, BERTopic) and the difficulties of interpreting them;
+- validate the results of a text analysis on a hand-coded sample;
+- decide when to use a controlled model and when a prompted language model in an analysis for communication.
+:::
+
+We start with the methodological principles, because the most common errors in text analysis are not technical but methodological. You will then learn about sentiment analysis and topic modelling, followed by the central question of the chapter: how controlled and prompted analysis compare. Finally we turn to the practice of media monitoring. You can also try out the methods in the data science workshop of the Practical guide, with Colab notebooks and prompts.
+
+## Text as data {#sec-szovegelemzes-alapelvek}
+
+In their highly influential paper, Grimmer and Stewart set out four principles of automated text analysis [@grimmer2013]. They still hold in the age of language models; indeed, they are especially important now.
+
+1. **All models of language are wrong, but some are useful.** Language is too complex for any model to describe it perfectly. The question is not whether the model is “true” but whether it is useful for the given purpose.
+2. **The machine augments humans; it does not replace them.** Automated methods amplify human reading and interpretation, but they are no substitute for them.
+3. **No single method is best for everything.** The method has to be chosen to suit the question and the data.
+4. **Validate, validate, validate.** The results of every automated analysis have to be checked, typically on a hand-coded sample.
+
+::: {.fogalom title="Validation"}
+The **validation** of a text analysis means comparing the results of the automated analysis with an independent, reliable yardstick, typically a randomly selected sample labelled by hand (preferably by two independent coders). The reliability of the hand coding is measured by the agreement between the coders (for example Krippendorff's alpha [@krippendorff2018]), and the accuracy of the automated analysis by its agreement with the hand-coded sample (precision, recall, F1 score).
+:::
+
+Figure [-@fig-validalas] summarises the validation process. The steps are simple, but none of them can be left out: the sample must be random (otherwise we pick the easy cases), the coding guide must be in writing (otherwise the two coders understand different things by the same category), and validation has to be repeated from time to time because, as we saw with Google Flu Trends, meaning can drift.
+
+![The process of validating a text analysis. Two independent coders classify the random sample according to a written guide; if their agreement is acceptable, the hand-coded sample becomes the yardstick against which the machine classification is measured. The machine method can be used only if it agrees well enough with the hand-coded sample; validation has to be repeated from time to time.](../abrak/gen/validalas.svg){#fig-validalas width=100%}
+
+## Sentiment analysis {#sec-szovegelemzes-hangulat}
+
+**Sentiment analysis** classifies the evaluative tone of a text: positive, neutral, negative, or on a continuous scale. It is the most widespread text analysis task in communication: media monitoring, brand perception, comments, reviews. There are three main approaches.
+
+**Lexicon-based analysis.** A ready-made dictionary assigns values to words (for example “excellent” +3, “disappointment” −2), and the sentiment of the text is calculated from the values of the words, supplemented with simple rules (negation, intensification). One example is the VADER method, developed for social media texts [@hutto2014vader]. Its advantage is that it is transparent, fast, free and repeatable. Its drawback is that it does not understand context, irony or specialist terms, and that the dictionary depends on the language: Hungarian text needs a Hungarian dictionary.
+
+**Machine learning analysis.** A model is trained on hand-labelled examples and then classifies new texts on the basis of the patterns it has learnt. Today's best models of this kind build on pre-trained language models (such as BERT-type models), which are fine-tuned on a smaller labelled sample. For Hungarian, one of the best-known starting points is huBERT, a BERT model trained on a large Hungarian web corpus [@nemeskey2021hubert]. Its advantages are accuracy and repeatability; its drawback is that it requires labelled training data and some technical skill.
+
+**Language-model-based (prompted) analysis.** We instruct a large language model to classify the texts, with a few examples or none. On several tasks (relevance, stance, topic, framing), Gilardi, Alizadeh and Kubli showed that a language model's classification without examples (*zero-shot*) was in most cases more accurate than that of crowd workers, and that the model's codings also agreed with each other more closely, all at a fraction of the cost [@gilardi2023]. Its advantages are flexibility (any category system can be specified in words) and speed. Its drawbacks are that the model may change (the same prompt may give a different result later), that the output is not completely deterministic, and that data protection needs separate attention.
+
+| Aspect | Lexicon-based | Machine learning (e.g. huBERT) | Prompted language model |
+|:--|:--|:--|:--|
+| Transparency | High | Medium | Low |
+| Repeatability | Full | Full (fixed model) | Limited (model changes) |
+| Context, irony | Weak | Good | Good |
+| Need for labelled data | None (a dictionary is needed) | Yes | Little or none |
+| Flexibility (new categories) | Low | Low (retraining) | High |
+| Cost, technical demands | Low | Medium | Low to medium |
+| Data protection | Can be run locally | Can be run locally | Depends on the provider |
+
+: The three approaches to sentiment analysis compared {#tbl-hangulat-modszerek}
+
+## Topic modelling {#sec-szovegelemzes-tema}
+
+**Topic modelling** examines which topics occur in a large collection of texts, without categories specified in advance. The classic method is latent Dirichlet allocation (LDA), which models documents as mixtures of topics and topics as distributions of words [@blei2003lda]. The more recent BERTopic-type methods build on vector representations that express the meaning of texts (text embeddings): they group texts with similar meanings and describe the groups by their characteristic words [@grootendorst2022]. Large language models can also be asked directly to identify and name the topics in a collection of texts.
+
+The greatest difficulty of topic modelling is **interpretation**. The method yields groups of words, but the meaning and the name of the topics have to be supplied by a human, and this is subjective. The same group of words can be interpreted in several ways, and the number of topics also depends on the analyst's decision. Topic modelling is therefore an exploratory tool: it raises questions and reveals patterns, but the results always have to be checked by reading the texts.
+
+## Framing and discourse: what does the press say, and how does it say it? {#sec-szovegelemzes-keretezes}
+
+Sentiment and topic show *what* people write about and *in what tone*. For the communicator, however, the most interesting question is often *how* the topic is interpreted: what kind of problem it is presented as, who is held responsible, what solution is suggested. This is what **framing analysis** examines. In Entman's much-cited definition, framing means picking out certain aspects of reality and giving them salience in a text so that they support a particular **problem definition**, **causal interpretation**, **moral evaluation** and **recommended solution** [@entman1993]. Figure [-@fig-keretfunkciok] shows this with two possible framings of a piece of university news.
+
+![The four functions of a frame [@entman1993] in two possible press framings of a university topic. The same fact (a fall in the number of applicants to engineering programmes) can be linked to two quite different problem definitions, culprits and solutions; framing analysis makes these differences measurable.](../abrak/gen/keretfunkciok.svg){#fig-keretfunkciok width=100%}
+
+Identifying frames by machine has long been a research challenge, because a frame rarely appears in a single word. For the **Media Frames Corpus**, Card and colleagues hand-coded several thousand American newspaper articles according to fifteen general frame categories (for example economic, moral, legal, security and health frames) and thereby created a yardstick against which machine methods can be measured [@card2015mfc]. Language models open up new possibilities here too: if the description of the frame categories and a few examples are written into the prompt, the model classifies the texts article by article and also gives reasons for its classification. Experience, however, calls for caution. Ziems and colleagues examined thirteen language models on twenty-four text analysis tasks from the social sciences. They found that in classification tasks language models without examples do not outperform the best fine-tuned models, although they agree with human coders at an acceptable level; in interpretive, explanatory tasks, on the other hand, they often produce better text than crowd workers [@ziems2024css]. In framing analysis the machine is therefore a good helper for interpretation and for the first classification, but here too the measurement has to be validated on a hand-coded sample.
+
+## Controlled model or prompted analysis? {#sec-szovegelemzes-ket-ut}
+
+Two paths are open to you in text analysis today (Figure [-@fig-ket-ut]). One is the **controlled model**: a fixed, known method that can be run repeatably (a lexicon, a fine-tuned huBERT, LDA) and that we run in a notebook. The other is **prompted analysis**: we describe the task, the categories and a few examples to a large language model in words.
+
+![The two paths of text analysis. The controlled model and the prompted language model can answer the same question; the results of both paths have to be validated on the same hand-coded sample, and comparing them shows which one can be relied on.](../abrak/gen/ket-ut.svg){#fig-ket-ut width=100%}
+
+**The advantages of the controlled model:**
+
+- **repeatability:** the same model always gives the same result on the same data, which is indispensable for comparing reports over time and for research;
+- **auditability:** exactly what happened can be documented, which methodological transparency and accountability both require;
+- **scalability and cost:** it can be run cheaply and quickly on large amounts of data;
+- **data protection:** it can be run locally, in the organisation's own environment, so the data does not go to an external provider.
+
+**The advantages of prompted analysis:**
+
+- **flexibility:** any category system that can be described in words can be applied at once, without retraining;
+- **speed and a low barrier to entry:** it needs neither programming nor labelled training data;
+- **quality:** a well-written prompt, especially one that includes examples, gives results comparable to or better than controlled models in many tasks [@gilardi2023];
+- **explanation:** the model can also give reasons for its classification, which helps interpretation.
+
+The two paths are not rivals but complements. A solution that often works well in practice is this: we use a prompted model to develop the category system and for exploratory analysis, and a controlled model for regular, high-volume analysis that has to be comparable over time. The training data for the controlled model may even come from a sample labelled by the language model and checked by a human. The decisive step is the same on both paths: **validation on a hand-coded sample.**
+
+::: {.hiba title="Blind acceptance of the numbers from a prompted analysis"}
+If we feed a hundred comments to a language model and ask what percentage of them are negative, the model will answer, but the answer may be inaccurate: the model does not necessarily count the comments but estimates. The right procedure is for the model to classify each text one by one (for example in a table) and for code or a spreadsheet to calculate the percentages from the classifications. The accuracy of the classification then has to be checked on a hand-coded sample ([Data science workshop](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/01-ket-ut.html)).
+:::
+
+::: {.prompt title="Sample prompt: classifying comments with examples"}
+Classify the comments below one by one into the following categories: POSITIVE, NEUTRAL, NEGATIVE; and by topic: SERVICE, PRICE, QUALITY, OTHER.
+
+Examples of classification:
+- “The sourdough was delicious, I'll be back tomorrow!” → POSITIVE; QUALITY
+- “By noon on Saturday there was no bread left.” → NEGATIVE; SERVICE
+- “What time do you open on Sunday?” → NEUTRAL; OTHER
+
+Output: a table (number | beginning of comment | sentiment | topic | reason in one sentence). If a comment cannot be classified clearly, write UNCERTAIN for the sentiment. Do not summarise and do not calculate percentages; give only the classification.
+
+Comments: {{attached, numbered, without personal data}}
+:::
+
+::: {.eset eset="A" title="A – Media coverage along two paths"}
+Half a year of the university's regional media coverage is analysed along two paths (Chapter [-@sec-informacioigeny], CRISP-DM example). Two members of the newsroom code 100 randomly selected articles by hand; their agreement, measured with Krippendorff's alpha, is acceptable. The whole body of material is then classified both with a fine-tuned Hungarian model and with a prompted language model. Both methods perform well on the hand-coded sample. The prompted model is more accurate on articles that are ironic or mixed in tone, but the controlled model works in the same way every month, so this is the one chosen for the monthly report. The prompted model is used to collect topics and short explanations from the negative articles for the newsroom meeting.
+:::
+
+::: {.jogyakorlat title="Media Cloud: an open platform for analysing the media environment"}
+Media Cloud was launched in 2007 at Harvard University's Berkman Klein Center and later developed jointly with the MIT Media Lab and other universities. It is an open-source platform, built on open data, for studying the media environment [@roberts2021mediacloud]. Since 2008 it has collected more than one and a half billion online articles from over a million news sources around the world. With free web tools and an open programming interface, it enables researchers, journalists and civil society organisations to examine which sources write about a topic, when and in what language, and how stories spread from one medium to another. The description of the platform specifically discusses what it collects and what it does not, what biases follow from the collection strategy, and how it differs from commercial media monitoring services.
+
+**What can a communication team or university workshop take from this?**
+
+- The methodology of media monitoring must be documented: which sources, what period, which keywords, what is left out.
+- It is worth comparing the results of the commercial service with an open tool, because this reveals the bias of the collection.
+- Open data and code make it possible for others to repeat the analysis: this is the foundation of credibility.
+:::
+
+## Media monitoring {#sec-szovegelemzes-mediafigyeles}
+
+Media monitoring is the most widespread use of text analysis in communication: the continuous collection, classification and evaluation of an organisation's press and online coverage. Commercial media monitoring services collect the data and often offer built-in sentiment and topic analysis too. Their methodology, however, is rarely transparent, and their accuracy in Hungarian may differ from that in English. It is therefore worth validating the built-in analysis on a hand-coded sample before basing decisions on it.
+
+A good media monitoring report offers not only numbers (how many items, what proportion positive) but also interpretation: which topics and sources drove the coverage, what has changed, what is to be done. Language models can help with this interpretation and with writing the report (Chapter [-@sec-meres]), but the numbers must always be calculated in code.
+
+::: {.eset eset="C" title="C – Sourdough House: two hundred reviews"}
+The owner classifies the bakery's two hundred online reviews with prompted analysis, using the sample prompt above. The owner also classifies twenty randomly selected reviews by hand and compares them with the machine's classification: eighteen agree. The two that differ were ironic remarks (“Oh sure, opening at eight is really early…”). The percentages are calculated in a spreadsheet. The result: two thirds of the negative reviews are about running out of bread on Saturday afternoon. The solution is a matter of organisation, not of communication: more bread is baked on Saturdays, and pre-ordering is introduced. Communication then shows this too.
+:::
+
+::: {.elv title="Principle in practice: listening is communication too"}
+One of the most important lessons of James Grunig's research on excellent communication is that the best organisations communicate in both directions: they listen to their audience regularly, and they also change themselves on the basis of what they hear [@grunig1984managing]. Text analysis is a tool for this listening, but only if the results find their way into somebody's decision. The second principle, getting to know the audience's worldview, becomes measurable here: it turns out in what words, in what frames and with what emotions people talk about you. The pitfall is when the sentiment curve becomes an ornament of the report and nobody asks why it turned around within a week.
+:::
+
+::: {.dilemma title="Dilemma: an internal warning or a public response? (A – University of Pannonia)"}
+Suppose the weekly media monitoring and the analysis of social media comments show that for two weeks more and more negative comments have been arriving about conditions in the halls of residence. The topic has not yet appeared in the press, and some of the comments are inaccurate. The communication team can do one of two things: send an internal warning to the unit responsible and wait, or speak up publicly, acknowledge the problem and say what is being done.
+
+A public response may amplify the topic, but silence may suggest that the organisation is not paying attention. And behind the question there is a third one: how far do you trust the result of the sentiment analysis until you have looked at the sample by hand?
+
+What would you do first? What validation step would you carry out before saying anything? In whose voice would you speak, if you did speak?
+:::
+
+::: {.osszefoglalo}
+**The method of text analysis in one sentence:** choose the method to suit the question, use the controlled and the prompted path each for its own purpose, calculate the numbers in code, and validate every result on a hand-coded sample.
+
+1. **Question and data:** what do we want to know, and from which texts? Anonymise personal data.
+2. **Hand-coded sample:** a random sample, two independent coders, measurement of agreement.
+3. **Method:** a lexicon, a machine learning model (huBERT), topic modelling (LDA, BERTopic) or a prompted language model.
+4. **Running it:** classification one by one; the calculation in code.
+5. **Validation:** agreement with the hand-coded sample; analysis of the errors.
+6. **Interpretation and report:** topics, changes, things to do; documentation of the method and its limits.
+:::
+
+::: {.vita}
+1. If a prompted language model is more accurate than crowd workers, is hand coding still needed in communication research?
+2. The controlled model is repeatable, prompted analysis is flexible. Which matters more in an organisation's monthly report? And in a scientific paper?
+3. May the comments of an organisation's audience be subjected to machine analysis without the audience's knowledge?
+4. How measurable is “sentiment”? Does the positive–neutral–negative scale not oversimplify the audience's opinion?
+5. After the failure of Google Flu Trends, how far can we trust “audience maps” built on the analysis of comments or searches? What has to be checked before we base a decision on them?
+:::
+
+::: {.kutatas}
+1. How accurate are prompted language models in the sentiment analysis of Hungarian press texts and comments compared with fine-tuned Hungarian models and hand coding? *(Comparative validation study.)*
+2. How stable are the results of prompted analysis over time and between model versions? *(Repeated analysis of the same data at different times and with different models.)*
+3. What topics and frames characterise the image of Hungarian higher education in the regional press, and how have they changed in recent years? *(Topic modelling and framing analysis.)*
+4. How accurate is the built-in sentiment analysis of commercial media monitoring services in Hungarian? *(Validation on a hand-coded sample.)*
+:::
+
+::: {.onell}
+1. List Grimmer and Stewart's four principles.
+2. What are the advantages of lexicon-based sentiment analysis, and what is its main drawback?
+3. What did Gilardi and colleagues show?
+4. Why should percentages be calculated in code and not asked of the language model?
+5. What are the four functions of a frame according to Entman?
+6. What were the two main causes of the failure of Google Flu Trends according to Lazer and colleagues?
+
+::: {.megoldas}
+1. All models of language are wrong, but some are useful; the machine augments humans and does not replace them; no single method is best for everything; validate, validate, validate.
+2. It is transparent, fast, free and repeatable; its main drawback is that it does not understand context and irony, and it depends on the language.
+3. That a language model's text classification without examples was more accurate than that of crowd workers in several tasks, that its codings agreed with each other more closely, and that it was much cheaper.
+4. Because the language model does not necessarily count but may estimate, and the estimate may be inaccurate; the right procedure is classification one by one, followed by calculation in code.
+5. Problem definition, causal interpretation, moral evaluation, recommended solution.
+6. “Big data hubris”, that is, the assumption that a large quantity of data replaces careful measurement and validation; and the changing of the algorithms, because of which the meaning of the search terms drifted over time.
+:::
+:::
+
+::: {.forras}
+- Grimmer and Stewart [-@grimmer2013]: the basic paper on the “text as data” approach.
+- Gilardi, Alizadeh and Kubli [-@gilardi2023] on the text annotation abilities of language models.
+- Nemeskey [-@nemeskey2021hubert] on huBERT, the Hungarian language model; Grootendorst [-@grootendorst2022] on the BERTopic method.
+- Krippendorff [-@krippendorff2018]: the classic handbook of content analysis and coder reliability.
+- Lazer and colleagues [-@lazer2014flu] on the failure of Google Flu Trends; Entman [-@entman1993] on the definition of framing; Ziems and colleagues [-@ziems2024css] on the performance of language models in text analysis for the social sciences.
+:::
+
+::: {.labor}
+In [Exercise 15 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/15-sajtovisszhang.html) you use the sentiment analysis trainer to analyse media coverage with two methods. The [Colab notebook of the data science workshop](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/02-szovegelemzes-colab.html) presents lexicon-based analysis, a trained classifier and prompted analysis side by side. The `sajtovisszhang-elemzes` skill helps.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/15.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

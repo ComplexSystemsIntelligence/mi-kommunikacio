@@ -1,0 +1,96 @@
+# Analysing media coverage with two methods {#sec-l-sajto}
+
+::: {.cel}
+By the end of this exercise you will be able to
+
+- compile an anonymised corpus suitable for analysis from an organisation's media coverage;
+- write a manual coding guide, and measure the agreement between two coders;
+- analyse the same corpus with both dictionary-based and prompted machine classification, and validate the machine result on the manual sample;
+- present the result in a report that documents the method and its limitations.
+:::
+
+**Background:** [Chapter 15](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html) of the handbook (texts as data). Its code-level counterpart is [Notebook 2 of the workshop](../muhely/02-szovegelemzes-colab.qmd).
+
+::: {.projekt title="Newsroom assignment"}
+**Client:** A – University of Pannonia · **Channel:** regional and national press\
+**Deliverable:** a weekly media monitor, a validated media coverage report and two press offer outlines with a national angle\
+**Roles:** data and measurement lead, client liaison · **Skill:** `mediafigyeles`, `sajtovisszhang-elemzes`, `orszagos-szog`\
+**International example in the handbook:** [Media Cloud, the open media analysis platform](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/15-szovegelemzes.html)
+
+The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
+:::
+
+Since @grimmer2013 the first rule of text analysis has been that the machine method does not replace careful reading but complements it, and that every result has to be validated. Prompted language models have not changed this: according to @gilardi2023 they outperform crowdsourced coders in certain classification tasks, but performance varies greatly from task to task.
+
+## The app
+
+```{=html}
+<iframe src="../alkalmazasok/hangulat.html" title="Sentiment analysis practice" style="width:100%;height:1600px;border:1px solid #d6dde6;border-radius:6px"></iframe>
+```
+
+[Open the app in a new tab](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/alkalmazasok/hangulat.html)
+
+The app makes a preliminary classification with a simple built-in dictionary, prepares the classification prompt for the language model, lets you paste the machine labels back in, and calculates the agreement with the manual coding (accuracy, Cohen's kappa).
+
+## Tasks
+
+0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
+1. **Corpus.** Collect 40–60 media appearances or article excerpts about an organisation from a specified period (you will find plenty about the University of Pannonia on public online news portals). Record the source and the date; take over only the one or two sentences that concern the organisation, and remove the names of private individuals.
+2. **Coding guide.** Write a half-page guide: what positive, negative and neutral tone mean *with regard to the organisation*, and how you deal with mixed and quoted opinions. Give two examples of each.
+3. **Manual coding.** Together with a fellow student, code half of the corpus independently. Calculate the agreement in the app; where you differed, discuss it and make the guide more precise.
+4. **Two machine routes.** Run the dictionary-based classification, then the prompt made from the coding guide in a language model, and paste the labels back in. Compare both machine results with the manual coding.
+5. **Report.** Write a one-page report: period, sources, method, distribution of tone, the most important topics, result of the validation, limitations. The `sajtovisszhang-elemzes` skill follows the same structure.
+6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
+
+## The skill in practice
+
+**`mediafigyeles`.** Before you analyse the media coverage of a longer period, prepare a weekly media monitor of the university with the `mediafigyeles` skill. First complete the `references/forrasok.md` file (keywords, regional and professional sites), and check half of the items on the source page: did each really appear in the given week, and does the organisation feature in a meaningful way in the body of the article? How many items had to be thrown out under the filtering rules, and why? The weekly media monitor is the first item on the agenda of the practice newsroom's review.
+
+::: {.prompt title="Sample prompt: mediafigyeles"}
+Use the mediafigyeles skill. Organisation: University of Pannonia. Period: from Monday to Sunday of the previous week. Use sources according to references/forrasok.md, check every item on the source page, and apply the filtering rules. The summary should follow the structure of references/sablon.md; calculate the number of items and the average tone in code. If a source is not available, say so in the note on method.
+:::
+
+**`orszagos-szog`.** The analysis of media coverage shows what kinds of topic get through to the national press. Choose five recent university topics, and put them through the five-question news value filter of the orszagos-szog skill. Prepare a press offer outline for the strongest two, and compare them with the result of the analysis: are the topics that have made it into the press so far the ones that also pass the filter?
+
+::: {.prompt title="Sample prompt: orszagos-szog"}
+Use the orszagos-szog skill. Topics: [short description of five university topics]. Put each of them through the five-question filter (number, exception, relevance, face, the organisation's name), and prepare a press offer outline for the strongest two. Use numbers and names only from the attached material.
+:::
+
+The output of the skill is a draft: it may be handed over to the client only after checking and approval ([skill library](../projektek/skillkonyvtar.qmd)).
+
+## Sample prompts
+
+::: {.prompt title="Sample prompt: classification based on a coding guide"}
+Following the coding guide below, classify the press excerpts by their tone with regard to [organisation] (positive, negative, neutral). Judge each excerpt independently. Answer format: one per line, “number. label”, and if you are uncertain, “(?)” after the label. Do not summarise the texts, and do not explain.
+
+Guide: [guide]
+
+Excerpts: [numbered list]
+:::
+
+::: {.prompt title="Sample prompt: identifying topics in a verifiable way"}
+From the 50 press excerpts below, identify no more than six recurring topics. For each topic, give a short name and a one-sentence description, and list the numbers of the excerpts that belong to it. Do not name a topic to which you cannot assign at least three excerpts.
+:::
+
+::: {.orai}
+Class materials for the related chapter of the handbook: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/15-szovegelemzes.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/15.html).
+:::
+
+## What to check
+
+- Does the corpus have sources and dates, and is it free of the data of private individuals?
+- Is there a written coding guide and a measured agreement between two coders?
+- Did you measure both machine results against the manual coding?
+- Does the report include the method and the limitations?
+
+::: {.onell}
+1. Why are two independent coders needed?
+2. What does Cohen's kappa measure, and why is it better than the raw agreement rate?
+3. Why do we ask the model for the classification one by one and in a fixed format?
+
+::: {.megoldas}
+1. Because coding is interpretation; the agreement of two independent coders shows whether the categories and the guide are clear enough, and that the result is not the judgement of a single person.
+2. It relates the agreement of the two coders to chance agreement; the raw rate can be misleading if one of the categories is very common (in that case they often agree by chance as well).
+3. So that the answer can be processed by machine and verified, and so that the model does not merge or mix up excerpts; the calculation (distribution, agreement) is then done by code, not by the model.
+:::
+:::

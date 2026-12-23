@@ -1,0 +1,250 @@
+# Chapter 8 – Writing with large language models
+@ sec-szovegiras-mukodes
+E: What is a large language model trained to do during pre-training?
++ To predict the next token from a given context.
+- To look up facts in a verified database.
+- To apply rules of grammar.
+- To experience human emotions.
+= A token is a word or part of a word; the model computes its probability distribution.
+
+E: On what architecture are today's large language models based?
++ the transformer architecture
+- the decision tree
+- linear regression
+- the rule-based expert system
+= The key element of the transformer is the attention mechanism (Vaswani et al., 2017).
+
+I+: After pure pre-training, models are fine-tuned to follow instructions, to hold a dialogue and, on the basis of human feedback, to give helpful and safe answers.
+= This is what turns the model into an “assistant”.
+
+P: Match each limitation of the language model with its description.
+~ hallucination :: confidently states something untrue, for example an invented source
+~ currency :: its knowledge extends to the date on which the training data were closed
+~ context :: keeps only a limited amount of text in view at once
+= The three main limitations matter at every step of communication work.
+
+E: Why does hallucination occur?
++ Because the model produces probable text rather than looking up facts, and a plausible-sounding but false statement can also be probable.
+- Because the model deliberately wants to mislead the user.
+- Because the model receives too little electricity.
+- Because the user asks in Hungarian.
+= A confident tone does not indicate that the content is true.
+
+E: What is the context window?
++ The amount of text that the model can keep in view at once.
+- The browser window in which the model runs.
+- The period during which the model is available.
+- The maximum length of the model's answer in characters.
+= With long documents the model may lose details.
+
+E: What must you do with a realistic-looking reference given by a language model?
++ Check that it exists and says what is claimed before it goes into any material.
+- It can be accepted if it mentions a well-known journal and author.
+- It should always be deleted, because it is certainly invented.
+- It is enough to check the spelling of the title.
+= References may look entirely realistic and still be invented.
+
+I-: If a language model answers in a confident tone, this indicates that the answer is correct.
+= Hallucination is precisely confident untruth.
+
+E: What needs especially careful checking because of the currency limitation?
++ recent events, current data, deadlines, changes of personnel
+- spelling
+- sentence length
+- the tone of the text
+= The model's knowledge extends to the date on which the training data were closed, unless it searches the web.
+
+@ sec-szovegiras-promptolas
+T: Which of these are among the prompting techniques summarised in the handbook?
++ role and context
++ examples (few-shot)
++ breaking the task into steps
++ constraints and flagging gaps
++ self-checking
+- deliberately leaving the question vague
+= These techniques have been studied in the literature too.
+
+E: What is few-shot prompting?
++ Giving a few examples of the desired output in the prompt, from which the model understands the task.
+- Giving the model a very short instruction of a few words.
+- Fine-tuning the model on little data.
+- Being able to put a question to the model only once.
+= Brown and colleagues (2020) demonstrated this ability in large models.
+
+E: What is it worth asking for in a complex task with the technique of breaking it into steps?
++ That the model proceed step by step and show the results of the steps before giving the final result.
+- That the model give the final result directly, as fast as possible.
+- That the model give no reasons.
+- That the model answer in several languages.
+= Step-by-step reasoning (Wei et al., 2022) improves results on complex tasks.
+
+E: What is flagging gaps in a prompt for?
++ So that the model does not invent missing information but flags it.
+- So that the model gives a shorter answer.
+- So that the model flags spelling mistakes.
+- So that the model puts questions to the audience.
+= The gap thus becomes a human decision.
+
+E: What is the essence of iteration in prompting?
++ Asking for a new version with specific feedback rather than starting again from scratch.
+- Running the same prompt several times without changes.
+- Replacing the model at every request.
+- Accepting every version without changes.
+= Targeted feedback (“the second paragraph is too long”) is more effective than a general request.
+
+I+: The self-checking technique asks, for example, that after the text the model list the factual claims and their sources.
+= This makes human fact-checking easier.
+
+I-: A general request of the “fix it” type gives just as good a result as specific, targeted feedback.
+= With a general request the model improves according to its own average taste and also rewrites what we wanted to keep.
+
+@ sec-szovegiras-szintek
+P: Match each level of collaboration with its description.
+~ 1. human writes, machine corrects :: the machine improves spelling and clarity and shortens
+~ 2. human outlines, machine elaborates :: the human sets down the main point and the facts, the machine writes the text
+~ 3. machine drafts, human rewrites :: the machine writes a draft from a fact sheet, the human reworks it substantially
+~ 4. machine writes, human approves :: the machine writes a finished text, the human checks and approves it
+= At every level a human is responsible for the content and for publication.
+
+E: Which level is recommended for a statement in a crisis or a message of condolence?
++ level 1 or 2
+- level 4
+- any, the genre does not matter
+- the machine may publish it on its own
+= Here the audience expects real human responsibility and thought, and the risk is high.
+
+E: For which genres is level 4 (machine writes, human approves) recommended?
++ well-defined, repetitive, low-risk genres, such as versions for different channels, metadata, routine notices
+- leaders' speeches
+- opinion pieces
+- legal statements
+= The choice of level depends on the genre, the risk and how personal the text is.
+
+I+: According to the handbook, at every level of collaboration a human is responsible for the content, the facts and publication.
+= The machine's role may grow, but responsibility does not pass to it.
+
+E: What was the lesson of the complaint reply case at Sourdough House?
++ The machine wrote a polite but generic reply; a good answer needed the owner's own facts and voice.
+- The machine reply was perfect and was sent without changes.
+- A complaint need not be answered.
+- The complaint should have been deleted.
+= Concrete facts (what happened, what is being done) make the reply credible.
+
+T: Which are the layers of checking a text written with machine help?
++ fact check
++ voice check
++ purpose check
++ risk check
+- typeface check
+= Checking is not simple proofreading.
+
+E: What does the purpose check examine?
++ Whether the text answers the persona's question and suits the channel.
+- Whether the spelling of the text is flawless.
+- Whether the text is long enough.
+- Whether the text was written by a machine.
+= The purpose check builds on the personas of Chapter 6.
+
+E: What does the risk check examine?
++ Whether the text could offend or mislead anyone, or cause a legal problem.
+- Whether the text contains enough keywords.
+- How much the text cost.
+- Whether the author likes the text.
+= The risk depends on the genre and the context.
+
+I+: According to research, machine assistance improves the work of less experienced authors the most.
+= The results of Noy and Zhang (2023) and of Brynjolfsson and colleagues (2025) show this.
+
+E: What danger does the handbook see in beginners reaching acceptable quality quickly with the machine's help?
++ That professional learning is missed out, and the beginner does not develop their own judgement and voice.
+- That beginners write texts that are too good.
+- That the machine will become too expensive.
+- That experienced people will lose their jobs.
+= Alongside the opportunity, preserving professional development is also a task.
+
+@ sec-szovegiras-jeloles
+T: Which questions help to decide whether machine involvement needs to be labelled?
++ Does it matter to the audience that a human wrote it?
++ How large is the machine's role?
++ What do regulation and the organisation's policy require?
+- How much did using the model cost?
+= The answer depends on the genre, the context and the degree of intervention.
+
+E: In which case is labelling not necessary according to the handbook?
++ if the machine only corrected the spelling
+- if the machine wrote a whole letter from a leader that was merely approved
+- if an opinion piece was largely written by a machine
+- if a personal letter of thanks was drafted by a machine
+= Correcting spelling does not change authorship.
+
+E: In which genre does it matter most to the audience that a human wrote it?
++ a personal letter, an opinion piece, a message from a leader
+- an event notice
+- information on opening hours
+- YouTube metadata
+= In personal genres the audience expects a human author and responsibility.
+
+I-: The finding of Hohenstein and colleagues that the audience judges presumed AI use more negatively is an argument for concealing machine involvement.
+= According to the handbook it is no argument for secrecy; hidden machine involvement that later comes to light destroys trust even more.
+
+E: What is the method of writing with a machine in one sentence?
++ Keep the main point, the facts and the responsibility in human hands, give the machine a role, material, examples and rules, and check the finished text in four layers.
+- Let the machine write the whole text and check only the spelling.
+- Never use a machine for writing.
+- Always choose level 4 of collaboration.
+= The method: level, prompt, iteration, checking, labelling.
+
+E: What is the role of the attention mechanism in the transformer?
++ It shows how important each part of the context is for predicting the next token.
+- It measures the user's attention in front of the screen.
+- It controls the model's energy consumption.
+- It highlights spelling mistakes.
+= This is what makes it possible to handle longer-range connections.
+
+I+: Choosing a token from the probability distribution may include a random element, so the same prompt can produce different answers.
+= So prompted results have to be documented and checked.
+
+E: What should a prompt lay down under formal requirements?
++ the length, the structure and the format of the output
+- the name of the model
+- the user's age
+- the exact minute at which the text appears
+= Formal requirements serve Grice's maxim of manner.
+
+@ sec-szovegiras-szintek
+E: At which level does the human set down the main point, the structure and the facts, and the machine write the text from them?
++ at level 2 (human outlines, machine elaborates)
+- at level 1 (human writes, machine corrects)
+- at level 3 (machine drafts, human rewrites)
+- at level 4 (machine writes, human approves)
+= Here the line of argument stays in human hands.
+
+@ sec-szovegiras-folyamat
+E: In which process of Flower and Hayes's writing model is the language model strongest?
++ translating
+- getting to know the task environment
+- monitoring
+- fact-checking
+= The machine turns ideas into text quickly and fluently; it does not know the task environment or the reality of the organisation.
+I-: In Flower and Hayes's model the three processes of writing run strictly one after another, once.
+= Planning, translating and reviewing run repeatedly and embedded in one another, directed by the monitor.
+I+: In the CNET case the wording was good; the errors slipped through for lack of fact-checking and monitoring.
+= The workflow assumed that fluent text was correct.
+
+@ sec-szovegiras-bizonyitekok
+E: What did Noy and Zhang's experiment find in the writing tasks of professionals using a chatbot?
++ about 40% less time and text rated 18% better
+- about 18% less time and 40% better text
+- a speed-up but worse quality
+- no appreciable difference
+= The tasks in the experiment did not require accurate factual knowledge or organisational context, so the result cannot be generalised to these.
+I+: In Noy and Zhang's experiment the weaker writers improved the most.
+= Machine assistance narrowed the differences between participants.
+
+@ sec-szovegiras-ellenorzes
+E: What is the essence of the “human > machine > human” workflow?
++ The human gives the task and the material, the machine works, the human checks and takes responsibility.
+- The machine writes and the human only labels the text at the end.
+- The human writes and the machine approves.
+- Two people check each other's machine text.
+= This is how the Dutch news agency ANP put the principle of human oversight common to newsroom guidelines.

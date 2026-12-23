@@ -1,0 +1,81 @@
+# D1. Which output, which tool? {#sec-d1 .unnumbered}
+
+::: {.cel}
+By the end of this guide you will be able to
+
+- choose the right output for a communication task (conversation, document, table, slide deck, design, film, dashboard, skill, scheduled task);
+- phrase your request so that the assistant works in the right form first time;
+- use projects, connectors and memory so that you do not have to explain the background again every time;
+- decide what should stay in the conversation and what should become a separate piece of work that can be shared.
+:::
+
+This part is not about what the machine *can* do, but about how you work with it in an average week in communication. The examples use the Claude interface, because the skills that come with the book were made for it. In the other major assistants (ChatGPT, Gemini, Copilot) the concepts are similar; only their names and menus differ. The description records the state of affairs in December 2026. Some functions are available only in certain subscription plans or with the permission of the organisation's administrator, so if you cannot find something, look at the vendor's help pages or ask your administrator.
+
+## The first question: where will the work live?
+
+The most common mistake is to ask for everything in the conversation, copy it into a Word file, reformat it there, and start all over again at the next correction. Instead, ask yourself before you make the request: *where will this work live?* If you read it once and move on, it can stay in the conversation. If you keep it, edit it, share it or print it, it should be a separate output (Figure [-@fig-claude-terkep]).
+
+![Which output for which task? The place where the output will live decides the tool: whatever you keep, edit and share should be a separate output that can be shared.](../abrak/gen/claude-terkep.svg){#fig-claude-terkep width=100%}
+
+In Claude these separate outputs are called *artifacts*: shareable pages that you can also correct yourself in their own editor and download in the right format. A document can be downloaded as a Word or PDF file, a slide deck as a PowerPoint or PDF file, a table as an Excel file. By default an artifact is yours alone, and you decide whom to share it with. If you specifically need a file (for example, because you have to work in an existing Word template), ask for that and name the format.
+
+| Task | Output | What to say in the request |
+|:--|:--|:--|
+| Press release, campaign plan, brief | document | “Create a document…” |
+| Budget, list of media appearances, content calendar | table | “Make it a table the team can fill in…” |
+| Talk, presentation, class material | slide deck | “Create a slide deck of no more than ten slides…” |
+| Poster, social media image, invitation, landing page | design | “Design a poster / post…” |
+| Short explainer film, animated announcement | motion graphics | “Create a short animation, with a 9:16 version as well…” |
+| Weekly metrics, campaign results | dashboard | “Create a dashboard from this export…” |
+| Recurring working method | skill | “Turn what we have just done into a skill…” |
+| Monday morning report, weekly media monitoring | scheduled task | “Every Monday morning at eight…” |
+
+: Task, output, request {#tbl-kimenetek}
+
+## The background you do not have to repeat every time
+
+Three things save you from having to begin every conversation by introducing your organisation.
+
+**Projects.** You can upload the brand voice guide, the brand card, the personas and the channel map to a project, and write standing instructions for it. Every conversation within the project can see all of this. It is good practice to open one project per organisation (or per larger campaign) and to record in the project instructions for whom, in what voice and by what rules you work (see [C1](../utmutatok/c1-munkakornyezet.qmd)).
+
+**Connectors.** A connector gives access to the organisation's systems: email, calendar, document storage (for example Google Drive or Microsoft 365). This way the machine works from the latest material, not from an old version that was pasted in. Access always happens with your own permissions, so think through what the machine may read and what it may not.
+
+**Memory.** With memory switched on, the assistant can remember lasting facts and preferences about you, for example that you want an informal tone, or that it should never use a certain expression. Anything that concerns the organisation and the project, however, belongs in the project's documents, not in your personal memory.
+
+## How should you ask?
+
+A good request contains the same things as a good assignment in a newsroom: what, for whom, for which channel, in what form, by when and on the basis of what. The pattern below can be used for any output.
+
+::: {.prompt title="A general assignment for the assistant"}
+Task: [what to make]
+
+Output: [document / table / slide deck / design / motion graphics / dashboard]
+
+Audience: [who it is for, what they already know, what worries them]
+
+Big idea: [one sentence if you already have it; if not, ask me about it]
+
+Material: [names of the files in the project, or pasted in]
+
+Form: [length, aspect ratio, number of slides, channel]
+
+Rules: work only from the material provided; if something is missing, mark it with a line beginning MISSING:
+
+and do not invent data, names or quotations.
+
+Before you start, write down in three sentences how you understand the task.
+:::
+
+The last line matters a great deal. If the machine first repeats the task back to you, you see at once if it has misunderstood, and do not have to discover it in the finished work.
+
+::: {.pelda title="A week in the communication of Sourdough House (case C)"}
+On Monday the head baker tells the story of the new rye bread in a voice message. In the conversation you ask for a transcript and three draft posts; these are for one-off use, so they can stay in the conversation. On Tuesday you ask for the weekly content calendar as a table, because the colleague at the counter also enters when they will be taking photos. On Wednesday you produce the short press release for the local paper as a document and send it as a PDF. On Thursday a poster is needed for the shop window: you ask for this on the design canvas, with your own photo. On Friday you ask for a dashboard made from the weekly sales export, and from the following week it is refreshed every Monday morning as a scheduled task. One and the same week, six kinds of output, and none of them had to be copied across by hand.
+:::
+
+## What to check
+
+- Does the output live where the work continues (can it be edited, shared and downloaded in the format you need)?
+- Is there up-to-date background material in the project, or do you describe the organisation again in every request?
+- Do the connectors reach only what is needed for the task?
+- Does the request include the audience, the form and the rule on sources?
+- Did the machine repeat the task back to you before it started?

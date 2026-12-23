@@ -1,0 +1,177 @@
+# The communicator in 2030 {#sec-jovo}
+
+![](../abrak/gen/terkep-17.svg){width=100%}
+
+::: {.tortenet title="The mystery of the bank tellers"}
+When the first cash machines appeared in the 1970s, many people predicted the end of the bank teller's profession: if the machine pays out the money and takes the deposits, why have a person behind the counter? Over the following decades several hundred thousand machines were installed in the United States. Yet the number of tellers did not fall but rose: from roughly three hundred thousand in 1970 to about six hundred thousand by 2010.
+
+The economist James Bessen solved the mystery [@bessen2015]. Because of the machines, thirteen tellers instead of twenty were enough to run an urban bank branch between 1988 and 2004. This made branches cheaper to maintain, and banks competing for market share opened many more of them: the number of urban branches grew by 43 per cent. Fewer tellers were needed per branch, but more in total. The content of the work changed as well: the machine took over the counting of money, and the teller increasingly became a customer adviser who presents products and maintains relationships.
+
+The story does not prove that technology never eliminates jobs. With the spread of digital banking, the number of branches and tellers later began to fall. What it does show is that machines take over *tasks*, not *jobs*, and that the content of the human work that remains is transformed. The communication profession faces the same question today: which of our tasks will the machine take over, and what will become of the work that remains ours?
+:::
+
+![A customer counter in a government office (archive photograph). The work behind the counter did not disappear with the machines but was transformed: there is less routine in it and more conversation. Photo: [State Government Photographer](https://commons.wikimedia.org/wiki/File:Reconstruction_training_school_-_Education_Dept._-_enquiry_counter(GN03978).jpg), Wikimedia Commons, [public domain (CC0)](http://creativecommons.org/publicdomain/zero/1.0/deed.en).](../fotok/17-bank.jpg){#fig-foto-17-bank width=100%}
+
+The seven parts of the book have followed the arc of communication work: from understanding the change and formulating the questions, through creation and engagement, to responsible decisions and measurement. This closing chapter arranges the details into a single picture and looks towards the coming years. It does not offer a prophecy: the field is changing too fast for that, and in the history of technology prophecies have rarely come true. Instead it summarises the directions, tensions and competences you will need in the coming years, however the technology develops.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- summarise the main line of thought of the book in a single framework;
+- name the main tensions in the transformation of communication in the age of AI;
+- describe the expected changes in the communicator's role and the competences that go with them;
+- form a well-founded vision of the future of an organisation's communication;
+- put together the capstone project by integrating the methods of the book.
+:::
+
+## The book in one framework {#sec-jovo-keret}
+
+The chapters of the book are arranged around a single question: **how can communication remain human, credible and effective once a machine has entered the chain?** The answer consists of four layers (Figure [-@fig-jovo-keret]).
+
+![The framework that sums up the book. Understanding (the machine's roles, homogenisation, the machine reader) and asking (information needs, maturity, audience) lay the foundations for creation and engagement; these are framed by responsibility (oversight, ethics, regulation) and measurement (text analysis, KPIs, experiments), from which new questions arise.](../abrak/gen/jovo-keret.svg){#fig-jovo-keret width=100%}
+
+1. **Understanding.** The machine is present in communication in four roles: as editor, co-author, filter and actor (Chapter [-@sec-aimc]). It homogenises the voice (Chapter [-@sec-egyediseg]), and messages increasingly reach the audience through it (Chapter [-@sec-gepen-at]).
+2. **Asking.** The question comes before the tool: what do we want to know and for what decision (Chapter [-@sec-informacioigeny]), how well prepared are we (Chapter [-@sec-erettseg]), and who are we talking to (Chapter [-@sec-perszonak])?
+3. **Creating and engaging.** The machine speeds things up and creates opportunities in images, text, audio, video and dialogue (Chapters [-@sec-vizualis]–[-@sec-chatbotok]), in personalisation and in engagement (Chapters [-@sec-szemelyre-szabas] and [-@sec-bevonas]). But the facts, the voice and the responsibility stay in human hands.
+4. **Deciding responsibly and measuring.** The oversight of agents (Chapter [-@sec-agensek]), ethics and regulation (Chapter [-@sec-etika]), the validation of text analysis (Chapter [-@sec-szovegelemzes]) and measurement (Chapter [-@sec-meres]) provide the frame, from which new questions arise.
+
+## Tensions {#sec-jovo-feszultsegek}
+
+The communication of the coming years will be shaped not by a single trend but by a few lasting tensions. They will not be resolved; every organisation will have to find a balance in them again and again.
+
+**Efficiency and credibility.** The machine makes content production faster and cheaper [@noy2023; @brynjolfsson2025], but the audience receives machine communication with suspicion [@hohenstein2023] and remains sceptical about news as well [@newman2025dnr]. The cheaper content becomes, the more valuable a credible source, a verified fact and a human face will be.
+
+**Individual improvement and collective impoverishment.** The machine makes individual texts better but the totality of texts more uniform [@doshi2024; @agarwal2025]. In the long term, the saturation of training data with machine-made content may also endanger the quality of the models [@shumailov2024]. Preserving distinctiveness will increasingly be a competitive advantage and a shared responsibility.
+
+**Personalisation and the shared public sphere.** The machine can personalise messages ever more finely and argue ever more persuasively [@salvi2025]. The democratic public sphere, however, rests on shared facts and shared conversations. It is for you to decide where the line runs between relevant information and the fragmentation of the public sphere.
+
+**Automation and responsibility.** Agents can take over more and more tasks, but responsibility remains with the organisation [@moffatt2024]. The more the machine does, the more important human oversight, a clear approval procedure and accountability become.
+
+**Speed and regulation.** Technology changes faster than regulation and organisational practice. The EU AI Act provides a framework [@aiact2024], but it is no substitute for the ethical judgement of the communication profession.
+
+## Tasks, not jobs: a theory of how work is transformed {#sec-jovo-feladatok}
+
+Over the past two decades, labour market research has examined the effects of technology at the level of **tasks**, not of occupations. According to the highly influential study by Autor, Levy and Murnane, computers mainly take over **routine tasks**, that is, those that can be described with explicit rules; in non-routine analytical and non-routine interpersonal tasks, by contrast, they tend to complement people [@autor2003]. Large language models partly redraw this picture, because they can also perform tasks that until now counted as non-routine: writing, summarising, translating, analysing.
+
+Eloundou and colleagues used the task-based approach to estimate how far language models affect the American labour market [@eloundou2024]. According to their results, the technology affects at least a tenth of the tasks of about 80 per cent of workers, and at least half of the tasks of roughly 19 per cent. Occupations built on writing and programming have an exceptionally high exposure, while those built on scientific and critical thinking have a lower one. In this picture the communication profession is among the most affected.
+
+Being affected, however, is not the same as disappearing. Figure [-@fig-feladatok] places the typical tasks of a communication professional according to two criteria: how far the machine is able to perform them, and how far they are built on human relationships, judgement and responsibility. The tasks in the bottom right corner (transcription, producing versions, data collection) are likely to be handed over largely to the machine; the tasks in the top left corner (building relationships, crisis management, representing the voice and the values) remain human; in the tasks in between, machine and human work together. The story of the tellers suggests that the question is not how many communicators will be needed but into which corner the time that is freed up will move.
+
+![The tasks of a communication professional by exposure to the machine and by the need for human relationships, judgement and responsibility. The placement is illustrative; according to the task-based approach [@autor2003; @eloundou2024], technology takes over tasks, and the content of the remaining work shifts towards the top left corner.](../abrak/gen/feladatok.svg){#fig-feladatok width=100%}
+
+## The communicator's role {#sec-jovo-szerep}
+
+Your role will not disappear; it will be transformed. Part of the production of content passes to the machine, and the communicator's work shifts towards the following areas:
+
+- **owner of the questions:** knows what has to be asked, and for what decision the answer is needed;
+- **guardian of the voice:** is responsible for the organisation speaking in a distinctive, credible voice;
+- **gatekeeper of the facts:** checks what comes out of the machine before it reaches the audience;
+- **designer of the system:** designs the workflows, the skills and the tasks of the agents, and lays down where human approval is needed;
+- **keeper of relationships:** maintains the real relationship with the audience, the media and the partners, which no machine can replace;
+- **ethical conscience:** weighs up what may and may not be done, and represents this within the organisation.
+
+In line with the aims of the course and the book, these roles can be summed up in one meta-skill: **the ability to approach communication problems in a data-driven, critical and responsible way.** Tools become obsolete in a few years. This ability remains, and it is what makes the communicator someone who shapes change and does not merely adapt to it.
+
+::: {.eset eset="A" title="A – The university newsroom five years from now"}
+Let us imagine the university newsroom five years from now. Some of the routine tasks (metadata, channel versions, media monitoring, collecting data for reports) are done by agents, with human approval. The staff's time has been freed up. They are out on the campus more, they collect more stories, they show the faces of more students and teachers, and they talk more with the audience. The newsroom's most valuable asset is not the latest model but its well-maintained shared knowledge base: the brand voice, the personas, the evidence bank, the skills. And, of course, the professional judgement that decides what may be put before the public. This vision is not a prophecy but a possibility, which the newsroom shapes with the decisions it makes today.
+:::
+
+![A misty road at dawn. The future cannot be seen clearly, but you can choose the direction. Photo: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Umland,_Sonnenaufgang_--_2012_--_8069.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/17-ut.jpg){#fig-foto-17-ut width=100%}
+
+## Scenarios instead of visions {#sec-jovo-forgatokonyvek}
+
+If the future cannot be predicted, how can we prepare for it? Strategic planning developed the **scenario method** for this purpose. In Schoemaker's classic description, scenarios are not forecasts but images of the future that differ substantially from one another yet are equally believable, and they enable the organisation to test its decisions in several possible futures [@schoemaker1995]. The essence of the method is that we choose the two most important and most uncertain driving forces and combine two possible outcomes of each, which gives us four scenarios.
+
+Figure [-@fig-forgatokonyvek] shows such a framework for the future of communication in the age of AI. One axis asks how far content reaches the audience directly and how far through AI assistants (Chapter [-@sec-gepen-at]). The other asks whether the audience's trust in content made with the help of a machine grows or declines (Chapter [-@sec-aimc]). The four scenarios call for different communication strategies, but there are steps that perform well in all of them. These are the **robust strategies**, and one of the most important questions of the capstone project is which these are for a given organisation.
+
+![Four scenarios for the future of communication along two uncertain driving forces. The scenarios are not prophecies; they help the organisation to find the steps (a credible source, machine-friendly content, a voice of its own, transparent labelling) that hold up in all four futures.](../abrak/gen/forgatokonyvek.svg){#fig-forgatokonyvek width=100%}
+
+::: {.jogyakorlat title="The foresight toolkit in the public sector"}
+In 2017 the UK government's science office (the Government Office for Science) published its handbook, the *Futures Toolkit*, which was followed by a revised edition in 2024 [@goscience2017futures]. The handbook presents twelve tools arranged around three questions: what is changing (for example horizon scanning, mapping the driving forces), what this means for our future (scenarios, visioning), and what we should do now (“stress testing” policies against the scenarios, a roadmap by backcasting). Ministries use the tools in workshops, involving many different points of view.
+
+**What can a university communication team take from this?**
+
+- Creating a vision should not produce a management document but be a joint workshop in which the viewpoints of students, teachers and partners also appear.
+- “Stress test” your existing strategy against the scenarios too: what works in every future, and what works in only one?
+- Horizon scanning can be a regular task, for which an agent can also do preparatory work (Chapter [-@sec-agensek]).
+:::
+
+## The capstone project {#sec-jovo-zaroprojekt}
+
+The capstone project of the course integrates the methods of the book into a single task: **an AI maturity diagnosis and a data-driven communication strategy for a real organisation.** The project has five compulsory elements:
+
+1. **an AI maturity diagnosis** along the seven dimensions (Chapter [-@sec-erettseg]), with the next steps;
+2. **personas and an audience model** with sourced persona cards (Chapter [-@sec-perszonak]);
+3. **the integrated use of at least two AI tools** in the communication process, with a description of the workflow and the human oversight (Chapters [-@sec-szovegiras]–[-@sec-agensek]);
+4. **a measurement system** by KPI levels (Chapter [-@sec-meres]);
+5. **an ethical risk assessment** from the five points of view of the ethical audit (Chapter [-@sec-etika]).
+
+The steps of the project, the sample prompts and the points to check can be found in the [capstone project chapter of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/zaroprojekt.html).
+
+::: {.elv title="Principle in practice: an infinite game"}
+James Carse makes a distinction: we play a finite game in order to win it, and an infinite game so that the play can go on [@carse1986games]. In *This Is Strategy*, Godin makes this one of the foundations of strategic thinking [@godin2024strategy]. Communication is an infinite game: there is no last campaign, only the next one, and every round builds on the trust of the earlier ones. The greatest temptation of the AI age is the finite game: more content, faster, cheaper, optimised for clicks. The eight principles of the book ultimately ask the same thing of you: decide whether you want to be a communicator who wins a round here and there, or one whom the audience still counts on years from now.
+:::
+
+::: {.dilemma title="Dilemma: what should stay in your hands?"}
+Imagine that five years from now you are working for an organisation where agents write the first drafts of press releases, monitor the media, answer frequently asked questions and make suggestions for campaigns. The leadership asks you: why do we still need a communication team of this size?
+
+Write down in three sentences what no agent could do in your place, and why. In which situation in the three running cases would the most harm have been done if no human had been there? And in which would you happily hand the work over to the machine?
+:::
+
+::: {.osszefoglalo}
+**The book in one sentence:** the machine is present at every point of communication; your task is to understand its role, to ask good questions, to create and engage together with the machine, and to do all this responsibly, measurably and in your own voice.
+
+1. **Understanding:** the machine's four roles, homogenisation, the machine reader.
+2. **Asking:** information needs, maturity, audience.
+3. **Creating and engaging:** image, text, audio, video, dialogue, personalisation, participation.
+4. **Deciding responsibly:** oversight, ethics, regulation.
+5. **Measuring and learning:** text analysis, KPIs, experiments, and the new questions that arise from them.
+:::
+
+::: {.vita}
+1. Which tension will be the most important in your own field in the coming years? Why?
+2. If the machine writes better and better, what remains the core of the communication profession?
+3. Whose task is it to ensure that the quality of the shared information space does not deteriorate under the mass of machine-made content: the profession's, the platforms', the regulators' or the audience's?
+4. What further competence would this book teach if it were rewritten five years from now?
+5. Which tasks in your communication work would end up in the bottom right corner of Figure [-@fig-feladatok]? What would you spend the freed-up time on?
+:::
+
+::: {.kutatas}
+1. How do communication jobs and the competences expected in them change on the Hungarian labour market as AI spreads? *(Text analysis of job advertisements on several years of data.)*
+2. What visions of the future do Hungarian communication leaders formulate about AI, and how far do these differ from the international trend reports? *(Delphi study or interviews.)*
+3. How do the professional identity and self-confidence of communication students change as a result of a course centred on AI? *(Before-and-after questionnaire and analysis of reflective journals.)*
+:::
+
+::: {.onell}
+1. Which four layers make up the framework that sums up the book?
+2. Name at least three lasting tensions that will shape the communication of the coming years.
+3. Towards which roles is the communicator's work shifting?
+4. What are the compulsory elements of the capstone project?
+5. What did Bessen show about the relationship between cash machines and bank tellers?
+6. What is the essence of the scenario method, and what do we call a robust strategy?
+
+::: {.megoldas}
+1. Understanding; asking; creating and engaging; deciding responsibly and measuring.
+2. Efficiency and credibility; individual improvement and collective impoverishment; personalisation and the shared public sphere; automation and responsibility; speed and regulation.
+3. Owner of the questions, guardian of the voice, gatekeeper of the facts, designer of the system, keeper of relationships, ethical conscience.
+4. An AI maturity diagnosis; personas and an audience model; the integrated use of at least two AI tools; a measurement system; an ethical risk assessment.
+5. Because of the machines, fewer tellers were needed per branch and branches became cheaper, so many more branches opened; as a result the total number of tellers rose, and the content of their work shifted towards advice and maintaining relationships.
+6. We combine the outcomes of two key, uncertain driving forces to create four different but believable images of the future, and we test our decisions in each of them; a strategy is robust if it performs well in all four scenarios.
+:::
+:::
+
+::: {.forras}
+- The annual reports of the Reuters Institute [@newman2025dnr; @simon2025genai]: the most reliable trackers of how the audience and the media are changing in relation to AI.
+- Davenport and Bean [-@davenport2022allin] on the leadership aspects of introducing AI in organisations.
+- Autor, Levy and Murnane [-@autor2003] and Eloundou and colleagues [-@eloundou2024] on the task-based analysis of work; Bessen [-@bessen2015] on the long-term relationship between technology and work.
+- Schoemaker [-@schoemaker1995] on the scenario method.
+- Read together, the research questions of the book's chapters give a map of the open questions of the field.
+:::
+
+::: {.labor}
+The [capstone project chapter of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/zaroprojekt.html) takes you through the capstone project step by step, with sample prompts. The [project bank](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/projektbank.html) offers further project ideas.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/17-jovo.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/17-jovo.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/17.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

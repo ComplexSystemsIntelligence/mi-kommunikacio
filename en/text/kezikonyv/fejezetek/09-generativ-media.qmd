@@ -1,0 +1,196 @@
+# Generative media: synthetic voice, video and deepfakes {#sec-generativ-media}
+
+![](../abrak/gen/terkep-09.svg){width=100%}
+
+::: {.tortenet title="One video call, fifteen transfers"}
+In January 2024 a finance employee in the Hong Kong office of the British engineering firm Arup received a message that came from the chief financial officer in London and spoke of a “confidential transaction”. The employee was suspicious and thought of phishing. Their doubts were dispelled by a video conference attended by the chief financial officer and several familiar colleagues. The employee saw their faces, heard their voices, and the instruction was clear. Within a week, they had sent a total of two hundred million Hong Kong dollars, roughly twenty-five million US dollars, to five local bank accounts in fifteen transfers [@scmp2024arup].
+
+The fraud came to light only when the employee checked with head office. The Hong Kong police later summed it up like this: in the multi-person conference, everyone the employee saw was fake. The fraudsters had created the participants from publicly available recordings, talks and interviews. The company confirmed that fake voices and images had been used.
+
+The lesson of the story concerns communication as well, not only IT security. The fraudsters forged the strongest sign of trust, the experience of having “seen it with my own eyes”. The employee's suspicion was disarmed by the very channel we consider the most reliable. This chapter is about how an organisation can use synthetic voice and video responsibly, and how it can defend itself when the same tool is turned against it.
+:::
+
+![A newsroom at work. Verifying possibly fake content is now part of a newsroom's daily work, and it takes far longer than such content needs to spread. Photo: [New York-air](https://commons.wikimedia.org/wiki/File:Newsroom_ARD-aktuell_wide_angle.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/09-hirszoba.jpg){#fig-foto-09-hirszoba width=100%}
+
+Within a few years, synthetic voice and video have moved from research laboratories into everyday tools. A short voice sample is enough for a machine to speak in anyone's voice. A photograph and a text are enough to make a talking-head video. And lifelike moving scenes can be created from a written description. For the communication profession this is both an opportunity and a threat. It is an opportunity because narration, translation, accessible versions and video production become cheaper. It is a threat because the same tool can put sentences into a leader's mouth that were never spoken, or spread a false appeal in the name of an institution. This chapter discusses both sides: responsible creative use and defence.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- survey the communication uses and the limits of synthetic voice and video production;
+- define the concept of deepfake, and distinguish it from synthetic media used in good faith;
+- present what research says about people's ability to detect fakes;
+- apply the transparency rules of the EU AI Act on synthetic content;
+- prepare a crisis communication plan for the case when an organisation is hit by fake content.
+:::
+
+We look at the creative side first: what can you use synthetic media for responsibly? You will then get to know the phenomenon of the deepfake and the difficulties of detection, because defence is built on these. Finally, we discuss regulation and the crisis communication response, with a dilemma that forces a festival crew to decide two days before the opening.
+
+## Synthetic voice and video in communication {#sec-generativ-media-alkotas}
+
+**Synthetic voice** (text-to-speech, voice cloning) and **synthetic video** (talking avatars, scenes generated from text, face and voice swapping) have many uses in communication:
+
+- **narration and audiobooks:** spoken versions of newsletters, articles and teaching materials;
+- **translation and dubbing:** versions of a video in several languages, even in the speaker's own voice;
+- **accessibility:** texts read aloud for visually impaired people, versions in simplified language;
+- **rapid video production:** explainer videos, internal training materials, short social media content;
+- **audio branding:** a consistent, recognisable voice for the organisation on every channel.
+
+In every case the condition of use is **consent** and **transparency**. The voice or face of a real person may be cloned or used only with their explicit written consent, with the purpose, the channels and the duration precisely stated. This is not only an ethical but also a legal requirement (rights in one's image and recorded voice, data protection). And the audience must know when it is seeing and hearing synthetic voice or video.
+
+::: {.eset eset="A" title="A – A programme video in two languages"}
+For its international recruitment, the university needs videos in English introducing its degree programmes. The newsroom produces the English versions from the Hungarian videos recorded with the professors, using machine translation and a synthetic voice cloned from each professor's own. Every professor concerned gives prior written consent to the cloning of their voice, for this purpose and this video series only. The description and the beginning of each video state that the English voice is synthetic. The English text is checked by a native-speaker proofreader. The voice samples are deleted after the project.
+:::
+
+## Deepfake: concept and threat {#sec-generativ-media-deepfake}
+
+::: {.fogalom title="Deepfake"}
+A **deepfake** is image, audio or video content generated or manipulated by artificial intelligence that resembles existing persons, objects, places, entities or events and that may appear to be authentic or truthful. The EU AI Act defines the concept in the same sense [@aiact2024]. **Synthetic media** is a broader concept: it includes all media content produced or transformed by machine, even when it does not seek to deceive anyone.
+:::
+
+Chesney and Citron's early and influential legal analysis described the risks of deepfakes on three levels: privacy and personal reputation, democratic public discourse, and national security [@chesney2019]. They also pointed to a less obvious danger, which they called the **liar's dividend**: if the audience knows that anything can be faked, then genuine, embarrassing recordings can also be dismissed as fakes. A deepfake thus not only makes false things believable, but also makes true things less credible.
+
+The most common threats to communication organisations are the following:
+
+- **impersonation:** a fake voice or video message in a leader's name (for example, a false instruction to transfer money, a false statement);
+- **false announcement:** a machine-made video or picture of an event that never happened (an accident, a scandal, a change of programme);
+- **reputational attack:** a degrading fake recording of a member of staff, a lecturer or a performer;
+- **fraud in the organisation's name:** a fake advertisement, fake ticket sales or a fake donation drive using the organisation's visual identity.
+
+### Can people detect them? {#sec-generativ-media-felismeres}
+
+According to the preregistered experiment of Köbis, Doležalová and Soraperra, people cannot reliably detect deepfake videos, and neither raising awareness nor financial incentives improved their accuracy [@kobis2021]. Moreover, the participants were more inclined to take the fake for real than the other way round, and they overestimated their own detection ability. According to the authors, people follow the principle of “seeing is believing” while being overconfident, and this combination leaves them particularly exposed. For machine-made faces, Nightingale and Farid reached a similar result: detection was at chance level [@nightingale2022].
+
+The conclusion for communication practice is clear: advice of the “watch for the signs” type (odd blinking, blurred teeth, poor lip movements) works less and less well as the technology develops. Defence should be built not on the human eye but on **verification procedures**. These include checking the source, cross-checking with official channels, certifying provenance (C2PA [@c2pa2024]) and a fast, credible response.
+
+### Defence in advance: psychological inoculation {#sec-generativ-media-beoltas}
+
+If the human eye is unreliable, an organisation can also prepare its audience in advance. **Inoculation theory** goes back to the experiments of McGuire and Papageorgis sixty years ago. We can make our beliefs more resistant to later attempts at persuasion in the same way as a vaccine protects the body: with a weakened dose of the “pathogen” and its refutation in advance [@mcguire1961]. The intervention has two components: a **forewarning** that an attack is to be expected, and a **weakened sample** of the expected manipulation, together with its refutation. Today the literature calls this *prebunking*, as opposed to refutation after the fact (*debunking*).
+
+Roozenbeek and colleagues also tried the method on a mass scale. They made ninety-second animated videos about five common manipulation techniques (emotional manipulation, incoherence, false dichotomy, scapegoating, ad hominem attacks), and studied their effect in six controlled experiments and then in a real YouTube advertising environment [@roozenbeek2022]. The videos improved the recognition of manipulation techniques and the quality of sharing decisions, regardless of political leaning.
+
+For organisational communication this translates into practical tasks (Figure [-@fig-beoltas]). A university or a company can tell its staff and its audience in advance
+
+- what its official channels are, and where an announcement can be verified;
+- what it will *never* ask for (for example, a money transfer in a video call, a password, an urgent secret action);
+- what the signs of impersonation fraud are (urgency, a request for secrecy, an unusual channel).
+
+Such advance information is cheap, and it strengthens precisely the moment when a fake recording seems believable.
+
+![The logic of psychological inoculation in organisational communication. The forewarning and the weakened sample, refuted in advance, together build up the resistance of the audience before the real fake arrives.](../abrak/gen/beoltas.svg){#fig-beoltas width=100%}
+
+::: {.hiba title="My expert eye can tell"}
+You probably overestimate your own ability to detect fakes, as most communication professionals do. The experiments show that this very overconfidence is what makes people vulnerable [@kobis2021]. With a suspicious recording, do not rely on your own judgement. Follow the organisation's verification procedure: ask the person concerned through an official channel, look for the original source, and check the provenance data.
+:::
+
+::: {.jogyakorlat title="A question the machine could not answer"}
+In July 2024 a senior executive at Ferrari received WhatsApp messages from the company's chief executive: they spoke of a major acquisition and asked for complete discretion. The number was unknown and the profile picture was different. Then came a call, in the chief executive's voice, with its characteristic southern Italian accent, about an urgent currency hedging transaction. The executive became suspicious and politely said that they had to identify the caller. They asked for the title of the book the chief executive had recommended to them a few days earlier. The caller did not know and hung up [@bloomberg2024ferrari].
+
+The story can be turned into an organisational procedure. The Ferrari executive instinctively did what security professionals call **out-of-band verification**: they checked the authenticity of the request by a different route from the one it had arrived through (Figure [-@fig-gyanus-keres]).
+
+![Verifying a suspicious request. Urgency, secrecy and a financial or reputational risk together signal that the request must be verified out of band: by calling back on a known number, with a question only the real person can answer, and with approval by two people.](../abrak/gen/gyanus-keres.svg){#fig-gyanus-keres width=100%}
+
+**What can a communication team adopt from this?**
+
+- A written rule: any instruction that arrives in a video call or message and asks for money, data or a public statement must always be confirmed through a known, independent channel.
+- A method of verification agreed in advance between the leaders and the communication team (calling back, a question based on shared knowledge).
+- Urgency and a request for secrecy should slow the decision down, not speed it up.
+:::
+
+## Regulation: transparency and labelling {#sec-generativ-media-szabalyozas}
+
+Article 50 of the EU AI Act lays down four kinds of transparency obligation, applicable since 2 August 2026 [@aiact2024]. From the point of view of communication they are the following.
+
+1. **Human–machine interaction:** AI systems that interact directly with natural persons (such as chatbots) must be designed so that the people concerned know they are dealing with a machine, unless this is obvious from the circumstances.
+2. **Machine-readable marking:** providers of systems that generate synthetic audio, image, video or text content must ensure that the outputs are marked in a machine-readable format and are detectable as artificially generated or manipulated.
+3. **Emotion recognition and biometric categorisation:** deployers of such systems must inform the people exposed to them.
+4. **Deepfakes and texts of public interest:** deployers who create a deepfake must disclose that the content has been artificially generated or manipulated. The same applies to machine-generated text that informs the public on matters of public interest, unless it has undergone human review and somebody holds editorial responsibility for it. For evidently artistic, creative, satirical or fictional works the obligation is lighter: the disclosure may be made in a way that does not hamper the enjoyment of the work.
+
+The amending regulation adopted in 2026 (the *Digital Omnibus*) postponed the obligation of machine-readable marking (Article 50(2)) to 2 December 2026 for systems placed on the market before August 2026. It did not change the other transparency obligations [@omnibus2026]. The details of the rules and what communication organisations have to do are summarised in Appendix C.
+
+::: {.kitekintes title="Labelling in practice"}
+The law does not prescribe a uniform format for labelling, but in July 2026 the European Commission issued guidelines on the application of Article 50. A communication organisation would do well to develop its own consistent labelling practice. This may include a short text notice next to or below the content (for example, “The voice has been artificially generated.”), a short caption at the beginning of the video, the preservation of provenance data in the file (C2PA), and a public page describing how the organisation uses AI.
+:::
+
+## Crisis communication in the event of fake content {#sec-generativ-media-valsag}
+
+If an organisation or its leader is hit by fake content, speed and credibility are decisive. Fake content can spread within hours, and refutation is slower. According to a large-scale study by Vosoughi, Roy and Aral, false news spreads faster, deeper and more broadly on social media than true news [@vosoughi2018]. The steps of the response therefore have to be planned in advance (Figure [-@fig-deepfake-valasz]).
+
+![Response steps in the event of fake content, from detection through verification and decision to response and learning; the legal and platform steps run in parallel with public communication.](../abrak/gen/deepfake-valasz.svg){#fig-deepfake-valasz width=100%}
+
+1. **Detection.** Signals from media monitoring, community management and staff. Under the rules of community management, a sign of crisis must be passed on immediately ([Guide C3](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c3-marketing.html) and the `kozossegkezeles` skill).
+2. **Verification.** Ask the person concerned through an official channel; find the original source; record the fake content (screenshot, link, time) as evidence.
+3. **Decision.** How large are the reach and the damage? Is a public refutation needed, or is it enough to ask the platform for removal? (Publicly refuting a fake with a small reach may even amplify its spread.)
+4. **Response.** A fast, short, factual refutation on the organisation's official channels, if possible where the fake content is spreading. The refutation should state the truth and not repeat the false claim unnecessarily.
+5. **Legal and platform steps.** Report to the platform, legal action if necessary, support for the person affected.
+6. **Learning.** Evaluation afterwards: what worked, what has to be changed in the procedure.
+
+::: {.eset eset="B" title="B – Courtyard of Lights: the fake cancellation"}
+Two days before the festival, a video begins to spread on social media in which the festival director announces that the event has been cancelled “for security reasons”. The video is synthetic: the director's face and voice come from an earlier interview. The crew follows the procedure prepared in advance. They record the video and the accounts spreading it. Within an hour, the director refutes the news in a live video on the festival's official page. A short, factual statement goes up on the home page of the website and on every channel: “The festival will take place as announced. The video in circulation is a fake.” The crew reports the fake content to the platforms and informs the local media. Nobody asks for a ticket refund. After the festival, the crew refines the procedure in the light of the lessons learned, and also creates a page listing the official channels.
+:::
+
+::: {.elv title="Principle in practice: trust is built slowly and can run out in an afternoon"}
+A deepfake crisis is dangerous because trust is asymmetric: it accumulates over long years, and a single fake video can shake it. Godin's book on permission-based communication puts it this way: permission is the capital of the relationship, and every disappointment takes you back to the beginning [@godin1999permission]. In a crisis, therefore, the best placed organisation is the one that already had a trusted channel of its own, to which its audience instinctively turns when in doubt. The first step of a crisis plan is thus not writing the refutation but looking after this channel in peacetime. The seventh principle is at work here too: the regular audience are the fastest and most credible witnesses, if they know where to find the truth.
+:::
+
+::: {.dilemma title="Dilemma: a fast refutation or a certain one? (B – Courtyard of Lights)"}
+Two days before the opening, a video is spreading in which the festival director allegedly announces that the festival is cancelled. The video looks fake, but the technical check is still under way, and the manager of one of the acts has also called to ask how much of it is true. Within an hour you could issue a short statement: “The festival will go ahead; the video does not come from us.” If, however, it turned out that the video was a genuine but misunderstood internal recording, the refutation would be a lie.
+
+What would you write in the first hour that is certainly true? What would you do in the following three hours? In whose voice would you speak: that of the director, whom the fake video imitates, or that of another well-known face?
+:::
+
+::: {.osszefoglalo}
+**Responsible handling of generative media in one sentence:** as a creator, use synthetic voice and video with consent and transparently; as a defender, rely on verification procedures, not on the human eye.
+
+1. **Creative use:** consent, purpose limitation, labelling, preservation of provenance data.
+2. **Detection:** the human eye is unreliable; procedures are needed (source, official channel, provenance).
+3. **Regulation:** the four obligations of Article 50 of the AI Act; the transitional deadline for machine-readable marking.
+4. **Crisis plan:** detection, verification, decision, response, legal and platform steps, learning; prepared in advance.
+:::
+
+::: {.vita}
+1. If the voice of a deceased public figure is synthetically “resurrected” in a campaign with the consent of the family, is this ethical? Does the judgement change if the cause is charitable?
+2. Because of the “liar's dividend”, genuine recordings also become suspect. How can an organisation preserve its credibility in such an environment?
+3. Is labelling enough if the audience does not notice the label or does not understand it?
+4. Who should be responsible for the spread of fake content: the creator, the platform or those who share it?
+5. The Arup employee was suspicious, yet made the transfers. How much of the responsibility lies with the organisation's procedures, and how much with the individual?
+:::
+
+::: {.kutatas}
+1. How well do Hungarian university students detect synthetic audio and video content, and is detection related to media literacy and confidence? *(Analysis of the data of the deepfake detection exercise, with appropriate ethical approval.)*
+2. How does labelling the synthetic voice affect the credibility and likeability of an institutional video? *(Experiment with labelled and unlabelled versions.)*
+3. How prepared are Hungarian public institutions and universities for crisis communication in the face of fake content? *(Document analysis and interviews.)*
+:::
+
+::: {.onell}
+1. What is the difference between deepfakes and synthetic media?
+2. What does the “liar's dividend” mean?
+3. What did the experiment of Köbis, Doležalová and Soraperra show?
+4. List the four transparency obligations of Article 50 of the AI Act.
+5. What are the two components of inoculation theory?
+6. What does out-of-band verification mean?
+
+::: {.megoldas}
+1. Synthetic media is all media content produced or transformed by machine; a deepfake is the part of it that resembles existing persons, places or events and may appear to be real.
+2. That if the audience knows that anything can be faked, genuine, embarrassing recordings can also be dismissed as fakes.
+3. People cannot reliably detect deepfake videos; neither raising awareness nor financial incentives improve this; they are more inclined to take the fake for real, and they overestimate their own ability.
+4. Disclosing interaction with a machine; machine-readable marking of synthetic output; informing people about emotion recognition and biometric categorisation; labelling deepfakes and machine-generated texts on matters of public interest.
+5. The forewarning of an expected attack, and a weakened sample of the manipulation, together with its refutation in advance.
+6. We check the authenticity of a request not on the channel through which it arrived but on a known, independent channel (for example, by calling back on a known number).
+:::
+:::
+
+::: {.forras}
+- Chesney and Citron [-@chesney2019], a fundamental analysis of the social and legal risks of deepfakes.
+- Köbis, Doležalová and Soraperra [-@kobis2021] on the limits of the human ability to detect fakes.
+- McGuire and Papageorgis [-@mcguire1961] on the origins of inoculation theory; Roozenbeek and colleagues [-@roozenbeek2022] on the mass application of prebunking.
+- Article 50 of the AI Act [@aiact2024] and the amending regulation [@omnibus2026] are the sources of the labelling obligations.
+:::
+
+::: {.labor}
+In [Exercise 9 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/09-deepfake.html) you measure your own detection rate with the deepfake detection trainer, then draw up a crisis communication procedure with the help of the `szintetikus-media-jeloles` skill.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/09-generativ-media.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/09.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::

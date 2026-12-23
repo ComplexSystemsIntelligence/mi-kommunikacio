@@ -1,0 +1,272 @@
+# Chapter 3 – Messages through the machine
+@ sec-gepen-at-prompt
+E: What is a prompt according to the handbook's definition?
++ The natural-language instruction, question or context that we give a generative model and on the basis of which the model produces its answer.
+- The program code of the model.
+- The totality of the model's training data.
+- The first sentence of the model's answer.
+= Its parts may include the role, the task, the context, samples, formal requirements and constraints.
+
+I+: According to the handbook, prompt writing is essentially a communication task, not merely a technical skill.
+= You have to explain to someone who knows nothing about your situation what you want, why, for whom and in what form.
+
+P: Match Grice's conversational maxims with their counterparts in prompt writing.
+~ quantity :: give the goal, the audience and the necessary background, but do not overload
+~ quality :: pass on only verified facts
+~ relation :: one prompt, one task
+~ manner :: structure the prompt and word it clearly
+= A good prompt follows the same principles as any good communication.
+
+E: Which of Grice's maxims is broken if a prompt passes an unverified fact to the model?
++ the maxim of quality
+- the maxim of quantity
+- the maxim of relation
+- the maxim of manner
+= The maxim of quality says that we should not state what we believe to be false or lack evidence for.
+
+E: What is an important limit of the parallel with Grice according to the handbook?
++ Grice's maxims assume shared intentions and shared knowledge, whereas the model does not know our situation and does not ask back of its own accord.
+- Grice's maxims apply only to English.
+- Models cannot process a structured prompt.
+- Grice's maxims apply only to written communication.
+= So you have to spell out everything that you would take as tacitly shared with a human colleague.
+
+T: What makes the handbook's “better prompt” better than the request “Write a post about the festival”?
++ It gives a role (the festival's communications officer).
++ It specifies the length, the channel and the target audience.
++ It states the tone of voice.
++ It ties the facts to the attached programme.
+- It asks the model to invent attractive details.
+= A good prompt gives constraints and a source; it does not encourage invention.
+
+I-: According to the handbook, it is best to ask for as many tasks as possible in one prompt, because the model then understands the connections better.
+= The maxim of relation: one prompt, one task.
+
+@ sec-gepen-at-tovabbitas
+E: What happens when the machine passes a message on in the role of filter and summariser?
++ The sender's original message does not change, yet the recipient receives a different message, because they see only the version shortened or rewritten by the machine.
+- The machine deletes the original message from the sender's website.
+- The machine only translates.
+- The recipient always reads the original text.
+= So an accurate original text is necessary but not sufficient.
+
+E: What happened in late 2024 with the AI notification summaries of a widely used smartphone system?
++ They produced false “headlines” from the notifications of several news providers, including the BBC.
+- They summarised every notification correctly.
+- The system deleted the news providers' notifications.
+- The summaries contained only advertisements.
+= In January 2025 the manufacturer suspended the feature for news and entertainment apps.
+
+I+: One lesson of the notification summary affair is that the summary appeared under the news provider's name, so the audience could see it as the provider's mistake.
+= A mistake by the machine intermediary damages the sender's reputation too.
+
+E: In what proportion of AI answers about the news did the 2025 EBU and BBC study find at least one significant problem?
++ in 45% of answers
+- in 5% of answers
+- in 15% of answers
+- in 90% of answers
+= In addition, 31% had a serious sourcing error and 20% a major inaccuracy.
+
+S: In the EBU–BBC study, what per cent of the answers contained a major inaccuracy?
+> 20 ± 1 %
+= The errors occurred regardless of language, country and platform.
+
+I+: According to the EBU–BBC study, the errors of AI assistants occurred regardless of language, country and platform.
+= The problem is not a one-off and is not confined to one language.
+
+E: Which is a mistake described in the handbook concerning machine transmission?
++ Assuming that if the website has accurate information, search engines and assistants will pass it on accurately.
+- Regularly checking what machines say about the organisation.
+- Giving dates with the year.
+- Stating one thing per page.
+= The machine may merge news items, rely on an out-of-date page or swap dates.
+
+E: What was the cause and the lesson of the Courtyard of Lights “wrong date” case?
++ Last year's programme was still on the website and the assistant answered from it; old pages should be marked or archived, and dates given with the year.
+- The assistant deliberately misled the visitor.
+- The festival's website was not available.
+- The visitor asked the question badly.
+= The assistant confidently gave last year's date and cited the festival's website.
+
+I-: The machine reader notices the same things in a text as a human reader, so no separate considerations are needed.
+= According to the handbook the communicator has to write for two readers, because the machine notices different things in a text.
+
+@ sec-gepen-at-geo
+E: What is generative engine optimisation (GEO)?
++ The set of methods for improving the visibility and accurate presentation of content in the answers of generative search engines and assistants.
+- The technique of getting to the top of the traditional list of results.
+- Placing paid advertisements in search engines.
+- Programming search engines.
+= The term was introduced by Aggarwal and colleagues in 2024.
+
+E: How does the goal of GEO differ from that of traditional search engine optimisation (SEO)?
++ SEO improves the position in the list of results, GEO that content appears, and appears accurately, in generative answers.
+- SEO concerns social media, GEO the printed press.
+- GEO is built on keyword stuffing.
+- There is no difference; the two terms mean the same.
+= Generative search engines do not give a list but an answer assembled from several sources.
+
+S: According to Aggarwal and colleagues, by at most what per cent could suitable content changes increase a source's visibility in generative answers?
+> 40 ± 2 %
+= The effect varied with the domain of the questions.
+
+T: Which strategies increased visibility in the study by Aggarwal and colleagues?
++ citing relevant sources
++ inserting exact quotations
++ inserting statistics
+- keyword stuffing
+= The keyword stuffing of classic SEO did not help.
+
+I+: According to the handbook, the content that does well in generative search engines is the same that is useful to the human reader: accurate, verifiable, sourced and clearly structured.
+= This is the practical message of GEO research.
+
+T: Which of these are principles of machine-friendly content?
++ one page, one topic, one clear statement
++ verifiable facts with sources
++ dates that include the year
++ consistent names and structured data
+- as many keywords as possible in every paragraph
+= A machine-readable structure helps the human reader too.
+
+E: What is the visibility log for?
++ For regularly recording what generative assistants say about the organisation: question, assistant, date, answer, source, assessment.
+- For collecting website traffic statistics.
+- For keeping track of staff working hours.
+- For archiving press coverage.
+= An organisation should check its machine mirror image, for example, every quarter.
+
+E: Why should every question in the visibility log be asked several times?
++ Because generative answers are produced by random sampling and may depend on the user, the location and the language.
+- Because assistants always answer the first question wrongly.
+- Because asking repeatedly improves the organisation's ranking.
+- Because regulation requires it.
+= A single answer cannot be regarded as a reliable measurement.
+
+E: What did the owner of Sourdough House find out after putting ten questions to three assistants?
++ Two assistants gave old opening hours, and one attributed another bakery's product to the business.
+- All three assistants answered flawlessly.
+- None of the assistants knew the bakery.
+- The assistants quoted only the bakery's Instagram page.
+= Collecting the answers in a table is the basis of the visibility log.
+
+I-: On the basis of the visibility log, the organisation can directly rewrite what generative search engines say about it.
+= The organisation can improve its own content; it does not rewrite machine answers directly, so the effect has to be checked by recording them again.
+
+E: According to the handbook, what is communication with and through the machine in one sentence?
++ Write for the machine too as you would for an uninformed but attentive reader, and regularly check what it passes on from your message.
+- Write as briefly as possible, because the machine will fill in the rest anyway.
+- Trust the machine summary, because it is more accurate than the original.
+- Avoid citing sources, because the machine does not read them.
+= The four elements of the method: prompt, machine transmission, machine-friendly content, visibility log.
+
+@ sec-gepen-at-prompt
+E: Which prompt better follows the maxim of quantity?
++ The one that states the goal, the audience, the length and the necessary background material but contains no information unrelated to the task.
+- The one consisting of a single word.
+- The one containing the organisation's entire history regardless of the task.
+- The one asking for three different tasks at once.
+= Give as much information as is needed, but no more.
+
+I+: The model fills the gaps in a weak prompt with its own “average” ideas.
+= So you have to spell out everything that you would take as tacitly shared with a colleague.
+
+E: What should a prompt ask for so that the model does not invent missing facts?
++ That it work only from the material provided and say if something is missing.
+- That the answer be as long as possible.
+- That the model use its own knowledge to fill the gaps.
+- That the model answer in English.
+= Tying the answer to a source and flagging gaps serve the maxim of quality.
+
+@ sec-gepen-at-tovabbitas
+E: What did the manufacturer do in January 2025 after the errors in the notification summaries?
++ It suspended the feature for news and entertainment apps and marked the other summaries in italics.
+- It abolished smartphone notifications altogether.
+- It paid compensation to every user.
+- It took no action.
+= The marking is meant to make the summary distinguishable from the original notification.
+
+S: In the EBU–BBC study, what per cent of the answers contained a serious sourcing error?
+> 31 ± 1 %
+= A sourcing error means that the answer cites the wrong source or the source is missing.
+
+T: What mistakes can a machine make when it passes on an organisation's content?
++ it can merge two different news items
++ it can rely on an out-of-date page
++ it can swap dates
++ it can attribute the source wrongly
+= According to the measurements, these are not rare errors.
+
+@ sec-gepen-at-geo
+E: Why does a date with the year help the machine reader?
++ Because the machine may assign a date without a year to another year and pass on out-of-date information as current.
+- Because search engines index only pages with years.
+- Because the year increases the number of keywords.
+- Because regulation requires it.
+= The Courtyard of Lights case showed exactly this.
+
+I+: According to the handbook, structured data (for example schema.org markup) are among the tools of machine-friendly content.
+= A machine-readable structure helps the content to be taken over accurately.
+
+E: How often does the handbook recommend recording the visibility log?
++ regularly, for example every quarter
+- only once, when the website is launched
+- hourly
+- only in a crisis
+= Comparison over time shows the change and the effect of your interventions.
+
+@ sec-gepen-at-felepites
+P: Match each element of the prompt with the maxim of Grice that it primarily serves.
+~ background material and audience :: quantity
+~ constraints (do not invent data) :: quality
+~ a single, clear task :: relation
+~ sample and form :: manner
+= The seven-element framework is a practical implementation of the principles of cooperative communication.
+
+@ sec-gepen-at-torzulas
+E: What did the Tow Center's 2025 study find about source attribution by generative search engines?
++ Taken together, they gave wrong answers to more than 60% of the questions, often citing a faulty or copied source.
+- Every search engine credited the original publisher flawlessly.
+- Only one search engine made mistakes.
+- The search engines always indicated when they were uncertain.
+= The machine may not only summarise badly but also send the credit to the wrong place.
+
+E: Where did the “glue on the pizza” advice of Google's AI Overview in 2024 come from?
++ From an eleven-year-old Reddit comment meant as a joke.
+- From a cookery book.
+- From the website of a food safety authority.
+- From the machine's own invention, without any source.
+= The machine passed the text on faithfully but lost the signal that it was a joke.
+
+@ sec-gepen-at-tallozas
+E: According to the Pew Research Center's 2025 analysis, in what per cent of visits did users click on a result when a machine summary appeared?
++ 8%
+- 15%
+- 1%
+- 45%
+= Without a summary it was 15%; only 1% clicked on the sources cited in the summary.
+
+E: Which theory explains why users click less often when the answer is already on the screen?
++ the theory of information foraging (Pirolli and Card)
+- the hyperpersonal model
+- the CASA paradigm
+- the machine heuristic
+= The user rationally weighs up the cost and expected benefit of further searching; information scent provides cues for this.
+
+@ sec-gepen-at-mukodes
+E: In which step of producing a generative answer do the most serious distortions of content arise?
++ in synthesis, when the language model writes an answer from the fragments
+- in interpreting the question
+- in displaying the search terms
+- in loading the screen
+= The model may merge contradictory sources, fill in gaps and lose the tone.
+
+I+: The first two sentences of a machine-friendly opening paragraph should be an accurate summary on their own, giving the name, date, place and essential facts.
+= The machine can then take it over word for word and is not forced to fill in missing data from elsewhere.
+
+@ sec-gepen-at-elvek
+E: What does the EBU and BBC toolkit recommend to media organisations?
++ To test regularly and systematically how machines pass on their content, and to document the errors.
+- To forbid the audience to use AI assistants.
+- To publish no more content on the web.
+- To rely on the self-regulation of technology companies.
+= Smaller organisations can do the same on a small scale with their own visibility log.

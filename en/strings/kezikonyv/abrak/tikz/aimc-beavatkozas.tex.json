@@ -1,0 +1,13 @@
+{
+ "Javítás}\\\\helyesírás, nyelvhelyesség,\\\\tördelés": "Correction}\\\\spelling, grammar,\\\\layout",
+ "Javaslat}\\\\válaszjavaslat, mondat-\\\\folytatás, címváltozatok": "Suggestion}\\\\suggested replies,\\\\sentence completion,\\\\headlines",
+ "Létrehozás}\\\\utasításból teljes szöveg,\\\\emberi jóváhagyással": "Generation}\\\\full text from a prompt,\\\\approved by a human",
+ "Önálló cselekvés}\\\\chatbot, ágens, valós\\\\időben, jóváhagyás nélkül": "Independent action}\\\\chatbot, agent, in real\\\\time, without approval",
+ "nyelvhelyességi ellenőrző": "grammar checker",
+ "-levél": " email",
+ "a gép befolyása a tartalomra és a felelősség súlya nő": "the machine's influence on content and the weight of responsibility grow",
+ "látható": "visible",
+ "legkevésbé látható": "least visible",
+ "mennyire tudja a címzett, hogy gép is részt vett? A legnagyobb kockázat ott van, ahol a gép már ír, de ez nem látszik": "does the recipient know a machine took part? The greatest risk is where the machine already writes, but it does not show",
+ "kockázati zóna": "risk zone"
+}

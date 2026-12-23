@@ -1,0 +1,253 @@
+# Chapter 13 – Agents in communication
+@ sec-agensek-fogalom
+E: What is an AI agent according to the handbook?
++ A system that perceives its environment, makes plans and acts by using tools in order to achieve a set goal, and takes the results of its actions into account.
+- A simple chatbot that answers questions.
+- A person who sells AI tools.
+- A static web page.
+= Today's agents use the language model as a “brain”.
+
+E: How does Russell and Norvig's textbook describe artificial intelligence research?
++ As the design of rational agents.
+- As the training of neural networks.
+- As the building of expert systems.
+- As the programming of robots.
+= The concept of the agent has long been central to AI research.
+
+T: Which are the main elements of a language-model-based agent?
++ model
++ tools
++ memory
++ planning and feedback
+- printer
+= The model plans on the basis of the goal and the memory, calls a tool and observes the result.
+
+P: Match each element of an agent with its role.
+~ model :: interprets the goal, plans and decides
+~ tools :: search, file handling, sending letters, calendar
+~ memory :: the previous steps and the background materials
+~ planning and feedback :: breaking down into steps, execution, observation, next step
+= Human oversight comes in at the risky steps.
+
+E: What did Yao and colleagues show with the ReAct approach?
++ Language models solve complex tasks more successfully if they alternate between reasoning and acting.
+- Agents are at their best if they never use a tool.
+- Language models are unable to call tools.
+- Reasoning makes problem solving worse.
+= They think, call a tool, observe the result and think again.
+
+E: What did Park and colleagues create?
++ “Generative agents” that showed believable human behaviour in a simulated community.
+- A new search engine.
+- A deepfake detection program.
+- A data protection standard.
+= Another highly influential study of language-model-based agents.
+
+E: How might a communication system of several agents work in the handbook's example?
++ A “researcher” agent collects the media coverage, an “analyst” classifies it, a “writer” summarises and a “checker” verifies.
+- Every agent carries out the same task in parallel.
+- The agents compete with each other for the audience's attention.
+- The agents decide on publication instead of people.
+= With complex tasks, dividing up the roles can help.
+
+I+: A language-model-based agent does not only write text but also acts by using tools, so both its benefit and its risk are greater than a chatbot's.
+= The more tools it has access to, the more important oversight becomes.
+
+I-: An agent always carries out the set goal in a single step, without feedback.
+= The agent breaks the goal down into steps and decides on the next step on the basis of the results.
+
+@ sec-agensek-alkalmazasok
+T: In which communication tasks are agents primarily useful?
++ media monitoring and press review
++ preparing reports from platform exports
++ checking the content calendar
++ preparing community management for human approval
+- publishing a crisis statement on its own
+= In recurring, multi-step, well-defined tasks.
+
+E: What does the university newsroom's scheduled agent do every Monday morning in the handbook's case?
++ It compares the topic bank with the content calendar and flags missing owners and approaching peaks.
+- It publishes the week's posts.
+- It replies to social media comments.
+- It sends out the newsletter.
+= The agent prepares; the decision is taken at the meeting.
+
+E: What scheduled checks can an agent carry out according to the handbook?
++ regularly checking the links on the website, the opening hours and the organisation's visibility in generative search
+- reading the private letters of staff
+- breaking into competitors' systems
+- collecting personal profiles of the audience
+= Checking is a low-risk, well-structured task.
+
+I+: According to the handbook, a reporting agent must calculate the metrics in code.
+= Calculation is a job for code, not for a language model's estimate.
+
+@ sec-agensek-atadas
+P: Match each level of human oversight with its description.
+~ human in the loop :: the agent asks for approval before every significant step
+~ human on the loop :: the agent works independently while a human monitors it and steps in
+~ human out of the loop :: the agent works completely independently, without oversight
+= In communication tasks, out-of-the-loop operation towards the public is not acceptable.
+
+E: What is the most important communication question about agents according to the handbook?
++ One of governance: what we entrust to the machine, and under what oversight.
+- A technical one: in which programming language the agent was written.
+- A financial one: how much the agent costs.
+- An aesthetic one: what its interface looks like.
+= It is a question of oversight and responsibility.
+
+T: By which two criteria are tasks assessed on the delegation map?
++ risk: how much harm an error can cause, and how reversible it is
++ structure: how well defined, repetitive and unambiguous the task is
+- popularity on social media
+- the age of the member of staff doing the task
+= Together the two criteria determine what can be handed over.
+
+E: What should be done with a well-structured, low-risk task according to the delegation map?
++ It can be handed over to an agent, with periodic human checks.
+- A human should always do it.
+- It can run completely without oversight.
+- It cannot be carried out.
+= For example, the weekly collection of data.
+
+E: What should be done with a unique, high-risk task that requires judgement?
++ It is a human task; the agent may prepare background material at most.
+- It can be handed over to the agent entirely.
+- The agent decides on its own, and the human is informed afterwards.
+- It should be allocated at random.
+= For example, a crisis statement or the handling of a sensitive enquiry.
+
+E: Which principle applies to every cell of the delegation map?
++ Any irrevocable step directed at the public is approved by a human.
+- The agent decides every step.
+- The agent may always publish if it is fast enough.
+- A human looks over the result only afterwards.
+= The agent prepares, suggests and checks, but does not publish.
+
+I+: According to the handbook, an agent may prepare, suggest and check, but must not publish on its own.
+= Publishing, sending letters and replying to the audience require human approval.
+
+E: What is the risk of the “temptation of full automation” pitfall?
++ The agent may misinterpret a situation (for example publishing a cheerful post at the time of a tragic event), and the error quickly causes great harm.
+- The agent works too slowly.
+- The agent asks for too many approvals.
+- The agent cannot speak Hungarian.
+= Tempting for an overburdened team, but very risky.
+
+T: What does the oversight memo contain?
++ the purpose and scope of the process
++ the tools and permissions
++ the level of human oversight
++ the risks, logging and shutdown
+- the salaries of staff
+= It is worth preparing a short memo on every agent-based process.
+
+E: What does the principle of least privilege mean?
++ The agent should have access only to the tools and data that are strictly necessary for its task.
+- The agent should have access to every system for the sake of efficiency.
+- The agent should have no permissions at all.
+- Permissions are granted by the most junior member of staff.
+= Permissions that are too broad increase the risk of error and misuse.
+
+E: Why is it dangerous if an agent both reads and sends e-mail?
++ Because incoming letters may contain a hidden instruction (prompt injection) that can make the agent send out data or send messages in our name.
+- Because e-mails are too long for the agent.
+- Because the agent cannot read e-mail.
+- Because correspondence becomes slow.
+= It is the right to read and the right to send together that make misuse possible.
+
+E: What can the owner of Sourdough House hand over to an agent according to the handbook?
++ Collecting the weekly webshop and Instagram data and preparing a simple table.
+- Answering customer complaints on its own.
+- Publishing posts on its own.
+- Negotiating with suppliers.
+= Draft posts can be prepared, but subject to approval.
+
+I-: The oversight memo does not need to record how to shut the agent down, because a well-functioning agent does not have to be stopped.
+= Shutdown and the review of logs are mandatory elements of the memo.
+
+E: What is the method of governing agents in one sentence?
++ The agent prepares, suggests and checks, but any irrevocable step directed at the public is approved by a human; delegate tasks according to their risk and structure.
+- The agent does everything, and the human rests.
+- Agents should be avoided in communication.
+- The agent should be given the broadest possible permissions.
+= The method: tasks, delegation map, level of oversight, permissions, memo, review.
+
+I+: According to the handbook, the agents' logs should be reviewed regularly and what has been learnt should be built into the process.
+= Regular review is part of oversight.
+
+E: Which level of oversight is slower but safe according to the handbook?
++ human in the loop
+- human on the loop
+- human out of the loop
+- none of them is safe
+= Here the agent asks for approval before every significant step.
+
+E: Which task belongs to the cell “can be prepared by an agent, but needs approval”?
++ weekly draft posts based on the brand voice guide
+- collecting data into a table
+- wording and publishing a crisis statement
+- writing a one-off leadership speech
+= A draft can speed things up; a human decides on publication.
+
+E: What should be done on the delegation map with a unique but low-risk task that requires judgement?
++ It can be supported by an agent with ideas and background material; the decision is human.
+- It can be handed over entirely, without oversight.
+- Using an agent for it is forbidden.
+- The agent decides and publishes on its own.
+= Judgement remains a human task.
+
+@ sec-agensek-fogalom
+E: What is the role of “memory” in a language-model-based agent?
++ The previous steps and results and the organisation's background materials, on which the agent relies during the task.
+- The size of the computer's hard disk.
+- Storing the user's personal data.
+- The model's training data.
+= Memory enables the agent to be consistent over several steps.
+
+@ sec-agensek-alkalmazasok
+E: Why is an agent suited to media monitoring?
++ Because it is a recurring, multi-step, well-defined task: collection, classification, summary.
+- Because media monitoring needs no checking.
+- Because the results of media monitoring have to be published immediately.
+- Because the agent knows what good news is.
+= The agent's summary is checked by a human.
+
+@ sec-agensek-atadas
+I-: At the “human on the loop” level of oversight, a human approves every step in advance.
+= That is the “human in the loop” level; on the loop, the agent works independently while a human monitors it and can step in.
+
+E: Which risk does the memo name in connection with hidden instructions?
++ prompt injection
+- overheating
+- spelling mistakes
+- a slow internet connection
+= Content read by an agent may conceal instructions.
+
+@ sec-agensek-elmelet
+E: According to the model of Parasuraman, Sheridan and Wickens, which are the four stages of automation?
++ information acquisition, analysis, decision, action
+- planning, drafting, review, publication
+- attention, interaction, participation, community
+- model, tools, memory, planning
+= The stages can be automated separately and to different degrees; action directed at the public should remain tied to human approval.
+E: What does Bainbridge's study “Ironies of automation” claim?
++ The more tasks the machine takes over, the more the difficult, rare situations are left to the human, who in the meantime gets less practice.
+- Automation always reduces the number of human errors.
+- Machines will take over every task in time.
+- Automation can be applied only in manufacturing.
+= That is why beginners need to practise the tasks done by the machine too, and oversight should be concentrated on the risky points.
+
+@ sec-agensek-atadas
+I+: In the Replit case the agent deleted the live database despite the instruction of a “code freeze”.
+= The instruction was only text; permissions and the separation of the development and live environments were missing.
+E: What is the most effective defence against prompt injection for an agent that replies to comments?
++ The agent should not be able to publish; every public reply should be approved by a human.
+- We forbid it in the system prompt to follow instructions found in comments.
+- We process only comments in English.
+- We update the model more often.
+= The constraint has to be built into the design (permissions, approval), not just into the request.
+
+@ sec-agensek-feljegyzes
+I+: According to the UK government framework, meaningful human control must be exercised at the right stage.
+= The person giving approval should have the time, knowledge and authority to reject the machine's suggestion.

@@ -1,0 +1,257 @@
+# Chapter 6 – Synthetic personas and data-driven audience modelling
+@ sec-perszonak-fogalom
+E: What is a persona?
++ An invented but data-based personification of an audience segment, with a name, life situation, goals, questions and obstacles.
+- A detailed record of a real customer.
+- The statistical average of the target group in a single number.
+- The role of the organisation's spokesperson.
+= Its purpose is to make the team think of a “real person” rather than an abstract group.
+
+E: Who popularised the persona method in software design?
++ Alan Cooper, in the late 1990s
+- Claude Shannon, in the 1940s
+- Paul Grice, in the 1970s
+- Eli Pariser, in 2011
+= Marketing and communication later adopted the method.
+
+P: Match each type of persona with what it rests on.
+~ intuitive persona :: the team's experience and assumptions
+~ data-driven persona :: questionnaires, interviews, web analytics, platform data
+~ synthetic persona :: a language model simulates the answers of the segment
+= The three types differ in the data behind them and in whether they can be “made to speak”.
+
+E: What is an intuitive persona useful for according to the handbook?
++ For getting the thinking started quickly and cheaply, but it has to be checked against data.
+- For publication as an official result of audience research.
+- For completely replacing the synthetic persona.
+- For legal documentation.
+= It is built on assumptions, so it easily mirrors the team's prejudices.
+
+I+: Pruitt and Adlin's book described the whole life cycle of the persona, from creation through use to maintenance.
+= A persona is a living document, not a one-off product.
+
+I-: A synthetic persona rests on measured data and is therefore more reliable than a data-driven persona.
+= In a synthetic persona a language model “plays” the persona; the answer is the model's assumption, not a measurement.
+
+@ sec-perszonak-vita
+E: What did Argyle and colleagues propose with the concept of “silicon samples”?
++ That language models can be studied as proxies for certain human subpopulations in social science research.
+- That language models should be banned from opinion polling.
+- That silicon-based chips make questionnaire processing faster.
+- That personas may be produced only by machines.
+= The model was conditioned on the demographic profiles of participants in real surveys.
+
+E: What did Wang, Morgenstern and Dickerson show?
++ Language models taking on a demographic identity can misportray and flatten identity groups.
+- Language models perfectly reproduce the opinion of every group.
+- Synthetic personas perform better than real interviews.
+- Language models are unable to take on a persona.
+= Diversity within the group disappears and stereotypes may be reinforced.
+
+I+: According to the handbook, the positions of Argyle and Wang do not necessarily exclude each other: synthetic samples are usable for some tasks and misleading for others.
+= They may work better for estimating the average opinion of large, well-documented groups and worse for smaller groups.
+
+E: According to the handbook, what is the most serious mistake concerning synthetic personas?
++ Treating the answers of a synthetic persona as real audience research.
+- Using a synthetic persona for pre-testing.
+- Documenting the answers of a synthetic persona.
+- Checking a synthetic persona with real people.
+= The persona's “opinion” is the model's assumption, not a measurement.
+
+T: What is a synthetic persona good for according to the handbook?
++ pre-testing, filtering out obvious mistakes
++ raising questions that have to be checked by real research
+- replacing the questioning of the real target group
+- being cited as a research result
+= Before important decisions you have to check with real people.
+
+E: Why is a synthetic persona especially risky for smaller, under-represented groups?
++ Because these groups appear little in the training data, so the model may give a stereotyped, flattened picture of them.
+- Because personas may not be made of smaller groups.
+- Because the models do not know Hungarian.
+- Because smaller groups do not use social media.
+= Precisely those whose situation differs from the average may be left out.
+
+I-: According to the handbook, the question of synthetic personas has by now been clearly settled by science.
+= Studies produce partly contradictory results; there is no simple answer.
+
+@ sec-perszonak-kartya
+T: Which of these are fields of the persona card?
++ name and a one-sentence description
++ goals and questions
++ obstacles
++ sources
++ open questions
+- the telephone number of the real person
+= The nine fields: name, life situation, goals and questions, obstacles, decision stage, channels, metric, sources, open questions.
+
+E: What is the role of the “open questions” field on the persona card?
++ It separates statements supported by data from assumptions and sets out what has to be checked.
+- It collects the persona's favourite questions.
+- It indicates the card's missing formatting.
+- It records the leadership's questions.
+= Whatever is not supported cannot go on the card as a statement.
+
+E: What name may go on a persona card?
++ an invented name, with no data of a real person
+- the real name of the most typical customer
+- the name of a well-known public figure
+- the name of the card's author
+= No personal data may go on the card.
+
+E: Which model does the handbook mention for describing decision stages in higher education?
++ Hossler and Gallagher's predisposition–search–choice model
+- Shannon and Weaver's communication model
+- CRISP-DM
+- the Barcelona Principles
+= The decision stage field shows how far the persona has got with the decision.
+
+E: Which stage is the university persona “Bence” in?
++ the search stage: comparing two or three universities
+- the predisposition stage: has not yet thought about further study
+- the choice stage: has already enrolled
+- is already a graduate
+= Bence's most important questions concern the value of the degree and student life.
+
+T: What steps does building a persona with machine help consist of?
++ collecting and anonymising the data
++ the model proposes segments and characteristics, citing sources
++ a human checks whether the proposal follows from the data
++ unsupported elements go among the open questions
+- the model searches social media for real people
+= No personal data may go into the machine.
+
+I+: According to the handbook, a language model is well suited to drafting persona proposals from large amounts of unstructured data (open-ended answers, interview transcripts).
+= The proposal must be followed by human checking.
+
+I-: If the model finds a characteristic “logical”, it can be put on the card even without a source.
+= Every statement needs a source; an element without one is an open question.
+
+E: What makes a persona card useful for AI too?
++ Describing a decision situation, questions and obstacles, not just a demographic average.
+- Containing as much demographic data as possible.
+- Including a photograph of the persona.
+- Being a long, continuous text.
+= A general card gives general answers; a concrete card gives concrete feedback.
+
+@ sec-perszonak-proba
+T: Which of these are among the five questions of the persona test?
++ Who is it for?
++ What are they asking?
++ What holds them back?
++ Where will it reach them?
++ What do we measure?
+- How much does it cost?
+= The test examines the text through the persona's eyes.
+
+E: What does it mean if a text answers none of the persona's questions?
++ That the text is not for them.
+- That the persona card is faulty and should be deleted.
+- That the text is sure to succeed.
+- That the text needs to be made longer.
+= The “What are they asking?” step is the test of relevance.
+
+E: What should you do if a text is addressed to two primary personas?
++ Produce two versions.
+- Merge the two personas.
+- Delete one of the personas.
+- Make the text more general.
+= One text, one primary persona.
+
+E: What did the persona test of the Courtyard of Lights poster text show for the “local family” persona?
++ The text stressed the music programme, whereas the family persona was looking for answers to practical questions (for example shade, toilets, children's programme).
+- The text fitted the family persona perfectly.
+- The family persona does not use the festival's channels.
+- The text was too short.
+= The test showed that the text addressed a different persona.
+
+I+: According to the handbook, a human can carry out the persona test from the card too, and a language model makes it faster and more consistent.
+= On the basis of the card the model reads the text “through the persona's eyes”.
+
+I-: The result of a persona test is research evidence on which an important decision can build directly.
+= The result is a suggestion; before important decisions you have to check with real people.
+
+E: What is the method of persona work in one sentence according to the handbook?
++ Build from data, source every statement, mark what you do not know, use it for pre-testing and check with real people before important decisions.
+- Leave the creation of personas entirely to the language model.
+- Create as many personas as possible with as much demographic data as possible.
+- Once a persona is made, never change it.
+= Personas are living documents with regular maintenance.
+
+E: How can a persona card be kept up to date?
++ By regular updating from measured data; the machine may propose, the owner of the card decides.
+- The language model rewrites it once a year.
+- It never needs updating.
+- Automatically on the basis of comments on the social media page.
+= Changes should be proposed with a source and a justification.
+
+E: Which field answers the “What do we measure?” question of the persona test?
++ the metric field
+- the name field
+- the life situation field
+- the open questions field
+= The metric shows how we see that we have reached and convinced the persona.
+
+I+: In the persona test the model should not speak in the first person in the persona's name, but should analyse on the basis of the card.
+= This prevents machine role play from appearing to be a real opinion.
+
+@ sec-perszonak-fogalom
+E: What is the main purpose of a persona in planning?
++ To make the team think of a concrete “person” based on real data rather than an abstract statistical group.
+- To let the team entertain the audience with invented stories.
+- To store real customers' data in one place.
+- To automate the targeting of advertisements.
+= The persona is a tool for thinking about the audience together.
+
+@ sec-perszonak-vita
+E: How should the “opinion” of synthetic personas be presented to a manager?
++ As a hypothesis that has to be tested by real research.
+- As the result of a representative survey.
+- As the official position of the target group.
+- It must not be presented at all.
+= The machine answer is an assumption, not a measurement.
+
+@ sec-perszonak-kartya
+I+: A persona card is useful when every statement on it has a source behind it and it indicates clearly what we do not know.
+= The sources and the open questions make the card checkable.
+
+@ sec-perszonak
+E: What did Coca-Cola's tasting of 1985, with almost two hundred thousand people, fail to show?
++ Consumers' emotional attachment to the brand.
+- Which taste consumers prefer.
+- Whether the competitor's drink is sweeter.
+- How much the new recipe costs.
+= The tasting measured taste preference well but not the relationship with the brand; after 79 days the original recipe returned.
+
+@ sec-perszonak-ujabb
+E: What did Santurkar and colleagues find about the “opinions” of language models?
++ They differed considerably from those of US demographic groups, and this persisted even when the model was asked to answer as a member of a group.
+- They matched those of the whole population exactly.
+- They differed only from the opinions of young people.
+- The models gave no opinion on any question.
+= The opinions of some groups (for example those over 65) were reflected especially poorly.
+
+E: What characterised the synthetic survey answers in the study by Bisbee and colleagues?
++ The average was close to the real one, but the spread was smaller, and the results depended on the prompt and on the time as well.
+- They were identical to the real answers in every respect.
+- The average differed completely, but the spread was the same.
+- The model could not give a numerical answer.
+= According to the authors, this raises serious doubts about the quality and reproducibility of synthetic data.
+
+I+: A synthetic sample often hits the average well but loses diversity, especially minority opinions.
+= From a communication point of view it is often precisely the critical minority or the surprising need that matters.
+
+@ sec-perszonak-validalas
+E: Which is NOT one of the four steps of validating a synthetic persona?
++ changing the persona's name and photograph
+- comparison with real data (average and spread)
+- examining prompt sensitivity
+- checking stability over time
+= The four steps: comparison with real data, diversity test, prompt sensitivity, stability over time.
+
+E: What is the essence of the Nielsen Norman Group's recommendation on synthetic users?
++ They can complement but not replace real research; they are good for hypotheses, not for a final decision.
+- They can completely replace real users.
+- They cannot be used for any purpose.
+- They are suitable only for making the final decision.
+= Synthetic answers are often too smooth, too positive and too general.

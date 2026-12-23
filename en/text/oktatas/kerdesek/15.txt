@@ -1,0 +1,246 @@
+# Chapter 15 – Text and discourse analysis, media monitoring
+@ sec-szovegelemzes-alapelvek
+T: Which of the following are among Grimmer and Stewart's principles of automated text analysis?
++ All models of language are wrong, but some are useful.
++ The machine augments humans; it does not replace them.
++ No single method is best for everything.
++ Validate, validate, validate.
+- The machine result is reliable even without checking.
+= The four principles still hold in the age of language models.
+
+E: What does validating a text analysis mean?
++ Comparing the result of the automated analysis with an independent, reliable yardstick, typically a sample coded by hand.
+- Checking the spelling of the text.
+- Checking the reliability of the model's manufacturer.
+- Doubling the number of texts.
+= The hand-coded sample should preferably be the work of two independent coders.
+
+E: How is the reliability of hand coding measured?
++ by a measure of agreement between two coders, for example Cohen's kappa or Krippendorff's alpha
+- by the age of the coders
+- by the time spent on coding
+- by the length of the texts
+= Agreement shows whether the categories are unambiguous enough.
+
+I+: According to Grimmer and Stewart, the method has to be chosen to suit the question and the data, because no single method is best for everything.
+= This principle also applies when choosing between the two paths.
+
+E: Why are two independent coders needed for the hand-coded sample?
++ Because coding is interpretation, and the agreement of two coders shows whether the categories and the coding guide are clear enough.
+- Because one coder cannot finish the work.
+- Because regulation requires it.
+- Because it is faster that way.
+= The judgement of a single person is not a reliable yardstick.
+
+I-: Cohen's kappa gives the raw proportion of agreement and takes no account of chance agreement.
+= Kappa compares the observed agreement precisely with chance agreement.
+
+@ sec-szovegelemzes-hangulat
+E: What does sentiment analysis classify?
++ The evaluative tone of a text: positive, neutral, negative, or on a continuous scale.
+- The language of the text.
+- The age of the text's author.
+- The length of the text.
+= The most widespread text analysis task in communication.
+
+P: Match each approach to sentiment analysis with the way it works.
+~ lexicon-based :: a dictionary assigns values to words, supplemented with rules
+~ machine learning :: a model trained on hand-labelled examples does the classification
+~ prompted language model :: we ask for the classification with an instruction and a few examples
+= The three approaches differ in transparency, repeatability and flexibility.
+
+E: Which approach is the most transparent but the worst at handling irony and context?
++ the lexicon-based one
+- the machine learning one
+- the prompted language model
+- all three are the same
+= Every decision of the dictionary can be traced, but it does not understand context.
+
+E: Which approach has limited repeatability because of model changes?
++ the prompted language model
+- the lexicon-based one
+- the fixed machine learning model
+- none of them
+= Providers update the models, and answers may differ from one run to another.
+
+E: What did Gilardi, Alizadeh and Kubli show?
++ On several text classification tasks (relevance, stance, topic, framing), a language model outperformed crowd workers.
+- Language models are worse than crowd workers on every task.
+- Language models are unable to classify texts.
+- Expert coders are always worse than the machine.
+= Performance varies greatly from task to task, so validation is necessary.
+
+T: What is true of machine learning sentiment analysis?
++ It requires hand-labelled training data.
++ As a fixed model it is fully repeatable.
++ It handles context better than a lexicon.
+- It requires no data at all.
+= For Hungarian, fine-tuned models based on huBERT are also available.
+
+I+: Lexicon-based analysis needs no labelled training data, but it does need a good dictionary.
+= The quality of the dictionary determines the result.
+
+I-: The result of prompted sentiment analysis is always exactly the same if we run the same prompt.
+= Answers may differ between runs and between model versions.
+
+@ sec-szovegelemzes-tema
+E: What does topic modelling examine?
++ Which topics occur in a large collection of texts, without categories specified in advance.
+- Which text is the most interesting.
+- Who wrote the texts.
+- How many words the texts contain.
+= An exploratory method that helps in surveying large corpora.
+
+E: What is latent Dirichlet allocation (LDA)?
++ A classic topic modelling method that describes documents as mixtures of topics and topics as distributions of words.
+- The name of a language model.
+- A data protection procedure.
+- A sentiment analysis dictionary.
+= It was introduced by Blei and colleagues in 2003.
+
+E: What is the greatest difficulty of topic modelling?
++ Interpretation: the method yields groups of words, and the human has to give the topics their meaning and names.
+- The running time.
+- Downloading the texts.
+- Printing the results.
+= Naming is subjective, so it has to be documented.
+
+I+: BERTopic uses the text embeddings of language models to identify topics.
+= Grootendorst's method is one of the widely used tools of modern topic modelling.
+
+@ sec-szovegelemzes-ket-ut
+T: Which are the advantages of the controlled model according to the handbook?
++ repeatability
++ auditability
++ scalability and low cost on large data
++ data protection: it can be run locally
+- unlimited flexibility without retraining
+= Flexibility is the advantage of prompted analysis.
+
+T: Which are the advantages of prompted analysis according to the handbook?
++ flexibility: any category system that can be described in words can be applied at once
++ speed and a low barrier to entry
++ good quality, especially with examples
+- complete repeatability
+= Repeatability is the advantage of the controlled model.
+
+E: What division of labour does the handbook suggest between the two paths?
++ A prompted model to develop the category system and for exploratory analysis; a controlled model for regular, high-volume analysis that has to be comparable over time.
+- Always the prompted model only.
+- Always the controlled model only.
+- The two paths must never be used together.
+= The two paths are not rivals but complements.
+
+E: What is the correct procedure if we ask a language model what percentage of a hundred comments are negative?
++ The model classifies each text one by one in a fixed format, and code calculates the distribution.
+- We accept the percentage stated by the model.
+- We ask the model to estimate.
+- We examine only the first ten comments.
+= The model does not necessarily count; it may estimate.
+
+I+: According to the handbook, the results of both paths have to be validated on the same hand-coded sample.
+= Only in this way can the performance of the two paths be compared.
+
+E: What did the university do when analysing media coverage along two paths in the handbook's case A?
++ Two members of staff coded 100 random articles by hand, then the whole material was analysed with both a controlled and a prompted model, and both were measured against the hand-coded sample.
+- They used only the prompted model, without validation.
+- They coded the whole material by hand.
+- They took over the media monitoring provider's figures without checking.
+= The agreement of the two coders was measured with Krippendorff's alpha.
+
+I-: According to the handbook, the results of prompted analysis do not need to be validated, because language models are more accurate than people.
+= Every result has to be validated; performance differs from task to task.
+
+@ sec-szovegelemzes-mediafigyeles
+E: What is media monitoring?
++ The continuous collection, classification and evaluation of an organisation's press and online coverage.
+- Checking the social media activity of staff.
+- Watching competitors with hidden tools.
+- Recording television programmes.
+= The most widespread communication application of text analysis.
+
+E: What does a good media monitoring report contain beyond the numbers?
++ Interpretation: which topics and sources drove the coverage, what has changed, what is to be done.
+- Only the number of mentions.
+- The full text of the coverage.
+- The biography of the report's author.
+= Language models can help with interpretation and with writing the report.
+
+E: What was the result of validating Sourdough House's two hundred reviews?
++ Eighteen of twenty hand-classified reviews agreed with the machine's classification; the two discrepancies were ironic remarks.
+- All twenty differed.
+- The owner did not check the machine.
+- The machine could not classify the reviews.
+= Irony is a typical difficulty for machine classification.
+
+S: In the case of Sourdough House, in what percentage of the hand-coded sample did the machine classification agree?
+> 90 ± 1 %
+= Eighteen matches out of twenty.
+
+I+: The results of the built-in sentiment analysis of commercial media monitoring services are also worth checking on a hand-coded sample.
+= The method of the built-in analysis is often not transparent.
+
+E: What is the method of text analysis in one sentence?
++ Choose the method to suit the question, use the controlled and the prompted path each for its purpose, calculate the numbers in code, and validate every result on a hand-coded sample.
+- Always use the latest language model, without validation.
+- Avoid automated text analysis.
+- Leave the calculation to the language model.
+= The six steps: question and data, hand-coded sample, method, running, validation, interpretation.
+
+E: What has to be done with the personal data in texts before analysis?
++ They have to be anonymised, especially if they go into an external AI tool.
+- Nothing; the texts are public.
+- They have to be listed in the report.
+- They have to be collected in a separate database.
+= The GDPR may apply to public comments too.
+
+E: Which model pre-trained for Hungarian does the handbook mention as a tool of controlled text analysis?
++ huBERT
+- GPT-2
+- Word2Vec
+- VADER
+= Fine-tuned versions of huBERT are also available for Hungarian sentiment analysis.
+
+@ sec-szovegelemzes-hangulat
+E: With what simple rules is lexicon-based analysis supplemented?
++ handling of negation and intensification (for example “not good”, “very good”)
+- translating the text
+- identifying the author
+- shortening the text
+= The rules help, but they do not solve irony.
+
+@ sec-szovegelemzes-ket-ut
+E: Why is repeatability important in the monthly analysis of media coverage?
++ Because only then can the months be compared: the same method gives the same result on the same data.
+- Because regulation requires it.
+- Because fewer articles are then needed.
+- Because downloading is then faster.
+= A change in a prompted model may distort the time series.
+
+@ sec-szovegelemzes-alapelvek
+E: According to Lazer and colleagues, what was one of the main reasons for the failure of Google Flu Trends?
++ the assumption that a large amount of data makes up for careful measurement and validation
+- too little search data
+- inaccuracy of the official data
+- the model being too simple
+= Besides “big data hubris”, changes to the algorithms also shifted the meaning of search terms.
+I+: Validation has to be repeated from time to time, because both the meaning of texts and the tools change.
+= Google Flu Trends worked well for years, then, because of the changes, overestimated the number of doctor visits for flu twofold.
+
+@ sec-szovegelemzes-keretezes
+E: According to Entman, which are the four functions of a frame?
++ problem definition, causal interpretation, moral evaluation, recommended solution
+- attention, interaction, participation, community
+- denotation, style, connotation, ideology
+- goal, question, metric, data
+= Framing is the selection and highlighting of certain aspects of reality to support a particular interpretation.
+E: What did Ziems and colleagues find about the classification performance of language models?
++ Without examples they do not outperform the best fine-tuned models, but they agree with human coders at an acceptable level.
+- They outperform human coders on every task.
+- They are unusable on social science texts.
+- They work only on English text.
+= In explanatory, interpretive tasks, however, they often produce better text than crowd workers.
+
+@ sec-szovegelemzes-mediafigyeles
+I+: Media Cloud is an open-source platform built on open data for analysing the media environment.
+= Documenting the collection methodology and keeping the data open make it possible for others to repeat the analysis.

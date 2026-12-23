@@ -1,0 +1,15 @@
+{
+ "return x.toFixed(d).replace('.', ','); }": "return x.toFixed(d); }",
+ "return m.toFixed(sig - 1).replace('.', ',') + '·10' + String(e).split('').map(c => SUP[c]).join('');": "return m.toFixed(sig - 1) + '·10' + String(e).split('').map(c => SUP[c]).join('');",
+ "const t = String(s).trim().replace(/\\s/g, '').replace(',', '.'); return t === '' ? NaN : Number(t); }": "const t = String(s).trim().replace(/\\s/g, '').replace(/,/g, ''); return t === '' ? NaN : Number(t); }",
+ "function ment(kulcs, obj) { try { localStorage.setItem('pe-mik-' + kulcs, JSON.stringify(obj)); } catch (e) {} }": "function ment(kulcs, obj) { try { localStorage.setItem('pe-mik-en-' + kulcs, JSON.stringify(obj)); } catch (e) {} }",
+ "function betolt(kulcs) { try { const s = localStorage.getItem('pe-mik-' + kulcs); return s ? JSON.parse(s) : null; } catch (e) { return null; } }": "function betolt(kulcs) { try { const s = localStorage.getItem('pe-mik-en-' + kulcs); return s ? JSON.parse(s) : null; } catch (e) { return null; } }",
+ "Nincs megjeleníthető adat": "No data to display",
+ "sor törlése": "delete row",
+ "új sor": "new row",
+ "példa": "example",
+ "letöltés": "download",
+ "ürítés": "clear",
+ ";'), ...sorok.map(s => cfg.oszlopok.map(o => q(s[o.n])).join(';": ",'), ...sorok.map(s => cfg.oszlopok.map(o => q(s[o.n])).join(',",
+ "match(/[a-záéíóöőúüű0-9]+(?:-[a-záéíóöőúüű0": "replace(/’/g, \"'\").match(/[a-z\\u00df-\\u024f0-9]+(?:['-][a-z\\u00df-\\u024f0"
+}

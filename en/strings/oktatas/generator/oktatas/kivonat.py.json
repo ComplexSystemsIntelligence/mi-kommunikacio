@@ -1,0 +1,9 @@
+{
+ "\"\"\"Fejezetkivonat a kérdésbankok összeállításához (szerzői segédeszköz).\"\"\"": "\"\"\"Chapter digest for compiling the question banks (authoring aid).\n\nUsage:  python oktatas/generator/build.py digest 5 [-s max_chars_per_section]\n\"\"\"",
+ "out.append(\"CÉL: \" + blokk_szoveg(b.adat[\"blokkok\"], k).replace(\"\\n\\n\", \" | \"))": "out.append(\"GOAL: \" + blokk_szoveg(b.adat[\"blokkok\"], k).replace(\"\\n\\n\", \" | \"))",
+ "out.append(f\"  KÉPLET {a.get('szam','')}: {a['tex'][:160]}\")": "out.append(f\"  FORMULA {a.get('szam','')}: {a['tex'][:160]}\")",
+ "out.append(f\"  ÁBRA {a['szam']}: \" + plain(a[\"felirat\"], R, C)[:200])": "out.append(f\"  FIGURE {a['szam']}: \" + plain(a[\"felirat\"], R, C)[:200])",
+ "out.append(f\"  TÁBL {a['szam']}: \" + plain(a[\"felirat\"], R, C)[:120] + \" || \" +": "out.append(f\"  TABLE {a['szam']}: \" + plain(a[\"felirat\"], R, C)[:120] + \" || \" +",
+ "# szakaszonkénti csonkolás: minden szakasz legfeljebb szakasz_max karakter": "# truncation per section: each section at most szakasz_max characters",
+ "for kk in (\"osszefoglalo\", \"onell\", \"megoldas\", \"ellenorzo\"):": "for kk in (\"osszefoglalo\", \"onell\", \"solution\", \"ellenorzo\"):"
+}

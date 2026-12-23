@@ -1,0 +1,7 @@
+{
+ "tanítás: zaj hozzáadása lépésenként": "training: adding noise step by step",
+ "generálás: zaj eltávolítása lépésenként, a prompt irányításával": "generation: removing noise step by step, guided by the prompt",
+ "\\node[font=\\footnotesize, align=center] at (1.1,-1.15) {kép};": "\\node[font=\\footnotesize, align=center] at (1.1,-1.15) {image};",
+ "tiszta zaj": "pure noise",
+ "„lapos illusztráció,\\\\kék kör, zöld háromszög, narancs sáv": "“flat illustration,\\\\blue circle, green triangle,\\\\turquoise band"
+}

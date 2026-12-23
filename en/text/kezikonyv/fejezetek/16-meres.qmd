@@ -1,0 +1,223 @@
+# Measurement, analysis and optimisation {#sec-meres}
+
+![](../abrak/gen/terkep-16.svg){width=100%}
+
+::: {.tortenet title="The idea that waited months for its turn"}
+In 2012 an engineer working on Microsoft's Bing search engine came up with a small idea: make the headlines of the advertisements on the results page longer by merging them with the text of the first line below the title. The change would have taken only a few days' work, but the team's managers did not find it promising, and for months the proposal waited among several hundred other ideas. In the end the engineer, seeing how little work it needed, simply launched a controlled online experiment: a randomly selected share of users saw the old display, another share the new one.
+
+Within a few hours an alert arrived: revenue had grown so much that the system suspected an error. It was not an error. The change increased the search engine's advertising revenue by 12 per cent, which at the time meant more than a hundred million dollars a year in the United States alone, without any substantial deterioration in the metrics of user experience. The experiment was repeated several times over a longer period, and the result held up. The idea became the most profitable in the history of the search engine [@kohavi2017hbr; @kohavi2020].
+
+The two lessons of the story are the foundation of measurement in communication. One: experts' intuition about what will work is often wrong, and a carefully designed experiment is cheaper than the mistake. The other is less conspicuous: at Bing, revenue alone was not a good enough yardstick, because multiplying the advertisements would increase it in the short term and destroy the service in the long term. The decision was therefore tied to a composite yardstick that measures revenue together with user experience. Good measurement, then, asks not only what has grown but also at what price.
+:::
+
+The effectiveness of communication has long been hard to measure, and even harder to prove. It is easy to count press items, clicks and likes, but these rarely show whether the communication has achieved its goal: whether the audience's knowledge, opinion or behaviour has changed, and whether the organisation has benefited. The measurement pillar stands at the end of the book on purpose. Only those who understand the underlying processes (information needs, the audience, creation, engagement) can set up and interpret meaningful metrics. This chapter presents the international frameworks of measurement in communication, the structure of a KPI system, the A/B test, simple forecasting and the dashboard. It also shows how to have reports and analyses prepared with prompts in such a way that the numbers remain reliable.
+
+::: {.cel}
+By the end of this chapter you will be able to
+
+- describe the international principles of communication measurement (Barcelona Principles 3.0);
+- build a KPI system at the levels of input, output, outcome and impact;
+- design, evaluate and correctly interpret a simple A/B test;
+- recognise the possibilities and limits of simple forecasts;
+- use prompts to have a report and a dashboard prepared so that the calculation is done in code and the result can be checked.
+:::
+
+We start with the principles of measurement, because most measurement errors come from measuring the wrong thing. Then you build the KPI system and learn about the A/B test. After that comes the tension between the long and the short term: why it is not enough to measure what shows up quickly. Finally we reach forecasting, the report and the dashboard, and the ways in which a language model can help with these while the numbers stay reliable.
+
+## The principles of measurement {#sec-meres-alapelvek}
+
+The **Barcelona Principles**, maintained by AMEC (the *International Association for the Measurement and Evaluation of Communication*), the international professional body for communication measurement, are the most widely accepted principles in the field. The 2020 version, 3.0, sets out seven principles [@amec2020barcelona]. According to these:
+
+1. the starting point of measurement is setting goals;
+2. measurement must examine outcomes and impact, not only outputs;
+3. stakeholders, society and the organisation must also be included in the measurement of outcomes and impact;
+4. measurement must include both qualitative and quantitative elements;
+5. advertising value equivalent (AVE) is not the value of communication;
+6. measurement must cover every relevant channel;
+7. measurement must be honest, transparent and reliable.
+
+The fifth principle deserves special attention. **Advertising value equivalent** (AVE) calculates what a piece of press coverage would have cost if we had paid the advertising rate for it. The metric was widespread for a long time, but today the profession rejects it unanimously, because it says nothing about whether the coverage achieved the communication goal. In a handbook on evaluating public communication, Macnamara shows in detail why such simplistic metrics are misleading and which models take their place [@macnamara2018].
+
+### Goodhart's law: when a measure becomes a target {#sec-meres-goodhart}
+
+The oldest trap of measurement is known under two names. In 1979 the social scientist Donald Campbell wrote that the more social decisions are based on a quantitative indicator, the more that indicator is exposed to distorting pressure, and the more it distorts the very processes it is supposed to monitor [@campbell1979]. A similar observation by the economist Charles Goodhart was put into the form usually quoted today by the anthropologist Marilyn Strathern: **when a measure becomes a target, it ceases to be a good measure** [@strathern1997].
+
+In communication this can be observed every day (Figure [-@fig-goodhart]). If the team's performance is measured by the number of press items, many more but less important press releases are produced. If the goal is the number of likes, content drifts towards clickbait. If the success of the chatbot is measured by its containment rate, the system is tuned to make it harder to reach a human (Chapter [-@sec-chatbotok]). Language models amplify this danger, because it has never been so cheap to “pump up” a metric (more content, more posts, more versions). There are three means of defence: several metrics at once that counterbalance each other (as Bing did with revenue and user experience); a preference for outcome-level and impact-level metrics; and regular review of the metrics, before the team “learns” them.
+
+![Goodhart's law in communication. When a metric that signals an outcome becomes a performance target, the team (and the machine) starts to optimise the metric and not the goal; the metric grows while the real goal comes no closer. The antidote is a system of metrics that counterbalance each other.](../abrak/gen/goodhart.svg){#fig-goodhart width=100%}
+
+## The KPI system {#sec-meres-kpi}
+
+::: {.fogalom title="KPI"}
+A **key performance indicator** (KPI) is a metric that signals progress towards a set goal. A good KPI is linked to a specific goal, can be measured, can be compared with a baseline, and when it changes, it triggers a decision or an action.
+:::
+
+Communication KPIs are best arranged by the levels of the chain of effects (Figure [-@fig-kpi-szintek]). Moving upwards, the levels come closer and closer to the real goal, but they are harder and harder to measure, and it becomes more and more difficult to attribute their change to communication.
+
+![The levels of communication measurement. From input and output through outcome to impact; the upper levels are closer to the organisation's goals but harder to measure and harder to attribute to communication.](../abrak/gen/kpi-szintek.svg){#fig-kpi-szintek width=92%}
+
+| Level | What does it measure? | Example from communication | Typical data source |
+|:--|:--|:--|:--|
+| Input | What did we put in? | Number of content items produced, time spent, cost | Internal records |
+| Output | What did we create, and who did it reach? | Press items, reach, views | Media monitoring, platform analytics |
+| Outtake | What did the audience take in? | Clicks, reading time, recall, understanding | Web analytics, quick questionnaire |
+| Outcome | What changed in the audience? | Knowledge, attitude, intention, behaviour (application, purchase, participation) | Questionnaire, conversion data, registration |
+| Impact | What changed in the organisation or in society? | Enrolled students, reputation, revenue, change in the community | Organisational data, long-term survey |
+
+: The levels of communication KPIs, with examples {#tbl-kpi-szintek}
+
+::: {.hiba title="Vanity metrics"}
+On their own, the number of followers, the number of press items and the number of likes are rarely good KPIs. They are “vanity metrics”: easy to measure and good-looking in a report, but they do not show whether the communication has achieved its goal. The number of followers can grow without bringing a single additional applicant. Output-level metrics are useful if we tie them to a goal at a higher level (“the reach of content for applicants in the 17–19 age group”) and measure at least one outcome metric alongside them.
+:::
+
+::: {.eset eset="A" title="A – The metrics of the recruitment campaign"}
+The KPI system of the university's recruitment campaign contains metrics at every level. Input: the number of videos presenting the degree programmes and the cost of the campaign. Output: the reach of the videos in the 17–19 age group, by channel. Outtake: visits to the programme pages and average reading time. Outcome: the number of open day registrations, and the intention to apply as given in the short questionnaire after the open day. Impact: the number of applicants and enrolled students, and the question in the enrolment self-report that asks where they heard about the university. In its fortnightly report the newsroom compares the metrics with the baseline and the target, and treats paid and organic reach separately.
+:::
+
+## A/B test {#sec-meres-ab}
+
+The **A/B test** (controlled online experiment) is one of the strongest measurement tools in communication, because it makes causal conclusions possible. We divide the audience at random into two (or more) groups. One sees version A (for example, one subject line of a newsletter), the other version B, and we compare which version performs better on a predefined metric (for example the open rate). Since the groups were formed at random, the difference can be attributed to the versions. The handbook by Kohavi, Tang and Xu is the fundamental work on designing and interpreting controlled online experiments [@kohavi2020].
+
+The steps of a good A/B test (Figure [-@fig-ab-folyamat]):
+
+![The process of an A/B test. The hypothesis, the main metric and the sample size are fixed before the test; there is no peeking while it is running; the evaluation shows both the size of the difference and its uncertainty, and the decision also depends on practical significance.](../abrak/gen/ab-folyamat.svg){#fig-ab-folyamat width=100%}
+
+1. **Hypothesis and metric:** what do we expect, and on which single main metric do we measure it? (For example: “A subject line in the form of a question increases the open rate.”)
+2. **Sample size:** is the audience large enough for a realistic difference to be detected? Detecting small differences requires a large sample.
+3. **Random assignment and simultaneity:** the two versions should run at the same time, for randomly assigned groups.
+4. **Duration fixed in advance:** do not stop the test early, as soon as it looks “significant”. Continuous peeking leads to false results.
+5. **Evaluation:** the size of the difference and its uncertainty (confidence interval, significance test).
+6. **Interpretation and decision:** is the difference also significant in practice? What have we learnt from it?
+
+::: {.pelda title="Evaluating a subject line test"}
+Sourdough House tests two subject lines for its newsletter on 2,000 randomly selected subscribers each. Version A (“This week's news from Sourdough House”) was opened by 440 of 2,000 recipients (22.0%), version B (“Why was the sourdough lazy today?”) by 520 of 2,000 (26.0%). The difference is 4 percentage points. Comparing two proportions (with a two-sample test of proportions), the 95% confidence interval of the difference is roughly between 1.4 and 6.6 percentage points, and the p-value is below 0.01. The difference is therefore significant not only statistically but also in practice. The lesson is also in line with the brand voice: the master baker's personal voice, which arouses curiosity, works better than the generic wording (Chapter [-@sec-egyediseg]). The calculation can be followed step by step in the [notebook of the data science workshop](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/04-ab-teszt-elorejelzes.html).
+:::
+
+::: {.hiba title="More tests, more false findings"}
+If we test many versions or many metrics at once, chance makes it very likely that some “significant” result will be among them, even if there is no real difference. Out of twenty independent tests, on average one will be “significant” at the 5% level purely by chance. This is why the main metric has to be fixed in advance, and why results picked out of many comparisons must be treated with caution.
+:::
+
+::: {.jogyakorlat title="The letter that one sentence made more effective"}
+The A/B test is not only a tool of digital platforms. The UK's tax authority and the government's behavioural science group (the Behavioural Insights Team) carried out two large field experiments involving more than two hundred thousand taxpayers to see how reminder letters to people late in paying their tax could be made more effective [@hallsworth2017]. The letters differed in only one or two sentences: one version, for example, stated that nine out of ten people in the UK pay their tax on time, while another referred to the public services financed from the tax paid. The messages that invoked the social norm and those that mentioned public services substantially increased the payment rate; the descriptive norm (“most people do this”) was more effective than the injunctive norm (“this is what you should do”). The intervention sped up the collection of tax revenue at practically no cost.
+
+**What can the communication team of a university or public institution take from this?**
+
+- Routine letters (reminders, deadlines, enrolment tasks) are the best field for A/B testing: there are many recipients, and the behaviour (payment, application) can be measured directly.
+- Even a single sentence can matter; the versions should be based on the behavioural science literature and not on whim.
+- What is measured should be the behaviour (paid, applied), not opens or clicks.
+- In a public institution it is worth making both the test and its result public: this strengthens trust.
+:::
+
+## The long and the short term {#sec-meres-hosszu-rovid}
+
+One of the hardest problems in measuring communication is that what you can measure quickly is mostly a short-term effect: clicks, coupon redemptions, registrations. The memorability of the brand, trust and community, by contrast, change slowly and can easily remain invisible in a quarterly report. If you watch only the fast metrics, AI-supported optimisation will push the work more and more towards short-term activation, because that is where results can be shown at once.
+
+By analysing several hundred campaigns in a British advertising effectiveness database, Les Binet and Peter Field showed that the two effects work differently [@binet2013long]. Short-term activation brings a peak that is quick but soon gone. Long-term brand building raises the base level slowly but lastingly. In later analyses they found that in most categories a balance of the two gives the best result, with the larger part of the budget typically going to brand building. This ratio, however, varies by category and market situation [@binet2017media].
+
+Byron Sharp's data adds a second consideration. Brands grow mainly not by winning over their loyal regulars even further but by reaching the many occasional buyers who rarely purchase in the category [@sharp2010brands]. According to Sharp, this requires that the brand comes to the buyer's mind easily and is easy to find. This is in real tension with the advice of Godin, who recommends serving the smallest viable audience in depth (Figure [-@fig-eleres]). For measurement this means that the KPI system needs metrics from both directions: the breadth of reach and the depth of the relationship.
+
+![Depth or reach? Godin recommends serving a narrow, well-known audience in depth; according to Sharp's data, brands grow by reaching the many occasional buyers. Measurement has to see both directions.](../abrak/gen/eleres-vagy-melyseg.svg){#fig-eleres width=100%}
+
+::: {.hiba title="The optimisation trap"}
+AI-based advertising and content optimisation systems optimise for the metric you give them. If this is clicks or conversions, the system will become more and more skilful at activating those who would have bought anyway, and will reach fewer and fewer new people. The short-term metric improves while the brand slowly wears away. This is one of the most common present-day forms of Goodhart's law.
+:::
+
+## Forecasting {#sec-meres-elorejelzes}
+
+In communication, predictive analysis (Chapter [-@sec-informacioigeny], the four levels of analysis) mainly answers planning questions: how many visitors, tickets or applicants to expect, and when to step in. The simplest forecasts build on the pattern of earlier years: if we know how ticket sales developed in the six weeks before the festival in previous years, the final figure can be estimated from this year's sales. More complex models also take several factors into account (weather, performers, campaigns).
+
+A forecast always has uncertainties, and these must be shown: a range instead of a single number, for example “between 9,500 and 12,000 with 90% probability”. Language models are not reliable forecasters in themselves. They can, however, help to build the forecasting model, write the code and interpret the result, provided the calculation is done in code, on real data.
+
+::: {.eset eset="B" title="B – Courtyard of Lights: will ticket sales be enough?"}
+The festival crew prepares a simple forecast from the ticket sales curves of the previous three years. The language model writes the code for it, which runs in the Colab notebook. Six weeks before the festival, sales stand at 80% of last year's level. According to the forecast, the final number of tickets will probably be 85–95% of capacity. The crew therefore launches a targeted round of campaigning for local families, designed on the basis of the persona test (Chapter [-@sec-perszonak]). Two weeks later the forecast is updated, and the crew follows the effect of the campaign in the development of sales.
+:::
+
+## Reports and dashboards from prompts {#sec-meres-riport}
+
+The communication report and the dashboard turn the results of measurement into a basis for decisions. A good report is short, follows the goals, compares the metrics with the baseline and the target, and gives interpretation and suggestions as well as numbers. A dashboard does the same in an interactive, visual form, with tools that can be used without programming (for example Datawrapper, Flourish or Looker Studio).
+
+Language models can speed up the preparation of reports and dashboards considerably: they read in the platform exports, calculate the metrics, produce charts and an interactive dashboard, and write the interpretive text. But this requires strict rules:
+
+1. **The calculation must be done in code.** The model should not calculate “in its head” but write and run code (most of today's AI assistants are capable of this), so that the calculation can be checked and repeated.
+2. **Missing data: flag it, do not estimate.** If an export is missing or a metric cannot be calculated, the report should say so (“n/a”) and not invent a number.
+3. **Checking the period and the columns.** Before the analysis, the model should check whether the data read in refers to the right period and contains the expected columns.
+4. **No personal data in the report.** The names of commenters and other identifying data must not appear.
+5. **A human checks the interpretation.** The interpretation written by the model is a hypothesis. Its answers to “why” questions have to be checked (Chapter [-@sec-informacioigeny]).
+
+::: {.prompt title="Sample prompt: a fortnightly report from platform exports"}
+From the attached platform exports ({{list}}), prepare a fortnightly communication report according to the attached list of metrics and report template.
+
+1. First check the period and the columns of the exports; if anything is missing or does not match, flag it and do not estimate.
+2. Calculate every metric in code (median, ratios; paid and organic reach separately).
+3. Compare the metrics with the attached baselines and targets.
+4. Produce two charts: the development of the main metrics over time and by channel.
+5. Write an interpretation of no more than five points and three suggestions for the weekly meeting; in the interpretation, mark what is fact and what is assumption.
+6. The report must not contain personal data (for example the names of commenters). Whatever cannot be calculated: “n/a”.
+:::
+
+::: {.dilemma title="Dilemma: a promotional post or a brand story? (C – Sourdough House)"}
+Sourdough House's quarterly marketing budget allows for one option. One plan is a series of promotional posts with a coupon code for the webshop: the result will be measurable in sales within two weeks. The other is a series of short videos about the story of the sourdough and the master baker's work at dawn. Its effect is slow and hard to measure, but the regulars have been asking for something like this for years.
+
+The coupon series brings quick success and looks good in the quarterly report. The video series may build the memorability of the brand and a sense of belonging, but it is possible that none of it will show in the next report.
+
+How would you divide the budget? What metric would you choose for the video series that is not simply the number of views? How would you present the decision so that the slow effect is taken seriously too?
+:::
+
+::: {.osszefoglalo}
+**The method of communication measurement in one sentence:** start from the goal, measure at every level (from output to impact), use an A/B test for causal questions, show the uncertainty of forecasts, and in reports entrust the calculation to code and the interpretation to a human.
+
+1. **Goals and principles:** Barcelona Principles 3.0; no AVE.
+2. **KPI system:** input, output, outtake, outcome, impact; baseline and target.
+3. **A/B test:** hypothesis, one main metric, sample size, random assignment, fixed duration, evaluation.
+4. **Forecasting:** earlier patterns, a range instead of a single number, regular updating.
+5. **Report and dashboard:** metrics calculated in code, flagging of gaps, data protection, checked interpretation.
+:::
+
+::: {.vita}
+1. If the effect of communication is hard to measure, might an overemphasis on measurable metrics not steer communication towards short-term, easily quantified goals?
+2. Is it ethical to run an A/B test on the audience without its knowledge? Where is the line?
+3. How far can the interpretation of a report written by a language model be trusted? Who is responsible if it is misleading?
+4. How much is reputation worth to an organisation? Can it be measured at all?
+5. Which communication metric is most exposed to Goodhart's law at a university? What counterbalancing metric would you pair with it?
+:::
+
+::: {.kutatas}
+1. What measurement practices do the communication teams of Hungarian higher education institutions follow, and to what extent do these comply with the Barcelona Principles? *(Questionnaire and document analysis.)*
+2. What is the relationship between social media output metrics and recruitment outcomes at a university? *(Time series analysis, with due regard to data protection.)*
+3. How accurate and reliable are communication reports prepared by language models from prompts compared with human analysis? *(Comparative study with built-in data errors.)*
+4. How do subject lines in different tones affect the opening of Hungarian institutional newsletters? *(A series of A/B experiments.)*
+:::
+
+::: {.onell}
+1. Why is advertising value equivalent (AVE) not a good metric?
+2. List the levels of communication measurement.
+3. Why does an A/B test allow a causal conclusion?
+4. Why should an A/B test not be stopped early, as soon as it looks “significant”?
+5. What does Goodhart's law state, and what is the most important defence against it?
+6. What did the letter experiment of the UK tax authority show?
+
+::: {.megoldas}
+1. Because it shows only what the coverage would have cost as advertising and says nothing about whether the communication has achieved its goal.
+2. Input, output, outtake, outcome, impact.
+3. Because we divide the audience into groups at random, so there is no other systematic difference between the groups, and the difference in the results can be attributed to the versions.
+4. Because continuous peeking and early stopping increase the probability of false positive results.
+5. When a measure becomes a target, it ceases to be a good measure. Defence: metrics that counterbalance each other, a preference for outcome-level and impact-level metrics, and regular review of the metrics.
+6. That one or two sentences invoking the social norm (nine out of ten people pay on time) and public services substantially increased the payment rate, and that the descriptive norm was more effective than the injunctive norm.
+:::
+:::
+
+::: {.forras}
+- The Barcelona Principles 3.0 [@amec2020barcelona]: the international professional principles of communication measurement.
+- Macnamara [-@macnamara2018]: a comprehensive handbook on evaluating public communication.
+- Kohavi, Tang and Xu [-@kohavi2020]: the fundamental work on controlled online experiments; Kohavi and Thomke [-@kohavi2017hbr]: an accessible summary for managers.
+- Campbell [-@campbell1979] and Strathern [-@strathern1997] on the distorting effect of indicators.
+- Hallsworth and colleagues [-@hallsworth2017] on improving public service letters through experiments.
+:::
+
+::: {.labor}
+In [Exercise 16 of the Practical guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/laborok/16-kpi-ab-teszt.html) you use the KPI pyramid and the A/B test evaluator app to design a measurement system for a campaign. The data science workshop has you prepare a [report and a dashboard](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/muhely/03-riport-dashboard.html) from prompts and shows you how to check the numbers. The `kampanyriport` and `ketheti-riport` skills help.
+:::
+
+::: {.orai}
+The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: [slide deck (PPTX)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pptx) · [slide deck (PDF)](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/diasorok/16-meres.pdf) · [self-check quiz](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/tesztek/16.html) (20–30 questions at each start). All teaching materials: [complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/](https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/).
+:::
