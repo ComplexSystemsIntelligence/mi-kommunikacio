@@ -10,6 +10,8 @@ A verseny két váratlan tanulsággal zárult. Az első: a győztes megoldást a
 A személyre szabás minden fontos kérdése benne van ebben a történetben: mit érdemes egyáltalán pontosabban megjósolni, ki dönti el, mi a jó ajánlás, és mit árul el rólunk az, amit kedvelünk.
 :::
 
+![Árus és vásárlók egy São Pauló-i utcai piacon. A jó árus ismeri a törzsvevőit: a személyre szabás régebbi, mint az algoritmus, és a bizalmon múlik. Fotó: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Produce_stall_at_the_Sa%C3%BAde_street_market,_S%C3%A3o_Paulo.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/11-piac.jpg){#fig-foto-11-piac width=100%}
+
 A tömegkommunikáció egy üzenetet küldött sokaknak. A digitális kommunikáció ígérete az volt, hogy mindenkinek a neki szóló üzenetet küldheti, a neki megfelelő időben és csatornán. Az ajánlórendszerek ma eldöntik, milyen bejegyzést, videót, hírt vagy terméket látunk. A nagy nyelvi modellek pedig lehetővé teszik, hogy az üzenet szövege is személyre szabott legyen, akár egyetlen emberre írva. Számodra ez erős eszköz: relevánsabb üzenet, kevesebb pazarlás, jobb eredmény. Ugyanakkor itt húzódnak a kommunikációs etika legkényesebb határai is: hol ér véget a releváns tájékoztatás, és hol kezdődik a manipuláció? Ez a fejezet az ajánlórendszerek működését, a szűrőbuborék vitáját és a gépi meggyőzésről szóló legújabb kísérleti eredményeket mutatja be.
 
 ::: {.cel}

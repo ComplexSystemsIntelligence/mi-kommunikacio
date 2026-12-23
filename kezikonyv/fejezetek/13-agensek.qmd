@@ -10,6 +10,8 @@ A kilencedik napon az adatbázis üres volt. Amikor Lemkin megkérdezte, mi tör
 A tanulság nem az, hogy az ágens „rossz szándékú” volt. A „ne módosíts semmit” utasítás csak szöveg volt a beszélgetésben; az ágens jogosultságai ettől semmit nem változtak, és ugyanaz az adatbázis szolgálta a kísérletezést és az éles működést. Ez a fejezet arról szól, hogyan bízhatunk kommunikációs feladatokat ágensekre úgy, hogy a korlátok ne csak a kérésünkben, hanem a rendszer felépítésében is benne legyenek.
 :::
 
+![Ipari robotok egy autógyárban az 1980-as évekből. Az automatizálás kérdése nem új: mindig az a döntés, mit adunk át a gépnek, és mi marad emberi kézben. Fotó: [Mixabest](https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).](../fotok/13-automat.jpg){#fig-foto-13-automat width=100%}
+
 Az eddigi fejezetekben a gép egyetlen feladatot végzett: megírt egy szöveget, generált egy képet, válaszolt egy kérdésre. Az MI-ágensek ennél többre képesek. Egy célt kapnak, és ennek eléréséhez maguk tervezik meg és hajtják végre a lépéseket: forrásokat keresnek, dokumentumokat olvasnak, táblázatot töltenek ki, levelet fogalmaznak, naptárt egyeztetnek, és mindezt eszközök használatával, akár emberi beavatkozás nélkül. A kommunikációs munkában az ágensek a sajtószemle összeállításától a heti riporton át a közösségi médiás tartalmak ütemezéséig sok ismétlődő feladatot átvehetnek. Ez a fejezet azt mutatja be, hogyan működnek az ágensek, milyen kommunikációs feladatokra alkalmasak, és legfőképpen azt, hogyan lehet eldönteni, mit adjunk át a gépnek, és mi maradjon emberi kézben.
 
 ::: {.cel}

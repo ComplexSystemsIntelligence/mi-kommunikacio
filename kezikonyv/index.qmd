@@ -4,6 +4,8 @@ Gondolj bele, hogyan jut el ma egy hír hozzád. Egy egyetem sajtóközleményé
 
 A mesterséges intelligencia a kommunikációban egyszerre eszköz, közvetítő és szereplő. **Eszköz**, amikor szöveget, képet, hangot vagy elemzést készít helyetted vagy veled. **Közvetítő**, amikor az üzeneteid keresők, ajánlórendszerek és asszisztensek szűrőjén át érnek el a közönségedhez. **Szereplő**, amikor chatbotként vagy ágensként maga lép kapcsolatba az emberekkel. Mindhárom szerepet értened kell. Nem programozóként, hanem olyan szakemberként, aki tudja, mit kérdezzen, mit kérjen, mit ellenőrizzen, és hol húzódnak a határok.
 
+![Hallgatók egy egyetemi kampuszon két óra között. A hírek, amelyeket olvasnak, ma már sokszor gépek közvetítésével jutnak el hozzájuk. Fotó: [Dennis Ludlow - Sharkshock](https://commons.wikimedia.org/wiki/File:Students_walking_through_UNC_campus.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](fotok/01-kozosseg.jpg){#fig-foto-01-kozosseg width=100%}
+
 ## Kinek szól a könyv?
 
 Ha kommunikáció- és médiatudományt tanulsz mesterszakon, ez a könyv neked készült, „Az adattudomány és a mesterséges intelligencia mint kommunikációs technika” című tantárgyhoz. Ugyanígy forgathatod, ha már gyakorló kommunikátor, PR-szakember, marketinges, újságíró, szerkesztő vagy intézményi kommunikációs vezető vagy, és az MI-t nemcsak használni, hanem érteni és irányítani is szeretnéd.
@@ -65,6 +67,8 @@ Kétnapos nyári zenei és művészeti fesztivál egy dunántúli kisvárosban, 
 ::: {.eset eset="C" title="C – Kovászház: kitalált családi pékség és márka"}
 Három üzletből és egy webáruházból álló családi pékség, kevés emberrel és szűkös marketingkerettel. Ezen az eseten látod a márkahang megőrzését, a generatív keresőkben való megjelenést, a szövegírást, a vásárlói kommentek kezelését, a kampánymérést és az A/B-tesztet.
 :::
+
+![Kovászos kenyér. A Kovászház kitalált pékség, de a kérdései valódiak: hogyan maradhat meg egy kis műhely saját hangja, ha a gép is beszél helyette? Fotó: [Tomascastelazo](https://commons.wikimedia.org/wiki/File:Home_made_sour_dough_bread.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](fotok/c-kenyer.jpg){#fig-foto-c-kenyer width=100%}
 
 ## Válogatott útvonalak
 

@@ -10,6 +10,8 @@ James Bessen közgazdász megfejtette a rejtélyt [@bessen2015]. Az automaták m
 A történet nem azt bizonyítja, hogy a technológia sosem szüntet meg munkahelyeket. A digitális bankolás terjedésével a fiókok és a pénztárosok száma később már csökkenni kezdett. Azt viszont megmutatja, hogy a gép nem *állásokat*, hanem *feladatokat* vesz át, és hogy a megmaradó emberi munka tartalma átalakul. A kommunikációs szakma előtt ma ugyanez a kérdés áll: mely feladatainkat veszi át a gép, és mivé válik az, ami a miénk marad?
 :::
 
+![Ügyfélpult egy hivatalban (archív felvétel). A pult mögötti munka nem tűnt el a gépekkel, hanem átalakult: kevesebb lett benne a rutin, több a beszélgetés. Fotó: [State Government Photographer](https://commons.wikimedia.org/wiki/File:Reconstruction_training_school_-_Education_Dept._-_enquiry_counter(GN03978).jpg), Wikimedia Commons, [közkincs (CC0)](http://creativecommons.org/publicdomain/zero/1.0/deed.en).](../fotok/17-bank.jpg){#fig-foto-17-bank width=100%}
+
 A könyv hét része a kommunikációs munka ívét követte: a változás megértésétől és a kérdések megfogalmazásától az alkotáson és a bevonáson át a felelős döntésig és a mérésig. Ez a záró fejezet a részleteket egységes képpé rendezi, és a következő évek felé tekint. Nem jóslatot ad, mert a terület változása ehhez túl gyors, és a jóslatok a technológia történetében ritkán váltak be. Inkább azokat az irányokat, feszültségeket és kompetenciákat foglalja össze, amelyekre a következő években szükséged lesz, bárhogyan alakul is a technológia.
 
 ::: {.cel}
@@ -73,6 +75,8 @@ Ezek a szerepek a tantárgy és a könyv célkitűzésével összhangban egy met
 ::: {.eset eset="A" title="A – Az egyetemi szerkesztőség öt év múlva"}
 Képzeljük el az egyetemi szerkesztőséget öt év múlva. A rutinfeladatok egy részét (metaadatok, csatornaváltozatok, médiafigyelés, riportok adatgyűjtése) ágensek végzik, emberi jóváhagyással. A munkatársak ideje felszabadult. Többet vannak a kampuszon, több történetet gyűjtenek, több hallgatói és oktatói arcot mutatnak meg, és többet beszélgetnek a közönséggel. A szerkesztőség legértékesebb eszköze nem a legújabb modell, hanem a jól karbantartott közös tudásbázis: a márkahang, a perszónák, a bizonyíték-tár, a skillek. És természetesen az a szakmai ítélőképesség, amely eldönti, mi kerülhet a nyilvánosság elé. Ez a jövőkép nem jóslat, hanem lehetőség, amelyet a szerkesztőség a mai döntéseivel alakít.
 :::
+
+![Ködös út hajnalban. A jövő nem látszik tisztán, de az irányt választhatod. Fotó: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Umland,_Sonnenaufgang_--_2012_--_8069.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/17-ut.jpg){#fig-foto-17-ut width=100%}
 
 ## Jövőképek helyett forgatókönyvek {#sec-jovo-forgatokonyvek}
 

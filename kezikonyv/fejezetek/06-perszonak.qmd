@@ -10,6 +10,8 @@ Ami ezután következett, a marketingtörténet egyik leghíresebb esete lett. N
 A tanulság negyven év után különös aktualitást kap. A kóstolás jól mérte, amit mérni akartak (az ízpreferenciát), de a közönség valódi viszonyát a termékhez nem. A szintetikus perszónák hasonló csapdát rejtenek: gyorsan, olcsón, nagy mennyiségben adnak választ arra, amit kérdezünk tőlük, és könnyű elfelejteni, hogy a válaszaik nem emberek tapasztalatából, hanem szövegek statisztikájából születnek.
 :::
 
+![Délutáni forgatag egy sétálóutcán. Minden arc mögött más világkép áll, a perszóna ebből a sokféleségből csak egy szeletet ragad meg. Fotó: [John Robert McPherson](https://commons.wikimedia.org/wiki/File:Queen_Street_Mall_crowd_Queen_Street_Mall_Brisbane_P1300780.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/06-tomeg.jpg){#fig-foto-06-tomeg width=100%}
+
 A kommunikáció egyik legrégebbi szabálya: tudd, kihez beszélsz. A perszóna, vagyis egy célcsoportot megszemélyesítő, kitalált, de adatokra épülő alak évtizedek óta a kommunikációs és termékfejlesztési munka bevett eszköze. Az MI két irányból alakítja át. Egyrészt sokkal több adatból, gyorsabban lehet perszónát építeni. Másrészt a nagy nyelvi modellek lehetővé teszik, hogy a perszóna „megszólaljon”: kérdezni lehet tőle, véleményezhet egy üzenetet, szimulálhatja egy célcsoport reakcióit. Ez izgalmas lehetőség, de komoly módszertani és etikai kérdéseket is felvet. Ez a fejezet a perszónák klasszikus és adatvezérelt módszereit, a szintetikus perszónák tudományos vitáját, a validálás módszerét és a felelős használat szabályait mutatja be.
 
 ::: {.cel}

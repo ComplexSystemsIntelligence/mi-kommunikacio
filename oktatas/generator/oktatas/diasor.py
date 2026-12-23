@@ -40,6 +40,46 @@ DOBOZNEV = {"fogalom": "Fogalom", "pelda": "Példa", "eset": "Eset", "hiba": "Gy
 
 # ------------------------------------------------------------------ segéd
 
+def foto_dia(bemutato, ut, cimszoveg, kredit_szoveg):
+    """Teljes szélességű fotódia: a kép kitölti a dia felső részét (vágással, nem torzít),
+    a bal alsó sarokban áttetsző sötét sávon a gondolat, alatta kicsiben a forrás."""
+    from PIL import Image
+    from pptx.util import Inches, Pt
+    from pptx.oxml.ns import qn
+    s = bemutato.uj()
+    for ph in list(s.placeholders):
+        if ph.placeholder_format.idx == 0:
+            ph._element.getparent().remove(ph._element)
+    W = bemutato.prs.slide_width / 914400
+    H = 6.05
+    with Image.open(ut) as im:
+        iw, ih = im.size
+    pic = s.shapes.add_picture(str(ut), 0, 0, Inches(W), Inches(H))
+    cel = W / H; arany = iw / ih
+    if arany > cel:
+        v = (1 - cel / arany) / 2; pic.crop_left = v; pic.crop_right = v
+    else:
+        v = (1 - arany / cel) / 2; pic.crop_top = v * 0.6; pic.crop_bottom = v * 1.4
+    # áttetsző sáv
+    sav = s.shapes.add_shape(1, Inches(0), Inches(H - 1.55), Inches(min(W, 9.6)), Inches(1.55))
+    sav.fill.solid(); sav.fill.fore_color.rgb = __import__("pptx").dml.color.RGBColor.from_string(SOTET)
+    sf = sav.fill._xPr.find(qn("a:solidFill"))[0]
+    a = sf.makeelement(qn("a:alpha"), {"val": "78000"}); sf.append(a)
+    sav.line.fill.background(); sav.shadow.inherit = False
+    csik = s.shapes.add_shape(1, Inches(0), Inches(H - 1.55), Inches(0.14), Inches(1.55))
+    csik.fill.solid(); csik.fill.fore_color.rgb = __import__("pptx").dml.color.RGBColor.from_string(NARANCS)
+    csik.line.fill.background(); csik.shadow.inherit = False
+    tb = s.shapes.add_textbox(Inches(0.45), Inches(H - 1.45), Inches(min(W, 9.6) - 0.7), Inches(1.0))
+    tf = tb.text_frame; tf.word_wrap = True
+    r = tf.paragraphs[0].add_run(); r.text = cimszoveg
+    r.font.size = Pt(24 if len(cimszoveg) < 90 else 20); r.font.bold = True; r.font.name = CIMBETU
+    r.font.color.rgb = __import__("pptx").dml.color.RGBColor.from_string(FEHER)
+    tk = s.shapes.add_textbox(Inches(0.45), Inches(H - 0.42), Inches(min(W, 9.6) - 0.7), Inches(0.35))
+    r2 = tk.text_frame.paragraphs[0].add_run(); r2.text = kredit_szoveg
+    r2.font.size = Pt(10); r2.font.color.rgb = __import__("pptx").dml.color.RGBColor.from_string("D9E3EC")
+    return s
+
+
 def szak(inl, k: Konyv):
     return stilus_runok(runs(inl, k.refs, k.cites))
 
@@ -357,6 +397,8 @@ class Diasor:
         tort = next((b for b in f.bevezeto if b.tipus == "doboz" and b.adat["fajta"] == "tortenet"), None)
         if tort:
             self.dia_tortenet(tort, nyito=True)
+            for fb in [b for b in f.bevezeto if b.tipus == "abra" and "fotok/" in str(b.adat.get("kep", ""))]:
+                self.dia_abra(None, fb)
             return
         kartya = next((b for b in f.bevezeto if b.tipus == "kartya"), None)
         if kartya:
@@ -857,6 +899,17 @@ class Diasor:
         if ut is None:
             return
         felirat = plain(a["felirat"], k.refs, k.cites).strip()
+        if "fotok/" in str(a.get("kep", "")):
+            fo, _, kr = felirat.partition("Fotó:")
+            ms0 = sentences(fo.strip())
+            gondolat = " ".join(ms0[:2]) if ms0 else fo.strip()
+            if len(gondolat) > 150:
+                gondolat = ms0[0] if ms0 else rovidit(gondolat, 140)
+            s = foto_dia(self.b, ut, gondolat, ("Fotó: " + kr.strip()) if kr else "")
+            jegyzet(s, f"{a['szam']}. ábra. {felirat}\n\nA fotó hangulatot és érzelmet visz a témába: hagyj egy pillanatot, "
+                       f"és kérdezd meg, mit éreznek, mit látnak rajta, mielőtt továbblépsz.\n\nTankönyv: {k.urls.get(a['azon'], self.f.url)}")
+            self.szak_vizualis = getattr(self, "szak_vizualis", 0) + 1
+            return
         ms = sentences(felirat)
         cimszoveg = ms[0].rstrip(".") if ms else sz.cim
         if len(cimszoveg) > 105:

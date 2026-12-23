@@ -141,6 +141,8 @@ A The Guardian 2023-as elvei három pontban foglalják össze ugyanezt: a genera
 
 A nyelvi modell kitűnően fogalmaz, de nem tudja helyetted eldönteni, mit akarsz mondani. Ha ezt a döntést nem hozod meg, a gép kitölti a helyét a legvalószínűbb tartalommal, és a szöveg gördülékeny lesz, de senki sem fog emlékezni rá. Ezért minden fontos szöveg előtt két kérdést érdemes tisztázni: mi a nagy gondolat, és milyen íven vezeted végig rajta a közönséget?
 
+![Hallgatóság egy szakmai rendezvényen. Ők a hősök: ha a szöveg nem az ő útjukról szól, a figyelmük perceken belül elfogy. Fotó: [Tzim78](https://commons.wikimedia.org/wiki/File:Lecture_Audience_at_the_2025_New_Jersey_Film_Expo.jpg), Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).](../fotok/08-eloadas.jpg){#fig-foto-08-eloadas width=100%}
+
 ::: {.fogalom title="Nagy gondolat"}
 Egyetlen teljes mondat, amely kimondja az álláspontodat a témáról, és azt is, mi forog kockán a közönség számára, ha elfogadja vagy elutasítja. Nancy Duarte szerint három feltétele van: a te saját nézőpontodat fejezze ki, ne egy általános témát; legyen benne a tét, vagyis hogy miért kellene a közönségnek törődnie vele; és legyen teljes mondat, alannyal és állítmánnyal [@duarte2010resonate].
 :::

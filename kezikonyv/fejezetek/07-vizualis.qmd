@@ -10,6 +10,8 @@ A helyszínen egy szinte üres raktárcsarnok fogadta a családokat, néhány ke
 Az esetben a technológia csak eszköz volt; a hiba kommunikációs volt. A gépi kép olyan ígéretet tett, amelyet a valóság nem tudott beváltani. A vizuális kommunikációban mindig is érvényes szabály, hogy *a kép ígéret*. A generatív MI ennek az ígéretnek a költségét a nullához közelítette: ma bárki percek alatt készíthet lenyűgöző képet bármiről, ami nem létezik. Ezért nő meg a te felelősséged abban, hogy a kép, amit közzéteszel, igaz legyen arra, amit képvisel.
 :::
 
+![Telefonnal fotózó közönség egy éjszakai rendezvényen. A kép érzelmet visz, és ma a közönség maga is képet készít és továbbad. Fotó: [PattayaPatrol](https://commons.wikimedia.org/wiki/File:DSC_6225_Crowd_capturing_the_night_sky_with_smartphones_lights_and_bokeh_glowing_in_the_background.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/07-fenyek.jpg){#fig-foto-07-fenyek width=100%}
+
 A kommunikáció egyre inkább vizuális: a közösségi média, a honlap, a plakát és a hírlevél is képekkel, grafikákkal, rövid videókkal szólítja meg a közönséget. A generatív képalkotó modellek néhány év alatt jutottak el a furcsa, eltorzult kezeket rajzoló kísérletektől a fotórealisztikus, a valóditól megkülönböztethetetlen képekig. A multimodális modellek pedig nemcsak képet készítenek, hanem képet is „olvasnak”: leírják, elemzik, ellenőrzik. Ez a fejezet azt mutatja be, hogyan működnek ezek a modellek, hogyan hatnak a képek, mire használhatók a kommunikációs munkában, és milyen minőségi, arculati, jogi és etikai kérdéseket vetnek fel.
 
 ::: {.cel}

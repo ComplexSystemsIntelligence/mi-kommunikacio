@@ -10,6 +10,8 @@ Néhány héttel később, 2023 májusában a Samsung körlevélben megtiltotta 
 A Samsung-történet nem arról szól, hogy a mérnökök felelőtlenek voltak, hanem arról, hogy a szervezet *nem volt felkészülve* arra, amit a munkatársai már csináltak. Az eszközhasználat megelőzte a szabályokat, a tudást és a biztonságos infrastruktúrát. Az érettségi modellek pontosan ezt a fajta kiegyensúlyozatlanságot teszik láthatóvá, mielőtt baj lenne belőle.
 :::
 
+![Közösségi műhely egy bangladesi faluban. Egy szervezet akkor tudja meg, hol tart, ha az érintettek együtt gondolják végig, és mindenki hangja számít. Fotó: [Afifa Afrin](https://commons.wikimedia.org/wiki/File:Workshop_and_meeting_in_Bangladeshi_village_conducted_by_NGOs_03.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).](../fotok/05-muhely.jpg){#fig-foto-05-muhely width=100%}
+
 Az MI nem kapcsoló, amelyet egy szervezet egyszer felkapcsol, és onnantól minden másképp működik. Fejlődési út, amelyen a szervezetek különböző pontokon állnak. Az egyik kommunikációs csapatban néhány munkatárs a saját fiókjával, szabályok nélkül kísérletezik. A másikban közös eszközök, közös tudásbázis és rögzített jóváhagyási rend van. A harmadikban az MI már a mérés, a tervezés és a gyártás minden lépésébe beépült. Ugyanaz a projekt az egyik helyen sikeres, a másikon kudarcot vall, mert a szervezet nem volt rá felkészülve. Ez a fejezet az érettségi modelleket mutatja be, amelyekkel felmérhető, hol tart egy szervezet, és merre érdemes lépnie.
 
 ::: {.cel}

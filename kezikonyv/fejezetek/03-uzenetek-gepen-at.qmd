@@ -10,6 +10,8 @@ A források hamar előkerültek. A ragasztós tanács egy tizenegy éves Reddit-
 A történetnek van egy kevésbé mulatságos tanulsága. A gép nem „hazudott”: hűségesen továbbadott valamit, amit valaki leírt. Csakhogy elveszítette közben azt, amit minden emberi olvasó azonnal érzékel: hogy a forrás tréfál. Neked ez a lényeg. Üzeneteink egyre gyakrabban egy ilyen gépi olvasón keresztül jutnak el a közönséghez, amely sok mindent pontosan megért, de a hangnemet, az iróniát, a kontextust és a forrás hitelét gyakran nem.
 :::
 
+![Reggeli kávé, telefon a kézben. A válasz egyre gyakrabban egy gépi összefoglalóban érkezik, és sokan tovább sem kattintanak az eredeti forrásra. Fotó: [www.Pixel.la Free Stock Photos](https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg), Wikimedia Commons, [közkincs (CC0)](http://creativecommons.org/publicdomain/zero/1.0/deed.en).](../fotok/03-telefon.jpg){#fig-foto-03-telefon width=100%}
+
 Az előző két fejezetben a gép a feladó oldalán állt: segített írni, és közben alakította a hangot. Ebben a fejezetben két másik irányból nézzük ugyanezt a láncot. Az egyik a **prompt**: amikor gépnek írunk utasítást, az maga is kommunikációs aktus, és ugyanazok a szabályok érvényesek rá, mint bármely jó üzenetre. A másik a **gépi olvasó**: üzeneteink egyre gyakrabban keresők, összefoglalók és asszisztensek közvetítésével jutnak el az emberekhez, akik így a gép által átírt, rövidített változatot látják, és egyre ritkábban kattintanak tovább az eredeti forrásra. A fejezet arról szól, hogyan kommunikáljunk *a géppel*, és hogyan kommunikáljunk *a gépen át*.
 
 ::: {.cel}

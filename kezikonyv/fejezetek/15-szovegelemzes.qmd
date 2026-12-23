@@ -10,6 +10,8 @@ Aztán a modell elromlott. A 2012–2013-as influenzaszezonban a Google Flu Tren
 A tanulság minden szövegelemzésre érvényes: a szöveg nyom, nem maga a jelenség. Hogy egy szó, egy hangnem vagy egy téma gyakorisága mit mér valójában, azt minden alkalommal külön, független mércével kell ellenőrizni, és újra kell ellenőrizni, ha a világ vagy az eszköz megváltozik.
 :::
 
+![Egy napilap egymásra rakott évfolyamai. A szövegelemzés abban segít, hogy ebből a tömegből rendszerezett tudás legyen. Fotó: [African Studies Centre Leiden](https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Library_-_South_African_newspaper_stack_of_Die_Burger_-_2012.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/15-ujsag.jpg){#fig-foto-15-ujsag width=100%}
+
 Kommunikációs szakemberként szövegekkel dolgozol, és szövegekből tájékozódsz: sajtócikkekből, kommentekből, értékelésekből, nyílt kérdőíves válaszokból, levelekből, interjúátiratokból. Ezek mennyisége gyakran meghaladja azt, amit ember el tud olvasni. A szövegelemzés módszerei lehetővé teszik, hogy ezekből a nagy szöveggyűjteményekből rendszerezett tudás legyen: milyen hangnemben írnak rólunk, milyen témák foglalkoztatják a közönséget, hogyan változik egy diskurzus. Ez a fejezet a VII. rész, az adattudomány kommunikációs eszköztárának első fejezete. Bemutatja a szövegelemzés fő módszereit a klasszikus eljárásoktól a nagy nyelvi modellekig, és központi kérdésként azt vizsgálja, mikor megbízható a kontrollált modell, és mikor a promptolt elemzés.
 
 ::: {.cel}

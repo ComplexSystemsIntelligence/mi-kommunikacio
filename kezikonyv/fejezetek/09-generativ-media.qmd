@@ -10,6 +10,8 @@ A csalás csak akkor derült ki, amikor a munkatárs a központtal egyeztetett. 
 A történet tanulsága kommunikációs is, nem csak informatikai biztonsági. A csalók a bizalom legerősebb jelét, a „saját szememmel láttam” élményét hamisították. A munkatárs gyanakvását éppen az a csatorna szerelte le, amelyet a legmegbízhatóbbnak tartunk. Ez a fejezet arról szól, hogyan használhatja egy szervezet felelősen a szintetikus hangot és videót, és hogyan védekezhet, amikor ugyanez az eszköz ellene fordul.
 :::
 
+![Egy hírszerkesztőség munka közben. A hamisított tartalmak ellenőrzése ma a szerkesztőségek mindennapi feladata, és jóval több idő, mint amennyi a terjedésükhöz kell. Fotó: [New York-air](https://commons.wikimedia.org/wiki/File:Newsroom_ARD-aktuell_wide_angle.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/09-hirszoba.jpg){#fig-foto-09-hirszoba width=100%}
+
 A szintetikus hang és videó néhány év alatt a kutatólaborokból a mindennapi eszközök közé került. Egy rövid hangminta elég ahhoz, hogy a gép bárki hangján beszéljen. Egy fénykép és egy szöveg elég ahhoz, hogy egy beszélő fej videója elkészüljön. Szöveges leírásból pedig valószerű, mozgó jelenetek születnek. A kommunikációs szakmának ez egyszerre lehetőség és fenyegetés. Lehetőség, mert olcsóbbá válik a narráció, a fordítás, az akadálymentes változat és a videógyártás. Fenyegetés, mert ugyanez az eszköz alkalmas arra, hogy egy vezető szájába soha el nem hangzott mondatokat adjon, vagy egy intézmény nevében hamis felhívást terjesszen. Ez a fejezet mindkét oldalt tárgyalja: a felelős alkotói használatot és a védekezést.
 
 ::: {.cel}

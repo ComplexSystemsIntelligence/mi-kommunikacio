@@ -10,6 +10,8 @@ A kutatási tanács ekkor nehéz helyzetbe került. Ha a hajó a tréfás nevet 
 A történet a bevonás alapdilemmáját mutatja meg. Ha a közönséget valódi döntésbe vonjuk be, a döntés kicsúszhat a kezünkből; ha csak látszólag vonjuk be, azt előbb-utóbb észreveszik. A jó bevonás ezért előre tisztázza, miről dönt valójában a közönség, és mit tart meg magának a szervezet. Az MI ezt a dilemmát nem oldja meg, hanem felerősíti: soha nem volt még ilyen könnyű tömegesen részvételt szervezni, és soha nem volt ilyen könnyű a részvételt csak imitálni.
 :::
 
+![Közönség egy koncerten. A részvétel öröme abból fakad, hogy a közönség nemcsak néz, hanem maga is alakítja a pillanatot. Fotó: [Grey World](https://commons.wikimedia.org/wiki/File:Hands_up_for_the_band.jpg), Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).](../fotok/12-koncert.jpg){#fig-foto-12-koncert width=100%}
+
 A kommunikáció nem egyirányú üzenetküldés. A közönség nemcsak befogadja az üzenetet, hanem reagál rá, továbbadja, átírja, kiegészíti, és jó esetben maga is alkotóvá válik. A részvételi kommunikáció, az élménytervezés és a játékosítás régóta a kommunikációs eszköztár része. Az MI ezeket több irányból bővíti: lehetővé teszi a közönség tömeges, személyre szabott bevonását, interaktív élményeket, és olyan technológiákat is, amelyek a közönség érzelmi állapotát próbálják felismerni. Ez utóbbi tudományosan és jogilag is a legvitatottabb terület. Ez a fejezet a bevonás elméleti kereteit, az MI-vel támogatott bevonási formákat és az érzelmi MI lehetőségeit és határait mutatja be.
 
 ::: {.cel}
@@ -88,6 +90,8 @@ Az első az **engedély**. Godin 1999-ben azt írta, hogy a megszakító reklám
 ![Az engedély lépcsője Godin nyomán. Minden fok a korábbi bizalomra épül: értéket adsz előre, beváltod az ígéretet, ebből csatlakozás, végül továbbadás lesz.](../abrak/gen/engedely-letra.svg){#fig-engedely width=100%}
 
 A második a **törzs**. Godin szerint a törzs olyan emberek csoportja, akiket egy közös gondolat és egymás köt össze, és akiknek van módjuk kommunikálni egymással [@godin2008tribes]. Ebből két tanulság következik. Az egyik, hogy a bevonás nem csak a szervezet és a közönség közötti szál, hanem a közönség tagjai közötti is: a jó részvételi forma egymással is összekapcsolja az embereket. A másik, hogy a törzs vezetője nem irányít, hanem platformot ad. A Rijksstudio ezért működik: a közönség egymásnak mutatja meg, mit alkotott a gyűjteményből.
+
+![Önkéntesek egy városi maratonon. A közös cél és a közös élmény köti össze őket: ettől lesz egy csoportból törzs. Fotó: [Augustas Didžgalvis](https://commons.wikimedia.org/wiki/File:Vilnius_Marathon_2015_volunteers_by_Augustas_Didzgalvis.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](../fotok/12-onkentes.jpg){#fig-foto-12-onkentes width=100%}
 
 A harmadik a **hovatartozás**. Godin későbbi könyvében úgy fogalmaz, hogy az emberek legtöbbször azért változtatnak a viselkedésükön, mert szeretnének illeszkedni azokhoz, akikhez tartozni akarnak, és mert érzékenyek a saját helyzetükre a csoportban [@godin2018marketing]. A bevonás ezért akkor erős, ha a résztvevő jobbnak érzi magát általa: bennfentesebbnek, hozzáértőbbnek, egy közösség tagjának. Ez szépen összecseng az önmeghatározás-elmélet három alapigényével, az autonómiával, a kompetenciával és a kapcsolódással.
 
