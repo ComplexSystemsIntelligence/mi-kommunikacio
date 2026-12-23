@@ -5,13 +5,13 @@ E: Melyik szervezet gondozza a Barcelonai Elveket?
 - az Európai Bizottság
 - az UNESCO
 - a Google
-= A 3.0-s változat 2020-ban jelent meg, hét elvvel.
+= A 3.0-s változat 2020-ban, a 4.0-s 2025-ben jelent meg; mindkettő hét elvet tartalmaz.
 
-T: Melyek a Barcelonai Elvek 3.0 közül valók?
+T: Melyek a Barcelonai Elvek közül valók?
 + a mérés kiindulópontja a célok kitűzése
 + a kimeneteket és a hatásokat kell mérni, nem csak az outputokat
 + kvalitatív és kvantitatív elemek egyaránt kellenek
-+ a hirdetésiérték-egyenérték (AVE) nem a kommunikáció értéke
++ a hirdetésiérték-egyenérték (AVE) nem használható mérőszámként
 - a követők száma a legfontosabb mutató
 = A hét elv a tisztességes, átlátható, megbízható mérés keretét adja.
 
@@ -22,18 +22,18 @@ E: Mit számol ki a hirdetésiérték-egyenérték (AVE)?
 - A szervezet hirdetési költségvetését.
 = A szakma ma egyöntetűen elutasítja, mert a hatást nem méri.
 
-I+: A Barcelonai Elvek szerint a mérésnek minden releváns csatornát át kell fognia, és tisztességesnek, átláthatónak, megbízhatónak kell lennie.
-= Ez a hatodik és a hetedik elv.
+I+: A Barcelonai Elvek szerint a mérésnek minden releváns csatornát át kell fognia, az adatokat pedig etikusan és átláthatóan kell kezelni.
+= Ez a harmadik és a hetedik elv.
 
 I-: A Barcelonai Elvek szerint a hirdetési egyenérték (AVE) jó mérőszáma a sajtókapcsolatok értékének.
-= Az ötödik elv kifejezetten kimondja, hogy az AVE nem a kommunikáció értéke.
+= Az ötödik elv kifejezetten kimondja, hogy az AVE érvénytelen mutató.
 
-E: Miért kell a mérésbe az érintetteket, a társadalmat és a szervezetet is bevonni a Barcelonai Elvek szerint?
-+ Mert a kommunikáció hatása nemcsak a szervezetnél, hanem az érintetteknél és a társadalomban is jelentkezik.
+E: Miért kell a kimeneteket és a hatásokat a szervezeten túl az érintetteknél is vizsgálni a Barcelonai Elvek szerint?
++ Mert a kommunikáció hatása nemcsak a szervezetnél, hanem az érintetteknél is jelentkezik.
 - Mert így olcsóbb a mérés.
 - Mert a szabályozás előírja.
 - Mert így több adat gyűlik össze.
-= Ez a harmadik elv.
+= Ez a hatodik elv.
 
 @ sec-meres-kpi
 E: Mi a jó KPI a kézikönyv szerint?

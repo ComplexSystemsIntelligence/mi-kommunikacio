@@ -5,13 +5,13 @@ E: Which organisation maintains the Barcelona Principles?
 - the European Commission
 - UNESCO
 - Google
-= Version 3.0 appeared in 2020, with seven principles.
+= Version 3.0 appeared in 2020 and version 4.0 in 2025; both contain seven principles.
 
-T: Which of the following are among the Barcelona Principles 3.0?
+T: Which of the following are among the Barcelona Principles?
 + the starting point of measurement is setting goals
 + outcomes and impact must be measured, not only outputs
 + both qualitative and quantitative elements are needed
-+ advertising value equivalent (AVE) is not the value of communication
++ advertising value equivalent (AVE) must not be used as a metric
 - the number of followers is the most important metric
 = The seven principles provide the framework for honest, transparent and reliable measurement.
 
@@ -22,18 +22,18 @@ E: What does advertising value equivalent (AVE) calculate?
 - The organisation's advertising budget.
 = The profession now rejects it unanimously, because it does not measure the effect.
 
-I+: According to the Barcelona Principles, measurement must cover every relevant channel and must be honest, transparent and reliable.
-= These are the sixth and seventh principles.
+I+: According to the Barcelona Principles, measurement must cover every relevant channel, and data must be handled ethically and transparently.
+= These are the third and seventh principles.
 
 I-: According to the Barcelona Principles, advertising value equivalent (AVE) is a good metric of the value of media relations.
-= The fifth principle states expressly that AVE is not the value of communication.
+= The fifth principle states expressly that AVE is an invalid metric.
 
-E: Why, according to the Barcelona Principles, must stakeholders, society and the organisation also be included in measurement?
-+ Because the impact of communication appears not only within the organisation but also among stakeholders and in society.
+E: Why, according to the Barcelona Principles, must outcomes and impact also be examined among stakeholders, beyond the organisation?
++ Because the impact of communication appears not only within the organisation but also among stakeholders.
 - Because measurement is cheaper that way.
 - Because regulation requires it.
 - Because more data is collected that way.
-= This is the third principle.
+= This is the sixth principle.
 
 @ sec-meres-kpi
 E: What is a good KPI according to the handbook?

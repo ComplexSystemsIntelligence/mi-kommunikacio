@@ -20,7 +20,7 @@ By the end of this chapter you will be able to
 - explain the phenomenon of “shadow AI” and its risks, and give reasons why a ban is not the solution;
 - explain where maturity models come from, what they are for, and what their limits are;
 - compare three widely used AI maturity frameworks (Gartner, MITRE, OWASP AIMA);
-- assess the AI maturity of a communication organisation along the dimensions of strategy, organisation, people, data, technology, responsible use and results;
+- assess the AI maturity of a communication organisation along the dimensions of strategy, organisation, people, data, technology, responsible use, and measurement and learning;
 - derive the next steps from the outcome of the assessment;
 - recognise why technology is not the most common bottleneck.
 :::
@@ -114,7 +114,7 @@ Moving from one level to the next typically depends not on yet another tool but 
 ![The maturity staircase: the move between levels is typically driven by organisational steps, not by new tools. Shadow AI is most typical of the first two levels.](../abrak/gen/erettsegi-ut.svg){#fig-erettsegi-ut width=100%}
 
 ::: {.eset eset="A" title="A – The profile of the university newsroom"}
-The university newsroom carries out the assessment together, at an editorial meeting. The tools score highest (3): the team uses a shared, approved AI workspace. Data and the knowledge base (3) are also in good shape: the personas, the brand basics and the editorial principles are kept in shared storage where the AI tools can reach them. Measurement (2) and responsible use (2), on the other hand, lag behind: there are no written rules yet on labelling and checking, and nobody measures how much time the team saves. The next step is therefore not another tool but a short policy (labelling, checking, data protection) and a simple measurement log. The working routine of the newsroom is presented in the case study of the Practical guide.
+The university newsroom carries out the assessment together, at an editorial meeting. The tools score highest (3.5): the team uses a shared, approved AI workspace. Data and the knowledge base (3) are also in good shape: the personas, the brand basics and the editorial principles are kept in shared storage where the AI tools can reach them. Measurement (1.5) and responsible use (1.5), on the other hand, lag behind: there are no written rules yet on labelling and checking, and nobody measures how much time the team saves. The next step is therefore not another tool but a short policy (labelling, checking, data protection) and a simple measurement log. The working routine of the newsroom is presented in the case study of the Practical guide.
 :::
 
 ::: {.eset eset="C" title="C – The bakery and maturity"}

@@ -42,6 +42,7 @@ A bevonás nem azonos az interakciók számával. Egy lájk figyelem, egy saját
 ::: {.hiba title="Érzelemfelismerés a bevonás „méréseként”"}
 Csábító az arcról vagy hangról „leolvasni”, mennyire tetszik valami a közönségnek. A tudományos irodalom szerint az arckifejezésből nem lehet megbízhatóan következtetni a belső érzelmi állapotra, és az AI Act a munkahelyi és oktatási érzelemfelismerést (orvosi és biztonsági kivételekkel) tiltja. A véleményt kérdezd meg, ne az arcról olvasd le.
 :::
+
 6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban

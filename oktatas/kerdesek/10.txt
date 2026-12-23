@@ -68,7 +68,7 @@ T: Melyek a kézikönyvben felsorolt kényes esetek közül valók?
 + panasz és sérelem
 + jogi, pénzügyi, egészségügyi kérdés
 + személyes adat
-+ provokáció és ismeretlen kérdés
++ provokáció, szerepből kiléptetés és ismeretlen kérdés
 - a nyitvatartási idő kérdése
 = Ezekhez előre szabályt kell rendelni.
 

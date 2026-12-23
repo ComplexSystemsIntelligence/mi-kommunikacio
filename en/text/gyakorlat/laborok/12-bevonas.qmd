@@ -42,6 +42,7 @@ Engagement is not the same as the number of interactions. A like is attention, a
 ::: {.hiba title="Emotion recognition as a “measurement” of engagement"}
 It is tempting to “read off” from faces or voices how much the audience likes something. According to the scientific literature, a person's inner emotional state cannot be reliably inferred from facial expressions, and the EU AI Act prohibits emotion recognition in the workplace and in education (with medical and safety exceptions). Ask people for their opinion, do not read it off their faces.
 :::
+
 6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
 
 ## The skill in practice

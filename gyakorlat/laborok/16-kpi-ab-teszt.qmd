@@ -20,7 +20,7 @@ A gyakorlat végére képes leszel
 A megbízás helye a félévben: [a gyakorló szerkesztőség](../szerkesztoseg.qmd).
 :::
 
-A Barcelonai Elvek 3.0 [@amec2020barcelona] szerint a mérés a célból indul, a kimenetekre és a hatásra irányul, nem csak az outputra, és a hirdetési egyenérték (AVE) nem a kommunikáció értékének mérőszáma. A gyakorlatban egy valódi vagy kitalált kampányhoz építesz mérési rendszert.
+A Barcelonai Elvek [@amec2025barcelona] szerint a mérés a célból indul, a kimenetekre és a hatásra irányul, nem csak az outputra, és a hirdetési egyenérték (AVE) nem a kommunikáció értékének mérőszáma. A gyakorlatban egy valódi vagy kitalált kampányhoz építesz mérési rendszert.
 
 ## Az alkalmazás
 

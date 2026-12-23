@@ -1,10 +1,10 @@
 {
- "Előbb az ember}\\\\lényeg egy mondatban,\\\\saját anyag: tények,\\\\idézetek, részletek": "Human first}\\\\a one-line message;\\\\own material: facts,\\\\quotes, details",
  "Utána a gép}\\\\vázlat a márkahang-\\\\útmutató és a\\\\hangkorpusz alapján": "Machine next}\\\\draft based on the\\\\brand voice guide\\\\and voice corpus",
  "Szerkesztés}\\\\tény, hang, cél:\\\\„elhinné-e egy\\\\törzsolvasónk": "Editing}\\\\fact, voice, goal:\\\\“would a regular\\\\reader believe it",
  "Hangnapló}\\\\a javított eltérések\\\\rögzítése": "Voice log}\\\\recording the\\\\corrected deviations",
  "közzététel": "publish",
  "márkahang-útmutató és hangkorpusz}\\\\tiltólista, minták, hangnemskála": "brand voice guide and voice corpus}\\\\avoid list, samples, tone scale",
- "7, below, font=\\scriptsize, text=peSzurke] {visszatérő eltérés → új szabály": "75, below, align=center, font=\\scriptsize, text=peSzurke] {recurring deviation\\\\→ new rule",
- "zöld: emberi döntés": "green: human decision"
+ "zöld: emberi döntés": "green: human decision",
+ "Előbb az ember}\\\\a lényeg röviden,\\\\saját anyag: tények,\\\\idézetek, részletek": "Human first}\\\\a one-line message;\\\\own material: facts,\\\\quotes, details",
+ "visszatérő eltérés\\\\→ új szabály": "recurring deviation\\\\→ new rule"
 }

@@ -13,7 +13,7 @@ By the end of this exercise you will be able to
 
 ::: {.projekt title="Newsroom assignment"}
 **Client:** A – University of Pannonia · **Channel:** website, degree programme pages (these are what generative search engines read)\
-**Deliverable:** a visibility log for five questions, a content proposal for the degree programme pages\
+**Deliverable:** a visibility log for eight questions, a content proposal for the degree programme pages\
 **Roles:** channel manager, data and measurement lead · **Skill:** `geo-lathatosag`\
 **International example in the handbook:** [the EBU's toolkit for examining how machines pass on the news](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html)
 
@@ -42,6 +42,7 @@ More and more people read not the list of results but the summary by a generativ
 ::: {.hiba title="Asking only once"}
 Generative answers vary with the question, the time and the user. No conclusion can be drawn from a single answer to a single question. Ask several times, ask several assistants, and date your records: the value of the log lies in repetition.
 :::
+
 6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
 
 ## Sample prompts

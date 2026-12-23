@@ -52,7 +52,7 @@ T: Which are pillars of the MITRE model?
 
 S: How many assessment domains does version 1.0 of OWASP AIMA define?
 > 8 ± 0
-= The planning materials for the course spoke of five areas, but version 1.0 defines eight.
+= Version 1.0 defines eight assessment domains; this is why the handbook advises you always to start from the current, official version.
 
 E: When was version 1.0 of OWASP AIMA published?
 + in August 2025
@@ -132,7 +132,7 @@ E: Why does the imbalance of a profile say more than the average level?
 = The shape of the profile shows the direction of development.
 
 E: Which dimension received the highest score in the assessment of the university newsroom?
-+ tools (3)
++ tools (3.5)
 - measurement and learning (5)
 - strategy (5)
 - responsible use (4)

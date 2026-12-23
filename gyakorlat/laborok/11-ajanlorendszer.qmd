@@ -40,6 +40,7 @@ A szűrőbuborék gondolata [@pariser2011] intuitív, de az empirikus kép vegye
 5. **Kommunikációs tanulság.** Írj fél oldalt arról, mit jelent a látókör szűkülése egy kulturális intézmény vagy egyetem kommunikációjára: hogyan juthat el olyanokhoz, akiket az ajánlórendszer nem sorol a „célcsoportba”?
 
 Az ajánlás belső működését a [műhely 5. notebookja](../muhely/05-ajanlorendszer-colab.qmd) kódszinten mutatja be.
+
 6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok

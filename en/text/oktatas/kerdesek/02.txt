@@ -8,8 +8,8 @@ E: What does a large language model essentially learn?
 = Generation selects from this probability distribution, and this produces the pull towards the average.
 
 T: Which are the mechanisms described in the handbook by which a language model homogenises?
-+ the pull towards the average
-+ the reinforcement of the dominant pattern
++ the advantage of the probable continuation
++ the narrowing effect of fine-tuning
 + the self-reinforcing loop
 - the prohibition of random word choice
 = Together the three mechanisms narrow linguistic, cultural and stylistic diversity.

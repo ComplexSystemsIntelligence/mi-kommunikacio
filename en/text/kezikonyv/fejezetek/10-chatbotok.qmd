@@ -149,7 +149,7 @@ Which one would you choose? How would you indicate that a machine is speaking if
 1. **Identifying intents:** from real questions, ranked by frequency.
 2. **Knowledge base:** authoritative, up-to-date, consistent documents; RAG.
 3. **Script:** for each intent a source, an answer, a next step and a handover condition.
-4. **Sensitive cases:** crisis, complaint, legal and health questions, personal data, provocation, unknown question.
+4. **Sensitive cases:** crisis, complaint, legal and health questions, personal data, provocation, being made to step out of its role, unknown question.
 5. **Tone and transparency:** the machine says that it is a machine; makes no promises; states its uncertainty.
 6. **Testing and supervision:** with real questions before launch, log analysis afterwards.
 :::
@@ -179,7 +179,7 @@ Which one would you choose? How would you indicate that a machine is speaking if
 ::: {.megoldas}
 1. A rule-based chatbot follows a pre-written script (predictable but rigid); a language-model-based one answers flexibly, in natural language, but may hallucinate.
 2. Before answering, the system retrieves the relevant passages from the organisation's authoritative documents, and the language model words its answer on the basis of these; this reduces hallucination and makes the answer verifiable.
-3. Crisis and danger; complaint and grievance; legal, financial or health question; personal data; provocation and abuse; unknown question.
+3. Crisis and danger; complaint and grievance; legal, financial or health question; personal data; provocation and abuse; being made to step out of its role; unknown question.
 4. The organisation is responsible for the information given by its chatbot, just as it is for the other parts of its website; responsibility cannot be passed to the chatbot.
 5. The tendency of people conversing with a machine to attribute understanding and intention to it, even when it does not understand what it is told. It is named after Weizenbaum's program ELIZA.
 6. Because a conversation can also end without human handover when the user gives up and their problem remains unsolved; the rate of correct answers, faithfulness to the source, correct handover and actual resolution must therefore be measured as well.

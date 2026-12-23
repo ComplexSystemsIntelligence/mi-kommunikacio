@@ -6,8 +6,8 @@ Ez a függelék az EU MI-rendeletének (2024/1689/EU) azokat a rendelkezéseit f
 
 | Rendelkezés | Tartalom | Kommunikációs példa | Alkalmazandó |
 |:--|:--|:--|:--|
-| 4. cikk – MI-jártasság | A szolgáltatók és alkalmazók gondoskodnak munkatársaik megfelelő MI-jártasságáról. | A kommunikációs csapat képzése az alkalmazott MI-eszközökről és korlátaikról. | 2025. február 2. |
-| 5. cikk – Tiltott gyakorlatok | Tilos többek között a jelentős kárt okozó manipulatív technika, a sebezhetőség kihasználása, a munkahelyi és oktatási érzelemfelismerés. | Szorongásra építő célzás; érzelemfelismerő kamera egyetemi rendezvényen. | 2025. február 2. |
+| 4. cikk – MI-jártasság | A szolgáltatók és alkalmazók intézkedéseket tesznek munkatársaik MI-jártasságának fejlesztésére; meghatározott szintet a 2026-os módosítás óta nem kell garantálniuk. | A kommunikációs csapat képzése az alkalmazott MI-eszközökről és korlátaikról. | 2025. február 2. |
+| 5. cikk – Tiltott gyakorlatok | Tilos többek között a jelentős kárt okozó manipulatív technika, a sebezhetőség kihasználása, a munkahelyi és oktatási érzelemfelismerés; a módosítás óta a beleegyezés nélküli szexuális deepfake-et előállító rendszer is. | Szorongásra építő célzás; érzelemfelismerő kamera egyetemi rendezvényen. | 2025. február 2.; a módosítással felvett tilalmak 2026. december 2. |
 | 50. cikk (1) – Interakció | A közvetlenül emberekkel kommunikáló rendszer jelzi, hogy gép, ha ez nem nyilvánvaló. | Az intézményi chatbot az első üzenetben közli, hogy gép. | 2026. augusztus 2. |
 | 50. cikk (2) – Gépi jelölés | A szintetikus tartalmat előállító rendszerek szolgáltatói gondoskodnak a kimenet géppel olvasható jelöléséről. | A képgenerátor szolgáltatója vízjelet vagy eredetadatot helyez el. | 2026. augusztus 2.; a korábban piacra került rendszereknél 2026. december 2. |
 | 50. cikk (3) – Érzelemfelismerés | Az érzelemfelismerő vagy biometrikus kategorizáló rendszer alkalmazója tájékoztatja az érintetteket. | Ha egy kiállításon ilyen rendszer működik, a látogatókat tájékoztatni kell. | 2026. augusztus 2. |

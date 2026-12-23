@@ -1,10 +1,10 @@
 {
- "0,0) {\\textbf{üzenet}\\\\a címzetthez": "-0.6,0) {\\textbf{message}\\\\to the recipient",
  "motiváció és\\\\képesség a\\\\mérlegelésre": "motivation and\\\\ability to\\\\deliberate",
- "10.4,1.6) {\\textbf{centrális út}\\\\az érvek mérlegelése $\\rightarrow$\\\\tartós, ellenálló vélemény": "11.4,1.6) {\\textbf{central route}\\\\weighing the arguments $\\rightarrow$\\\\lasting, resistant opinion",
- "10.4,-1.6) {\\textbf{perifériás út}\\\\egyszerű jelek (sürgetés, tekintély,\\\\többség) $\\rightarrow$ múlékony vélemény": "11.4,-1.6) {\\textbf{peripheral route}\\\\simple cues (urgency, authority,\\\\majority) $\\rightarrow$ fleeting opinion",
  "magas": "high",
  "alacsony": "low",
  "releváns személyre szabás}\\\\személyes érintettség": "relevant personalisation}\\\\personal relevance",
- "manipulatív célzás}\\\\nyomás, félelem, sebezhetőség": "manipulative targeting}\\\\pressure, fear, vulnerability"
+ "manipulatív célzás}\\\\nyomás, félelem, sebezhetőség": "manipulative targeting}\\\\pressure, fear, vulnerability",
+ "üzenet}\\\\a címzetthez": "message}\\\\to the recipient",
+ "centrális út}\\\\az érvek mérlegelése $\\rightarrow$\\\\tartós, ellenálló vélemény": "central route}\\\\weighing the arguments $\\rightarrow$\\\\lasting, resistant opinion",
+ "perifériás út}\\\\egyszerű jelek (sürgetés,\\\\tekintély, többség) $\\rightarrow$\\\\múlékony vélemény": "peripheral route}\\\\simple cues (urgency,\\\\authority, majority) $\\rightarrow$\\\\fleeting opinion"
 }

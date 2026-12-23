@@ -72,7 +72,7 @@ Class materials for the related chapter of the handbook: [slide deck (PPTX)](htt
 
 ::: {.megoldas}
 1. The transparency obligations of Article 50 apply from 2 August 2026; for systems already on the market, the omnibus postponed the obligation of machine-readable marking (Article 50(2)) until 2 December 2026.
-2. AI literacy: providers and deployers have to ensure that their staff have adequate knowledge of AI; it applies from 2 February 2025.
+2. AI literacy: providers and deployers have to take measures to develop the AI literacy of their staff; it applies from 2 February 2025.
 3. Because the same model that produced the bias will probably regard the same patterns as “normal” in the evaluation too; it takes the independent point of view of a human.
 :::
 :::

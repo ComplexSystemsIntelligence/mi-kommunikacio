@@ -1,15 +1,9 @@
 {
- "hag/.style={rounded corners=4pt, line width=1pt, align=left, text width=58mm, inner sep=6pt, font=\\footnotesize, minimum height=27mm},": "hag/.style={rounded corners=4pt, line width=1pt, align=left, text width=63mm, inner sep=6pt, font=\\footnotesize, minimum height=27mm},",
- "\\node[hag, draw=peKek, fill=peHalvany] (a) at (-4.9,2.3) {};": "\\node[hag, draw=peKek, fill=peHalvany] (a) at (-5.2,2.3) {};",
- "\\node[cimke, text=peKek] at ([xshift=6pt,yshift=-5pt]a.north west) {1949 · Shannon--Weaver};": "\\node[cimke, text=peKek] at ([xshift=6pt,yshift=-5pt]a.north west) {1949 · Shannon–Weaver};",
- "56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]a.north west) {\\textit{Hogyan jut el az üzenet, és hol torzul?}\\\\[2pt] A gép: új kódoló és dekódoló a lánc két végén": "61mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]a.north west) {\\textit{How does the message get through, and where is it distorted?}\\\\[2pt] Machine: a new encoder and decoder at the two ends",
- "\\node[hag, draw=peZold, fill=peZoldH] (b) at (4.9,2.3) {};": "\\node[hag, draw=peZold, fill=peZoldH] (b) at (5.2,2.3) {};",
+ "Hogyan jut el az üzenet, és hol torzul?}\\\\[2pt] A gép: új kódoló és dekódoló a lánc két végén": "How does the message get through, and where is it distorted?}\\\\[2pt] Machine: a new encoder and decoder at the two ends",
  "hiperperszonális modell": "hyperpersonal model",
- "56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]b.north west) {\\textit{Hogyan alakítja a csatorna a jelentést?}\\\\[2pt] A gép: író-szerkesztő csatorna, amely optimalizálja az önbemutatást": "61mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]b.north west) {\\textit{How does the channel shape meaning?}\\\\[2pt] Machine: a writing and editing channel that optimises self-presentation",
- "\\node[hag, draw=peKiemel, fill=peKiemelH] (c) at (-4.9,-2.3) {};": "\\node[hag, draw=peKiemel, fill=peKiemelH] (c) at (-5.2,-2.3) {};",
- "56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]c.north west) {\\textit{Hogyan reagálunk a gépre?}\\\\[2pt] A gép: társas szereplő; a gépi heurisztika szerint „objektív” forrás": "61mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]c.north west) {\\textit{How do we respond to the machine?}\\\\[2pt] Machine: a social actor; under the machine heuristic, an “objective” source",
- "\\node[hag, draw=peLila, fill=peLilaH] (d) at (4.9,-2.3) {};": "\\node[hag, draw=peLila, fill=peLilaH] (d) at (5.2,-2.3) {};",
- "ember--gép kommunikáció": "human–machine communication",
- "56mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]d.north west) {\\textit{Mikor kommunikál maga a gép?}\\\\[2pt] A gép: beszélgetőtárs, a szervezet hangja": "61mm, align=left, anchor=north west] at ([xshift=6pt,yshift=-24pt]d.north west) {\\textit{When does the machine itself communicate?}\\\\[2pt] Machine: a conversation partner, the organisation's voice",
+ "Hogyan alakítja a csatorna a jelentést?}\\\\[2pt] A gép: író-szerkesztő csatorna, amely\\\\optimalizálja az önbemutatást": "How does the channel shape meaning?}\\\\[2pt] Machine: a writing and editing channel that optimises self-presentation",
+ "Hogyan reagálunk a gépre?}\\\\[2pt] A gép: társas szereplő; a gépi heurisztika\\\\szerint „objektív” forrás": "How do we respond to the machine?}\\\\[2pt] Machine: a social actor; under the machine heuristic, an “objective” source",
+ "ember–gép kommunikáció": "human–machine communication",
+ "Mikor kommunikál maga a gép?}\\\\[2pt] A gép: beszélgetőtárs, a szervezet hangja": "When does the machine itself communicate?}\\\\[2pt] Machine: a conversation partner, the organisation's voice",
  "MI-közvetített\\\\kommunikáció\\\\[-1pt]{\\sffamily\\footnotesize Hancock és mtsai": "AI-mediated\\\\communication\\\\[-1pt]{\\sffamily\\footnotesize Hancock et al."
 }

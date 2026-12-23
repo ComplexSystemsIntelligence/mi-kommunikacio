@@ -15,7 +15,7 @@ The effectiveness of communication has long been hard to measure, and even harde
 ::: {.cel}
 By the end of this chapter you will be able to
 
-- describe the international principles of communication measurement (Barcelona Principles 3.0);
+- describe the international principles of communication measurement (the Barcelona Principles);
 - build a KPI system at the levels of input, output, outcome and impact;
 - design, evaluate and correctly interpret a simple A/B test;
 - recognise the possibilities and limits of simple forecasts;
@@ -26,15 +26,15 @@ We start with the principles of measurement, because most measurement errors com
 
 ## The principles of measurement {#sec-meres-alapelvek}
 
-The **Barcelona Principles**, maintained by AMEC (the *International Association for the Measurement and Evaluation of Communication*), the international professional body for communication measurement, are the most widely accepted principles in the field. The 2020 version, 3.0, sets out seven principles [@amec2020barcelona]. According to these:
+The **Barcelona Principles**, maintained by AMEC (the *International Association for the Measurement and Evaluation of Communication*), the international professional body for communication measurement, are the most widely accepted principles in the field. Version 3.0 of 2020 [@amec2020barcelona] was followed in June 2025 by the current version, 4.0: it keeps the seven points but gives more weight to understanding stakeholder audiences and to the ethical use of data and technology [@amec2025barcelona]. In essence, the seven principles of version 4.0 are:
 
-1. the starting point of measurement is setting goals;
-2. measurement must examine outcomes and impact, not only outputs;
-3. stakeholders, society and the organisation must also be included in the measurement of outcomes and impact;
-4. measurement must include both qualitative and quantitative elements;
-5. advertising value equivalent (AVE) is not the value of communication;
-6. measurement must cover every relevant channel;
-7. measurement must be honest, transparent and reliable.
+1. without clear, measurable goals there is no effective planning, measurement or evaluation;
+2. every stakeholder audience has to be identified and understood: the plan, the relationship and any lasting impact rest on this;
+3. measurement must cover every important channel through which we get to know or influence the audience;
+4. both qualitative and quantitative analysis are needed;
+5. invalid metrics such as advertising value equivalent (AVE) must not be used; what has to be measured instead is what communication actually contributes;
+6. outputs, outcomes and impact must all be reported, from the point of view of both the organisation and its stakeholders;
+7. the ethical, well-governed and transparent use of data, methods and technology builds trust and helps us learn.
 
 The fifth principle deserves special attention. **Advertising value equivalent** (AVE) calculates what a piece of press coverage would have cost if we had paid the advertising rate for it. The metric was widespread for a long time, but today the profession rejects it unanimously, because it says nothing about whether the coverage achieved the communication goal. In a handbook on evaluating public communication, Macnamara shows in detail why such simplistic metrics are misleading and which models take their place [@macnamara2018].
 
@@ -166,7 +166,7 @@ How would you divide the budget? What metric would you choose for the video seri
 ::: {.osszefoglalo}
 **The method of communication measurement in one sentence:** start from the goal, measure at every level (from output to impact), use an A/B test for causal questions, show the uncertainty of forecasts, and in reports entrust the calculation to code and the interpretation to a human.
 
-1. **Goals and principles:** Barcelona Principles 3.0; no AVE.
+1. **Goals and principles:** Barcelona Principles; no AVE.
 2. **KPI system:** input, output, outtake, outcome, impact; baseline and target.
 3. **A/B test:** hypothesis, one main metric, sample size, random assignment, fixed duration, evaluation.
 4. **Forecasting:** earlier patterns, a range instead of a single number, regular updating.
@@ -207,7 +207,7 @@ How would you divide the budget? What metric would you choose for the video seri
 :::
 
 ::: {.forras}
-- The Barcelona Principles 3.0 [@amec2020barcelona]: the international professional principles of communication measurement.
+- The Barcelona Principles 4.0 [@amec2025barcelona]: the international professional principles of communication measurement.
 - Macnamara [-@macnamara2018]: a comprehensive handbook on evaluating public communication.
 - Kohavi, Tang and Xu [-@kohavi2020]: the fundamental work on controlled online experiments; Kohavi and Thomke [-@kohavi2017hbr]: an accessible summary for managers.
 - Campbell [-@campbell1979] and Strathern [-@strathern1997] on the distorting effect of indicators.

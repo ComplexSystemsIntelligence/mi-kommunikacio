@@ -35,7 +35,7 @@ The log contains no pictures: you get the samples from a public educational sour
 ## Tasks
 
 0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
-1. **Recognition.** For at least twenty samples handed out by the instructor (or chosen from a public educational collection), decide whether each is real or synthetic, and state how sure you are (1–5). The app shows the result after all the answers have been given.
+1. **Recognition.** For at least twenty samples handed out by the instructor (or chosen from a public educational collection), decide whether each is real or synthetic, and state how sure you are (50–100%, where 50% is a pure guess). The app shows the result after all the answers have been given.
 2. **Knowing yourself.** How far were you from chance level (50%)? Is there a connection between your confidence and the correct answers?
 3. **Verification.** Choose two samples about which you were uncertain, and try out the verification procedures on them: reverse image search, source and first appearance, provenance data (C2PA data, if any), official channel. Which one led to a result?
 4. **Crisis procedure.** Draw up a one-page procedure for the Courtyard of Lights Festival (case B) in case a fake video is spreading in the director's name. Follow the six steps in the handbook: detection, verification, decision, response, legal and platform steps, learning. Assign an owner, a time frame and a pre-written text template to every step.

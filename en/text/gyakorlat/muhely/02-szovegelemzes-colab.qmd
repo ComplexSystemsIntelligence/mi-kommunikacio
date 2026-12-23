@@ -16,7 +16,7 @@ The notebook works on 800 invented social media comments about the Courtyard of 
 ## What does the notebook do?
 
 1. **Corpus.** It generates the comments and the labels from sentence templates, with a fixed random seed.
-2. **Dictionary-based classification.** It counts positive and negative words, and reverses the sign of the word after “not”. In the version we ran, its accuracy is **69.2%**: it does not understand the “but” structure or irony.
+2. **Dictionary-based classification.** It counts positive and negative words, and reverses the sign of the word after “not”. In the version we ran, its accuracy is **72.9%**: it does not understand the “but” structure or irony, and it notices negation only if “not” stands directly before the evaluating word (in “wasn't good” it does not).
 3. **Controlled model.** TF-IDF features (words and word pairs) and logistic regression, with five-fold cross-validation. Its accuracy is **94.6%**, which is practically the upper limit set by the 4% label error. The model's list of weights shows which expressions decide: at the top of the negative class, for example, are “but nowhere” and “price but”, so the model has learned that what counts is the part after “but”.
 4. **Prompted route.** The notebook prepares a few-shot prompt with six examples and thirty test sentences; when you paste the answer back, it calculates the agreement and the kappa.
 5. **Pre-trained language model (optional).** It runs a RoBERTa model fine-tuned on English social media posts (`cardiffnlp/twitter-roberta-base-sentiment-latest`) on the same texts; its three labels correspond directly to our three-point scale. (The Hungarian edition uses a fine-tuned huBERT model at this point [@laki2023sentiment].)

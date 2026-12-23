@@ -70,7 +70,7 @@ In the CoAuthor dataset, Lee, Liang and Yang recorded, keystroke by keystroke, m
 
 ## Prompting techniques {#sec-szovegiras-promptolas}
 
-The communicative foundations of prompt writing were discussed in Chapter 3 (Chapter [-@sec-gepen-at], Grice's maxims). Here we sum up the techniques that are most often used and have also been studied in the literature.
+The communicative foundations of prompt writing were discussed in Chapter [-@sec-gepen-at] (Grice's maxims). Here we sum up the techniques that are most often used and have also been studied in the literature.
 
 1. **Role and context.** At the beginning of the prompt, state on whose behalf, in what situation and for whom the model is writing. Attach the organisation's background material (brand voice, fact sheet, personas), or make it available in the knowledge base of a project ([Guide C1](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c1-munkakornyezet.html)).
 2. **Examples (*few-shot*).** Two or three good examples of the desired output improve the result a great deal. The ability of large language models to grasp a task from a few examples was demonstrated systematically by Brown and colleagues [@brown2020fewshot]. In communication, the examples may come from the voice corpus (Chapter [-@sec-egyediseg]).

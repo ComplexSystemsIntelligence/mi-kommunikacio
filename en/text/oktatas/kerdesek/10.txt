@@ -68,7 +68,7 @@ T: Which of the following are among the sensitive cases listed in the handbook?
 + complaint and grievance
 + legal, financial or health question
 + personal data
-+ provocation and unknown question
++ provocation, being made to step out of its role, and unknown question
 - a question about opening hours
 = A rule has to be assigned to each of these in advance.
 

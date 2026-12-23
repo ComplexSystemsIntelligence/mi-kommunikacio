@@ -242,7 +242,7 @@ E: What dispelled the initial suspicion of the Arup employee in Hong Kong?
 - the approval of the legal department
 = The fraudsters forged the experience of having “seen it with my own eyes”; the fraud came to light when the employee checked with head office.
 
-@ sec-generativ-media-szabalyozas
+@ sec-generativ-media-deepfake
 E: What did the Ferrari executive do during the suspicious call?
 + asked a question to which only the real chief executive could know the answer
 - examined the voice with a deepfake detection program

@@ -20,7 +20,7 @@ By the end of this exercise you will be able to
 The place of the assignment in the semester: [the practice newsroom](../szerkesztoseg.qmd).
 :::
 
-According to the Barcelona Principles 3.0 [@amec2020barcelona], measurement starts from the goal and is directed at outcomes and impact, not only at outputs, and advertising value equivalency (AVE) is not a measure of the value of communication. In this exercise you build a measurement system for a real or fictional campaign.
+According to the Barcelona Principles [@amec2025barcelona], measurement starts from the goal and is directed at outcomes and impact, not only at outputs, and advertising value equivalency (AVE) is not a measure of the value of communication. In this exercise you build a measurement system for a real or fictional campaign.
 
 ## The app
 

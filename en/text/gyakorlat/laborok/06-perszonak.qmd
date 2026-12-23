@@ -42,6 +42,7 @@ Large language models can speak convincingly “as a persona”. Research shows 
 ::: {.hiba title="The synthetic respondent as evidence"}
 The answer of a language model “interviewed” as a persona is a hypothesis, not data. It cannot be cited as a research finding, and it is no substitute for asking the real target group, especially in the case of smaller groups that are under-represented in the training data.
 :::
+
 6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
 
 ## The skill in practice

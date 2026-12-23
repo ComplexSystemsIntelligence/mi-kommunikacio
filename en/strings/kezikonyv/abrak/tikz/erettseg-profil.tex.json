@@ -1,6 +1,5 @@
 {
  "Stratégia\\\\és cél},1/{Szervezet és\\\\felelősség},2/{Emberek\\\\és tudás},3/{Adatok és\\\\tudásbázis},4/{Eszközök és\\\\technológia},5/{Felelős\\\\használat},6/{Mérés és\\\\tanulás": "Strategy\\\\and goals},1/{Organisation and\\\\responsibility},2/{People and\\\\knowledge},3/{Data and\\\\knowledge base},4/{Tools and\\\\technology},5/{Responsible\\\\use},6/{Measurement\\\\and learning",
- "\\node[font=\\footnotesize, align=center, text=peSotet] at ({90-\\i*360/7}:3.85) {\\t};}": "\\node[font=\\footnotesize, align=center, text=peSotet] at ({4.2*cos(90-\\i*360/7)},{3.75*sin(90-\\i*360/7)}) {\\t};}",
- "2.2,-3.9) {lemaradás: felelős használat,\\\\mérés és tanulás": "4.7,-2.2) {lagging: responsible use,\\\\measurement and learning",
- "4,0.2) {előrébb tart: eszközök,\\\\adatok és tudásbázis": "7,0.3) {further ahead: tools,\\\\data and knowledge base"
+ "lemaradás: felelős használat,\\\\mérés és tanulás": "lagging: responsible use,\\\\measurement and learning",
+ "előrébb tart: eszközök,\\\\adatok és tudásbázis": "further ahead: tools,\\\\data and knowledge base"
 }

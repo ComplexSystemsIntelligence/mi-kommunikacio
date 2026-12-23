@@ -1,11 +1,9 @@
 {
- "idő}, ylabel={szint}, xlabel style={": "time}, ylabel={level}, xlabel style={at={(axis description cs:1,0)}, anchor=north east, ",
- "west] at (axis cs:3.4,8.4) {a munkatársak MI-használata": "east] at (axis cs:3.3,8.2) {staff use of AI",
- "2,6.2) {szervezeti képességek": "5,5.9) {organisational capabilities",
- "3,4.6) {ÁRNYÉK-MI": "2,5.5) {SHADOW AI",
- "3,3.6) {adatszivárgás · homályos felelősség ·\\\\elvesztegetett tanulás": "2,4.2) {data leaks\\\\blurred responsibility\\\\lost learning",
- "5.4,1.0) -- (axis cs:4.6,2.9": "3.8,-0.5) -- (axis cs:4.2,3.1",
- "5.4,1.0) {\\textbf{tiltás:} a használat\\\\rejtve folytatódik": "3.6,-0.5) {\\textbf{ban:} use goes on\\\\in secret",
- "8.3,1.0) -- (axis cs:6.4,4.2": "7.2,-0.5) -- (axis cs:6.7,4.8",
- "8.3,1.0) {\\textbf{felzárkózás:} biztonságos\\\\eszköz, szabály, képzés": "7.2,-0.5) {\\textbf{catching up:} safe\\\\tools, rules, training"
+ "xlabel={idő}, ylabel={szint}": "xlabel={time}, ylabel={level}",
+ "a munkatársak MI-használata": "staff use of AI",
+ "szervezeti képességek": "organisational capabilities",
+ "ÁRNYÉK-MI": "SHADOW AI",
+ "adatszivárgás\\\\homályos felelősség\\\\elvesztegetett tanulás": "data leaks\\\\blurred responsibility\\\\lost learning",
+ "tiltás:} a használat\\\\rejtve folytatódik": "ban:} use goes on\\\\in secret",
+ "felzárkózás:} biztonságos\\\\eszköz, szabály, képzés": "catching up:} safe\\\\tools, rules, training"
 }

@@ -70,10 +70,10 @@ A rendelet szakaszosan lép alkalmazásba. A kommunikációs szervezetek szempon
 | Időpont | Mi lépett vagy lép alkalmazásba? |
 |:--|:--|
 | 2024. augusztus 1. | A rendelet hatályba lépett. |
-| 2025. február 2. | A tiltott gyakorlatok tilalma és az **MI-jártassági kötelezettség** (4. cikk): az MI-rendszereket alkalmazó szervezeteknek gondoskodniuk kell arról, hogy munkatársaik megfelelő MI-jártassággal rendelkezzenek. |
+| 2025. február 2. | A tiltott gyakorlatok tilalma és az **MI-jártassági kötelezettség** (4. cikk): az MI-rendszereket alkalmazó szervezeteknek intézkedéseket kell tenniük munkatársaik MI-jártasságának fejlesztésére (a szöveget a 2026-os módosítás enyhítette). |
 | 2025. augusztus 2. | Az általános célú MI-modellekre vonatkozó szabályok. |
 | 2026. augusztus 2. | Az átláthatósági kötelezettségek (50. cikk) és a rendelet általános alkalmazása; a felügyeleti és végrehajtási rendelkezések. |
-| 2026. december 2. | A 2026. augusztus előtt piacra került generatív rendszerek gépi jelölési kötelezettségének határideje (50. cikk (2) bekezdés, a módosító rendelet szerint). |
+| 2026. december 2. | A 2026. augusztus előtt piacra került generatív rendszerek gépi jelölési kötelezettségének határideje (50. cikk (2) bekezdés, a módosító rendelet szerint); ettől a naptól tiltottak a beleegyezés nélküli szexuális deepfake-et, illetve gyermekek szexuális bántalmazását ábrázoló anyagot előállító MI-rendszerek is. |
 | 2027. december 2. | Az önálló (III. melléklet szerinti) nagy kockázatú rendszerekre vonatkozó követelmények (a módosító rendelet szerinti új határidő). |
 
 : Az AI Act alkalmazásának főbb időpontjai a 2026-os módosítással {#tbl-aiact-utemterv}
@@ -81,7 +81,7 @@ A rendelet szakaszosan lép alkalmazásba. A kommunikációs szervezetek szempon
 A 2026-ban elfogadott módosító rendelet (*Digital Omnibus on AI*) a nagy kockázatú rendszerekre vonatkozó követelmények alkalmazását későbbre tolta, az átláthatósági kötelezettségeket azonban lényegében érintetlenül hagyta [@omnibus2026]. A részletes összefoglalót és a kommunikációs szervezetek teendőinek listáját a C. függelék tartalmazza.
 
 ::: {.kitekintes title="MI-jártasság mint kötelezettség"}
-Az AI Act 4. cikke szerint az MI-rendszerek szolgáltatóinak és alkalmazóinak meg kell tenniük a szükséges intézkedéseket annak érdekében, hogy munkatársaik és a nevükben eljáró személyek megfelelő MI-jártassággal rendelkezzenek, figyelembe véve tudásukat, tapasztalatukat, képzettségüket és az alkalmazás körülményeit [@aiact2024]. Egy kommunikációs csapat számára ez azt jelenti, hogy az MI-eszközök bevezetése képzés nélkül nemcsak szakmai, hanem jogi hiányosság is lehet. Ez a tantárgy és ez a könyv maga is az MI-jártasság fejlesztését szolgálja.
+Az AI Act 4. cikke szerint az MI-rendszerek szolgáltatóinak és alkalmazóinak intézkedéseket kell tenniük munkatársaik és a nevükben eljáró személyek MI-jártasságának fejlesztésére, figyelembe véve tudásukat, tapasztalatukat, képzettségüket és az alkalmazás körülményeit [@aiact2024]. A 2026. júliusi módosítás kimondja, hogy a szervezetnek nem kell egyénenként meghatározott jártassági szintet garantálnia, a kötelezettség azonban megmaradt [@omnibus2026]. Egy kommunikációs csapat számára ez azt jelenti, hogy az MI-eszközök bevezetése képzés nélkül nemcsak szakmai, hanem jogi hiányosság is lehet. Ez a tantárgy és ez a könyv maga is az MI-jártasság fejlesztését szolgálja.
 :::
 
 ### Adatvédelem {#sec-etika-gdpr}
@@ -198,7 +198,7 @@ Mit tennél? Kinek az érdeke számít itt: a jelentkezői számé, a szakmáé,
 ::: {.megoldas}
 1. Jótékonyság, ártalommentesség, autonómia, igazságosság, megmagyarázhatóság.
 2. Tiltott gyakorlatok, nagy kockázatú rendszerek, átláthatósági kötelezettségek alá eső rendszerek, minimális kockázatú rendszerek.
-3. Az MI-jártassági kötelezettséget: a szolgáltatóknak és alkalmazóknak gondoskodniuk kell munkatársaik megfelelő MI-jártasságáról; 2025. február 2. óta alkalmazandó.
+3. Az MI-jártassági kötelezettséget: a szolgáltatóknak és alkalmazóknak intézkedéseket kell tenniük munkatársaik MI-jártasságának fejlesztésére; meghatározott szintet a 2026-os módosítás óta nem kell garantálniuk; 2025. február 2. óta alkalmazandó.
 4. A hamis hírek gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak, és ebben az emberi megosztás szerepe nagyobb, mint az automatizált fiókoké.
 5. Igazmondás, hitelesség, tisztelet, méltányosság, társadalmi felelősség.
 6. A kereskedelmi arcelemzők a sötét bőrű nőknél akár 34,7 százalékos, a világos bőrű férfiaknál legfeljebb 0,8 százalékos hibával dolgoztak; a gyakran használt tesztadatbázisok túlnyomórészt világos bőrű arcokból álltak, ezért a mérés nem mutatta a hibát (értékelési torzítás).

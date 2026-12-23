@@ -73,11 +73,11 @@ E: Mit tett a 2026-os módosító rendelet (Digital Omnibus on AI) a nagy kocká
 = A III. melléklet szerinti nagy kockázatú rendszereknél 2027. december 2-re.
 
 E: Mit ír elő az AI Act 4. cikke (MI-jártasság)?
-+ A szolgáltatóknak és alkalmazóknak gondoskodniuk kell arról, hogy a munkatársaik megfelelő MI-ismeretekkel rendelkezzenek.
++ A szolgáltatóknak és alkalmazóknak intézkedéseket kell tenniük munkatársaik MI-jártasságának fejlesztésére.
 - Minden állampolgárnak MI-vizsgát kell tennie.
 - Csak informatikusok használhatnak MI-t.
 - Az MI-rendszereknek olvasni kell tudniuk.
-= 2025. február 2-től alkalmazandó.
+= 2025. február 2-től alkalmazandó; a 2026-os módosítás óta nem kell egyénenként meghatározott szintet garantálni.
 
 I+: Az általános célú MI-modellek szolgáltatóira az AI Act külön szabályokat ír elő, például dokumentációt és a szerzői jogi szabályok tiszteletben tartását.
 = A rendszerszintű kockázatot jelentő modelleknél további kötelezettségek vannak.

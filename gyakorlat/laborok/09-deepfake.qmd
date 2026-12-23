@@ -35,7 +35,7 @@ A napló nem tartalmaz képeket: a mintákat egy nyilvános, oktatási célú fo
 ## Feladatok
 
 0. **Megbízás átvétele.** A heti ülésen átveszed a fenti megbízást. Nézd meg a megbízó csatornáit [a csatornatérképen](../szerkesztoseg.qmd), és írd le egy mondatban, kinek, melyik csatornára és milyen döntéshez készül a leadandó.
-1. **Felismerés.** Az oktató által kiadott (vagy nyilvános oktatási gyűjteményből választott) legalább húsz mintáról döntsd el, valódi vagy szintetikus, és add meg, mennyire vagy biztos benne (1–5). Az alkalmazás az összes válasz után mutatja az eredményt.
+1. **Felismerés.** Az oktató által kiadott (vagy nyilvános oktatási gyűjteményből választott) legalább húsz mintáról döntsd el, valódi vagy szintetikus, és add meg, mennyire vagy biztos benne (50–100%; az 50% puszta tippelés). Az alkalmazás az összes válasz után mutatja az eredményt.
 2. **Önismeret.** Mennyivel tértél el a véletlen szinttől (50%)? Összefügg-e a magabiztosságod a helyes válaszokkal?
 3. **Ellenőrzés.** Válassz két mintát, amelyekben bizonytalan voltál, és próbáld ki rajtuk az ellenőrzési eljárásokat: fordított képkeresés, forrás és első megjelenés, eredetadatok (C2PA-adatok, ha vannak), hivatalos csatorna. Melyik vezetett eredményre?
 4. **Válságeljárás.** Készíts egyoldalas eljárást a Fényudvar Fesztivál (B eset) számára arra az esetre, ha hamis videó terjed az igazgató nevében. Kövesd a kézikönyv hat lépését: észlelés, ellenőrzés, döntés, válasz, jogi és platformlépések, tanulás. Minden lépéshez rendelj felelőst, időkeretet és előre megírt szövegsablont.

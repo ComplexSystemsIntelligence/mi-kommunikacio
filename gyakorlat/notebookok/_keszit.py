@@ -91,9 +91,9 @@ df.sample(8, random_state=1)'''),
 A szótáralapú módszer pozitív és negatív kifejezéseket számol, a „nem” szót követő szó előjelét megfordítja. Előnye, hogy minden döntése visszakövethető; hátránya, hogy nem tanul, és az iróniát nem érti."""),
 ("code", r'''import re
 POZ_SZAVAK = {"csodálatos", "jól", "imádtuk", "kedves", "segítőkész", "megérte", "gyönyörű", "biztosan",
-              "hangulatos", "remek", "fantasztikus", "szuper", "jó", "bántuk"}
-NEG_SZAVAK = {"hosszú", "drága", "nem lehetett", "koszosak", "késett", "zavaros", "rossz", "kevés", "csalódás",
-              "sorba", "működött"}
+              "hangulatos", "remek", "fantasztikus", "szuper", "jó", "működött", "lehetett"}
+NEG_SZAVAK = {"hosszú", "drága", "koszosak", "késett", "zavaros", "rossz", "kevés", "csalódás",
+              "sorba", "bántuk"}
 def szotar(szoveg):
     szavak = re.findall(r"\w+", szoveg.lower())
     pont = 0

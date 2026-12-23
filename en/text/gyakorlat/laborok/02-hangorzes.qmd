@@ -42,6 +42,7 @@ The voice comparison app measures sentence length, variety of vocabulary, and th
 5. **Trial.** Give the guide and your own text as a sample to a language model, and ask for a new text on a different topic. Measure the result with the voice comparison app. Has it come closer to your own voice?
 
 The `hangorzo` skill ([skill library](../projektek/skillkonyvtar.qmd)) takes you through the same workflow: it works from a guide and a sample corpus, and gives reasons for every change it makes.
+
 6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
 
 ## The skill in practice

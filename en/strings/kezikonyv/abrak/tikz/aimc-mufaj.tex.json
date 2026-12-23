@@ -7,10 +7,10 @@
  "ténybeli kockázat: mekkora kárt okoz egy hiba": "factual risk: how much harm an error causes",
  "hírlevél-tárgysor változatai": "newsletter subject lines",
  "közösségi poszt rendezvényről": "social post about an event",
- "6,5.4) {}; \\node[pcimke, right] at (p3.east) {programfüzet (dátumok, helyszínek": "4,5.4) {}; \\node[pcimke, right] at (p3.east) {programme booklet (dates, venues",
- "8,7.2) {}; \\node[pcimke, right] at (p4.east) {chatbot jegyárakról, határidőkről": "2,7.2) {}; \\node[pcimke, right] at (p4.east) {chatbot on prices, deadlines",
  "köszönőlevél fellépőknek": "thank-you note to performers",
- "3.3) {}; \\node[pcimke, right] at (p6.east) {rajongói levél": "2.9) {}; \\node[pcimke, right] at (p6.east) {fan letter",
  "részvétnyilvánítás": "condolence",
- "válságközlemény, bocsánatkérés": "crisis statement, apology"
+ "válságközlemény, bocsánatkérés": "crisis statement, apology",
+ "programfüzet (dátumok, helyszínek": "programme booklet (dates, venues",
+ "chatbot jegyárakról, határidőkről": "chatbot on prices, deadlines",
+ "rajongói levél": "fan letter"
 }

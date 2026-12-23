@@ -42,6 +42,7 @@ A hangösszevető mondathosszt, szókincs-változatosságot, a tiltólistás kif
 5. **Próba.** Add meg az útmutatót és a saját szövegedet mintaként egy nyelvi modellnek, és kérj új szöveget egy másik témáról. Mérd meg az eredményt a hangösszevetővel. Közelebb került a saját hangodhoz?
 
 A `hangorzo` skill ([skillkönyvtár](../projektek/skillkonyvtar.qmd)) ugyanezt a munkamenetet vezeti végig: útmutatóból és mintakorpuszból dolgozik, és minden változtatását indokolja.
+
 6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Skill a gyakorlatban

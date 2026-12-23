@@ -20,7 +20,7 @@ A fejezet végére képes leszel
 - elmagyarázni az „árnyék-MI” jelenségét és kockázatait, és megindokolni, miért nem a tiltás a megoldás;
 - elmagyarázni, honnan erednek és mire valók az érettségi modellek, és mik a korlátaik;
 - összehasonlítani három elterjedt MI-érettségi keretet (Gartner, MITRE, OWASP AIMA);
-- egy kommunikációs szervezet MI-érettségét felmérni a stratégia, a szervezet, az emberek, az adatok, a technológia, a felelős használat és az eredmények dimenzióiban;
+- egy kommunikációs szervezet MI-érettségét felmérni a stratégia, a szervezet, az emberek, az adatok, a technológia, a felelős használat, valamint a mérés és tanulás dimenzióiban;
 - a felmérés eredményéből a következő lépéseket meghatározni;
 - felismerni, miért nem a technológia a leggyakoribb szűk keresztmetszet.
 :::
@@ -114,7 +114,7 @@ A szintek közötti átlépés jellemzően nem újabb eszközön, hanem egy-egy 
 ![Az érettségi lépcső: a szintek közötti átlépést jellemzően szervezeti lépések viszik előre, nem újabb eszközök. Az árnyék-MI az első két szinten a legjellemzőbb.](../abrak/gen/erettsegi-ut.svg){#fig-erettsegi-ut width=100%}
 
 ::: {.eset eset="A" title="A – Az egyetemi szerkesztőség profilja"}
-Az egyetemi szerkesztőség a felmérést közösen, egy szerkesztőségi ülésen végzi el. A legmagasabb pontot az eszközök kapják (3): a munkatársak közös, jóváhagyott MI-munkakörnyezetet használnak. Az adatok és a tudásbázis (3) is jól állnak: a perszónák, a márkaalapok és a szerkesztési elvek közös tárhelyen vannak, és az MI-eszközök elérik őket. A mérés (2) és a felelős használat (2) viszont elmarad: a jelölésre és az ellenőrzésre még nincs írott szabály, és senki nem méri, mennyi időt takarít meg a csapat. A következő lépés tehát nem újabb eszköz, hanem egy rövid szabályzat (jelölés, ellenőrzés, adatvédelem) és egy egyszerű mérési napló. A szerkesztőség munkarendjét a Gyakorlati útmutató esettanulmánya mutatja be.
+Az egyetemi szerkesztőség a felmérést közösen, egy szerkesztőségi ülésen végzi el. A legmagasabb pontot az eszközök kapják (3,5): a munkatársak közös, jóváhagyott MI-munkakörnyezetet használnak. Az adatok és a tudásbázis (3) is jól állnak: a perszónák, a márkaalapok és a szerkesztési elvek közös tárhelyen vannak, és az MI-eszközök elérik őket. A mérés (1,5) és a felelős használat (1,5) viszont elmarad: a jelölésre és az ellenőrzésre még nincs írott szabály, és senki nem méri, mennyi időt takarít meg a csapat. A következő lépés tehát nem újabb eszköz, hanem egy rövid szabályzat (jelölés, ellenőrzés, adatvédelem) és egy egyszerű mérési napló. A szerkesztőség munkarendjét a Gyakorlati útmutató esettanulmánya mutatja be.
 :::
 
 ::: {.eset eset="C" title="C – A pékség és az érettség"}

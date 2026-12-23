@@ -135,7 +135,7 @@ A láthatóság a fokozatokkal nem együtt nő, hanem jellemzően fordítva alak
 
 ## Mit mutatnak a kísérletek? {#sec-aimc-bizonyitekok}
 
-Az MI-közvetített kommunikáció kutatása az elmúlt években a spekulációtól a kísérleti bizonyítékok felé mozdult. Hat kérdéskörben ma már jól dokumentált eredmények állnak rendelkezésre, és ezek a kommunikációs gyakorlat számára is közvetlenül értelmezhetők ([-@tbl-aimc-bizonyitekok]. táblázat).
+Az MI-közvetített kommunikáció kutatása az elmúlt években a spekulációtól a kísérleti bizonyítékok felé mozdult. Hét kérdéskörben ma már jól dokumentált eredmények állnak rendelkezésre, és ezek a kommunikációs gyakorlat számára is közvetlenül értelmezhetők ([-@tbl-aimc-bizonyitekok]. táblázat).
 
 ### Bizalom és gyanú {#sec-aimc-bizalom}
 

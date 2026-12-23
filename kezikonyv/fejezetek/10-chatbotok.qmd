@@ -149,7 +149,7 @@ Melyiket választanád? Hogyan jelölnéd, hogy gép beszél, ha van neve? Milye
 1. **Szándékok feltárása:** valódi kérdésekből, gyakoriság szerint rangsorolva.
 2. **Tudásbázis:** hiteles, naprakész, következetes dokumentumok; RAG.
 3. **Forgatókönyv:** szándékonként forrás, válasz, következő lépés, átvételi feltétel.
-4. **Kényes esetek:** válság, panasz, jogi és egészségügyi kérdés, személyes adat, provokáció, ismeretlen kérdés.
+4. **Kényes esetek:** válság, panasz, jogi és egészségügyi kérdés, személyes adat, provokáció, szerepből kiléptetés, ismeretlen kérdés.
 5. **Hangnem és átláthatóság:** a gép jelzi, hogy gép; nem tesz ígéretet; kimondja a bizonytalanságot.
 6. **Tesztelés és felügyelet:** valós kérdésekkel a bevezetés előtt, naplóelemzés utána.
 :::
@@ -179,7 +179,7 @@ Melyiket választanád? Hogyan jelölnéd, hogy gép beszél, ha van neve? Milye
 ::: {.megoldas}
 1. A szabályalapú előre megírt forgatókönyvet követ (kiszámítható, de merev); a nyelvimodell-alapú természetes nyelven, rugalmasan válaszol, de hallucinálhat.
 2. A rendszer a válasz előtt kikeresi a szervezet hiteles dokumentumaiból a releváns részleteket, és a nyelvi modell ezek alapján fogalmaz; így csökken a hallucináció, és ellenőrizhetővé válik a válasz.
-3. Válsághelyzet és veszély; panasz és sérelem; jogi, pénzügyi, egészségügyi kérdés; személyes adat; provokáció és visszaélés; ismeretlen kérdés.
+3. Válsághelyzet és veszély; panasz és sérelem; jogi, pénzügyi, egészségügyi kérdés; személyes adat; provokáció és visszaélés; szerepből kiléptetés; ismeretlen kérdés.
 4. A szervezet felel a chatbotja által adott tájékoztatásért, ugyanúgy, mint a honlapja más részeiért; a felelősség nem hárítható át a chatbotra.
 5. Azt, hogy az emberek a géppel folytatott beszélgetésben megértést és szándékot tulajdonítanak a gépnek, akkor is, ha az nem érti, amit mondanak neki. Weizenbaum ELIZA programjáról kapta a nevét.
 6. Mert a beszélgetés úgy is lezárulhat emberi átadás nélkül, hogy a felhasználó feladja, és az ügye megoldatlan marad; ezért a helyes válaszok arányát, a forráshűséget, a helyes átadást és a tényleges megoldást is mérni kell.

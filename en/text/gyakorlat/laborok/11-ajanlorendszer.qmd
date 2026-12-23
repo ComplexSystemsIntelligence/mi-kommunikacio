@@ -40,6 +40,7 @@ The idea of the filter bubble [@pariser2011] is intuitive, but the empirical pic
 5. **The lesson for communication.** Write half a page on what the narrowing of the horizon means for the communication of a cultural institution or a university: how can it reach people whom the recommender system does not place in the “target group”?
 
 [Notebook 5 of the workshop](../muhely/05-ajanlorendszer-colab.qmd) shows at code level how recommendation works inside.
+
 6. **Delivery and review.** Check the deliverable as your role requires (facts, voice, purpose, risk), hand it over to the client liaison for approval, and at the next weekly meeting report in two sentences: what worked, what you would take further, and what the machine's help taught you.
 
 ## Sample prompts

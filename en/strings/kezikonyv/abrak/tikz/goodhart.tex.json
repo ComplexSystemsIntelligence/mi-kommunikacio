@@ -5,6 +5,6 @@
  "a mutató céllá válik}\\\\teljesítményértékelés": "the metric becomes the target}\\\\performance appraisal",
  "a mutatót optimalizálják}\\\\több, gyengébb közlemény;\\\\gépi tartalomtömeg": "the metric is optimised}\\\\more, weaker releases;\\\\mass machine content",
  "a mutató nő,}\\\\\\textbf{a cél nem közeledik": "the metric grows,}\\\\\\textbf{the goal gets no closer",
- "left, font=\\scriptsize, text=pePiros]{elszakad": "below left=1pt, font=\\scriptsize, text=pePiros]{decouples",
- "ellenszer:} egymást ellensúlyozó\\\\mutatók, kimenet és hatás,\\\\rendszeres felülvizsgálat": "antidote:} counterbalancing\\\\metrics, outcome and impact,\\\\regular review"
+ "ellenszer:} egymást ellensúlyozó\\\\mutatók, kimenet és hatás,\\\\rendszeres felülvizsgálat": "antidote:} counterbalancing\\\\metrics, outcome and impact,\\\\regular review",
+ "elszakad": "decouples"
 }

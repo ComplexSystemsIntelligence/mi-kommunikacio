@@ -71,8 +71,8 @@ A kézikönyv kapcsolódó fejezetének órai anyagai: [diasor (PPTX)](https://c
 3. Miért ne a modellel értékeltessük a torzításpróba eredményét?
 
 ::: {.megoldas}
-1. A 50. cikk átláthatósági kötelezettségei 2026. augusztus 2-től alkalmazandók; az omnibusz a gépi jelölés (50. cikk (2) bekezdés) kötelezettségét a már forgalomban lévő rendszereknél 2026. december 2-ig elhalasztotta.
-2. Az MI-jártasságot: a szolgáltatóknak és alkalmazóknak gondoskodniuk kell arról, hogy a munkatársaik megfelelő MI-ismeretekkel rendelkezzenek; 2025. február 2-től alkalmazandó.
+1. Az 50. cikk átláthatósági kötelezettségei 2026. augusztus 2-től alkalmazandók; az omnibusz a gépi jelölés (50. cikk (2) bekezdés) kötelezettségét a már forgalomban lévő rendszereknél 2026. december 2-ig elhalasztotta.
+2. Az MI-jártasságot: a szolgáltatóknak és alkalmazóknak intézkedéseket kell tenniük munkatársaik MI-jártasságának fejlesztésére; 2025. február 2-től alkalmazandó.
 3. Mert ugyanaz a modell, amelyik a torzítást előállította, valószínűleg az értékelésnél is ugyanazokat a mintázatokat tartja „normálisnak”; az ember független nézőpontja kell hozzá.
 :::
 :::

@@ -35,7 +35,7 @@ In the app you score the seven dimensions (strategy and purpose; organisation an
 ## Tasks
 
 0. **Taking on the assignment.** At the weekly meeting you take on the assignment above. Look at the client's channels on [the channel map](../szerkesztoseg.qmd), and write down in one sentence for whom, for which channel and for what decision the deliverable is being made.
-1. **Sample profile.** Load the built-in example (the three-person marketing team of Sourdough House, case C). Which dimension stands out from the profile? What may be the consequence?
+1. **Sample profile.** Load the built-in example (the university newsroom, case A). Which dimension stands out from the profile? What may be the consequence?
 2. **Your own assessment.** Choose a real team (a workplace, a student organisation, a club, a university communication unit). If possible, fill it in together with two or three members, each of you first separately and then jointly. Write evidence for every score (document, practice, example).
 3. **Differences.** Where did the individual assessments differ most? What does this show about the team's shared picture of itself?
 4. **Imbalance.** Name the two weakest dimensions of the profile, and describe the risk if the strong dimensions go on developing and the weak ones do not.

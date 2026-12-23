@@ -73,11 +73,11 @@ E: What did the 2026 amending regulation (Digital Omnibus on AI) do with the req
 = For high-risk systems under Annex III, to 2 December 2027.
 
 E: What does Article 4 of the AI Act (AI literacy) require?
-+ Providers and deployers must ensure that their staff have an adequate level of AI literacy.
++ Providers and deployers must take measures to develop the AI literacy of their staff.
 - Every citizen must take an AI examination.
 - Only IT specialists may use AI.
 - AI systems must be able to read.
-= It has applied since 2 February 2025.
+= It has applied since 2 February 2025; since the 2026 amendment no specific level has to be guaranteed for each individual.
 
 I+: The AI Act lays down separate rules for providers of general-purpose AI models, such as documentation and respect for copyright rules.
 = There are further obligations for models that pose a systemic risk.

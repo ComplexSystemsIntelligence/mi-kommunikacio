@@ -46,7 +46,7 @@ Do not invent data that is not in the file.
 :::
 
 ::: {.prompt title="Sample prompt: interactive dashboard"}
-From the same data, make a one-page HTML dashboard that opens in a browser: four metric cards at the top ([metrics, with definitions]), below them a line chart over time by channel, a bar chart comparing the channels and a filter for the period. Colours: #285780 (blue), #00B0B9 (orange); the contrast between text and background should meet WCAG 2.2 level AA. The dashboard should do its calculations from the same CSV, not from hard-coded numbers.
+From the same data, make a one-page HTML dashboard that opens in a browser: four metric cards at the top ([metrics, with definitions]), below them a line chart over time by channel, a bar chart comparing the channels and a filter for the period. Colours: #285780 (blue), #00B0B9 (turquoise); the contrast between text and background should meet WCAG 2.2 level AA. The dashboard should do its calculations from the same CSV, not from hard-coded numbers.
 :::
 
 ::: {.prompt title="Sample prompt: executive report"}

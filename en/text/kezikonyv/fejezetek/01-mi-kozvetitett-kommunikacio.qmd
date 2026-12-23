@@ -135,7 +135,7 @@ Visibility does not grow along with the degrees; it typically moves the other wa
 
 ## What do the experiments show? {#sec-aimc-bizonyitekok}
 
-In recent years research on AI-mediated communication has moved from speculation towards experimental evidence. Well-documented results are now available on six groups of questions, and they can be interpreted directly for communication practice (Table [-@tbl-aimc-bizonyitekok]).
+In recent years research on AI-mediated communication has moved from speculation towards experimental evidence. Well-documented results are now available on seven groups of questions, and they can be interpreted directly for communication practice (Table [-@tbl-aimc-bizonyitekok]).
 
 ### Trust and suspicion {#sec-aimc-bizalom}
 

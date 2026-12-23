@@ -15,7 +15,7 @@ A kommunikáció eredményességét régóta nehéz mérni, és még nehezebb bi
 ::: {.cel}
 A fejezet végére képes leszel
 
-- ismertetni a kommunikációs mérés nemzetközi alapelveit (Barcelonai Elvek 3.0);
+- ismertetni a kommunikációs mérés nemzetközi alapelveit (Barcelonai Elvek);
 - KPI-rendszert felépíteni az input, output, kimenet és hatás szintjein;
 - egy egyszerű A/B-tesztet megtervezni, kiértékelni és helyesen értelmezni;
 - felismerni az egyszerű előrejelzések lehetőségeit és korlátait;
@@ -26,15 +26,15 @@ A mérés alapelveivel kezdünk, mert a legtöbb mérési hiba abból fakad, hog
 
 ## A mérés alapelvei {#sec-meres-alapelvek}
 
-A kommunikációs mérés nemzetközi szakmai szervezete, az AMEC (*International Association for the Measurement and Evaluation of Communication*) által gondozott **Barcelonai Elvek** a terület legszélesebb körben elfogadott alapelvei. A 2020-as, 3.0-s változat hét elvet fogalmaz meg [@amec2020barcelona]. Ezek szerint:
+A kommunikációs mérés nemzetközi szakmai szervezete, az AMEC (*International Association for the Measurement and Evaluation of Communication*) által gondozott **Barcelonai Elvek** a terület legszélesebb körben elfogadott alapelvei. A 2020-as, 3.0-s változat [@amec2020barcelona] után az AMEC 2025 júniusában tette közzé a jelenleg érvényes 4.0-s változatot: ez megtartotta a hét pontot, de nagyobb súlyt ad a célközönségek megértésének, valamint az adatok és a technológia etikus használatának [@amec2025barcelona]. A hét elv lényege a 4.0-s változat szerint:
 
-1. a mérés kiindulópontja a célok kitűzése;
-2. a mérésnek a kimeneteket és a hatásokat kell vizsgálnia, nem csak az outputokat;
-3. a kimenetek és hatások mérésébe az érintetteket, a társadalmat és a szervezetet is be kell vonni;
-4. a mérésnek kvalitatív és kvantitatív elemeket is tartalmaznia kell;
-5. a hirdetésiérték-egyenérték (AVE) nem a kommunikáció értéke;
-6. a mérésnek minden releváns csatornát át kell fognia;
-7. a mérésnek tisztességesnek, átláthatónak és megbízhatónak kell lennie.
+1. világos, mérhető célok nélkül nincs hatékony tervezés, mérés és értékelés;
+2. minden érintett célközönséget azonosítani kell és meg kell érteni: erre épül a terv, a kapcsolat és a tartós hatás;
+3. a mérésnek minden olyan lényeges csatornát át kell fognia, amelyen a közönséget megismerjük vagy befolyásoljuk;
+4. kvalitatív és kvantitatív elemzésre egyaránt szükség van;
+5. az érvénytelen mutatók, például a hirdetésiérték-egyenérték (AVE) nem használhatók; helyettük a kommunikáció tényleges hozzájárulását kell mérni;
+6. az outputokról, a kimenetekről és a hatásokról is be kell számolni, a szervezet és az érintettek szempontjából egyaránt;
+7. az adatok, a módszerek és a technológia etikus, szabályozott és átlátható használata bizalmat épít, és segíti a tanulást.
 
 Az ötödik elv külön figyelmet érdemel. A **hirdetésiérték-egyenérték** (*advertising value equivalent*, AVE) azt számolja ki, mennyibe került volna, ha egy sajtómegjelenésért hirdetési díjat fizettünk volna. Ez a mutató sokáig elterjedt volt, de a szakma ma egyöntetűen elutasítja, mert nem mond semmit arról, hogy a megjelenés elérte-e a kommunikációs célt. Macnamara a nyilvános kommunikáció értékelésének kézikönyvében részletesen bemutatja, miért félrevezetőek az ilyen egyszerűsítő mutatók, és milyen modellek lépnek a helyükbe [@macnamara2018].
 
@@ -166,7 +166,7 @@ Hogyan osztanád el a keretet? Milyen mutatót választanál a videósorozathoz,
 ::: {.osszefoglalo}
 **A kommunikációs mérés módszere egy mondatban:** a célból indulj ki, minden szinten mérj (outputtól a hatásig), oksági kérdésre A/B-tesztet használj, az előrejelzés bizonytalanságát mutasd meg, és a riportban a számolást bízd kódra, az értelmezést emberre.
 
-1. **Célok és elvek:** Barcelonai Elvek 3.0; nem AVE.
+1. **Célok és elvek:** Barcelonai Elvek; nem AVE.
 2. **KPI-rendszer:** input, output, átvétel, kimenet, hatás; kiinduló érték és cél.
 3. **A/B-teszt:** hipotézis, egy fő mutató, mintanagyság, véletlen besorolás, rögzített időtartam, kiértékelés.
 4. **Előrejelzés:** korábbi mintázatok, tartomány egyetlen szám helyett, rendszeres frissítés.
@@ -207,7 +207,7 @@ Hogyan osztanád el a keretet? Milyen mutatót választanál a videósorozathoz,
 :::
 
 ::: {.forras}
-- A Barcelonai Elvek 3.0 [@amec2020barcelona] a kommunikációs mérés nemzetközi szakmai alapelvei.
+- A Barcelonai Elvek 4.0 [@amec2025barcelona] a kommunikációs mérés nemzetközi szakmai alapelvei.
 - Macnamara [-@macnamara2018] a nyilvános kommunikáció értékelésének átfogó kézikönyve.
 - Kohavi, Tang és Xu [-@kohavi2020] az online kontrollált kísérletek alapműve; Kohavi és Thomke [-@kohavi2017hbr] közérthető összefoglalója a vezetők számára.
 - Campbell [-@campbell1979] és Strathern [-@strathern1997] a mutatók torzító hatásáról.

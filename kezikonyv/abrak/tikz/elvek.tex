@@ -21,10 +21,10 @@
   7/{Hovatartozás}/{„a hozzánk hasonlók\\ilyet tesznek”},
   8/{Hosszú táv, okos mérés}/{márkaépítés és aktiválás,\\végtelen játék}} {
   \pgfmathsetmacro{\szog}{112.5-45*(\k-1)}
-  \node[e] (n\k) at (\szog:5.0) {\textbf{\cim}\\[2pt]{\scriptsize\color{peSzurke}\leiras}};
-  \node[sz] at (n\k.north west) {\i};
+  \node[e] (n\k) at (\szog:5.6) {\textbf{\cim}\\[2pt]{\scriptsize\color{peSzurke}\leiras}};
+  \ifnum\k=4 \node[sz] at (n\k.north east) {\i};\else \node[sz] at (n\k.north west) {\i};\fi
   \draw[peKiemel, line width=0.8pt, shorten <=2pt, shorten >=2pt] (\szog:2.15) -- (n\k);
 }
-\node[felirat, text width=150mm] at (0,-7.0) {Duarte, Godin, Sharp, Binet–Field, Heath fivérek, Berger, Christensen és Ganz munkái nyomán.\\A 3. és a 8. elvben valódi szakmai vita feszül: ezeket a könyv dilemmaként tárgyalja.};
+\node[felirat, text width=150mm] at (0,-7.6) {Duarte, Godin, Sharp, Binet–Field, Heath fivérek, Berger, Christensen és Ganz munkái nyomán.\\A 3. és a 8. elvben valódi szakmai vita feszül: ezeket a könyv dilemmaként tárgyalja.};
 \end{tikzpicture}
 \end{document}

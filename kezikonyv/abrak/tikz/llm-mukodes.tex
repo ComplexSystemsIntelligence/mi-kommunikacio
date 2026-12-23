@@ -9,12 +9,12 @@
 \foreach \w/\p/\y in {kezdődik/0.46/2.1, nyit/0.21/1.55, indul/0.17/1.0, zárul/0.09/0.45, …/0.07/-0.1} {
   \node[font=\footnotesize, anchor=east] at (1.9,\y) {\w};
   \fill[peKek!80] (2.0,\y-0.15) rectangle ++(\p*6,0.3);
-  \node[font=\scriptsize, anchor=west] at (2.05+\p*6,\y) {\p};}
+  \node[font=\scriptsize, anchor=west] at (2.05+\p*6,\y) {\pgfmathprintnumber[assume math mode=true, fixed, fixed zerofill, precision=2, use comma]{\p}};}
 \node[font=\footnotesize, text=peSotet] at (3.3,2.75) {a következő token valószínűsége};
 \end{scope}
 \draw[nyil] (m) -- (7.85,0);
 \node[kiemeltdoboz=38mm, font=\footnotesize] (v) at (11.2,-2.8) {választás (mintavétel)\\→ „kezdődik”};
-\draw[nyil] (10.6,-1.0) -- (v.north);
+\draw[nyil] (13.25,0.85) -- (13.8,0.85) |- (v.east);
 \draw[nyilv] (v.west) -| node[pos=0.25, below, font=\scriptsize, text=peSzurke] {hozzáfűzés a szöveghez, és újra} (ctx.south);
 \end{tikzpicture}
 \end{document}

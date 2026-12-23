@@ -13,7 +13,7 @@ A gyakorlat végére képes leszel
 
 ::: {.projekt title="Szerkesztőségi megbízás"}
 **Megbízó:** A – Pannon Egyetem · **Csatorna:** honlap, szakoldalak (ezeket olvassák a generatív keresők)\
-**Leadandó:** láthatósági napló öt kérdésre, tartalmi javaslat a szakoldalakra\
+**Leadandó:** láthatósági napló nyolc kérdésre, tartalmi javaslat a szakoldalakra\
 **Szerepek:** csatornafelelős, adat- és mérésfelelős · **Skill:** `geo-lathatosag`\
 **Nemzetközi minta a kézikönyvben:** [az EBU eszköztára a hírek gépi továbbadásának vizsgálatára](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/03-uzenetek-gepen-at.html)
 
@@ -42,6 +42,7 @@ Egyre több ember nem a találati listát olvassa, hanem egy generatív kereső 
 ::: {.hiba title="Egyszeri kérdezés"}
 A generatív válaszok kérdésenként, időpontonként és felhasználónként változnak. Egyetlen kérdés egyetlen válaszából nem lehet következtetni. Kérdezz többször, több asszisztenst, és dátumozd a felvételt – a napló értéke az ismétlésben van.
 :::
+
 6. **Leadás és visszanézés.** A leadandót a szerepednek megfelelően ellenőrizd (tény, hang, cél, kockázat), add át a megbízói kapcsolattartónak jóváhagyásra, és a következő heti ülésen két mondatban számolj be: mi működött, mit vinnél tovább, és mit tanított a gépi segítség.
 
 ## Mintapromptok

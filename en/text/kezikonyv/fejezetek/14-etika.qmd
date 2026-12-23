@@ -70,10 +70,10 @@ The regulation becomes applicable in stages. The most important dates for commun
 | Date | What became or becomes applicable? |
 |:--|:--|
 | 1 August 2024 | The regulation entered into force. |
-| 2 February 2025 | The ban on prohibited practices and the **AI literacy obligation** (Article 4): organisations that deploy AI systems must ensure that their staff have an adequate level of AI literacy. |
+| 2 February 2025 | The ban on prohibited practices and the **AI literacy obligation** (Article 4): organisations that deploy AI systems must take measures to develop the AI literacy of their staff (the 2026 amendment softened the wording). |
 | 2 August 2025 | The rules on general-purpose AI models. |
 | 2 August 2026 | The transparency obligations (Article 50) and the general application of the regulation; the provisions on supervision and enforcement. |
-| 2 December 2026 | The deadline for the machine-readable marking obligation for generative systems placed on the market before August 2026 (Article 50(2), according to the amending regulation). |
+| 2 December 2026 | The deadline for the machine-readable marking obligation for generative systems placed on the market before August 2026 (Article 50(2), according to the amending regulation); from this date AI systems that generate non-consensual sexual deepfakes or child sexual abuse material are also prohibited. |
 | 2 December 2027 | The requirements for stand-alone high-risk systems (those listed in Annex III) (the new deadline according to the amending regulation). |
 
 : The main dates of application of the AI Act, with the 2026 amendment {#tbl-aiact-utemterv}
@@ -81,7 +81,7 @@ The regulation becomes applicable in stages. The most important dates for commun
 The amending regulation adopted in 2026 (the *Digital Omnibus on AI*) postponed the application of the requirements for high-risk systems but left the transparency obligations essentially untouched [@omnibus2026]. Appendix C contains a detailed summary and a to-do list for communication organisations.
 
 ::: {.kitekintes title="AI literacy as an obligation"}
-Under Article 4 of the AI Act, the providers and deployers of AI systems must take the necessary measures to ensure that their staff and the people acting on their behalf have an adequate level of AI literacy, taking into account their knowledge, experience and training and the context of use [@aiact2024]. For a communication team this means that introducing AI tools without training may be not only a professional but also a legal shortcoming. This course and this book themselves serve to develop AI literacy.
+Under Article 4 of the AI Act, the providers and deployers of AI systems must take measures to develop the AI literacy of their staff and of the people acting on their behalf, taking into account their knowledge, experience and training and the context of use [@aiact2024]. The amendment of July 2026 states that an organisation does not have to guarantee a specific level of literacy for each individual, but the obligation itself remains [@omnibus2026]. For a communication team this means that introducing AI tools without training may be not only a professional but also a legal shortcoming. This course and this book themselves serve to develop AI literacy.
 :::
 
 ### Data protection {#sec-etika-gdpr}
@@ -198,7 +198,7 @@ What would you do? Whose interests count here: those of the number of applicants
 ::: {.megoldas}
 1. Beneficence, non-maleficence, autonomy, justice, explicability.
 2. Prohibited practices, high-risk systems, systems subject to transparency obligations, minimal-risk systems.
-3. The AI literacy obligation: providers and deployers must ensure that their staff have an adequate level of AI literacy; it has applied since 2 February 2025.
+3. The AI literacy obligation: providers and deployers must take measures to develop the AI literacy of their staff; since the 2026 amendment they do not have to guarantee a specific level; it has applied since 2 February 2025.
 4. False news spreads faster, deeper and more widely than true news, and human sharing plays a greater part in this than automated accounts.
 5. Truthfulness, authenticity, respect, equity, social responsibility.
 6. The commercial facial analysis systems worked with an error of up to 34.7 per cent for dark-skinned women and at most 0.8 per cent for light-skinned men; the test databases in common use consisted overwhelmingly of light-skinned faces, so the measurements did not show the error (evaluation bias).

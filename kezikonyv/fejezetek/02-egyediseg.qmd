@@ -117,7 +117,7 @@ A védekezéshez tudnunk kell, mit védünk. A marketing- és kommunikációkuta
 
 ### A márka mint személyiség {#sec-egyediseg-szemelyiseg}
 
-Jennifer Aaker klasszikus tanulmánya azt mutatta meg, hogy az emberek a márkákhoz is emberi személyiségjegyeket társítanak, és ezek a jegyek néhány jól elkülönülő dimenzióba rendeződnek: őszinteség, izgalom, hozzáértés, kifinomultság és robusztusság [@aaker1997]. A márkaszemélyiség nem a logóban vagy a színekben él, hanem nagyrészt abban, *ahogyan a márka beszél*. Egy pékség, amelyik a sütőmester szavaival, önironikusan szól a vásárlóihoz, az őszinteség dimenziójában erős. Ha ugyanaz a pékség „kézműves szenvedélyről” és „ízvilágról” kezd beszélni, a személyisége elhalványul, mert ezek a fordulatok bármelyik márkáé lehetnének.
+Jennifer Aaker klasszikus tanulmánya azt mutatta meg, hogy az emberek a márkákhoz is emberi személyiségjegyeket társítanak, és ezek a jegyek néhány jól elkülönülő dimenzióba rendeződnek: őszinteség, izgalom, hozzáértés, kifinomultság és keménység (*ruggedness*: strapabíró, a szabad természethez kötődő karakter) [@aaker1997]. A márkaszemélyiség nem a logóban vagy a színekben él, hanem nagyrészt abban, *ahogyan a márka beszél*. Egy pékség, amelyik a sütőmester szavaival, önironikusan szól a vásárlóihoz, az őszinteség dimenziójában erős. Ha ugyanaz a pékség „kézműves szenvedélyről” és „ízvilágról” kezd beszélni, a személyisége elhalványul, mert ezek a fordulatok bármelyik márkáé lehetnének.
 
 ### A megkülönböztető márkaelemek {#sec-egyediseg-megkulonboztetes}
 

@@ -25,7 +25,7 @@ Három szereplő kísér végig: a **Pannon Egyetem**, amelynek egyszerre kell m
 | Gyakorlati útmutató – webkönyv, PDF | <https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/> · [PDF](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/mi-a-kommunikacioban-gyakorlat.pdf) |
 | Böngészős alkalmazások (16) | [gyakorlat/alkalmazasok/](gyakorlat/alkalmazasok/README.md) |
 | Colab-notebookok (4) | [gyakorlat/notebookok/](gyakorlat/notebookok/README.md) |
-| Skillkönyvtár (27) | [gyakorlat/skillek/](gyakorlat/skillek/) · [összesített ZIP](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/skillek/zip/mi-kommunikacio-skillek.zip) |
+| Skillkönyvtár (35) | [gyakorlat/skillek/](gyakorlat/skillek/) · [összesített ZIP](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/skillek/zip/mi-kommunikacio-skillek.zip) |
 | Órai anyagok: diasorok (17) és tesztek (17) | <https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/> – leírás: [oktatas/](oktatas/README.md) |
 
 <p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/"><img src="kezikonyv/abrak/gen/borito.png" width="230" alt="A kézikönyv borítója"></a>&nbsp;&nbsp;&nbsp;<a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/"><img src="gyakorlat/abrak/gen/borito.png" width="230" alt="A gyakorlati útmutató borítója"></a></p>

@@ -1,0 +1,3 @@
+{
+ "\\AtBeginDocument{\\lefthyphenmin=62 \\righthyphenmin=62\\relax}": "% the English patterns are loaded: hyphenation stays on"
+}

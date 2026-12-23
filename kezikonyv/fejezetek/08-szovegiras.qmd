@@ -70,7 +70,7 @@ Lee, Liang és Yang a CoAuthor-adatbázisban több mint ezer írási folyamatot 
 
 ## A promptolás technikái {#sec-szovegiras-promptolas}
 
-A promptírás kommunikációs alapjairól a 3. fejezetben volt szó ([-@sec-gepen-at]. fejezet, Grice-elvek). Itt a leggyakrabban használt, a szakirodalomban is vizsgált technikákat foglaljuk össze.
+A promptírás kommunikációs alapjairól a [-@sec-gepen-at]. fejezetben volt szó (Grice-elvek). Itt a leggyakrabban használt, a szakirodalomban is vizsgált technikákat foglaljuk össze.
 
 1. **Szerep és kontextus.** A prompt elején add meg, kinek a nevében, milyen helyzetben és kinek ír a modell. A szervezet háttéranyagát (márkahang, tényanyag, perszónák) csatold, vagy egy projekt tudásbázisában tedd elérhetővé ([C1. útmutató](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c1-munkakornyezet.html)).
 2. **Minták (*few-shot*).** Két-három jó példa a kívánt kimenetre sokat javít az eredményen. A nagy nyelvi modellek azon képességét, hogy néhány példából megértik a feladatot, Brown és munkatársai mutatták ki rendszerezetten [@brown2020fewshot]. A kommunikációban a minta a hangkorpuszból származhat ([-@sec-egyediseg]. fejezet).

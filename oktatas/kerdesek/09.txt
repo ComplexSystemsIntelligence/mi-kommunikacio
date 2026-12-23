@@ -242,7 +242,7 @@ E: Mi oszlatta el az Arup hongkongi munkatársának kezdeti gyanúját?
 - a jogi osztály jóváhagyása
 = A csalók a „saját szememmel láttam” élményét hamisították; a csalás a központtal való egyeztetéskor derült ki.
 
-@ sec-generativ-media-szabalyozas
+@ sec-generativ-media-deepfake
 E: Mit tett a Ferrari vezetője a gyanús hívásnál?
 + olyan kérdést tett fel, amelyre csak a valódi vezérigazgató tudhatta a választ
 - deepfake-felismerő programmal vizsgálta a hangot

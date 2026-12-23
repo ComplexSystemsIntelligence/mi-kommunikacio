@@ -8,8 +8,8 @@ E: Mit tanul meg lényegében egy nagy nyelvi modell?
 = A generálás ebből a valószínűségi eloszlásból választ, és ebből adódik az átlag felé húzás.
 
 T: Melyek a nyelvi modell egységesítő hatásának a kézikönyvben leírt mechanizmusai?
-+ az átlag felé húzás
-+ a domináns minta erősödése
++ a valószínű folytatás előnye
++ a finomhangolás szűkítő hatása
 + az önmagát erősítő kör
 - a véletlenszerű szóválasztás tilalma
 = A három mechanizmus együtt szűkíti a nyelvi, kulturális és stilisztikai sokféleséget.
@@ -264,7 +264,7 @@ E: Mi Romaniuk szerint egy megkülönböztető márkaelem két feltétele?
 E: Aaker márkaszemélyiség-modelljének melyik dimenziója erős a sütőmester saját szavaival, önironikusan író pékségnél?
 + őszinteség
 - kifinomultság
-- robusztusság
+- keménység
 - izgalom
 = A személyes, konkrét, önironikus hang az őszinteség dimenzióját erősíti.
 

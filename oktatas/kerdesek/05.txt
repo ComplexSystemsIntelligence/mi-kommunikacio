@@ -52,7 +52,7 @@ T: Melyek a MITRE-modell pillérei?
 
 S: Hány értékelési területet határoz meg az OWASP AIMA 1.0-s változata?
 > 8 ± 0
-= A tantárgy tervezési anyagai öt területről szóltak, de az 1.0-s változat nyolcat határoz meg.
+= Az 1.0-s változat nyolc értékelési területet határoz meg; a kézikönyv ezért javasolja, hogy mindig az aktuális, hivatalos változatból indulj ki.
 
 E: Mikor jelent meg az OWASP AIMA 1.0-s változata?
 + 2025 augusztusában
@@ -132,7 +132,7 @@ E: Miért mond többet a profil kiegyensúlyozatlansága, mint az átlagos szint
 = A profil alakja mutatja meg a fejlesztés irányát.
 
 E: Melyik dimenzió kapta a legmagasabb pontot az egyetemi szerkesztőség felmérésében?
-+ az eszközök (3)
++ az eszközök (3,5)
 - a mérés és tanulás (5)
 - a stratégia (5)
 - a felelős használat (4)

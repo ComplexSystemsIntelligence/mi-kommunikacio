@@ -10,7 +10,7 @@
 \node[pirosdoboz=40mm, minimum height=13mm, font=\footnotesize] (o) at (10.6,-2.8) {\textbf{a mutatót optimalizálják}\\több, gyengébb közlemény;\\gépi tartalomtömeg};
 \draw[nyil] (t) -- (o);
 \node[pirosdoboz=38mm, minimum height=13mm, font=\footnotesize] (e) at (5.2,-2.8) {\textbf{a mutató nő,}\\\textbf{a cél nem közeledik}};
-\draw[nyil] (o) -- (e); \draw[nyil, pePiros, dashed] (e) -- node[left, font=\scriptsize, text=pePiros]{elszakad} (c);
+\draw[nyil] (o) -- (e); \draw[nyil, pePiros, dashed] (e.west) -| node[pos=0.25, above, font=\scriptsize, text=pePiros]{elszakad} ([xshift=8mm]c.south);
 \node[sotetdoboz=46mm, minimum height=13mm, font=\footnotesize] (v) at (0,-5.4) {\textbf{ellenszer:} egymást ellensúlyozó\\mutatók, kimenet és hatás,\\rendszeres felülvizsgálat};
 \draw[nyilv] (v) -- (c);
 \end{tikzpicture}
