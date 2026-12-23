@@ -10,7 +10,7 @@ A verseny két váratlan tanulsággal zárult. Az első: a győztes megoldást a
 A személyre szabás minden fontos kérdése benne van ebben a történetben: mit érdemes egyáltalán pontosabban megjósolni, ki dönti el, mi a jó ajánlás, és mit árul el rólunk az, amit kedvelünk.
 :::
 
-A tömegkommunikáció egy üzenetet küldött sokaknak. A digitális kommunikáció ígérete az volt, hogy mindenkinek a neki szóló üzenetet küldheti, a neki megfelelő időben és csatornán. Az ajánlórendszerek ma eldöntik, milyen bejegyzést, videót, hírt vagy terméket látunk. A nagy nyelvi modellek pedig lehetővé teszik, hogy az üzenet szövege is személyre szabott legyen, akár egyetlen emberre írva. A kommunikátor számára ez erős eszköz: relevánsabb üzenet, kevesebb pazarlás, jobb eredmény. Ugyanakkor itt húzódnak a kommunikációs etika legkényesebb határai is: hol ér véget a releváns tájékoztatás, és hol kezdődik a manipuláció? Ez a fejezet az ajánlórendszerek működését, a szűrőbuborék vitáját és a gépi meggyőzésről szóló legújabb kísérleti eredményeket mutatja be.
+A tömegkommunikáció egy üzenetet küldött sokaknak. A digitális kommunikáció ígérete az volt, hogy mindenkinek a neki szóló üzenetet küldheti, a neki megfelelő időben és csatornán. Az ajánlórendszerek ma eldöntik, milyen bejegyzést, videót, hírt vagy terméket látunk. A nagy nyelvi modellek pedig lehetővé teszik, hogy az üzenet szövege is személyre szabott legyen, akár egyetlen emberre írva. Számodra ez erős eszköz: relevánsabb üzenet, kevesebb pazarlás, jobb eredmény. Ugyanakkor itt húzódnak a kommunikációs etika legkényesebb határai is: hol ér véget a releváns tájékoztatás, és hol kezdődik a manipuláció? Ez a fejezet az ajánlórendszerek működését, a szűrőbuborék vitáját és a gépi meggyőzésről szóló legújabb kísérleti eredményeket mutatja be.
 
 ::: {.cel}
 A fejezet végére képes leszel
@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - személyre szabott kampányt tervezni az adatvédelmi és etikai korlátok figyelembevételével.
 :::
 
-Először az ajánlórendszerek működését tárgyaljuk, mert a közönség figyelme ma nagyrészt ezeken keresztül oszlik el. Utána a szűrőbuborék vitáját vesszük sorra. Ezt követik a gépi meggyőzés kísérletei, végül az etikai és gyakorlati következtetések.
+Először az ajánlórendszerek működését ismered meg, mert a közönség figyelme ma nagyrészt ezeken keresztül oszlik el. Utána a szűrőbuborék vitáját veszed sorra. Ezt követik a gépi meggyőzés kísérletei, végül az etikai és gyakorlati következtetések, és egy kérdés, amelyre minden személyre szabott üzenet előtt válaszolnod kell: várt, személyes és releváns-e?
 
 ## Hogyan működnek az ajánlórendszerek? {#sec-szemelyre-szabas-ajanlo}
 
@@ -45,7 +45,7 @@ A rendszerek céljukat tekintve általában egy mérhető mutatót optimalizáln
 
 Eli Pariser 2011-es könyve tette népszerűvé a **szűrőbuborék** (*filter bubble*) fogalmát: az algoritmusok személyre szabása miatt mindenki a saját, láthatatlan információs buborékában él, és egyre ritkábban találkozik a saját nézeteitől eltérő tartalommal [@pariser2011]. A gondolat nagy hatású volt, a kutatási bizonyítékok azonban árnyaltabbak. Bakshy, Messing és Adamic nagyszabású vizsgálata egy közösségimédia-platform felhasználóinak hírfogyasztásáról azt mutatta, hogy az ideológiailag eltérő tartalmakkal való találkozást a felhasználók saját választásai és ismerősi hálózata jobban korlátozta, mint maga az algoritmikus rangsorolás [@bakshy2015]. A tanulmány ugyanakkor egyetlen platform adatain és a platform kutatóinak részvételével készült, ezért eredményeit mások kritikával fogadták.
 
-A mai szakirodalmi kép szerint a személyre szabás *hozzájárulhat* a látókör szűküléséhez, de a hatás erőssége vitatott, platformonként és felhasználói csoportonként eltér, és a felhasználók saját választásai legalább annyira számítanak. A kommunikátor számára ebből két következtetés adódik. Az egyik, hogy nem szabad a szűrőbuborékot minden kommunikációs kudarc magyarázatának tekinteni. A másik, hogy a saját közönségünk elérésekor számolni kell vele: a szervezet tartalmai elsősorban azokhoz jutnak el, akik már eddig is kapcsolatban voltak vele.
+A mai szakirodalmi kép szerint a személyre szabás *hozzájárulhat* a látókör szűküléséhez, de a hatás erőssége vitatott, platformonként és felhasználói csoportonként eltér, és a felhasználók saját választásai legalább annyira számítanak. Számodra ebből két következtetés adódik. Az egyik, hogy nem szabad a szűrőbuborékot minden kommunikációs kudarc magyarázatának tekinteni. A másik, hogy a saját közönségünk elérésekor számolni kell vele: a szervezet tartalmai elsősorban azokhoz jutnak el, akik már eddig is kapcsolatban voltak vele.
 
 ::: {.eset eset="B" title="B – Fényudvar: programajánló a látogatóknak"}
 A fesztivál honlapján egy egyszerű programajánló működik. A látogató megjelöli, milyen műfajok érdeklik, és a rendszer ennek alapján összeállítja a személyes programját. A stáb észreveszi, hogy a rendszer szinte csak a népszerű főszínpados programokat ajánlja, a kisebb színpadok kísérletezőbb produkciói alig kapnak figyelmet. Ez népszerűségi torzítás. A stáb ezért beépít egy „felfedező” ajánlást: minden személyes programban szerepel egy olyan produkció is, amely eltér a látogató megjelölt érdeklődésétől, rövid indoklással („Ha szereted a jazzt, a szombat délutáni improvizációs színház is tetszhet.”). Így az ajánló a fesztivál küldetését (új művészeti élmények) is szolgálja, nem csak a kattintásokat.
@@ -114,6 +114,18 @@ A közszolgálati médiaszolgáltatók számára az ajánlórendszer különlege
 
 ::: {.eset eset="A" title="A – Személyre szabott beiskolázási levelek"}
 Az egyetem a nyílt napra regisztráltaknak személyre szabott követő levelet küld. A személyre szabás alapja kizárólag az, amit a jelentkező a regisztrációkor maga adott meg: az érdeklődési területe és a lakóhelye (a kollégiumi információhoz). A levél elején egy mondat jelzi: „A nyílt napi regisztrációd alapján küldjük ezeket az információkat.” A levelet nyelvi modell segítségével, a perszónák és a hiteles tájékoztató alapján írják ([-@sec-perszonak]. fejezet), és a leiratkozás minden levélben egy kattintással elérhető. A szerkesztőség kifejezetten kizárja, hogy a levelek nyomásgyakorló üzeneteket („csak most”, „ne maradj le”) tartalmazzanak, mert ez a döntés előtt álló középiskolások szorongására építene.
+:::
+
+::: {.elv title="Elv a gyakorlatban: várt, személyes, releváns – és nem több"}
+Godin az engedélyalapú kommunikációt három szóval írja le: az üzenet legyen várt, személyes és releváns [@godin1999permission]. Ez a mérce a személyre szabásnál nagyon jól működik, mert mindhárom szó a címzett nézőpontjából van megfogalmazva. *Várt*: tudja-e, hogy ilyet fog kapni tőled? *Személyes*: tényleg róla szól, vagy csak a nevét írtuk bele? *Releváns*: most, ebben a helyzetben segít neki? Ami ezen felül van, az már nem kiszolgálás, hanem megfigyelés. Duarte a *Resonate* zárófejezetében figyelmeztet, hogy a meggyőzés eszköztára rossz célra is használható, és a hatásos előadás felelősséggel jár [@duarte2010resonate]. A gépi meggyőzés kísérletei azt mutatják, hogy ez a figyelmeztetés ma sokkal élesebb, mint 2010-ben volt.
+:::
+
+::: {.dilemma title="Dilemma: „neked szóló” ajánlat vagy „honnan tudják?” érzés (C – Kovászház)"}
+A Kovászház webáruházának hűségprogramja tudja, ki mit vesz, és mikor. A nyelvi modell ebből olyan levelet tudna írni, amely így kezdődik: „Úgy látjuk, mostanában ritkábban jössz a rozskenyérért – ugye minden rendben?” A tesztelők egy része kedves figyelmességnek tartotta, más része ijesztőnek.
+
+Ugyanebből az adatból készülhetne egy egyszerűbb, „várt” üzenet is: a hűségprogram tagjai havonta egyszer levelet kapnak az új pékárukról, és maguk állíthatják be, mi érdekli őket.
+
+Hol húznád meg a határt? Melyik adatot használnád fel, és melyiket nem, akkor sem, ha jogilag lehetne? Hogyan kérdeznéd meg magukat a vásárlókat, mit tartanak még kedvesnek?
 :::
 
 ::: {.osszefoglalo}

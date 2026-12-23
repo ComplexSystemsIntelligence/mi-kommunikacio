@@ -1,0 +1,61 @@
+# D6. Skillek: a bevált munkamódszer újrahasznosítása {#sec-d6 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- felismerni, melyik munkád érett arra, hogy skillbe foglald;
+- skillt írni, kipróbálni és csomagolni úgy, hogy mások is telepíthessék;
+- skillt megosztani a csapatoddal vagy a szervezeteddel, és gondozni;
+- a könyv megosztható skilljeiből a saját szervezetedre szabott változatot készíteni.
+:::
+
+Ha harmadszor csinálsz meg ugyanúgy valamit, foglald skillbe. A skill egy leírt munkamódszer: lépések, szabályok, minták és hivatkozott háttéranyagok egy mappában, amelynek a középpontjában egy `SKILL.md` nevű fájl áll. Az asszisztens akkor tölti be, amikor a kérés illik hozzá, vagy amikor kifejezetten kéred. A skill így ugyanazt adja, amit egy tapasztalt kolléga: nem kell minden alkalommal elmagyarázni, hogyan szoktuk csinálni.
+
+![A skill életútja. Az első változat sosem tökéletes: a próbák során derül ki, hol kell pontosabb lépés vagy új szabály, és a gondozás során új verzió születik.](../abrak/gen/skill-eletut.svg){#fig-skill-eletut width=100%}
+
+## Hogyan készül?
+
+A legegyszerűbb út, hogy egy jól sikerült munka után a beszélgetésben megkéred a gépet: foglalja skillbe, amit az imént csináltatok. A Claude ilyenkor elkészíti a skill vázlatát, amelyet egy kártyán átnézhetsz és elmenthetsz. Ha kézzel írod, a `SKILL.md` elején két kötelező mező áll: a `name` (kisbetűkből, számokból és kötőjelekből álló név) és a `description`, amely egy-két mondatban megmondja, *mikor* kell használni a skillt. Ez utóbbi a legfontosabb sor, mert ebből dönti el a gép, hogy betölti-e.
+
+::: {.prompt title="Skill egy elkészült munkából"}
+Az imént elkészített [heti médiajelentés] munkamódszerét foglald skillbe.
+
+A skill neve: [nev-kotojellel]. A leírásban mondd meg, milyen kérésekre kell használni.
+
+Lépésenként írd le, mit csináltunk, és vedd fel szabályként azokat a javításokat, amelyeket közben kértem. A szervezetre jellemző adatokat (nevek, csatornák, színek) ne a SKILL.md-be írd, hanem egy references/ mappába, KITÖLTENDŐ jelöléssel, hogy más szervezet is használhassa.
+:::
+
+A skillt próbáld ki legalább három valódi feladaton. Ahol tévedett, ott nem a feladatot kell újra elmagyarázni, hanem a skillt kell pontosítani: egy pontosabb lépéssel, egy új szabállyal vagy egy ellenpéldával.
+
+## Megosztás és gondozás
+
+A skillt ZIP-be csomagolva töltheted fel (a ZIP gyökerében egyetlen mappa, benne a `SKILL.md`). Csapat- és vállalati előfizetésben a skillt megoszthatod kollégáiddal, vagy a szervezet egészével is, ha a rendszergazda ezt engedi. Egyéni előfizetésben a skillt letöltheted, és fájlként küldheted tovább. A közös skilleknek legyen gazdája, verziószáma és felülvizsgálati időpontja, különben egy év múlva senki sem tudja, melyik változat a jó (lásd a [skillkönyvtár](../projektek/skillkonyvtar.qmd) játékszabályait).
+
+## Megosztható skillek a gyakorlatból
+
+Az elmúlt időszakban több olyan skill is készült egyetemi kommunikációs és szervezeti munkához, amelyet általánosítva megosztunk. Mindegyik a skillkönyvtárban tölthető le, és a referenciafájlokat a saját szervezeteddel kell kitöltened.
+
+| Skill | Mire jó a gyakorlatban? |
+|:--|:--|
+| `mediafigyeles` | heti sajtófigyelés: megjelenések gyűjtése, hangvétel és relevancia szerinti értékelése, rövid összefoglaló jelentés |
+| `arculati-kartya` | a szervezet arculatának egyszeri rögzítése, amelyre a többi vizuális skill épül |
+| `arculatos-diasor` | kész anyagból ábraközpontú, arculatos diasor, magyarázattal a jegyzetben |
+| `nagy-gondolat` | beszéd, videó vagy prezentáció vázlatának próbája: van-e nagy gondolat, tét, ív és felhívás |
+| `film-forgatokonyv` | rövid film jelenettáblázata a nagy gondolatból, képarány-változatokkal és jelöléssel |
+| `postafiok-osszefoglalo` | a beérkező levelek prioritás szerinti áttekintése: határidő, jóváhagyás, válasz |
+| `honlap-frissites` | honlapoldalak frissítésének előkészítése változásnaplóval, közzététel előtti jóváhagyással |
+| `feladatnaplo` | közös feladatlista vezetése egy fájlban, határidővel és felelőssel |
+
+: Megosztható skillek a gyakorlatból {#tbl-gyakorlati-skillek}
+
+::: {.pelda title="A médiafigyelés skillje egy szerkesztőségben"}
+Egy egyetemi médiaszerkesztőség hetente összegyűjtötte, hol jelent meg az egyetem a sajtóban. Eleinte egy munkatárs kézzel kereste a cikkeket, és táblázatba írta őket. Később az asszisztenssel kerestette és értékeltette a találatokat, de minden héten újra el kellett mondani, milyen szempontok szerint. A harmadik hét után a módszert skillbe foglalták: melyik forrásokat nézze, hogyan értékelje a hangvételt, milyen formában adja le a jelentést, és mit ne tegyen (például ne találjon ki megjelenést, ha nem talál forrást). Negyedik lépésként ütemezett feladat lett belőle, amely minden hétfő reggel elkészíti a jelentés vázlatát, és egy munkatárs fél óra alatt ellenőrzi és kiküldi. A skill általánosított változata a `mediafigyeles`.
+:::
+
+## Ellenőrző szempontok
+
+- A skill leírása egyértelműen megmondja-e, mikor kell használni?
+- A szervezetre jellemző adatok külön referenciafájlban vannak-e?
+- Kipróbáltad-e legalább három valódi feladaton, és beépítetted-e a tanulságokat?
+- Van-e a közös skillnek gazdája, verziója és felülvizsgálati időpontja?
+- Tartalmaz-e a skill tiltó szabályt a kitalált adatra és a jóváhagyás nélküli közzétételre?

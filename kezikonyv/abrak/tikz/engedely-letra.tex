@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  l/.style={draw=peKek, fill=peHalvany, rounded corners=2pt, line width=0.8pt, align=left, anchor=south west,
+            minimum height=12mm, font=\footnotesize, inner sep=4pt}]
+\node[l, text width=46mm] (a) at (0,0)   {\textbf{1. Érték előre}\\hasznos tartalom, ingyen};
+\node[l, text width=46mm] (b) at (3.6,1.5) {\textbf{2. Beváltott ígéret}\\rendszeres, várt, személyes, releváns};
+\node[l, text width=46mm] (c) at (7.2,3.0) {\textbf{3. Csatlakozás}\\esemény, közösség:\\„ide tartozom”};
+\node[kiemeltdoboz=46mm, align=left, anchor=south west, minimum height=12mm, font=\footnotesize, inner sep=4pt] (d) at (10.8,4.5) {\textbf{4. Továbbadás}\\a tag mesél rólad,\\maga is tartalmat ad};
+\draw[nyil] (a.north) .. controls +(0,0.6) and +(-0.6,0) .. (b.west);
+\draw[nyil] (b.north) .. controls +(0,0.6) and +(-0.6,0) .. (c.west);
+\draw[nyil] (c.north) .. controls +(0,0.6) and +(-0.6,0) .. (d.west);
+\draw[nyilv, pePiros, szaggatott] (d.south) .. controls +(0,-2.4) and +(1.4,0) .. node[pos=0.55, below right, font=\scriptsize, text=pePiros, align=left] {egy megszegett ígéret\\visszadob az aljára} (a.east);
+\node[felirat, anchor=west] at (0,6.1) {Az engedély lépcsője Godin nyomán: minden lépcsőfok a korábbi bizalomra épül, átugrani nem lehet.};
+\end{tikzpicture}
+\end{document}

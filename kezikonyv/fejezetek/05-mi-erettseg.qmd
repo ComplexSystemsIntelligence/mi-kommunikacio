@@ -23,7 +23,7 @@ A fejezet végére képes leszel
 - felismerni, miért nem a technológia a leggyakoribb szűk keresztmetszet.
 :::
 
-Először azt a jelenséget vizsgáljuk meg, amely az érettségi felmérést ma sürgetővé teszi: a szervezetek munkatársai gyakran előbb kezdik használni az MI-t, mint ahogy a szervezet felkészülne rá. Utána azt tisztázzuk, mit mér egy érettségi modell, és mit nem, mert a modellek könnyen önigazoló pontszámgyártássá válhatnak. Ezután három elterjedt keretet hasonlítunk össze. Végül egy kommunikációs szervezetekre szabott felmérési szempontrendszert mutatunk be, amely a gyakorlati útmutató önértékelő alkalmazásának alapja.
+Először azt a jelenséget nézzük meg, amely az érettségi felmérést ma sürgetővé teszi: a munkatársak gyakran előbb kezdik használni az MI-t, mint ahogy a szervezet felkészülne rá. Utána tisztázod, mit mér egy érettségi modell, és mit nem, mert a modellek könnyen önigazoló pontszámgyártássá válhatnak. Ezután három elterjedt keretet hasonlítasz össze. Végül egy kommunikációs szervezetekre szabott felmérési szempontrendszert kapsz, amely a gyakorlati útmutató önértékelő alkalmazásának is az alapja.
 
 ## Az árnyék-MI: amikor a munkatársak megelőzik a szervezetet {#sec-erettseg-arnyek}
 
@@ -135,6 +135,18 @@ Egy {{létszám}} fős kommunikációs csapat MI-érettségi felmérését kész
 1. Dimenziónként fogalmazz meg két-két nyitott kérdést, amelyet a csapatmegbeszélésen feltehetünk, hogy a pontszám mögötti valóság kiderüljön.
 2. Dimenziónként adj egy-egy példát arra, milyen bizonyíték (dokumentum, gyakorlat, adat) támasztaná alá a 3-as szintet.
 3. Ne javasolj eszközöket vagy termékeket; a felmérés célja a helyzet megértése.
+:::
+
+::: {.elv title="Elv a gyakorlatban: hovatartozás – a belső közönség is közönség"}
+Az MI bevezetése a szervezeten belül is kommunikációs feladat, és ugyanazok az elvek érvényesek rá, mint a külső kampányokra. Godin *This Is Strategy* című könyvében külön foglalkozik azzal, hogy a stratégiát nem lehet ráerőltetni az emberekre: akkor működik, ha önként csatlakoznak hozzá, mert látják, mit nyernek vele, és kikkel tartoznak együvé általa [@godin2024strategy]. Az árnyék-MI éppen azt mutatja, hogy a munkatársak már csatlakoztak, csak a szervezet nélkül. Egy jó érettségi felmérés ezért nem ellenőrzés, hanem meghívás: megmutatja, kik dolgoznak már ügyesen az eszközökkel, és teret ad nekik, hogy a többieknek is megmutassák. A „hozzánk hasonlók ilyet tesznek” érzése egy belső jó gyakorlatgyűjteményből erősebb, mint bármilyen szabályzatból [@godin2018marketing].
+:::
+
+::: {.dilemma title="Dilemma: szabályzat vagy önkéntes kör? (B – Fényudvar)"}
+A Fényudvar stábjában kiderül, hogy az önkéntesek egy része saját fiókból használ nyelvi modelleket, és ezekbe bemásolták a fellépők szerződésrészleteit is. Az igazgató azonnal kötelező szabályzatot akar: csak a jóváhagyott eszköz, csak a jóváhagyott feladatokra. A kommunikációs vezető inkább egy önkéntes „MI-kört” indítana, ahol a legügyesebb önkéntesek megmutatják a jó gyakorlatokat, és közösen írják meg a szabályokat.
+
+A szabályzat gyors és egyértelmű, de könnyen ellenállást vagy rejtett használatot szül. Az önkéntes kör lassabb, és addig a kockázat fennáll.
+
+Mit tennél először, és mit később? Melyik adatbiztonsági lépést nem lehet a közös gondolkodásra bízni? Hogyan mérnéd fél év múlva, hogy melyik út vált be?
 :::
 
 ::: {.osszefoglalo}

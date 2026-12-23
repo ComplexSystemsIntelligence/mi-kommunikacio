@@ -1,0 +1,30 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  e/.style={draw=peKek, fill=white, rounded corners=3pt, line width=0.8pt, align=center,
+            text width=33mm, minimum height=17mm, font=\footnotesize, inner sep=3pt},
+  sz/.style={circle, fill=peKiemel, text=white, font=\cimbetu\small, minimum size=7mm, inner sep=0pt}]
+% közép
+\fill[peKiemelH] (0,0) circle (2.15);
+\draw[peKiemel, line width=1.4pt] (0,0) circle (2.15);
+\node[align=center, font=\cimbetu\normalsize, text=peSotet] at (0,0.25) {a közönség\\világa};
+\node[align=center, font=\scriptsize, text=peSzurke] at (0,-0.75) {amit lát, hall, remél,\\amitől tart};
+% nyolc elv körben
+\foreach \i/\cim/\leiras [count=\k] in {
+  1/{A közönség a hős}/{te vagy a mentor,\\nem a főszereplő},
+  2/{Ismerd a világképét}/{empátia, félelmek,\\elvégzendő feladat},
+  3/{Válaszd meg, kinek szólsz}/{legkisebb életképes\\közönség – vagy elérés?},
+  4/{Érdemeld ki a figyelmet}/{engedély, bizalom,\\átláthatóság},
+  5/{Egy nagy gondolat}/{egy mondat, tétje van,\\íve van},
+  6/{Legyen mesélésre méltó}/{amit továbbadnak,\\az terjed},
+  7/{Hovatartozás}/{„a hozzánk hasonlók\\ilyet tesznek”},
+  8/{Hosszú táv, okos mérés}/{márkaépítés és aktiválás,\\végtelen játék}} {
+  \pgfmathsetmacro{\szog}{112.5-45*(\k-1)}
+  \node[e] (n\k) at (\szog:5.0) {\textbf{\cim}\\[2pt]{\scriptsize\color{peSzurke}\leiras}};
+  \node[sz] at (n\k.north west) {\i};
+  \draw[peKiemel, line width=0.8pt, shorten <=2pt, shorten >=2pt] (\szog:2.15) -- (n\k);
+}
+\node[felirat, text width=150mm] at (0,-7.0) {Duarte, Godin, Sharp, Binet–Field, Heath fivérek, Berger, Christensen és Ganz munkái nyomán.\\A 3. és a 8. elvben valódi szakmai vita feszül: ezeket a könyv dilemmaként tárgyalja.};
+\end{tikzpicture}
+\end{document}

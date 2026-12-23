@@ -46,7 +46,7 @@ Ne találj ki adatot, ami nincs a fájlban.
 :::
 
 ::: {.prompt title="Mintaprompt: interaktív dashboard"}
-Ugyanebből az adatból készíts egyoldalas, böngészőben megnyitható HTML-dashboardot: felül négy mutatókártya ([mutatók, definícióval]), alatta időbeli vonaldiagram csatornánként, egy oszlopdiagram a csatornák összevetésére és egy szűrő az időszakra. Színek: #285780 (kék), #E07B39 (narancs); a szöveg és a háttér kontrasztja feleljen meg a WCAG 2.2 AA szintnek. A számításokat a dashboard ugyanabból a CSV-ből végezze, ne beégetett számokkal.
+Ugyanebből az adatból készíts egyoldalas, böngészőben megnyitható HTML-dashboardot: felül négy mutatókártya ([mutatók, definícióval]), alatta időbeli vonaldiagram csatornánként, egy oszlopdiagram a csatornák összevetésére és egy szűrő az időszakra. Színek: #285780 (kék), #00B0B9 (narancs); a szöveg és a háttér kontrasztja feleljen meg a WCAG 2.2 AA szintnek. A számításokat a dashboard ugyanabból a CSV-ből végezze, ne beégetett számokkal.
 :::
 
 ::: {.prompt title="Mintaprompt: vezetői riport"}

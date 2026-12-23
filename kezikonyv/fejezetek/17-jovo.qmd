@@ -10,7 +10,7 @@ James Bessen közgazdász megfejtette a rejtélyt [@bessen2015]. Az automaták m
 A történet nem azt bizonyítja, hogy a technológia sosem szüntet meg munkahelyeket. A digitális bankolás terjedésével a fiókok és a pénztárosok száma később már csökkenni kezdett. Azt viszont megmutatja, hogy a gép nem *állásokat*, hanem *feladatokat* vesz át, és hogy a megmaradó emberi munka tartalma átalakul. A kommunikációs szakma előtt ma ugyanez a kérdés áll: mely feladatainkat veszi át a gép, és mivé válik az, ami a miénk marad?
 :::
 
-A könyv hét része a kommunikációs munka ívét követte: a változás megértésétől és a kérdések megfogalmazásától az alkotáson és a bevonáson át a felelős döntésig és a mérésig. Ez a záró fejezet a részleteket egységes képpé rendezi, és a következő évek felé tekint. Nem jóslatot ad, mert a terület változása ehhez túl gyors, és a jóslatok a technológia történetében ritkán váltak be. Inkább azokat az irányokat, feszültségeket és kompetenciákat foglalja össze, amelyekre a kommunikációs szakembernek a következő években szüksége lesz, bárhogyan alakul is a technológia.
+A könyv hét része a kommunikációs munka ívét követte: a változás megértésétől és a kérdések megfogalmazásától az alkotáson és a bevonáson át a felelős döntésig és a mérésig. Ez a záró fejezet a részleteket egységes képpé rendezi, és a következő évek felé tekint. Nem jóslatot ad, mert a terület változása ehhez túl gyors, és a jóslatok a technológia történetében ritkán váltak be. Inkább azokat az irányokat, feszültségeket és kompetenciákat foglalja össze, amelyekre a következő években szükséged lesz, bárhogyan alakul is a technológia.
 
 ::: {.cel}
 A fejezet végére képes leszel
@@ -41,7 +41,7 @@ A következő évek kommunikációját nem egyetlen trend, hanem néhány tartó
 
 **Egyéni javulás és kollektív szegényedés.** A gép az egyes szövegeket jobbá teszi, a szövegek összességét viszont egyformábbá [@doshi2024; @agarwal2025]. A tanítóadatok gépi tartalommal való telítődése hosszú távon a modellek minőségét is veszélyeztetheti [@shumailov2024]. Az egyediség megőrzése egyre inkább versenyelőny és közös felelősség lesz.
 
-**Személyre szabás és közös nyilvánosság.** A gép egyre finomabban szabhatja személyre az üzeneteket, és egyre meggyőzőbben érvelhet [@salvi2025]. A demokratikus nyilvánosság azonban közös tényeken és közös beszélgetéseken alapul. A kommunikátornak döntenie kell, hol húzódik a határ a releváns tájékoztatás és a nyilvánosság széttöredezése között.
+**Személyre szabás és közös nyilvánosság.** A gép egyre finomabban szabhatja személyre az üzeneteket, és egyre meggyőzőbben érvelhet [@salvi2025]. A demokratikus nyilvánosság azonban közös tényeken és közös beszélgetéseken alapul. Neked kell eldöntened, hol húzódik a határ a releváns tájékoztatás és a nyilvánosság széttöredezése között.
 
 **Automatizálás és felelősség.** Az ágensek egyre több feladatot vehetnek át, de a felelősség a szervezetnél marad [@moffatt2024]. Minél több a gép, annál fontosabb az emberi felügyelet, a világos jóváhagyási rend és az elszámoltathatóság.
 
@@ -59,7 +59,7 @@ Az érintettség azonban nem azonos a megszűnéssel. A [-@fig-feladatok]. ábra
 
 ## A kommunikátor szerepe {#sec-jovo-szerep}
 
-A kommunikátor szerepe nem tűnik el, hanem átalakul. A tartalom előállításának egy része a géphez kerül, a kommunikátor munkája pedig a következő területek felé tolódik:
+A szereped nem tűnik el, hanem átalakul. A tartalom előállításának egy része a géphez kerül, a kommunikátor munkája pedig a következő területek felé tolódik:
 
 - **a kérdések gazdája:** ő tudja, mit kell kérdezni, és milyen döntéshez kell a válasz;
 - **a hang őrzője:** ő felel azért, hogy a szervezet egyedi, hiteles hangon szóljon;
@@ -104,8 +104,18 @@ A tantárgy záróprojektje a könyv módszereit egyetlen feladatban integrálja
 
 A projekt lépéseit, a mintapromptokat és az ellenőrző szempontokat a [Gyakorlati útmutató záróprojekt-fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/projektek/zaroprojekt.html) tartalmazza.
 
+::: {.elv title="Elv a gyakorlatban: végtelen játék"}
+James Carse megkülönböztetése szerint a véges játékot azért játsszuk, hogy megnyerjük, a végtelen játékot azért, hogy a játék folytatódhasson [@carse1986games]. Godin a *This Is Strategy*-ben ezt a stratégiai gondolkodás egyik alapjává teszi [@godin2024strategy]. A kommunikáció végtelen játék: nincs utolsó kampány, csak a következő, és minden kör a korábbiak bizalmára épül. Az MI-korszak legnagyobb kísértése a véges játék: több tartalom, gyorsabban, olcsóbban, kattintásra optimalizálva. A könyv nyolc elve végső soron ugyanazt kéri: döntsd el, hogy olyan kommunikátor akarsz-e lenni, aki egy-egy kört megnyer, vagy olyan, akire a közönsége évek múlva is számít.
+:::
+
+::: {.dilemma title="Dilemma: mi maradjon a te kezedben?"}
+Képzeld el, hogy öt év múlva egy olyan szervezetnél dolgozol, ahol az ágensek megírják a közlemények első változatát, figyelik a médiát, válaszolnak a gyakori kérdésekre, és javaslatot tesznek a kampányokra. A vezetés azt kérdezi tőled: miért van szükség még a kommunikációs csapatra ebben a létszámban?
+
+Írd le három mondatban, mit nem tudna elvégezni helyetted egyetlen ágens sem, és miért. Melyik a három futó eset közül az a helyzet, amelyben a legnagyobb kár lett volna abból, ha nincs ott ember? És melyik az, ahol nyugodtan átadnád a gépnek a munkát?
+:::
+
 ::: {.osszefoglalo}
-**A könyv egy mondatban:** a gép a kommunikáció minden pontján jelen van; a kommunikátor feladata, hogy megértse a szerepét, jól kérdezzen, a géppel együtt alkosson és vonjon be, és mindezt felelősen, mérhetően és a saját hangján tegye.
+**A könyv egy mondatban:** a gép a kommunikáció minden pontján jelen van; a te feladatod, hogy megértsd a szerepét, jól kérdezz, a géppel együtt alkoss és vonj be, és mindezt felelősen, mérhetően és a saját hangodon tedd.
 
 1. **Megérteni:** a gép négy szerepe, az egységesedés, a gépi olvasó.
 2. **Kérdezni:** információigény, érettség, közönség.

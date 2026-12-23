@@ -16,10 +16,10 @@ from .forras import plain, runs
 from .pptxkit import (ALSO, BAL, CIMBETU, FEHER, JOBB, KEK, NARANCS, SOTET, SZURKE, TARTALOM_FENT, TORZS, VILAGOS,
                       ZOLD, _run, panel, rgb, stilus_runok)
 
-LILA = "7A5C99"
+LILA = "D9A520"
 KOZEP = "4F7FAD"
 SZINEK = [KEK, ZOLD, NARANCS, LILA, KOZEP, SOTET]
-HALVANYOK = {KEK: "E9F0F6", ZOLD: "E6F2EC", NARANCS: "FBEDE4", LILA: "EFE9F5", KOZEP: "EAF1F8", SOTET: "E8ECF1"}
+HALVANYOK = {KEK: "E9F0F6", ZOLD: "E6F2EC", NARANCS: "E3F6F7", LILA: "FAF0D2", KOZEP: "EAF1F8", SOTET: "E8ECF1"}
 
 
 def rovid(t: str, n: int = 120) -> str:
@@ -205,7 +205,7 @@ def folyamat(s, lepesek, y0=None):
 
 
 def kulcsgondolat(s, szoveg, forras=None):
-    """Egyetlen, nagy betűs kulcsgondolat narancs sávval."""
+    """Egyetlen, nagy betűs kulcsgondolat türkiz sávval."""
     y0 = TARTALOM_FENT + 0.35
     h = ALSO - y0 - 0.25
     panel(s, (BAL, y0, 0.12, h), NARANCS, sarok=0.0)

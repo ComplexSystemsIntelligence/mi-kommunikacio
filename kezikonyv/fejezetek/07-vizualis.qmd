@@ -7,7 +7,7 @@
 
 A helyszínen egy szinte üres raktárcsarnok fogadta a családokat, néhány kellékkel, a falra tűzött, kinyomtatott gépi háttérképpel és egy kis felfújható játékkal. Csokoládé nem volt; a gyerekek a beszámolók szerint egy-két gumicukrot és egy kis pohár italt kaptak. A felháborodott szülők visszakövetelték a pénzüket, a helyszínre rendőrök is kiérkeztek, a rendezvényt még aznap félbeszakították, a szervező pedig bocsánatot kért és a jegyárak visszatérítését ígérte [@bbc2024wonka]. Néhány nap alatt a történet a világsajtót is bejárta.
 
-Az esetben a technológia csak eszköz volt; a hiba kommunikációs volt. A gépi kép olyan ígéretet tett, amelyet a valóság nem tudott beváltani. A vizuális kommunikációban mindig is érvényes szabály, hogy *a kép ígéret*. A generatív MI ennek az ígéretnek a költségét a nullához közelítette: ma bárki percek alatt készíthet lenyűgöző képet bármiről, ami nem létezik. Ezért nő meg a kommunikátor felelőssége abban, hogy a kép, amit közzétesz, igaz legyen arra, amit képvisel.
+Az esetben a technológia csak eszköz volt; a hiba kommunikációs volt. A gépi kép olyan ígéretet tett, amelyet a valóság nem tudott beváltani. A vizuális kommunikációban mindig is érvényes szabály, hogy *a kép ígéret*. A generatív MI ennek az ígéretnek a költségét a nullához közelítette: ma bárki percek alatt készíthet lenyűgöző képet bármiről, ami nem létezik. Ezért nő meg a te felelősséged abban, hogy a kép, amit közzéteszel, igaz legyen arra, amit képvisel.
 :::
 
 A kommunikáció egyre inkább vizuális: a közösségi média, a honlap, a plakát és a hírlevél is képekkel, grafikákkal, rövid videókkal szólítja meg a közönséget. A generatív képalkotó modellek néhány év alatt jutottak el a furcsa, eltorzult kezeket rajzoló kísérletektől a fotórealisztikus, a valóditól megkülönböztethetetlen képekig. A multimodális modellek pedig nemcsak képet készítenek, hanem képet is „olvasnak”: leírják, elemzik, ellenőrzik. Ez a fejezet azt mutatja be, hogyan működnek ezek a modellek, hogyan hatnak a képek, mire használhatók a kommunikációs munkában, és milyen minőségi, arculati, jogi és etikai kérdéseket vetnek fel.
@@ -23,7 +23,7 @@ A fejezet végére képes leszel
 - alkalmazni a hitelesség, a jelölés és az akadálymentesség alapszabályait.
 :::
 
-Először a technológiát nézzük meg, mert a modellek korlátai a működésükből következnek. Utána azt, hogyan hat a kép a nézőre, mert enélkül nem lehet felelősen dönteni a gépi kép használatáról. Ezt követően a kommunikációs felhasználási módokat vesszük sorra, a képgenerálástól a képelemzésig. Végül a kritikai értékelés szempontjait tárgyaljuk: a minőséget, az arculatot, a jogi kérdéseket, a hitelességet és az akadálymentességet.
+Először a technológiát nézzük meg, mert a modellek korlátai a működésükből következnek. Utána azt, hogyan hat a kép a nézőre, mert enélkül nem tudsz felelősen dönteni a gépi kép használatáról. Ezt követően a kommunikációs felhasználási módokat veszed sorra, a képgenerálástól a képelemzésig. Végül a kritikai értékelés szempontjait ismered meg: a minőséget, az arculatot, a jogi kérdéseket, a hitelességet és az akadálymentességet.
 
 ## Hogyan működik a képalkotó modell? {#sec-vizualis-mukodes}
 
@@ -48,7 +48,7 @@ A képek a szövegnél gyorsabban hatnak, és gyakran kevésbé tudatosan. A ker
 
 ![A vizuális keretezés négy szintje egy gépi plakátkép példáján. A gépi kép minden szinten hordozhat a szándékolttól eltérő vagy a valóságnak nem megfelelő üzenetet, és a hibák a felsőbb szinteken a legnehezebben észrevehetők.](../abrak/gen/vizualis-keretezes.svg){#fig-vizualis-keretezes width=100%}
 
-A modell nem tud a szintekről, mégis mindegyiken dönt helyettünk. A denotatív szinten azt ábrázolja, ami a tanítóadatokban valószínű (a valóságot nem ismeri); a stilisztikai szinten a gyakori kompozíciókat ismétli; a konnotatív és az ideológiai szinten pedig a tanítóadatok kulturális mintázatait viszi tovább, sztereotípiákkal együtt. A glasgow-i eset a denotatív szinten bukott el: a kép olyat mutatott, ami nem létezett. A kommunikátor feladata, hogy a gépi képet mind a négy szinten ellenőrizze, és különösen a felső kettőn, ahol a hibák a legnehezebben vehetők észre.
+A modell nem tud a szintekről, mégis mindegyiken dönt helyettünk. A denotatív szinten azt ábrázolja, ami a tanítóadatokban valószínű (a valóságot nem ismeri); a stilisztikai szinten a gyakori kompozíciókat ismétli; a konnotatív és az ideológiai szinten pedig a tanítóadatok kulturális mintázatait viszi tovább, sztereotípiákkal együtt. A glasgow-i eset a denotatív szinten bukott el: a kép olyat mutatott, ami nem létezett. A te feladatod, hogy a gépi képet mind a négy szinten ellenőrizd, és különösen a felső kettőn, ahol a hibák a legnehezebben vehetők észre.
 
 ## Mire jó a vizuális MI a kommunikációban? {#sec-vizualis-felhasznalas}
 
@@ -143,6 +143,18 @@ Minden kommunikációs képnek kell alternatív szöveg (alt szöveg), amelyet a
 
 ::: {.eset eset="A" title="A – Arculat és akadálymentesség egy lépésben"}
 Az egyetemi szerkesztőség minden közzététel előtt egy skill segítségével ellenőrzi a posztokat. A skill az arculati alapszabályok és az akadálymentességi követelmények alapján eltéréslistát készít (logóváltozat, védőzóna, színek, kontraszt, alt szöveg, felirat), és minden képhez kész alt szöveget javasol. A javítás a készítő dolga, és ha egy kérdésre a szabályzat nem ad választ, a skill nem dönt helyette, hanem az arculati felelőshöz irányít.
+:::
+
+::: {.elv title="Elv a gyakorlatban: a kép érzelmet visz – vigyázz, mit ígér"}
+Egy jó fotó egy pillanat alatt átadja azt, amit egy bekezdés csak körülír: az örömöt, a feszültséget, az összetartozást. Ezért erős a kép, és ezért veszélyes is. A Heath fivérek szerint az üzenet akkor marad meg, ha érzelmet kelt és konkrét [@heath2007stick]. A gépi kép mindkettőben verhetetlenül olcsó. A negyedik elv viszont azt mondja, hogy a figyelem ígéret: aki egy plakát hangulata miatt jön el, az azt a hangulatot várja a helyszínen is [@godin1999permission]. A fejezet elején álló csokoládégyár-történet erről szól. A kérdés tehát nem az, hogy szép-e a kép, hanem hogy be tudod-e tartani, amit érzelmileg ígér.
+:::
+
+::: {.dilemma title="Dilemma: látványos gépi kép vagy tavalyi valódi fotó? (B – Fényudvar)"}
+A Fényudvar idei plakátjához két terv készült. Az egyik gépi kép: fényekbe öltözött tömeg egy mesés kisvárosi udvaron, olyan hangulattal, amilyet a valódi fesztiválon még senki sem fotózott le. A másik a tavalyi fesztivál egyik fotója: kisebb tömeg, kevésbé tökéletes fények, de valódi arcok, akik közül néhányan magukra ismernek majd.
+
+A gépi kép a tesztekben több kattintást hozott. A valódi fotó a törzsközönség körében több megosztást.
+
+Melyiket választanád a fő plakátra, és melyiket a közösségi médiába? Hogyan jelölnéd a gépi képet úgy, hogy ne rontsa el a hatását? Mi történik a bizalommal, ha a látogatók a helyszínen mást látnak, mint a plakáton?
 :::
 
 ::: {.osszefoglalo}

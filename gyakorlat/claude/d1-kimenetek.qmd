@@ -1,0 +1,81 @@
+# D1. Melyik kimenet, melyik eszköz? {#sec-d1 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- egy kommunikációs feladathoz kiválasztani a megfelelő kimenetet (beszélgetés, dokumentum, táblázat, diasor, design, film, dashboard, skill, ütemezett feladat);
+- a kérésedet úgy megfogalmazni, hogy az asszisztens elsőre a jó formában dolgozzon;
+- projektet, összekötőt és memóriát úgy használni, hogy ne kelljen minden alkalommal újra elmondanod a hátteret;
+- eldönteni, mi maradjon a beszélgetésben, és mi legyen önálló, megosztható munka.
+:::
+
+Ebben a részben nem arról lesz szó, mit *tud* a gép, hanem arról, hogyan dolgozol vele egy átlagos kommunikációs héten. A példák a Claude felületét használják, mert a könyv skilljei ehhez készültek. A többi nagy asszisztensben (ChatGPT, Gemini, Copilot) a fogalmak hasonlóak, csak a nevük és a menüjük más. A leírás a 2026. decemberi állapotot rögzíti. Egyes funkciók csak bizonyos előfizetési csomagokban vagy a szervezeti rendszergazda engedélyével érhetők el, ezért ha valamit nem találsz, nézd meg a gyártó súgóját, vagy kérdezd meg a rendszergazdát.
+
+## Az első kérdés: hol fog élni a munka?
+
+A leggyakoribb hiba, hogy mindent a beszélgetésben kérünk, aztán kimásoljuk egy Word-fájlba, ott átformázzuk, és a következő javításnál kezdjük elölről. Ehelyett a kérés előtt tedd fel magadnak a kérdést: *hol fog élni ez a munka?* Ha egyszer elolvasod és továbblépsz, maradhat a beszélgetésben. Ha megtartod, szerkeszted, megosztod vagy kinyomtatod, akkor legyen önálló kimenet ([-@fig-claude-terkep]. ábra).
+
+![Melyik kimenet melyik feladathoz? A kimenet helye dönti el az eszközt: amit megtartasz, szerkesztesz és megosztasz, az legyen önálló, megosztható kimenet.](../abrak/gen/claude-terkep.svg){#fig-claude-terkep width=100%}
+
+A Claude-ban ezek az önálló kimenetek *artifactok*: megosztható oldalak, amelyeket a saját szerkesztőjükben te magad is javíthatsz, és a megfelelő formátumban letölthetsz. Egy dokumentumot Word- vagy PDF-fájlként, egy diasort PowerPoint- vagy PDF-fájlként, egy táblázatot Excel-fájlként. Az artifact alapból csak a tiéd, és te döntöd el, kivel osztod meg. Ha kifejezetten fájl kell (például egy meglévő Word-sablonba kell dolgozni), akkor kérd azt, és nevezd meg a formátumot.
+
+| Feladat | Kimenet | Mit mondj a kérésben? |
+|:--|:--|:--|
+| Sajtóközlemény, kampányterv, brief | dokumentum | „Készíts dokumentumot…” |
+| Költségvetés, megjelenéslista, tartalomnaptár | táblázat | „Legyen táblázat, amit a csapat kitölthet…” |
+| Előadás, bemutató, órai anyag | diasor | „Készíts diasort, legfeljebb tíz diával…” |
+| Plakát, közösségi kép, meghívó, nyitóoldal | design | „Tervezz plakátot / posztot…” |
+| Rövid magyarázó film, animált bejelentés | mozgókép | „Készíts rövid animációt, 9:16-os változatban is…” |
+| Heti mutatók, kampányeredmények | dashboard | „Készíts dashboardot ebből az exportból…” |
+| Ismétlődő munkamódszer | skill | „Foglald skillbe, amit most csináltunk…” |
+| Hétfő reggeli riport, heti médiafigyelés | ütemezett feladat | „Minden hétfőn reggel nyolckor…” |
+
+: Feladat, kimenet, kérés {#tbl-kimenetek}
+
+## A háttér, amit nem kell mindig elmondanod
+
+Három dolog spórolja meg, hogy minden beszélgetést a szervezet bemutatásával kezdj.
+
+**Projekt.** Egy projektbe feltöltheted a márkahang-útmutatót, az arculati kártyát, a perszónákat és a csatornatérképet, és írhatsz hozzá állandó utasítást. A projekten belüli beszélgetések ezt mind látják. Jó gyakorlat, hogy szervezetenként (vagy nagyobb kampányonként) egy projektet nyitsz, és a projektutasításban rögzíted, kinek, milyen hangon és milyen szabályok szerint dolgoztok (lásd [C1](../utmutatok/c1-munkakornyezet.qmd)).
+
+**Összekötők.** Az összekötő a szervezet rendszereihez ad hozzáférést: levelezéshez, naptárhoz, dokumentumtárhoz (például Google Drive, Microsoft 365). Így a gép a legfrissebb anyagból dolgozik, nem egy régi, bemásolt változatból. A hozzáférés mindig a te jogosultságaiddal történik, ezért gondold végig, mit olvashat a gép, és mit nem.
+
+**Memória.** Az asszisztens bekapcsolt memória mellett megjegyezhet rólad tartós tényeket és preferenciákat, például hogy tegező hangot kérsz, vagy hogy egy bizonyos kifejezést soha ne használjon. Ami viszont a szervezetre és a projektre vonatkozik, az a projekt dokumentumaiba való, nem a személyes memóriába.
+
+## Hogyan kérd?
+
+A jó kérés ugyanazt tartalmazza, mint egy jó megbízás a szerkesztőségben: mit, kinek, hová, milyen formában, mikorra, és mi alapján. Az alábbi minta bármelyik kimenethez használható.
+
+::: {.prompt title="Általános megbízás az asszisztensnek"}
+Feladat: [mit készíts]
+
+Kimenet: [dokumentum / táblázat / diasor / design / mozgókép / dashboard]
+
+Közönség: [kinek szól, mit tud már, mitől tart]
+
+Nagy gondolat: [egy mondat, ha már megvan; ha nincs, kérdezz rá]
+
+Anyag: [a projektben lévő fájlok neve, vagy beillesztve]
+
+Forma: [hossz, képarány, diák száma, csatorna]
+
+Szabályok: csak a megadott anyagból dolgozz; ami hiányzik, jelöld HIÁNYZIK:
+
+kezdettel; ne találj ki adatot, nevet, idézetet.
+
+Mielőtt nekikezdesz, írd le három mondatban, hogyan érted a feladatot.
+:::
+
+Az utolsó sor sokat számít. Ha a gép előbb visszamondja a feladatot, azonnal látod, ha félreértette, és nem az elkészült munkában kell észrevenned.
+
+::: {.pelda title="Egy hét a Kovászház kommunikációjában (C eset)"}
+Hétfőn a sütőmester hangüzenetben elmondja az új rozskenyér történetét. A beszélgetésben átiratot és három posztvázlatot kérsz, ezek egyszer használatosak, maradhatnak a beszélgetésben. Kedden a heti tartalomnaptárt táblázatként kéred, mert a pultos kolléga is beírja, mikor fotóz. Szerdán a helyi lapnak szóló rövid közleményt dokumentumként készíted, és PDF-ben küldöd el. Csütörtökön a bolti kirakatba plakát kell: ezt a tervezővásznon kéred, a saját fotóval. Pénteken a heti eladási exportból dashboardot kérsz, és a következő héttől ütemezett feladatként minden hétfő reggel frissül. Ugyanaz a hét, hatféle kimenet, és egyiket sem kellett kézzel átmásolni.
+:::
+
+## Ellenőrző szempontok
+
+- A kimenet ott él-e, ahol a munka folytatódik (szerkeszthető, megosztható, letölthető a szükséges formátumban)?
+- Van-e a projektben naprakész háttéranyag, vagy minden kérésben újra elmondod a szervezetet?
+- Az összekötők csak azt érik-e el, amire a feladathoz szükség van?
+- A kérés tartalmazza-e a közönséget, a formát és a forrásszabályt?
+- A gép visszamondta-e a feladatot, mielőtt nekikezdett?

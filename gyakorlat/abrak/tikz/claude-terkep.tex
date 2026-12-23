@@ -1,0 +1,22 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  k/.style={doboz=34mm, font=\footnotesize, minimum height=13mm, align=center},
+  t/.style={font=\scriptsize, text=peSzurke, align=center}]
+\node[sotetdoboz, minimum width=40mm, minimum height=16mm, font=\footnotesize, align=center] (m) at (0,0) {\textbf{Mit készítesz?}\\kinek, hová, mikor};
+\foreach \sz/\cim/\le/\n in {
+  90/{Dokumentum}/{közlemény, terv, brief\\→ szerkeszthető doksi, Word, PDF}/a,
+  45/{Táblázat}/{költségvetés, követés\\→ táblázat, Excel}/b,
+  0/{Diasor}/{előadás, bemutató\\→ diasor, PowerPoint, PDF}/c,
+  -45/{Design}/{plakát, poszt, weboldal\\→ tervezővászon, kép, PDF}/d,
+  -90/{Film}/{rövid magyarázó, reels\\→ mozgókép, MP4}/e,
+  -135/{Dashboard}/{mutatók, riport\\→ adatoldal élő adattal}/f,
+  180/{Skill}/{ismétlődő munkamódszer\\→ telepíthető csomag}/g,
+  135/{Ütemezett feladat}/{heti figyelés, riport\\→ futás, piszkozat}/h} {
+  \node[k] (\n) at (\sz:4.9) {\textbf{\cim}\\[1pt]{\scriptsize\color{peSzurke}\le}};
+  \draw[peKiemel, line width=0.9pt, shorten <=1pt, shorten >=1pt] (m) -- (\n);
+}
+\node[felirat] at (0,-6.6) {A kimenet helye dönti el az eszközt: amit megtartasz, szerkesztesz és megosztasz, az legyen önálló, megosztható kimenet;\\amit csak egyszer elolvasol, az maradhat a beszélgetésben.};
+\end{tikzpicture}
+\end{document}

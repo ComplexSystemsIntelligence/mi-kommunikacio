@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, l/.style={doboz=25mm, font=\footnotesize, minimum height=17mm, align=center}]
+\node[l] (1) at (0,0) {\textbf{1. Ismétlődő munka}\\harmadszor csinálod\\ugyanúgy};
+\node[l] (2) at (3.1,0) {\textbf{2. Leírás}\\lépések, szabályok,\\minta, ellenpélda};
+\node[kiemeltdoboz=25mm, font=\footnotesize, minimum height=17mm, align=center] (3) at (6.2,0) {\textbf{3. SKILL.md}\\név, mikor használd,\\hivatkozott fájlok};
+\node[l] (4) at (9.3,0) {\textbf{4. Próba}\\három valódi\\feladaton};
+\node[l] (5) at (12.4,0) {\textbf{5. Megosztás}\\ZIP, csapat,\\szervezet};
+\node[zolddoboz=25mm, font=\footnotesize, minimum height=17mm, align=center] (6) at (15.5,0) {\textbf{6. Gondozás}\\gazda, verzió,\\felülvizsgálat};
+\foreach \a/\b in {1/2,2/3,3/4,4/5,5/6} \draw[nyil] (\a)--(\b);
+\draw[nyilv, szaggatott] (4.south) -- ++(0,-0.7) -| node[pos=0.25, below, font=\scriptsize, text=peSzurke] {ahol tévedett: pontosabb lépés vagy új szabály} (2.south);
+\draw[nyilv, szaggatott] (6.north) -- ++(0,0.7) -| node[pos=0.25, above, font=\scriptsize, text=peSzurke] {új tapasztalat, új verzió} (3.north);
+\end{tikzpicture}
+\end{document}

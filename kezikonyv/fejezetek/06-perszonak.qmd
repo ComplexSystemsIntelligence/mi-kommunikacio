@@ -23,7 +23,7 @@ A fejezet végére képes leszel
 - egy szöveget vagy kampánytervet perszóna-próbával előtesztelni, és tudni, mit kell valódi célcsoporttal ellenőrizni.
 :::
 
-Először a perszóna fogalmát és típusait tárgyaljuk, mert a szintetikus perszóna csak ebből a hagyományból érthető. Utána a tudományos vitát vesszük sorra: mennyire képesek a nyelvi modellek emberi csoportokat helyettesíteni. Végül a gyakorlati módszerekről lesz szó: hogyan épül egy jó perszóna-kártya, és hogyan használható a perszóna előtesztelésre anélkül, hogy kutatásnak tekintenénk.
+Először a perszóna fogalmát és típusait ismered meg, mert a szintetikus perszóna csak ebből a hagyományból érthető. Utána a tudományos vitát veszed sorra: mennyire képesek a nyelvi modellek emberi csoportokat helyettesíteni. Végül a gyakorlati módszerek jönnek: hogyan épül egy jó perszóna-kártya, és hogyan használhatod a perszónát előtesztre anélkül, hogy kutatásnak tekintenéd.
 
 ## A perszóna fogalma és típusai {#sec-perszonak-fogalom}
 
@@ -53,7 +53,7 @@ Argyle és munkatársai nagy hatású tanulmányukban azt javasolták, hogy a ny
 
 Wang, Morgenstern és Dickerson ugyanakkor elméleti érveléssel és nagyszabású, több ezer résztvevős empirikus vizsgálattal mutatták ki, hogy a demográfiai identitást felvevő nyelvi modellek **félreábrázolhatják** és **ellaposíthatják** az identitáscsoportokat [@wang2024flatten]. Félreábrázolás alatt azt értik, hogy a modell inkább úgy válaszol, ahogyan *mások gondolják*, hogy egy csoport tagja válaszolna, mint ahogyan a csoport tagjai valóban válaszolnak. Az ellaposítás pedig azt jelenti, hogy a modell egy csoporton belül sokkal kisebb változatosságot mutat, mint amekkora a valóságban van. A szerzők szerint ezek a korlátok a modellek tanításának jelenlegi módjából következnek, ezért az újabb modellek sem feltétlenül küszöbölik ki őket. A hátrányos helyzetű csoportokat érintő ártalmakra külön is felhívják a figyelmet.
 
-A két álláspont nem feltétlenül zárja ki egymást. A szintetikus minták egyes feladatokban (például nagy, jól dokumentált csoportok átlagos véleményének becslésében) használhatók lehetnek. Más feladatokban (például kisebb vagy kevésbé dokumentált csoportok, a csoporton belüli sokféleség vagy új helyzetek szimulálásában) megbízhatatlanok. A magyar kommunikátor számára külön kérdés, hogy a magyar nyelvű és magyar kulturális kontextusú csoportok mennyire szerepelnek a tanítóadatokban. A 2. fejezetben tárgyalt kulturális egységesedés [@agarwal2025] itt is fennáll.
+A két álláspont nem feltétlenül zárja ki egymást. A szintetikus minták egyes feladatokban (például nagy, jól dokumentált csoportok átlagos véleményének becslésében) használhatók lehetnek. Más feladatokban (például kisebb vagy kevésbé dokumentált csoportok, a csoporton belüli sokféleség vagy új helyzetek szimulálásában) megbízhatatlanok. Ha magyar közönségnek dolgozol, külön kérdés, hogy a magyar nyelvű és magyar kulturális kontextusú csoportok mennyire szerepelnek a tanítóadatokban. A 2. fejezetben tárgyalt kulturális egységesedés [@agarwal2025] itt is fennáll.
 
 ### A vita újabb eredményei {#sec-perszonak-ujabb}
 
@@ -140,6 +140,18 @@ A perszóna-próbát ember is el tudja végezni a kártya alapján, de a nyelvi 
 
 ::: {.eset eset="B" title="B – A fesztivál és a helyi családok"}
 A fesztivál stábja két perszónát használ: a „helyi családot” és a „fővárosi zenerajongót”. A kisgyermekes családoknak szóló plakátszöveg perszóna-próbája kimutatja, hogy a szöveg a zenei programot hangsúlyozza, holott a családi perszóna fő kérdése az, hogy „van-e árnyék, mosdó és gyerekprogram”. A stáb átírja a szöveget, de mielőtt kinyomtatja, a helyi óvoda szülői csoportjában is megkérdez öt szülőt. Két szülő jelzi, hogy a parkolás a legfontosabb kérdésük. Ez a perszóna-kártyán nem szerepelt, ezért felkerül a nyitott kérdések közé.
+:::
+
+::: {.elv title="Elv a gyakorlatban: a világkép nem átlag"}
+Godin szerint a marketing azzal kezdődik, hogy megérted, hogyan látja most a világot az, akit meg akarsz szólítani: mit hisz, mitől fél, kinek a véleményére ad [@godin2018marketing]. A szintetikus perszóna éppen ebben gyenge. Átlagokat és valószínű válaszokat ad, a világkép viszont gyakran a szélekben, a különös félelmekben és a ki nem mondott vágyakban rejlik. Christensen „elvégzendő feladat” fogalma jó kérdést ad a perszóna-kártyához: milyen helyzetben, milyen haladást szeretne elérni ez az ember, és mi tartja vissza [@christensen2016jobs]? Ha a kártyán ez a sor üres vagy csak gépi feltételezés áll benne, akkor a perszóna dísz, nem munkaeszköz.
+:::
+
+::: {.dilemma title="Dilemma: gépi előteszt most, vagy fókuszcsoport két hét múlva? (A – Pannon Egyetem)"}
+Tegyük fel, hogy a felvételi kampány három szlogenváltozatát pénteken kell leadni a nyomdának. A szintetikus perszónákkal délutánra kiderülne, melyik változat „tetszik” jobban a gépi szülő- és diákperszónáknak. Valódi fókuszcsoportot két hét múlva lehet szervezni, addigra viszont lecsúsztok a nyomdai határidőről, és a kampány egy hetet késik.
+
+A gépi előteszt gyors, de lehet, hogy csak azt méri, melyik szöveg hasonlít jobban arra, amit a modell amúgy is valószínűnek tart. A fókuszcsoport megbízhatóbb, de drága és lassú.
+
+Mit tennél? Van-e olyan kombináció, amely a határidőt és a megbízhatóságot is szolgálja, például gépi előszűrés két változatra, majd gyors, néhány valódi diákkal végzett próba? Mit írnál a kampányterv kockázati részébe?
 :::
 
 ::: {.osszefoglalo}

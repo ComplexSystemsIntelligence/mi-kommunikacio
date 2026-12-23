@@ -115,13 +115,13 @@ A kommunikációban a torzítás több formában jelenik meg:
 - **elérési torzítás:** az ajánlórendszerek és a célzás egyes csoportokat jobban elérnek, mint másokat ([-@sec-szemelyre-szabas]. fejezet);
 - **minőségi torzítás:** a gépi elemzés (például a hangulatelemzés) egyes csoportok nyelvhasználatánál (szleng, nyelvjárás, nem anyanyelvi szöveg) pontatlanabb ([-@sec-szovegelemzes]. fejezet).
 
-A torzítás felismerése és kezelése a kommunikátor feladata is: sokszínű példák kérése a promptokban, a kimenetek csoportok szerinti ellenőrzése, a közönség sokszínűségének figyelembevétele a mérésben, és a torzítás nyílt elismerése, ha előfordul.
+A torzítás felismerése és kezelése a te feladatod is: sokszínű példák kérése a promptokban, a kimenetek csoportok szerinti ellenőrzése, a közönség sokszínűségének figyelembevétele a mérésben, és a torzítás nyílt elismerése, ha előfordul.
 
 ## Dezinformáció és a kommunikátor felelőssége {#sec-etika-dezinformacio}
 
 A generatív MI olcsóbbá és tömegesebbé teszi a hamis tartalmak előállítását. Vosoughi, Roy és Aral több mint egy évtizednyi közösségi médiás adat elemzésével kimutatták, hogy a hamis hírek gyorsabban, mélyebben és szélesebb körben terjednek, mint a valódiak, és ebben az emberi megosztási döntések szerepe nagyobb, mint az automatizált fiókoké [@vosoughi2018]. A hamis hírek újszerűbbnek tűnnek, és erősebb érzelmi reakciót váltanak ki.
 
-A kommunikátornak három szerepe van a dezinformációval szemben.
+Három szereped van a dezinformációval szemben.
 
 1. **Nem terjeszt.** Minden tényállítást ellenőriz, a gépi szöveget is ([-@sec-szovegiras]. fejezet), és nem tesz közzé ellenőrizetlen tartalmat, akkor sem, ha az a szervezet érdekét szolgálná.
 2. **Védekezik.** Felkészül a szervezetet érő dezinformációra és hamisításra, válságtervvel ([-@sec-generativ-media]. fejezet).
@@ -149,6 +149,16 @@ Az etikai audit egy MI-alapú kommunikációs alkalmazás (eszköz, folyamat, ka
 
 ::: {.eset eset="B" title="B – A programajánló auditja"}
 A fesztivál stábja a személyre szabott programajánlót ([-@sec-szemelyre-szabas]. fejezet) auditálja. Adatvédelem: a látogató csak a műfaji érdeklődését adja meg, nevet és e-mail-címet nem; a böngészőben tárolt adat nem jut el a szerverre. Torzítás: a népszerűségi torzítást a „felfedező” ajánlás ellensúlyozza. Átláthatóság: az ajánló felett egy mondat magyarázza, hogyan működik. Emberi felügyelet: a stáb a fesztivál előtt ellenőrzi az ajánlásokat. Jogi megfelelés: minimális kockázatú rendszer, külön kötelezettség nélkül. Az audit egy javaslattal zárul: az ajánló magyarázatát egyszerűbben kell megfogalmazni, mert a tesztelők közül többen nem értették.
+:::
+
+::: {.elv title="Elv a gyakorlatban: a közönség a hős – akkor is, ha nem ő a célcsoport"}
+Az etikai elvek gyakran elvontnak tűnnek, amíg nem kérdezed meg, kinek a szemével nézed a helyzetet. Az első elv szerint a közönség a hős, de a célzott hirdetések és az ajánlórendszerek korában mindig van egy másik közönség is: azok, akik *nem* kapják meg az üzenetet. Anja Lambrecht és Catherine Tucker kísérletében egy semlegesen célzott, műszaki pályákat népszerűsítő hirdetést a hirdetési algoritmus kevesebb nőnek mutatott meg, mint férfinak, mert a fiatal nők elérése drágább volt [@lambrecht2019stem]. Senki sem akart diszkriminálni, mégis ez lett az eredmény. Duarte figyelmeztetése a meggyőzés eszköztárának felelősségéről [@duarte2010resonate] így kiegészül: az is felelősség, kihez nem jut el a hangod.
+:::
+
+::: {.dilemma title="Dilemma: hatékony célzás vagy egyenlő elérés? (A – Pannon Egyetem)"}
+Tegyük fel, hogy az egyetem egy mérnöki szak felvételi hirdetését futtatja közösségi médiában. Az első hét adatai szerint a hirdetési algoritmus a megjelenítések 78 százalékát fiúknak mutatta meg, és a kattintásonkénti költség így a legalacsonyabb. Ha a kommunikációs csapat beállítja, hogy a hirdetés egyenlő arányban jusson el lányokhoz és fiúkhoz, a költség a harmadával nő, és ugyanabból a keretből kevesebb jelentkező érhető el.
+
+Mit tennél? Kinek az érdeke számít itt: a jelentkezői számé, a szakmáé, amelynek több női mérnök kellene, vagy annak a lánynak, aki soha nem látja a hirdetést? Hogyan dokumentálnád a döntést, és hogyan mutatnád be a vezetés előtt?
 :::
 
 ::: {.osszefoglalo}

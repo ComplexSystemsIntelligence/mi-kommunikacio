@@ -1,0 +1,44 @@
+# D5. Dashboard és riport élő adatból {#sec-d5 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- egy exportból vagy összekötőn keresztül elérhető adatforrásból dashboardot készíttetni;
+- olyan riportot kérni, amelyben minden szám forrása látszik, és a számolás kódban történik;
+- eldönteni, ki láthatja a dashboard számait, mielőtt megosztod;
+- a gépi értelmezést emberi értelmezéssel kiegészíteni.
+:::
+
+A kézikönyv [16. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/16-meres.html) és az [adattudományi műhely](../muhely/03-riport-dashboard.qmd) megmutatta, hogyan készül megbízható riport és dashboard. Ez a rész azt mutatja meg, hogyan dolgozol vele a napi munkában a Claude-ban.
+
+A dashboard a Claude-ban külön kimenettípus. Készülhet egy feltöltött fájlból (például egy közösségi média exportjából), vagy élő adatból egy összekötőn keresztül. Az utóbbi esetben az oldal megnyitáskor frissül. A jó dashboard minden számánál megmutatja, honnan jött, így a nézője ellenőrizni tudja. Megosztáskor gondold végig, ki láthatja a számokat: egy szervezeten belül a nézők a saját hozzáférésükkel tölthetik be az adatot, vagy kifejezett engedéllyel a tiéddel. A pontos lehetőségek az előfizetéstől és a szervezeti beállításoktól függenek.
+
+::: {.prompt title="Kampánydashboard exportból"}
+A csatolt CSV a [kampány] közösségi médiás eredményeit tartalmazza (dátum, csatorna, poszt, elérés, interakció, kattintás). Készíts dashboardot:
+
+- felül négy mutatókártya: teljes elérés, interakciós arány, kattintás, legjobb poszt;
+
+mindegyiknél a definíció egy mondatban;
+
+- alatta időbeli vonaldiagram csatornánként, és egy oszlopdiagram a csatornák összevetésére;
+- egy szűrő az időszakra.
+
+A számításokat kódban végezd, ne becsüld. Minden kártya alatt legyen a forrás (fájl, oszlop).
+
+Ha hiányos vagy furcsa adatot találsz, külön dobozban jelezd.
+
+A végén írj öt mondatot arról, mit mutatnak a számok, és két kérdést, amelyre a számok nem adnak választ.
+:::
+
+Az utolsó kérés a legfontosabb. A számok azt mutatják meg, mi történt, de azt, hogy miért, többnyire nem. Az a két kérdés, amelyre a dashboard nem felel, gyakran a következő heti munka kiindulópontja.
+
+::: {.pelda title="A Kovászház heti eladási dashboardja (C eset)"}
+A webáruház minden hétfőn exportot ad az előző hét rendeléseiről. Az első alkalommal a dashboardot ebből a fájlból kéred: termékenként és naponta az eladás, külön a hűségprogram tagjainak rendelései, és egy kártya a heti kuponbeváltással. A második héttől ütemezett feladat frissíti ([D7](d7-utemezett.qmd)). A harmadik héten észreveszed, hogy a rozskenyér eladása kedden mindig visszaesik. A dashboard nem tudja megmondani, miért: a pultos kollégától derül ki, hogy kedden a sütőmester szabadnapos, és kevesebb sül. Ez a kérdés nem adatelemzési, hanem működési, és a kommunikációnak sem kell rá megoldást keresnie.
+:::
+
+## Ellenőrző szempontok
+
+- Minden szám mellett ott van-e a forrás és a definíció?
+- A számítás kódban történt-e, és visszaellenőrizted-e legalább egy mutatót kézzel?
+- Tudod-e, ki láthatja a dashboard adatait megosztás után?
+- Van-e a dashboardon olyan rész, amely a számok korlátait is megmutatja?

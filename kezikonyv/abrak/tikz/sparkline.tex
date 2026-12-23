@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[peHalvany] (0,0) rectangle (15,1.2);
+\fill[peKiemelH] (0,1.2) rectangle (15,3.4);
+\node[anchor=west, font=\cimbetu\small, text=peKek] at (0.15,0.6) {ami van};
+\node[anchor=west, font=\cimbetu\small, text=peLila] at (0.15,3.05) {ami lehetne};
+\draw[peSotet, line width=0.6pt, szaggatott] (0,1.2) -- (15,1.2);
+\draw[peKiemel, line width=2.2pt, line join=round]
+  (2.4,0.6) -- (3.0,2.4) -- (3.8,0.7) -- (5.0,2.6) -- (6.2,0.6) -- (7.4,2.7) -- (8.6,0.8) -- (9.8,2.8) -- (11.0,0.9) -- (12.2,2.9) -- (13.4,3.2);
+\foreach \x/\y in {2.4/0.6,3.0/2.4,3.8/0.7,5.0/2.6,6.2/0.6,7.4/2.7,8.6/0.8,9.8/2.8,11.0/0.9,12.2/2.9}
+  \fill[white] (\x,\y) circle (2.4pt) (\x,\y) circle (1.2pt);
+\fill[peLila] (13.4,3.2) circle (3.2pt);
+\draw[nyilv] (2.4,-0.35) -- (2.4,0.45);
+\node[felirat, anchor=north] at (2.4,-0.35) {kezdet: a jelen\\közös képe};
+\node[felirat, anchor=north] at (3.0,4.35) {felhívás\\a kalandra};
+\draw[nyilv] (3.0,3.6) -- (3.0,2.6);
+\node[felirat, anchor=north] at (7.4,-0.35) {közép: a kettő váltakozik,\\a feszültség nő};
+\node[felirat, anchor=north] at (12.2,-0.35) {cselekvésre hívás};
+\draw[nyilv] (12.2,-0.35) -- (12.2,0.7);
+\node[felirat, anchor=south] at (13.4,3.65) {új állapot:\\milyen lesz, ha sikerül};
+\end{tikzpicture}
+\end{document}

@@ -35,7 +35,7 @@ GYENGE_KEZDET = re.compile(r"^(Ez |Ezt |Ezek |Ezért |Itt |Ebben |Ennek |Erre |E
                            r"Az előző|Ehhez |Emellett |Ráadásul |Persze |Természetesen |Tegyük fel|Képzeljük)")
 DOBOZNEV = {"fogalom": "Fogalom", "pelda": "Példa", "eset": "Eset", "hiba": "Gyakori buktató", "kitekintes": "Kitekintés",
             "baleset": "Baleset", "idezet": "Idézet", "megjegyzes": "Megjegyzés", "prompt": "Mintaprompt",
-            "eszkoz": "Eszköz", "projekt": "Projektlépés"}
+            "eszkoz": "Eszköz", "projekt": "Projektlépés", "elv": "Elv a gyakorlatban", "dilemma": "Dilemma"}
 
 
 # ------------------------------------------------------------------ segéd
@@ -979,7 +979,8 @@ class Diasor:
         if fajta == "eset" and a.get("eset"):
             nev = {"A": "A eset", "B": "B eset", "C": "C eset", "uzleti": "Üzleti eset", "mernoki": "Mérnöki eset"}.get(a["eset"], f"Eset ({a['eset']})")
         szin, kit = {"hiba": (NARANCS, NARANCS_VIL), "baleset": (NARANCS, NARANCS_VIL), "fogalom": (KEK, VILAGOS),
-                     "pelda": (ZOLD, ZOLD_VIL), "eset": (ZOLD, ZOLD_VIL), "kitekintes": (SZURKE, HALVANY)}.get(fajta, (KEK, HALVANY))
+                     "pelda": (ZOLD, ZOLD_VIL), "eset": (ZOLD, ZOLD_VIL), "kitekintes": (SZURKE, HALVANY),
+                     "elv": (NARANCS, NARANCS_VIL), "dilemma": (SOTET, NARANCS_VIL)}.get(fajta, (KEK, HALVANY))
         cimsz = a["cim"] or (sz.cim if fajta != "fogalom" else "Fogalom")
         teljes = blokk_szoveg(a["blokkok"], k)
         # hosszú doboz: a vetítésre a doboz eleje kerül, a teljes szöveg a jegyzetbe
@@ -1023,7 +1024,9 @@ class Diasor:
                 "pelda": "Számoltasd végig a példát párban, mielőtt a megoldást megmutatod.",
                 "eset": "Kérd meg a hallgatókat, hogy azonosítsák az esetben a döntéshozót, az alternatívákat és a kulcsadatot.",
                 "fogalom": "Kérd meg a hallgatókat, hogy a saját szavaikkal, egy példával fogalmazzák meg a fogalmat.",
-                "baleset": "Kérdezd meg: mely ponton lehetett volna megszakítani az eseményláncot?"}.get(fajta, "")
+                "baleset": "Kérdezd meg: mely ponton lehetett volna megszakítani az eseményláncot?",
+                "dilemma": "Kérd meg a hallgatókat, hogy előbb egyénileg döntsenek, és írják le egy mondatban az indoklásukat; utána a két álláspont képviselői vitassák meg, mit nyer és mit veszít a közönség az egyes döntésekkel.",
+                "elv": "Kérdezd meg, hol láttak már olyan kommunikációt, amely megsértette ezt az elvet, és mi lett a következménye."}.get(fajta, "")
         jegyzet(s, f"{nev}: {cimsz}\n\n{teljes}" + (f"\n\nTanítási javaslat: {tipp}" if tipp else "") +
                 f"\n\nTankönyv: {k.urls.get(sz.azon, self.f.url)}")
 

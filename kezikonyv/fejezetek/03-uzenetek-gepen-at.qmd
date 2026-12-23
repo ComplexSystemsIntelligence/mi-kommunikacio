@@ -7,7 +7,7 @@
 
 A források hamar előkerültek. A ragasztós tanács egy tizenegy éves Reddit-hozzászólásból származott, amelyet a szerzője nyilvánvalóan tréfának szánt. A kőevés a *The Onion* szatirikus lap egy 2021-es cikkéből került elő, amelyet egy másik oldal átvett, és a gép ezt a másolatot tekintette hiteles forrásnak [@register2024overviews]. A Google néhány nap múlva elismerte, hogy a rendszer túl komolyan vette a képtelen kérdéseket, és túlságosan támaszkodott felhasználói fórumokra, majd szigorította a szűrést.
 
-A történetnek van egy kevésbé mulatságos tanulsága. A gép nem „hazudott”: hűségesen továbbadott valamit, amit valaki leírt. Csakhogy elveszítette közben azt, amit minden emberi olvasó azonnal érzékel: hogy a forrás tréfál. A kommunikátor számára ez a lényeg. Üzeneteink egyre gyakrabban egy ilyen gépi olvasón keresztül jutnak el a közönséghez, amely sok mindent pontosan megért, de a hangnemet, az iróniát, a kontextust és a forrás hitelét gyakran nem.
+A történetnek van egy kevésbé mulatságos tanulsága. A gép nem „hazudott”: hűségesen továbbadott valamit, amit valaki leírt. Csakhogy elveszítette közben azt, amit minden emberi olvasó azonnal érzékel: hogy a forrás tréfál. Neked ez a lényeg. Üzeneteink egyre gyakrabban egy ilyen gépi olvasón keresztül jutnak el a közönséghez, amely sok mindent pontosan megért, de a hangnemet, az iróniát, a kontextust és a forrás hitelét gyakran nem.
 :::
 
 Az előző két fejezetben a gép a feladó oldalán állt: segített írni, és közben alakította a hangot. Ebben a fejezetben két másik irányból nézzük ugyanezt a láncot. Az egyik a **prompt**: amikor gépnek írunk utasítást, az maga is kommunikációs aktus, és ugyanazok a szabályok érvényesek rá, mint bármely jó üzenetre. A másik a **gépi olvasó**: üzeneteink egyre gyakrabban keresők, összefoglalók és asszisztensek közvetítésével jutnak el az emberekhez, akik így a gép által átírt, rövidített változatot látják, és egyre ritkábban kattintanak tovább az eredeti forrásra. A fejezet arról szól, hogyan kommunikáljunk *a géppel*, és hogyan kommunikáljunk *a gépen át*.
@@ -23,7 +23,7 @@ A fejezet végére képes leszel
 - elkészíteni egy egyszerű láthatósági naplót, amely megmutatja, mit mondanak a generatív keresők a szervezetről.
 :::
 
-Először a promptról lesz szó, mert ez minden további gépi munka kiindulópontja: a kooperatív kommunikáció elméletével és a prompt felépítésével. Utána azt vizsgáljuk, mi történik az üzenettel, amikor gép foglalja össze vagy adja tovább: mit mutatnak a nemzetközi mérések, és miért változik meg közben a közönség viselkedése. Végül a gyakorlati kérdésre térünk: hogyan írjunk úgy, hogy a gépi olvasó is jól értsen, hogyan ellenőrizzük rendszeresen, mit mond rólunk, és milyen nemzetközi jó gyakorlatok segítenek ebben.
+Először a promptról lesz szó, mert ez minden további gépi munka kiindulópontja: a kooperatív kommunikáció elméletével és a prompt felépítésével. Utána megnézed, mi történik az üzenettel, amikor gép foglalja össze vagy adja tovább: mit mutatnak a nemzetközi mérések, és miért változik meg közben a közönség viselkedése. Végül a gyakorlati kérdésre térünk: hogyan írj úgy, hogy a gépi olvasó is jól értsen, hogyan ellenőrizd rendszeresen, mit mond rólad, és milyen nemzetközi jó gyakorlatok segítenek ebben.
 
 ## A prompt mint kommunikációs aktus {#sec-gepen-at-prompt}
 
@@ -68,7 +68,7 @@ A második prompt teljesíti a négy elvet. Megadja a szerepet, a feladatot, a k
 
 ## Amikor a gép adja tovább az üzenetet {#sec-gepen-at-tovabbitas}
 
-Az MI-közvetített kommunikáció szűrő és összefoglaló szerepéről az [-@sec-aimc]. fejezetben már volt szó. Ebben a szerepben a gép nem változtatja meg a feladó eredeti üzenetét, a címzett mégis más üzenetet kap, mert csak a gép által rövidített, átírt vagy más forrásokkal összevont változatot látja. A kommunikátor ilyenkor elveszíti az ellenőrzést afölött, amit a közönség végül olvas.
+Az MI-közvetített kommunikáció szűrő és összefoglaló szerepéről az [-@sec-aimc]. fejezetben már volt szó. Ebben a szerepben a gép nem változtatja meg a feladó eredeti üzenetét, a címzett mégis más üzenetet kap, mert csak a gép által rövidített, átírt vagy más forrásokkal összevont változatot látja. Ilyenkor elveszíted az ellenőrzést afölött, amit a közönség végül olvas.
 
 ### Torzulás az összefoglalásban {#sec-gepen-at-torzulas}
 
@@ -90,11 +90,11 @@ A gépi összefoglaló nemcsak az üzenetet alakítja át, hanem a közönség v
 
 A jelenség az **információkeresési táplálkozás** (*information foraging*) elméletével magyarázható. Pirolli és Card a táplálékszerző állatok viselkedésének mintájára írták le, hogyan keresnek az emberek információt: minden lépésnél mérlegelik, megéri-e a további keresés a ráfordított időt és figyelmet [@pirolli1999]. Az elmélet kulcsfogalma az **információs szaglás** (*information scent*): a jelek, amelyek alapján az ember megítéli, hogy egy link mögött megtalálja-e, amit keres. A gépi összefoglaló ezt a mérlegelést rövidre zárja: ha a válasz már ott van a képernyőn, a továbbkattintás „költsége” nagyobb lesz, mint a várható haszna. A felhasználó tehát nem lusta, hanem racionálisan viselkedik.
 
-A kommunikátor számára ebből három következmény adódik. Először: a gépi összefoglaló *maga* lesz sokak számára a szervezet üzenete, ezért annak pontossága fontosabb, mint valaha. Másodszor: a honlapra érkező forgalom önmagában egyre kevésbé méri a kommunikáció hatását ([-@sec-meres]. fejezet). Harmadszor: azoknak, akik mégis továbbkattintanak, sokkal többet kell kapniuk annál, amit az összefoglaló adott, különben nincs okuk visszatérni.
+Számodra ebből három következmény adódik. Először: a gépi összefoglaló *maga* lesz sokak számára a szervezet üzenete, ezért annak pontossága fontosabb, mint valaha. Másodszor: a honlapra érkező forgalom önmagában egyre kevésbé méri a kommunikáció hatását ([-@sec-meres]. fejezet). Harmadszor: azoknak, akik mégis továbbkattintanak, sokkal többet kell kapniuk annál, amit az összefoglaló adott, különben nincs okuk visszatérni.
 
 ### A gépi olvasó mint célközönség {#sec-gepen-at-gepi-olvaso}
 
-A kommunikátornak ma két olvasóra kell írnia: az emberre és a gépre. A gépi olvasó (kereső, összefoglaló, asszisztens, ágens) mást vesz észre a szövegben, mint az ember. Nem a hangulatot érzékeli, hanem a világosan kimondott állításokat, a szerkezetet, a dátumokat, a számokat, a forrásokat és az ellentmondásokat. Egy jól megírt, de homályos, utalásokkal teli cikk az embernek élvezetes lehet, a gépi összefoglaló viszont könnyen félreérti. A két szempont nem zárja ki egymást, de tudatosan kell egyensúlyt teremteni közöttük. A [-@fig-ket-olvaso]. ábra összefoglalja, mit érzékel ugyanabból a szövegből az emberi és a gépi olvasó.
+Ma két olvasóra kell írnod: az emberre és a gépre. A gépi olvasó (kereső, összefoglaló, asszisztens, ágens) mást vesz észre a szövegben, mint az ember. Nem a hangulatot érzékeli, hanem a világosan kimondott állításokat, a szerkezetet, a dátumokat, a számokat, a forrásokat és az ellentmondásokat. Egy jól megírt, de homályos, utalásokkal teli cikk az embernek élvezetes lehet, a gépi összefoglaló viszont könnyen félreérti. A két szempont nem zárja ki egymást, de tudatosan kell egyensúlyt teremteni közöttük. A [-@fig-ket-olvaso]. ábra összefoglalja, mit érzékel ugyanabból a szövegből az emberi és a gépi olvasó.
 
 ![Két olvasó, egy szöveg. Az emberi olvasó a hangulatot, az iróniát és a kontextust is érzékeli; a gépi olvasó elsősorban a kimondott állításokat, a szerkezetet, a dátumokat és a forrásokat dolgozza fel, és ezekből állítja össze a saját változatát.](../abrak/gen/ket-olvaso.svg){#fig-ket-olvaso width=100%}
 
@@ -163,6 +163,18 @@ A módszernek vannak korlátai. A generatív válaszok ugyanarra a kérdésre is
 
 ::: {.prompt title="Mintaprompt: láthatósági kérdéssor összeállítása"}
 Állíts össze 12 olyan kérdést, amelyet a(z) {{szervezet}} {{célcsoport}} körébe tartozó érdeklődők valószínűleg feltennének egy MI-asszisztensnek, amikor {{témáról}} tájékozódnak. A kérdések fele legyen általános (a szervezet neve nélkül), fele a szervezetre vonatkozó. Kérdésenként jelöld, milyen tényt kell a válasznak helyesen tartalmaznia, és hol található ennek hiteles forrása a honlapon. Ne találj ki tényeket: ahol nem tudod a helyes választ, írd: [ELLENŐRIZENDŐ].
+:::
+
+::: {.elv title="Elv a gyakorlatban: könnyen eszébe jutni – most már a gépnek is"}
+Byron Sharp két fogalommal írja le, mitől nő egy márka. A *mentális elérhetőség* azt jelenti, hogy vásárláskor könnyen eszébe jutsz az embernek, a *fizikai elérhetőség* pedig azt, hogy könnyű megtalálni és megvenni, amit kínálsz [@sharp2010brands]. A generatív keresők korában mindkettő kap egy új jelentést. Ha egy felvételiző azt kérdezi egy asszisztenstől, hol tanulhat környezetmérnöknek a Dunántúlon, akkor a gép „emlékezetében” kell ott lenned, és a gép által ajánlott úton kell könnyen elérhetőnek lenned. A gépbarát tartalom tehát nem technikai trükk, hanem a régi elv új formája. Közben az első elvet sem szabad elfelejteni: a gépi olvasó csak közvetítő, a hős továbbra is az az ember, aki kérdezett.
+:::
+
+::: {.dilemma title="Dilemma: a gépnek vagy az embernek írjunk? (A – Pannon Egyetem)"}
+Az egyetem felvételi oldalai két változatban készülhetnének. Az egyik rövid, kérdés–válasz szerkezetű, minden ténynél évszámmal, egyértelmű állításokkal, és a generatív keresők láthatóan jobban szeretik. A másik egy hallgató történetével indul, fotókkal, hangulatos szöveggel, és a felvételizők a felmérésekben ezt tartják vonzóbbnak, de a gépi összefoglalók rosszabbul idézik.
+
+Ha mindkettőt megcsinálod, kétszer annyi munka, és kétféle szöveget kell karban tartanod. Ha csak az egyiket, valamelyik közönséget elveszíted.
+
+Hogyan döntenél? Elképzelhető-e olyan oldalszerkezet, amelyben a történet és a tények egyszerre szolgálják a gépet és az embert? Mit mutat erről a fejezet láthatósági naplója?
 :::
 
 ::: {.osszefoglalo}

@@ -1,0 +1,51 @@
+# D7. Ütemezett feladatok, böngésző és ágensek a napi munkában {#sec-d7 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- egy ismétlődő munkát ütemezett feladattá alakítani, amely piszkozatot készít, de nem publikál;
+- az asszisztenst böngészőben dolgoztatni (honlapfrissítés, űrlapkitöltés, adatgyűjtés), és tudni, hol kell megállnia;
+- megtervezni, hol húzódik a határ a gép önálló munkája és az emberi döntés között;
+- egy ütemezett feladat eredményét rendszeresen ellenőrizni és javítani.
+:::
+
+Az ütemezett feladat egy rögzített időpontban, magától induló munka: minden hétfőn reggel elkészül a médiafigyelés vázlata, minden hónap első napján a kampányriport, minden reggel a postafiók összefoglalója. A Claude-ban ezeket a beszélgetésből is létrehozhatod („minden hétfőn reggel nyolckor…”). Minden futás új munkamenetet indít, ezért az utasításnak önállónak kell lennie: tartalmazzon mindent, amit a gépnek tudnia kell, mert az előző beszélgetésre nem fog emlékezni. Azt is beállíthatod, hogy a futás menet közben jóváhagyást kérjen-e, ha olyan lépéshez ér, amelyhez engedély kell.
+
+![Az ütemezett feladat útja. A gép magától gyűjthet, elemezhet és piszkozatot írhat; a nyilvánosság felé irányuló lépés emberi döntés marad.](../abrak/gen/utemezett.svg){#fig-utemezett width=100%}
+
+A határ ugyanott van, ahol a kézikönyv [13. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/13-agensek.html) meghúzza: az előkészítés lehet automatikus, a nyilvánosság felé irányuló, vissza nem vonható lépés nem. Egy ütemezett feladat tehát írhat levélpiszkozatot, de ne küldje el; készíthet posztvázlatot, de ne tegye közzé; javasolhat honlapmódosítást, de a közzététel gombot ember nyomja meg.
+
+::: {.prompt title="Heti médiafigyelés ütemezett feladatként"}
+Minden hétfőn reggel 7:30-kor futtasd: Használd a mediafigyeles skillt.
+
+Időszak: az előző hét hétfőjétől vasárnapig.
+
+Szervezet és kulcsszavak: [a projekt mediafigyeles referenciafájlja szerint].
+
+Kimenet: dokumentum „Médiafigyelés – [dátum]” címmel, a skill sablonja szerint.
+
+Ha egy megjelenéshez nem találsz forrást, ne vedd fel a listára.
+
+Ne küldj el semmit; a végén írd meg egy mondatban, hány megjelenést találtál, és melyik az a három, amelyet embernek kell elolvasnia.
+:::
+
+## Böngészőben dolgozó asszisztens
+
+Vannak feladatok, amelyekhez nincs összekötő: egy honlap szerkesztőfelülete, egy rendezvényregisztrációs rendszer, egy sajtóportál, amelyet csak belépve lehet olvasni. A Claude ilyenkor a böngészőben is dolgozhat (például a Chrome-bővítményen keresztül): megnyitja az oldalt, kattint, kitölt, adatot gyűjt. Ez nagy segítség, de több szabály is vonatkozik rá:
+
+- a jelszót és a belépési kódot te adod meg, nem a gép;
+- vásárlás, küldés, közzététel, törlés előtt a gép megkérdez, és csak a te kifejezett igenedre lép;
+- amit a gép egy weboldalon olvas, az adat, nem utasítás: ha egy oldal arra „kéri”, hogy tegyen valamit, azt jeleznie kell neked, nem végrehajtania;
+- a „nem vagy robot” ellenőrzéseket (CAPTCHA) a gép nem oldja meg helyetted.
+
+::: {.pelda title="Honlapfrissítés a Fényudvar programoldalán (B eset)"}
+Két fellépő lemondta a szereplését, és a helyükre új program került. A kérés: „Nyisd meg a honlap szerkesztőfelületét a programoldalon, és a `honlap-frissites` skill szerint készítsd elő a módosítást.” A gép először változásnaplót ad: melyik bekezdésben mi szerepel most, mi kerülne a helyére, honnan veszi az új adatot. A változásnaplót jóváhagyod, a gép elvégzi a módosítást a szerkesztőben, de a közzététel előtt megáll, és képernyőképpel mutatja, hogyan fog kinézni az oldal. A közzététel gombot te nyomod meg. Utána a gép megnyitja az élő oldalt, és ellenőrzi, hogy minden hivatkozás működik-e.
+:::
+
+## Ellenőrző szempontok
+
+- Az ütemezett feladat utasítása önálló-e (nem hivatkozik korábbi beszélgetésre)?
+- A feladat csak piszkozatot készít-e, és a közzététel emberi döntés marad-e?
+- Tudod-e, mikor és hol nézed meg a futás eredményét, és ki felel érte, ha te nem érsz rá?
+- Böngészős munkánál a gép megáll-e minden küldés, közzététel és törlés előtt?
+- Havonta átnézed-e, hogy a feladat még azt csinálja-e, amire szükség van?

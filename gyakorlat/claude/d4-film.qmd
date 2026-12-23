@@ -1,0 +1,60 @@
+# D4. Rövid film és mozgókép {#sec-d4 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- egy nagy gondolatból 15–90 másodperces film forgatókönyvét és jelenettervét elkészíteni;
+- a filmet saját anyagból mozgóképként (animációként) elkészíttetni, és több képarányban exportálni;
+- megkülönböztetni az animált magyarázó filmet a generatív, fotórealisztikus videótól, és mindkettőnél tudni, mit kell jelölni;
+- a filmet úgy tervezni, hogy hang nélkül is érthető legyen.
+:::
+
+A közösségi médiában a rövid videó a legerősebb formátum, és a kommunikációs csapatok többsége éppen ezzel küzd a legtöbbet: nincs rá ember, idő, vágó. A gép itt két egészen különböző módon segíthet, és fontos, hogy ne keverd össze a kettőt.
+
+Az egyik a **mozgókép kódból**. Ilyenkor a gép jelenetekből álló animációt épít: mozgó feliratokat, ábrákat, számokat, a te fotóidat és videóidat, áttűnésekkel és időzítéssel. Ez magyarázó filmhez, eseménybejelentéshez, adatvizualizációhoz, rövid kampányspothoz kiváló, és mivel nincs benne szintetikus ember vagy hamis jelenet, nem vet fel deepfake-kérdést. A Claude-ban erre egy külön mozgókép-kimenet szolgál (a 2026. decemberi állapot szerint a csapat- és vállalati előfizetésekben), amely MP4-ként exportál. A felbontás az exportnál állítható, és ugyanabból az animációból kérhetsz álló vagy négyzetes változatot is, amely ugyanazokat a szövegeket, jeleneteket és időzítést használja.
+
+A másik a **generatív videó**: szöveges leírásból készülő, valószerű, fotórealisztikus jelenetek, szintetikus hangok és arcok. Ezt külön eszközök végzik, és a kézikönyv [9. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/09-generativ-media.html) szerint itt a hozzájárulás, a célhoz kötöttség és a jelölés a döntő. Valódi ember hangját vagy arcát csak írásos hozzájárulással szintetizáld, és a nézőnek mindig tudnia kell, hogy gépi felvételt lát.
+
+![A rövid film útja. A mozgókép a forgatókönyvből és a saját anyagaidból készül; a fotórealisztikus jelenet, a szintetikus hang és arc külön döntés, hozzájárulással és jelöléssel.](../abrak/gen/film-folyamat.svg){#fig-film-folyamat width=100%}
+
+## A forgatókönyv dönt
+
+A gép gyorsan animál, de ha nincs forgatókönyv, a film szép lesz és üres. A rövid film szerkezete egyszerű: az első két másodperc megfogja a nézőt, a közepén feszültség vagy fordulat van, a végén egy lépés, amit a néző megtehet. A `film-forgatokonyv` skill jelenettáblázatba rendezi ezt: jelenetenként idő, kép, felirat, hang és jelölés.
+
+::: {.prompt title="Forgatókönyv 30 másodpercben"}
+Írj forgatókönyvet egy 30 másodperces, 9:16-os filmhez [csatorna] csatornára.
+
+Nagy gondolat: [egy mondat]. Közönség: [kinek]. Cselekvésre hívás: [egy lépés].
+
+Szerkezet: 5 jelenet; az első 2 másodperc legyen erős kép vagy kérdés.
+
+Jelenetenként: időtartam, mi látszik, felirat (legfeljebb 7 szó), hang.
+
+A film hang nélkül is legyen érthető: minden kulcsállítás jelenjen meg feliratban.
+
+Csak a csatolt fotókat és videókat használd; ha valamelyik jelenethez nincs anyag, írd oda: ANYAG KELL, és hogy milyen.
+
+Gépi fotórealisztikus jelenetet és szintetikus hangot ne tervezz.
+:::
+
+::: {.prompt title="A forgatókönyvből mozgókép"}
+A jóváhagyott forgatókönyv alapján készíts mozgóképet. Arculat: az arculati kártya szerint.
+
+Feliratok: nagy, jól olvasható betűvel, a kép alsó harmadában, de ne takarják az arcokat.
+
+Zene helyett hagyj helyet a hangnak; a végén 2 másodpercig a logó és a webcím látszódjon.
+
+Ha kész, készítsd el ugyanezt 16:9-es és 1:1-es változatban is.
+:::
+
+::: {.pelda title="A Pannon Egyetem nyílt napjának meghívója (A eset, képzelt feladat)"}
+Tegyük fel, hogy a szerkesztőség egy 20 másodperces, álló formátumú meghívófilmet kap feladatul a nyílt napra. A nagy gondolat: „Egy nap alatt kiderül, hogy itt a helyed.” A forgatókönyv öt jelenet: egy hallgató reggel belép a kampuszra (saját videó), három gyors vágás a laborokból (saját fotók, finom mozgatással), egy felirat a dátummal, egy térkép a helyszínekkel (animált ábra), végül a regisztrációs webcím. A film nem tartalmaz gépi jelenetet, csak animált saját anyagot. A szereplő hallgató hozzájárulását a forgatás előtt írásban rögzítik, és megkérdezik, melyik csatornán jelenhet meg a film.
+:::
+
+## Ellenőrző szempontok
+
+- Van-e a filmnek nagy gondolata és egyetlen, megtehető cselekvésre hívása?
+- Érthető-e hang nélkül?
+- Minden fotó, videó és zene saját vagy jogtiszta-e, forrással?
+- Ha szerepel benne szintetikus hang, arc vagy fotórealisztikus gépi jelenet, van-e hozzájárulás és látható jelölés?
+- Elkészült-e minden szükséges képarány, és mindegyikben olvasható-e a felirat?

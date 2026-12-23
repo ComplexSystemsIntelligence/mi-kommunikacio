@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - dönteni az MI-közreműködés jelöléséről a műfaj és a kontextus alapján.
 :::
 
-A fejezet a működéssel kezd, mert a korlátok megértése nélkül a promptolás csak trükkök gyűjteménye marad. Ezután az írás folyamatának klasszikus modelljén megmutatjuk, hol segít és hol nem a gép, és áttekintjük, mit mondanak erről a kísérletek. A promptolás technikái után az együttműködés szintjeit és a munkafolyamatot tárgyaljuk, végül a jelölés és az etika kérdéseire térünk.
+A működéssel kezdünk, mert a korlátok megértése nélkül a promptolás csak trükkök gyűjteménye marad. Ezután az írás folyamatának klasszikus modelljén meglátod, hol segít és hol nem a gép, és hogy mit mondanak erről a kísérletek. A promptolás technikái után az együttműködés szintjei és a munkafolyamat következnek. Ezután azt nézzük meg, amit a gép nem tud helyetted eldönteni: mi a nagy gondolat, és milyen íven vezeted végig rajta a közönséget. Végül a jelölés és az etika kérdéseire térünk.
 
 ## Hogyan működik a nagy nyelvi modell? {#sec-szovegiras-mukodes}
 
@@ -137,6 +137,38 @@ A The Guardian 2023-as elvei három pontban foglalják össze ugyanezt: a genera
 - A jelölés szabálya legyen előre rögzítve, ne esetenként kelljen dönteni róla.
 :::
 
+## A nagy gondolat és a történetív {#sec-szovegiras-iv}
+
+A nyelvi modell kitűnően fogalmaz, de nem tudja helyetted eldönteni, mit akarsz mondani. Ha ezt a döntést nem hozod meg, a gép kitölti a helyét a legvalószínűbb tartalommal, és a szöveg gördülékeny lesz, de senki sem fog emlékezni rá. Ezért minden fontos szöveg előtt két kérdést érdemes tisztázni: mi a nagy gondolat, és milyen íven vezeted végig rajta a közönséget?
+
+::: {.fogalom title="Nagy gondolat"}
+Egyetlen teljes mondat, amely kimondja az álláspontodat a témáról, és azt is, mi forog kockán a közönség számára, ha elfogadja vagy elutasítja. Nancy Duarte szerint három feltétele van: a te saját nézőpontodat fejezze ki, ne egy általános témát; legyen benne a tét, vagyis hogy miért kellene a közönségnek törődnie vele; és legyen teljes mondat, alannyal és állítmánnyal [@duarte2010resonate].
+:::
+
+A különbség egy példán jól látszik. „Az egyetem fenntarthatósági kutatásai” téma. „Ha a régió vállalkozásai most nem kezdenek el együtt dolgozni a kutatóinkkal, a következő évtized zöld beruházásai elkerülik a Dunántúlt” már nagy gondolat. Vitatkozni lehet vele, de pontosan tudni lehet, mit állít, és miért fontos. A gépnek is ezt kell megadnod, különben az első változat a témáról fog szólni, nem az álláspontodról.
+
+Duarte a nagy beszédek elemzéséből azt is kimutatta, hogy a hatásos előadások nem egyenesen haladnak a bevezetéstől a befejezésig. Ehelyett váltakoznak két állapot között: *ami van*, vagyis a közönség mostani helyzete, és *ami lehetne*, vagyis egy jobb állapot, amely a nagy gondolat elfogadásával elérhető ([-@fig-sparkline]. ábra). A kettő közötti feszültség tartja fenn a figyelmet. A végén cselekvésre hívás áll, és annak a képe, milyen lesz az új állapot, ha a közönség megteszi a lépést [@duarte2010resonate]. Ugyanez a szerkezet egy háromperces videóban, egy hírlevélben vagy egy ötdiás bemutatóban is működik.
+
+![A történetív Duarte nyomán. A jó prezentáció a jelen és a lehetséges jövő között váltakozik, ez a feszültség tartja fenn a figyelmet. A cselekvésre hívás után a jövő képe zárja az ívet.](../abrak/gen/sparkline.svg){#fig-sparkline width=100%}
+
+Az ív mellé kell egy pillanat, amelyet a közönség megjegyez és továbbad. Duarte ezt emlékezetes pillanatnak nevezi: lehet egy meglepő szám, egy erős kép, egy megismételhető mondat vagy egy rövid jelenet. Chip és Dan Heath kutatásai szerint az ilyen üzenetek közös jellemzője, hogy egyszerűek, váratlanok, konkrétak, hitelesek, érzelmeket mozgatnak meg, és történetbe ágyazódnak [@heath2007stick]. A gépi vázlatban szinte soha nincs ilyen pillanat, mert a gép kerüli a váratlant. Ezt neked kell beletenned, többnyire a saját anyagodból: egy valódi idézetből, egy fotóból, egy helyszíni megfigyelésből.
+
+::: {.prompt title="A nagy gondolat próbája"}
+Az alábbi szöveg vázlatát szeretném megerősíteni. Ne írd át!
+
+1. Fogalmazd meg egy mondatban, szerinted mi a szöveg nagy gondolata. Ha nincs ilyen, írd meg, hogy nincs.
+2. Mi forog kockán a közönség számára? Ha a szövegből nem derül ki, jelezd.
+3. Jelöld meg azokat a részeket, ahol a szöveg a jelenről (ami van), és azokat, ahol a lehetséges jövőről (ami lehetne) beszél. Van-e köztük váltakozás?
+4. Van-e emlékezetes pillanat (meglepő tény, kép, idézet, jelenet)? Ne találj ki újat, csak mondd meg, hiányzik-e.
+5. Mire hív cselekvésre a szöveg, és egyértelmű-e ez a felhívás?
+
+Közönség: [kinek szól]. Cél: [mit tegyenek utána].
+
+Szöveg: [beillesztve]
+:::
+
+A prompt szándékosan nem kér átírást. A gép itt kritikus olvasó, nem szerző: megmutatja, hol hiányzik a döntés, a döntést pedig neked kell meghoznod.
+
 ## Jelölés és etika {#sec-szovegiras-jeloles}
 
 Kell-e jelölni, ha egy szöveg gépi segítséggel készült? A válasz a műfajtól, a kontextustól és a beavatkozás mértékétől függ, és részben jogi kérdés is ([-@sec-etika]. fejezet). A gyakorlatban három kérdés segít dönteni.
@@ -146,6 +178,12 @@ Kell-e jelölni, ha egy szöveg gépi segítséggel készült? A válasz a műfa
 3. **Mit ír elő a szabályozás és a szervezeti szabályzat?** Az EU MI-rendelete bizonyos esetekben kötelező jelölést ír elő, különösen a közérdekű ügyekről tájékoztató, gép által generált szövegeknél, kivéve ha azt ember felülvizsgálta és szerkesztői felelősséget vállal érte [@aiact2024]. Sok egyetem és munkahely saját szabályzatot is alkotott.
 
 Hohenstein és munkatársai kísérlete szerint a közönség negatívabban ítéli meg azt, akiről MI-használatot feltételez [@hohenstein2023]. Ez nem érv a titkolózás mellett. A gyanú a titkolózás miatt erős. Az átlátható, következetes jelölés és a felelősség vállalása hosszú távon építi a bizalmat.
+
+::: {.dilemma title="Dilemma: adatok vagy egy hallgató története? (A – Pannon Egyetem)"}
+Tegyük fel, hogy az egyetem felvételi tájékoztató videójához két forgatókönyvvázat készítesz a nyelvi modellel. Az első végigveszi a legfontosabb tényeket: szakok, ösztöndíjak, elhelyezkedési adatok, kollégium. Pontos, és a gépi ellenőrzésen hibátlanul átment. A második egyetlen hallgató egy napját követi a reggeli vonattól az esti laborig, és a tények csak a végén, feliratban jelennek meg. Az első vázban nincs nagy gondolat, a másodikban van, de a hallgatónak vállalnia kell az arcát és a történetét.
+
+Melyiket választanád? Hogyan fogalmaznád meg a második változat nagy gondolatát egy mondatban, a tétjével együtt? Mire figyelnél, hogy a gép által csiszolt történet ne veszítse el a hallgató saját hangját, és mit kell tisztázni vele, mielőtt a videó elkészül?
+:::
 
 ::: {.osszefoglalo}
 **A gépi szövegírás módszere egy mondatban:** a lényeget, a tényeket és a felelősséget tartsd ember kezében, a gépnek adj szerepet, anyagot, mintát és szabályokat, és a kész szöveget négy rétegben ellenőrizd.

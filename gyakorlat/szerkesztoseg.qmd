@@ -11,7 +11,7 @@ A fejezet végére képes leszel
 
 A gyakorlatok önmagukban is elvégezhetők, de akkor adnak igazán valódi tapasztalatot, ha egy működő szerkesztőség munkájaként végezzük őket. Ez a fejezet egy **képzelt gyakorló szerkesztőséget** ír le, amelyben a hallgatók a félév során dolgoznak. A szerkesztőség három megbízónak dolgozik: a könyv három futó esetének szervezeteinek. A Pannon Egyetem (A) kommunikációját itt csak nyilvánosan is látható jellemzői alapján modellezzük; a valódi egyetemi médiaszerkesztőség munkáját a [nyílt esettanulmány](projektek/esettanulmany.qmd) mutatja be. A Fényudvar Fesztivál (B) és a Kovászház (C) kitalált szervezet.
 
-A fejezet először a szerepeket és a csatornákat írja le, utána a heti ritmust, a heti médiafigyelést és egy megbízás útját. Megmutatja, hogyan épül be egy szervezet arculata egy skillbe, végigkövet egy kidolgozott megbízást, végül azt, hogy a tizenhat gyakorlat melyik megbízáshoz tartozik, és hol kerül sorra a skillkönyvtár mind a huszonkilenc skillje.
+A fejezet először a szerepeket és a csatornákat írja le, utána a heti ritmust, a heti médiafigyelést és egy megbízás útját. Megmutatja, hogyan épül be egy szervezet arculata egy skillbe, végigkövet egy kidolgozott megbízást, végül azt, hogy a tizenhat gyakorlat melyik megbízáshoz tartozik, és hol kerül sorra a skillkönyvtár mind a huszonkilenc gyakorlati skillje.
 
 ## Szerepek
 
@@ -161,7 +161,7 @@ Minden gyakorlat elején egy **szerkesztőségi megbízás** áll: megbízó, cs
 
 : A gyakorlatok mint szerkesztőségi megbízások {#tbl-megbizasok}
 
-Így a félév végére **a skillkönyvtár mind a huszonkilenc skillje legalább egyszer sorra kerül**, mindegyik valódi megbízásban, ellenőrizhető leadandóval. A záróprojektben ([záróprojekt](projektek/zaroprojekt.qmd)) a csapat egy választott szervezetnek maga állítja össze a szerkesztőség csatornatérképét, heti ritmusát és skillkészletét.
+Így a félév végére **a skillkönyvtár mind a huszonkilenc gyakorlati skillje legalább egyszer sorra kerül**, mindegyik valódi megbízásban, ellenőrizhető leadandóval. A záróprojektben ([záróprojekt](projektek/zaroprojekt.qmd)) a csapat egy választott szervezetnek maga állítja össze a szerkesztőség csatornatérképét, heti ritmusát és skillkészletét.
 
 ::: {.hiba title="A szerkesztőség, amely csak gyárt"}
 A gépi segítséggel könnyű sok tartalmat előállítani, és egy gyakorló szerkesztőség könnyen „posztgyárrá” válik. Ezt a heti visszanézés akadályozza meg: minden ülés azzal kezdődik, hogy mi működött és mi nem, és a mérésfelelős legalább egy kimeneti mutatót is bemutat (jelentkezés, jegyvásárlás, előrendelés), nem csak elérést. Amit nem tudunk mérni, arról azt mondjuk ki, hogy nem tudjuk.

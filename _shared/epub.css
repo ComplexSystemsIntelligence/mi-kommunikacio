@@ -1,7 +1,7 @@
 body { font-family: "IBM Plex Serif", Georgia, serif; line-height: 1.55; color: #1F2933; }
 h1, h2, h3, h4 { font-family: "Raleway", "IBM Plex Sans", sans-serif; color: #1B3A57; }
 h1 { font-weight: 900; } h2 { font-weight: 800; } h3 { color: #285780; }
-.chapter-number { color: #E07B39; }
+.chapter-number { color: #00B0B9; }
 figcaption, .figure-caption, caption { font-family: "IBM Plex Sans", sans-serif; font-size: .9em; color: #3E4C59; }
 .abraszam { font-weight: bold; color: #285780; }
 table { border-collapse: collapse; font-size: .9em; }
@@ -11,12 +11,12 @@ td, th { padding: .2em .45em; }
 .doboz-cim { font-family: "Raleway", sans-serif; font-weight: 800; color: #285780; margin: .5em 0 .3em; }
 .doboz-esetB, .doboz-onell { border-left-color: #3E8E63; background: #EBF5EF; }
 .doboz-esetB .doboz-cim, .doboz-onell .doboz-cim { color: #3E8E63; }
-.doboz-esetC, .doboz-kitekintes { border-left-color: #7A5C99; background: #F3EFF8; }
-.doboz-esetC .doboz-cim, .doboz-kitekintes .doboz-cim { color: #7A5C99; }
+.doboz-esetC, .doboz-kitekintes { border-left-color: #00777D; background: #E0F2F3; }
+.doboz-esetC .doboz-cim, .doboz-kitekintes .doboz-cim { color: #00777D; }
 .doboz-hiba, .doboz-baleset { border-left-color: #B83A3A; background: #FBF0F0; }
 .doboz-hiba .doboz-cim, .doboz-baleset .doboz-cim { color: #B83A3A; }
-.doboz-projekt, .doboz-labor { border-left-color: #E07B39; background: #FDF3EC; }
-.doboz-projekt .doboz-cim, .doboz-labor .doboz-cim { color: #E07B39; }
+.doboz-projekt, .doboz-labor { border-left-color: #00B0B9; background: #EAF8F9; }
+.doboz-projekt .doboz-cim, .doboz-labor .doboz-cim { color: #00B0B9; }
 .doboz-prompt, .doboz-forras { border-left-color: #6B7280; background: #F5F6F8; }
 .doboz-prompt .doboz-cim, .doboz-forras .doboz-cim { color: #6B7280; }
 .megoldas { font-size: .9em; border-top: 1px solid #D5E5DB; margin-top: .5em; }
@@ -29,7 +29,12 @@ td, th { padding: .2em .45em; }
 
 .doboz-orai { border-left-color: #285780; background: #F2F6FA; }
 .doboz-orai .doboz-cim { color: #285780; }
-.doboz-tortenet { border-left-color: #B85E22; background: #FDF3EC; font-family: serif; }
-.doboz-tortenet .doboz-cim { color: #B85E22; }
+.doboz-tortenet { border-left-color: #00777D; background: #EAF8F9; font-family: serif; }
+.doboz-tortenet .doboz-cim { color: #00777D; }
 .doboz-jogyakorlat { border-left-color: #3E8E63; background: #EEF7F1; }
 .doboz-jogyakorlat .doboz-cim { color: #3E8E63; }
+
+.doboz-elv { border-left-color: #00B0B9; background: #E6F7F8; }
+.doboz-elv .doboz-cim { color: #00777D; }
+.doboz-dilemma { border-left-color: #1B3A57; background: #F2FAFA; }
+.doboz-dilemma .doboz-cim { color: #1B3A57; }

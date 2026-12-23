@@ -75,6 +75,15 @@ book:
         - laborok/14-etikai-audit.qmd
         - laborok/15-sajtovisszhang.qmd
         - laborok/16-kpi-ab-teszt.qmd
+    - part: "Claude a gyakorlatban"
+      chapters:
+        - claude/d1-kimenetek.qmd
+        - claude/d2-dokumentum-diasor.qmd
+        - claude/d3-design.qmd
+        - claude/d4-film.qmd
+        - claude/d5-dashboard.qmd
+        - claude/d6-skillek.qmd
+        - claude/d7-utemezett.qmd
     - part: "Adattudományi műhely"
       chapters:
         - muhely/01-ket-ut.qmd

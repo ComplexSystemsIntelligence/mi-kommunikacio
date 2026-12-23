@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - felmérni a szervezet felelősségét a chatbot válaszaiért, és alkalmazni az átláthatósági kötelezettséget.
 :::
 
-Először a technológiát nézzük meg, mert a chatbot megbízhatósága a felépítésén múlik. Utána a párbeszédtervezés elveit tárgyaljuk: szándékok, forgatókönyvek, kényes esetek, emberi átvétel. Végül a felelősségről és a jó gyakorlatról lesz szó, egy valós bírósági eset és a három futó eset tanulságaival.
+Először a technológiát nézzük meg, mert a chatbot megbízhatósága a felépítésén múlik. Utána a párbeszédtervezés elveit ismered meg: szándékok, forgatókönyvek, kényes esetek, emberi átvétel. Végül a felelősségről és a jó gyakorlatról lesz szó, egy valós bírósági eset és a három futó eset tanulságaival.
 
 ## Hogyan épül fel egy chatbot? {#sec-chatbotok-felepites}
 
@@ -129,6 +129,18 @@ A chatbotot gyakran költségcsökkentő eszközként vezetik be, azzal a célla
 
 ::: {.eset eset="C" title="C – Kovászház: chatbot helyett gyakori kérdések"}
 A pékség tulajdonosa chatbotot szeretne a webáruházba. Az információigény-térkép alapján kiderül, hogy a beérkező kérdések 80%-a öt témára vonatkozik: nyitvatartás, szállítás, allergének, előrendelés, egyedi torták. A tulajdonos ezért először egy jó gyakori kérdések oldalt készít ezekről. Ez a generatív keresőknek is segít ([-@sec-gepen-at]. fejezet). Az allergénekkel kapcsolatos kérdésekre a webáruház termékoldalain pontos, tételes tájékoztatás kerül, mert ez egészségügyi kockázatot hordoz, és itt nem szabad gépi összefoglalásra hagyatkozni. Chatbotot csak akkor vezet be, ha a kérdések száma ezt indokolja, és akkor is csak a gyakori kérdések oldalára épülő RAG-megoldásként.
+:::
+
+::: {.elv title="Elv a gyakorlatban: a chatbot mentor, nem főszereplő"}
+Duarte modelljében a mentor nem magáról beszél, hanem eszközt ad a hősnek, hogy továbbjusson [@duarte2010resonate]. Egy chatbot akkor jó, ha pontosan ezt teszi: gyorsan elvezeti a kérdezőt oda, ahová el akar jutni, és tudja, mikor kell átadnia egy embernek. A rossz chatbot viszont a szervezet szempontjait helyezi előtérbe: terel, promóciót illeszt a válaszba, vagy szellemeskedik, amikor a kérdező bajban van. A fejezet elején álló csomagküldő chatbot története arról szól, mi történik, ha a mentor szerepéből kiesik a gép, és saját hangon kezd beszélni. A párbeszédtervezés minden lépésénél kérdezd meg: ez a válasz a kérdező útját szolgálja, vagy a miénket?
+:::
+
+::: {.dilemma title="Dilemma: legyen-e neve és személyisége a chatbotnak? (A – Pannon Egyetem)"}
+Képzeld el, hogy az egyetem felvételi chatbotjához két hangnemterv készül. Az egyikben a chatbotnak saját neve és kissé játékos stílusa van, néhány hallgatói szófordulattal. A teszteken a felvételizők szívesebben beszélgettek vele, és többször tértek vissza. A másikban semleges asszisztens válaszol, egyértelműen jelezve, hogy gép, és udvarias, de személytelen hangon.
+
+A személyiség növeli a bevonódást, de erősíti azt a hatást is, hogy a felhasználó emberként kezeli a gépet, és jobban megbízik benne, mint amennyire kellene. A semleges változat átláthatóbb, de kevesebben használják.
+
+Melyiket választanád? Hogyan jelölnéd, hogy gép beszél, ha van neve? Milyen kérdéstípusoknál váltanál át mindenképpen semleges hangra, például egy panasznál vagy egy lelki krízisre utaló üzenetnél?
 :::
 
 ::: {.osszefoglalo}

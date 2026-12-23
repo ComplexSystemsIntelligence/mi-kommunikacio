@@ -1,0 +1,82 @@
+# D2. Dokumentum, táblázat, diasor {#sec-d2 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- közleményt, kampánytervet vagy briefet szerkeszthető dokumentumként készíttetni, és a megfelelő formátumban továbbadni;
+- olyan táblázatot kérni, amelyet a csapat kitölt, és amely magától számol;
+- kész anyagból ábraközpontú, arculatos diasort készíttetni, amelyben a magyarázat az előadói jegyzetben van;
+- a kész munkát célzott kérésekkel javíttatni, ahelyett hogy elölről kezdenéd.
+:::
+
+A három leggyakoribb irodai kimenet a dokumentum, a táblázat és a diasor. A gép mindhármat percek alatt elkészíti, ezért a kérdés nem az, hogy *meg tudja-e csinálni*, hanem az, hogy *jó lesz-e*. A jó eredmény két dolgon múlik: van-e mögötte valódi anyag, és van-e mögötte döntés arról, mit akarsz mondani.
+
+## Dokumentum
+
+A dokumentum a kommunikációs munka alapegysége: közlemény, háttéranyag, kampányterv, kérdés–válasz lista, belső tájékoztató. Kérd szerkeszthető dokumentumként, így a gép és a kollégáid is ugyanabban dolgozhatnak, megjegyzést fűzhettek hozzá, és a végén Word- vagy PDF-fájlként töltheted le.
+
+Három szokás teszi jóvá:
+
+1. **Előbb a vázlat, aztán a szöveg.** Kérd először csak a fejezetcímeket és fejezetenként egy mondatot. Ezt javítsd, és csak utána kérd a teljes szöveget.
+2. **Forrás a projektből.** Mondd meg, melyik fájlból dolgozzon. A tényeket, számokat, idézeteket csak onnan vegye.
+3. **Célzott javítás.** Ha valami nem jó, ne kérj új változatot. Mondd meg, melyik bekezdésben mit változtasson: „a második bekezdés legyen rövidebb, és kezdődjön a dátummal”.
+
+::: {.prompt title="Közlemény két lépésben"}
+1. lépés: A projektben lévő [háttéranyag] alapján készíts vázlatot egy sajtóközleményhez
+
+[téma] témában. Csak címet, alcímet és bekezdésenként egy mondatot kérek.
+
+A nagy gondolat: [egy mondat]. Közönség: helyi sajtó és a régió lakói.
+
+2. lépés (a javított vázlat után): Írd meg a teljes közleményt dokumentumként,
+
+legfeljebb 2500 karakterben, a márkahang-útmutató szerint. A tényeket csak a háttéranyagból vedd; ami hiányzik, jelöld HIÁNYZIK: kezdettel. A végén legyen kapcsolattartói blokk [név, e-mail] helyőrzővel.
+:::
+
+## Táblázat
+
+A táblázat akkor jó, ha mások is kitöltik, és közben magától számol. Ilyen egy kampány költségvetése, egy megjelenéslista, egy tartalomnaptár vagy egy önkéntes-beosztás. Kérd úgy, hogy legyen benne kitöltési útmutató, egy mintasor és képletek, ne beégetett számok. Ha a táblázatot később Excelben kell továbbvinni, letöltheted Excel-fájlként, de nézd meg, mi marad ki a letöltésből (például bizonyos interaktív elemek).
+
+::: {.prompt title="Kitölthető tartalomnaptár"}
+Készíts táblázatot a Fényudvar fesztivál nyári tartalomnaptárához.
+
+Oszlopok: dátum, csatorna (lenyíló lista: Instagram, Facebook, hírlevél, honlap), téma, felelős, állapot (lenyíló: ötlet, vázlat, jóváhagyva, megjelent), fotó kell-e (igen/nem), megjegyzés. Legyen egy mintasor és egy rövid kitöltési útmutató. Egy összesítő rész csatornánként és állapotonként számolja a tételeket képlettel.
+:::
+
+## Diasor
+
+A diasorban hibázunk a legtöbbet, mert a gép szívesen ír diánként hat felsoroláspontot. Ez a legrosszabb, amit egy közönséggel tehetsz: olvasnak, ahelyett hogy figyelnének rád. A jó diasor ábraközpontú. Diánként egyetlen állítás a címben, alatta egy ábra, egy fotó vagy egy szám, a magyarázat pedig az előadói jegyzetben ([-@fig-diasor-folyamat]. ábra). Az ív ugyanaz, mint egy jó beszédé: a jelen és a lehetséges jövő váltakozik, a végén cselekvésre hívás áll (a kézikönyv [8. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html)).
+
+![A diasor útja az anyagtól a leadásig. A legtöbb időt a nagy gondolatra és a vázlatra szánd: ha ezek jók, a gép gyorsan és jól építi meg a diákat.](../abrak/gen/diasor-folyamat.svg){#fig-diasor-folyamat width=100%}
+
+A Claude-ban a diasort kérheted diasor-artifactként, amely a böngészőben bemutatható, szerkeszthető, és PowerPoint- vagy PDF-fájlként letölthető. Ha a szervezeted saját PowerPoint-sablonnal dolgozik, kérj PowerPoint-fájlt, és csatold a sablont. Az arculatot a legegyszerűbben a `arculatos-diasor` skill hozza: ebben rögzíted egyszer a színeket, a betűket, a logóhasználatot és a tiltásokat.
+
+::: {.prompt title="Ábraközpontú diasor"}
+A csatolt [jelentés] alapján készíts diasort egy 15 perces bemutatóhoz [közönség] számára.
+
+Nagy gondolat: [egy mondat].
+
+Szabályok:
+
+- legfeljebb 10 dia; minden dia címe egy teljes mondat, amely kimondja a dia állítását;
+- a dián legfeljebb 20 szó; felsorolás helyett ábra, fotó vagy egyetlen nagy szám;
+- a magyarázat az előadói jegyzetbe kerüljön, diánként 80–120 szó;
+- ikont, díszítő piktogramot ne használj;
+- csak a csatolt fotókat használd, a forrásukat írd a jegyzetbe;
+- az utolsó előtti dia a cselekvésre hívás, az utolsó a jövő képe.
+
+Előbb csak a diacímeket és a tervezett vizuális elemeket írd le, a diákat utána készítsd el.
+:::
+
+::: {.hiba title="A gép szép diát rajzol, de nem tudja, mi igaz"}
+A diagramok számait mindig vesd össze a forrással. Ha a gép egy grafikonhoz „kerekít” vagy hiányzó évet pótol, az a dián hitelesnek látszik. Kérd, hogy minden ábra alá írja oda a forrást és a dátumot, és nézd meg a végén diánként.
+:::
+
+## Ellenőrző szempontok
+
+- A dokumentum vázlatát jóváhagytad-e, mielőtt a teljes szöveg elkészült?
+- Minden tény, szám és idézet a megadott forrásból származik-e?
+- A táblázat képletekkel számol-e, és van-e benne mintasor és kitöltési útmutató?
+- A diasor címei teljes mondatok-e, és diánként egy gondolat van-e?
+- A dián kevés a szöveg, a magyarázat a jegyzetben van-e?
+- Minden képnek és ábrának van-e forrása?

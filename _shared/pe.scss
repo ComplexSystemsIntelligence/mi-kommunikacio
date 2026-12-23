@@ -4,10 +4,12 @@ $pe-kek: #285780;
 $pe-sotet: #1B3A57;
 $pe-kozep: #4F7FAD;
 $pe-halvany: #E6EEF6;
-$pe-kiemel: #E07B39;
+$pe-kiemel: #00B0B9;      // Pannon Egyetem türkiz
+$pe-turkiz-sotet: #00777D; // szöveghez, kontrasztos türkiz
+$pe-turkiz-halvany: #D9F3F4;
 $pe-zold: #3E8E63;
 $pe-piros: #B83A3A;
-$pe-lila: #7A5C99;
+$pe-lila: #00777D;
 $pe-szurke: #6B7280;
 
 $primary: $pe-kek;
@@ -33,9 +35,9 @@ $border-radius: 3px;
 body { font-feature-settings: "kern", "liga"; hyphens: auto; }
 h1, h2, h3, h4, .title, .quarto-title .title { letter-spacing: -0.01em; }
 h1.title, .quarto-title h1.title { font-weight: 900; color: $pe-sotet; }
-h2 { font-weight: 800; border-bottom: 2px solid $pe-halvany; padding-bottom: .25rem; margin-top: 2.2rem; }
+h2 { font-weight: 800; border-bottom: 2px solid $pe-turkiz-halvany; padding-bottom: .25rem; margin-top: 2.2rem; }
 h3 { font-weight: 700; color: $pe-kek; }
-.chapter-number { color: $pe-kiemel; font-weight: 900; }
+.chapter-number { color: $pe-turkiz-sotet; font-weight: 900; }
 
 // Ferde arculati sáv a fejléc fölött
 #quarto-header, .quarto-title-banner { border-bottom: 0; }
@@ -52,9 +54,9 @@ body::before {
 figure { margin: 1.6rem 0; }
 figure img { max-width: 100%; height: auto; }
 figcaption, .figure-caption { font-size: .9rem; color: #3E4C59; }
-figcaption .abraszam, .table-caption .abraszam { font-weight: 700; color: $pe-kek; }
+figcaption .abraszam, .table-caption .abraszam { font-weight: 700; color: $pe-turkiz-sotet; }
 .table { font-size: .93rem; }
-.table thead th { border-bottom: 2px solid $pe-kek; color: $pe-sotet; }
+.table thead th { border-bottom: 2px solid $pe-kiemel; color: $pe-sotet; }
 .math.display { overflow-x: auto; }
 
 // --- Kiemelődobozok -------------------------------------------------
@@ -73,13 +75,15 @@ figcaption .abraszam, .table-caption .abraszam { font-weight: 700; color: $pe-ke
 .doboz-esetB, .doboz-onell { --szin: #{$pe-zold}; --hatter: #{rgba($pe-zold, .09)}; }
 .doboz-esetC, .doboz-kitekintes { --szin: #{$pe-lila}; --hatter: #{rgba($pe-lila, .08)}; }
 .doboz-hiba, .doboz-baleset { --szin: #{$pe-piros}; --hatter: #{rgba($pe-piros, .06)}; }
-.doboz-projekt, .doboz-labor { --szin: #{$pe-kiemel}; --hatter: #{rgba($pe-kiemel, .09)}; }
+.doboz-projekt, .doboz-labor { --szin: #{$pe-turkiz-sotet}; --hatter: #{rgba($pe-kiemel, .09)}; }
 .doboz-vita { --szin: #A87C0F; --hatter: rgba(217,165,32,.10); }
 .doboz-kutatas { --szin: #4F7FAD; --hatter: rgba(79,127,173,.08); }
 .doboz-orai { --szin: #{$pe-kek}; --hatter: #{rgba($pe-kek, .05)}; }
-.doboz-tortenet { --szin: #B85E22; --hatter: rgba(224,123,57,.07); }
+.doboz-tortenet { --szin: #00777D; --hatter: rgba(0,176,185,.07); border-left-width: 6px; border-left-color: $pe-kiemel; }
 .doboz-tortenet .doboz-tartalom { font-family: "IBM Plex Serif", Georgia, serif; font-size: 1.02rem; line-height: 1.62; }
-.doboz-tortenet .doboz-tartalom > p:first-child::first-letter { font-family: "Raleway", sans-serif; font-weight: 900; float: left; font-size: 3.1rem; line-height: .9; padding: .25rem .45rem 0 0; color: #B85E22; }
+.doboz-tortenet .doboz-tartalom > p:first-child::first-letter { font-family: "Raleway", sans-serif; font-weight: 900; float: left; font-size: 3.1rem; line-height: .9; padding: .25rem .45rem 0 0; color: #00777D; }
+.doboz-elv { --szin: #{$pe-turkiz-sotet}; --hatter: #{rgba($pe-kiemel, .10)}; border-left-width: 6px; border-left-color: $pe-kiemel; }
+.doboz-dilemma { --szin: #{$pe-sotet}; --hatter: #{rgba($pe-kiemel, .05)}; border-left: 4px solid $pe-sotet; border-right: 4px solid $pe-kiemel; border-radius: 3px; }
 .doboz-jogyakorlat { --szin: #{$pe-zold}; --hatter: #{rgba($pe-zold, .07)}; }
 .doboz-prompt, .doboz-forras { --szin: #{$pe-szurke}; --hatter: #{rgba($pe-szurke, .07)}; }
 .doboz-prompt .doboz-tartalom { font-family: "IBM Plex Mono", monospace; font-size: .86rem; }
@@ -97,7 +101,7 @@ details.megoldas > summary { cursor: pointer; color: $pe-zold; font-weight: 600;
 .sidebar-logo { max-width: 190px; margin: .2rem 0 .6rem; }
 .quarto-cover-image { border: 1px solid #d8dee6; box-shadow: 0 3px 14px rgba(27, 58, 87, .18); border-radius: 2px; }
 
-// Alcím a címblokkban: külön sorban, dőlt, narancs oldalsávval
+// Alcím a címblokkban: külön sorban, dőlt, türkiz oldalsávval
 .quarto-title .subtitle, #title-block-header .subtitle {
   font-family: "IBM Plex Serif", Georgia, serif;
   font-style: italic;
@@ -105,9 +109,15 @@ details.megoldas > summary { cursor: pointer; color: $pe-zold; font-weight: 600;
   font-size: 1.3rem;
   line-height: 1.4;
   color: #285780;
-  border-left: 5px solid #E07B39;
+  border-left: 5px solid #00B0B9;
   padding: 2px 0 2px 14px;
   margin: .6rem 0 1rem;
   max-width: 40rem;
   hyphens: none;
 }
+
+// Türkiz mint visszatérő designelem
+a:hover { color: $pe-turkiz-sotet; }
+blockquote { border-left: 4px solid $pe-kiemel; }
+.sidebar nav[role=doc-toc] ul > li > a.active, .sidebar-item .active { border-left: 3px solid $pe-kiemel; padding-left: .4rem; }
+h1.title::after, .quarto-title h1.title::after { content: ""; display: block; width: 72px; height: 5px; margin-top: .55rem; background: $pe-kiemel; transform: skewX(-20deg); }

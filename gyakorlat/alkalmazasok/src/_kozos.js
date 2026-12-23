@@ -20,7 +20,7 @@ function ment(kulcs, obj) { try { localStorage.setItem('pe-mik-' + kulcs, JSON.s
 function betolt(kulcs) { try { const s = localStorage.getItem('pe-mik-' + kulcs); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
 function letolt(nev, szoveg, mime = 'text/plain;charset=utf-8') { const b = new Blob([szoveg], {type: mime});
   const a = el('a', {href: URL.createObjectURL(b), download: nev}); document.body.append(a); a.click(); a.remove(); }
-const SZINEK = ['#285780', '#E07B39', '#3E8E63', '#B83A3A', '#7A5C99', '#D9A520', '#4F7FAD', '#6B7280'];
+const SZINEK = ['#285780', '#00B0B9', '#3E8E63', '#B83A3A', '#1B3A57', '#D9A520', '#4F7FAD', '#6B7280'];
 function tengelyLepes(min, max, n = 5) { const r = max - min; if (r <= 0) return [min];
   const nyers = r / n, p = Math.pow(10, Math.floor(Math.log10(nyers))), f = nyers / p;
   const l = (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p; const t = []; for (let v = Math.ceil(min / l) * l; v <= max + 1e-12 * r; v += l) t.push(+v.toPrecision(12)); return t; }

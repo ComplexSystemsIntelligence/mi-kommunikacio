@@ -1,51 +1,74 @@
 # Előszó {.unnumbered}
 
-Egy egyetem sajtóközleményét ma sokan már nem a honlapon olvassák, hanem egy keresőbe épített mesterséges intelligencia foglalja össze nekik három mondatban. Egy fesztivál programfüzetének szövegét a szervezők nyelvi modellel írják, a látogatók pedig chatbottól kérdezik meg, mikor indul a busz. Egy pékség tulajdonosa hétfőn reggel promptot ír, hogy elkészüljön a heti közösségi médiás tartalom, este pedig egy dashboardon nézi, melyik poszt hozott vásárlót. A három helyzetben közös, hogy a kommunikáció útjába gép került. Ez a gép átírja, kiegészíti, szűri, összefoglalja vagy éppen megszületésekor alakítja az üzenetet. A könyv arról szól, hogyan lehet ebben a helyzetben tudatosan, felelősen és hatékonyan kommunikálni.
+Gondolj bele, hogyan jut el ma egy hír hozzád. Egy egyetem sajtóközleményét sokan már nem a honlapon olvassák: egy keresőbe épített mesterséges intelligencia foglalja össze nekik három mondatban. Egy fesztivál programfüzetének szövegét a szervezők nyelvi modellel írják, a látogatók pedig chatbottól kérdezik meg, mikor indul a busz. Egy pékség tulajdonosa hétfő reggel promptot ír, hogy elkészüljön a heti közösségi médiás tartalom, este pedig egy dashboardon nézi meg, melyik poszt hozott vásárlót. A három helyzetben közös, hogy a kommunikáció útjába gép került. Ez a gép átírja, kiegészíti, szűri, összefoglalja, vagy már megszületésekor alakítja az üzenetet. Ez a könyv arról szól, hogyan kommunikálhatsz ebben a helyzetben tudatosan, felelősen és hatásosan.
 
-A mesterséges intelligencia a kommunikációban egyszerre eszköz, közvetítő és szereplő. **Eszköz**, amikor szöveget, képet, hangot vagy elemzést készít helyettünk vagy velünk. **Közvetítő**, amikor üzeneteink a keresők, ajánlórendszerek és asszisztensek szűrőjén át érnek el a közönséghez. **Szereplő**, amikor chatbotként vagy ágensként maga lép kapcsolatba az emberekkel. A kommunikációs szakembernek mindhárom szerepet értenie kell. Nem programozóként, hanem olyan szakemberként, aki tudja, mit kérdezzen, mit kérjen, mit ellenőrizzen, és hol húzódnak a határok.
+A mesterséges intelligencia a kommunikációban egyszerre eszköz, közvetítő és szereplő. **Eszköz**, amikor szöveget, képet, hangot vagy elemzést készít helyetted vagy veled. **Közvetítő**, amikor az üzeneteid keresők, ajánlórendszerek és asszisztensek szűrőjén át érnek el a közönségedhez. **Szereplő**, amikor chatbotként vagy ágensként maga lép kapcsolatba az emberekkel. Mindhárom szerepet értened kell. Nem programozóként, hanem olyan szakemberként, aki tudja, mit kérdezzen, mit kérjen, mit ellenőrizzen, és hol húzódnak a határok.
 
 ## Kinek szól a könyv?
 
-A könyv elsősorban a kommunikáció- és médiatudomány mesterszak hallgatóinak készült, „Az adattudomány és a mesterséges intelligencia mint kommunikációs technika” című tantárgyhoz. Haszonnal forgathatja minden gyakorló kommunikátor, PR-szakember, marketinges, újságíró, szerkesztő és intézményi kommunikációs vezető, aki az MI-t nemcsak használni, hanem érteni és irányítani is szeretné.
+Ha kommunikáció- és médiatudományt tanulsz mesterszakon, ez a könyv neked készült, „Az adattudomány és a mesterséges intelligencia mint kommunikációs technika” című tantárgyhoz. Ugyanígy forgathatod, ha már gyakorló kommunikátor, PR-szakember, marketinges, újságíró, szerkesztő vagy intézményi kommunikációs vezető vagy, és az MI-t nemcsak használni, hanem érteni és irányítani is szeretnéd.
 
-Programozási előismeret nem szükséges. Ahol a könyv adatelemzést vagy kódot mutat, ott két utat kínál: egy kész, futtatható Colab-notebookot és egy pusztán promptokra épülő megoldást. A kettő összevetéséből derül ki, mikor melyik megbízható. Az adattudomány módszertani részletei a VII. részben, a kötet végén kapnak helyet. Addigra az olvasó már látja, milyen kommunikációs kérdésekre adnak választ.
+Programozni nem kell tudnod. Ahol adatelemzés vagy kód kerül elő, két utat kapsz: egy kész, futtatható Colab-notebookot és egy pusztán promptokra épülő megoldást. A kettő összevetéséből derül ki, mikor melyikben bízhatsz. Az adattudomány módszertani részletei a VII. részben, a kötet végén jönnek. Addigra már látni fogod, milyen kommunikációs kérdésekre adnak választ.
+
+## A könyv szemlélete: a közönség szemével {#sec-szemlelet}
+
+Az MI-ről szóló könyvek többsége az eszközből indul ki: mit tud a modell, milyen gombot hol találsz. Ez a könyv a másik végéről kezdi. A kommunikáció akkor működik, ha valaki a túloldalon megérti, elhiszi, megjegyzi, és tesz is valamit. Ezért minden fejezet ugyanazt kérdezi: mit jelent az adott technika annak az embernek, akihez szólsz?
+
+A modern marketing és kommunikáció legjobb gondolkodói ebben meglepően egyetértenek, még ha a hangsúlyaik különböznek is. Nancy Duarte a prezentációkból indult ki, és arra jutott, hogy a nagy beszédekben a közönség a hős, az előadó pedig a mentor, aki eszközt és bátorságot ad az útjához [@duarte2010resonate]. Seth Godin a marketinget úgy határozza meg, mint önkéntes változás segítését, amelyet a másik ember valódi problémájának megoldásával és az ő feltételei szerint érsz el [@godin2018marketing]. Philip Kotler és szerzőtársai a *Marketing 5.0*-ban a technológiát kifejezetten az ember szolgálatába állítják [@kotler2021marketing5]. James Grunig pedig már az 1980-as években kimutatta, hogy a kiváló szervezeti kommunikáció kétirányú: hallgat, és a hallottak alapján maga is változik [@grunig1984managing].
+
+Ezekből a gondolatokból nyolc elvet szűrtünk le ([-@fig-elvek]. ábra). Nem dogmák, hanem kérdések, amelyeket minden üzenet előtt feltehetsz magadnak. A könyv fejezeteiben **Elv a gyakorlatban** feliratú dobozok mutatják meg, hol és hogyan dolgoznak, a **Dilemma** dobozok pedig olyan helyzeteket hoznak a három futó esetből, ahol két jó elv két irányba húz.
+
+![A modern kommunikáció nyolc elve. A középpontban a közönség világa áll: amit lát, hall, remél, és amitől tart. Minden elv ehhez igazítja az üzenetet.](abrak/gen/elvek.svg){#fig-elvek width=100%}
+
+1. **A közönség a hős.** Nem te vagy a történet közepe, és nem is a szervezeted. A közönségnek van egy útja, te ehhez adsz eszközt. Az MI-korban ez kétszeresen igaz: ha a gép csak a te szempontodat ismeri, csak azt fogja visszhangozni [@duarte2010resonate].
+2. **Ismerd a világképét.** Mielőtt meggyőznél valakit, értsd meg, hogyan látja most a világot: mitől fél, mire vágyik, kinek hisz. Clayton Christensen ugyanezt a *feladat* felől közelíti meg: az emberek nem terméket vesznek, hanem „felbérelnek” valamit egy elvégzendő feladatra [@christensen2016jobs].
+3. **Válaszd meg, kinek szólsz.** Godin szerint kezdd a legkisebb életképes közönséggel, és szolgáld ki őket annyira jól, hogy ők vigyék tovább a hírt [@godin2018marketing]. Byron Sharp adatai viszont azt mutatják, hogy a márkák főleg a sok alkalmi vásárló elérésével nőnek [@sharp2010brands]. Ezt a feszültséget nem lehet egyszer s mindenkorra feloldani, ezért a könyv dilemmaként tárgyalja.
+4. **Érdemeld ki a figyelmet.** A figyelem nem jár, hanem ajándék. Az engedélyalapú kommunikációban az üzenet várt, személyes és releváns, és minden megszegett ígéret visszavisz a kezdőpontra [@godin1999permission].
+5. **Egy nagy gondolat.** Minden fontos üzenet mögött legyen egy teljes mondat, amely kimondja az álláspontodat és azt is, mi forog kockán. Duarte ezt nevezi nagy gondolatnak. A Heath fivérek kutatásai szerint az egyszerű, váratlan, konkrét, hiteles, érzelmeket megmozgató és történetbe ágyazott üzenet marad meg a legjobban [@duarte2010resonate; @heath2007stick].
+6. **Legyen mesélésre méltó.** Godin lila tehene, vagyis a feltűnően különleges dolog, magától terjed, a biztonságos, szürke üzenet viszont láthatatlan marad [@godin2003purple]. Jonah Berger azt is megmutatta, mi teszi továbbadhatóvá a tartalmat: a státusz, amit a megosztás ad, a kiváltó helyzetek, az érzelem, a láthatóság, a gyakorlati érték és a történet [@berger2013contagious].
+7. **Hovatartozás.** Az emberek azért változnak meg, mert tartozni akarnak valahová. Godin így fogalmaz: a hozzánk hasonlók ilyet tesznek. Marshall Ganz közösségszervezési módszere ugyanezt hármas történettel építi fel: a saját történeted, a közös történetünk és a most történetének sürgető ereje [@godin2018marketing; @godin2008tribes; @ganz2011public].
+8. **Hosszú táv, okos mérés.** A kattintás gyorsan mérhető, a bizalom lassan épül. Les Binet és Peter Field több száz kampány adatain mutatta ki, hogy a hosszú távú márkaépítés és a rövid távú aktiválás egyensúlya hozza a legjobb eredményt [@binet2013long]. Godin ugyanezt stratégiai szinten fogalmazza meg: a kommunikáció végtelen játék, amelyben nem egy kört kell megnyerni, hanem játékban kell maradni [@godin2024strategy; @carse1986games].
+
+Az elvek az MI-vel nem érvényüket vesztik, hanem élesebbé válnak. A gép percek alatt tíz változatot ír, de nem tudja helyetted eldönteni, ki a hős, mi a nagy gondolat, és melyik ígéretet tudod betartani. Ez marad a te dolgod.
 
 ## Mit ad a könyv?
 
-A könyv négy dologra tanít.
+Négy dolgot fogsz megtanulni.
 
-1. **Érteni a változást.** Az MI-közvetített kommunikáció fogalmán, a kortárs kísérleti kutatásokon és a trendeken keresztül megmutatja, hogyan alakítja át a gép a nyelvet, a bizalmat, a figyelmet és a nyilvánosságot. Szó esik arról is, miért hajlamos egységesíteni a hangunkat, és mit tehetünk az egyediség megőrzéséért.
-2. **Kérdezni és tervezni.** A kommunikációs információigény feltárása, az MI-érettség felmérése és az adatvezérelt közönségismeret segít abban, hogy az eszközhasználat ne öncélú legyen, hanem valódi kommunikációs kérdésre feleljen.
-3. **Alkotni és bevonni.** A szöveg-, kép-, hang- és videóalkotás, a chatbotok, a személyre szabás és a bevonás fejezetei bemutatják, hogyan dolgozhat ember és gép együtt, és mi marad mindig emberi feladat.
-4. **Mérni és felelősen dönteni.** Az ágensek, az etika és a szabályozás, a szövegelemzés és a mérés fejezetei azt mutatják meg, hogyan lehet az MI-t úgy beépíteni a kommunikációs munkába, hogy az eredmény ellenőrizhető, átlátható és jogszerű legyen.
+1. **Érteni a változást.** Az MI-közvetített kommunikáció fogalmán, a kortárs kísérleti kutatásokon és a trendeken keresztül meglátod, hogyan alakítja át a gép a nyelvet, a bizalmat, a figyelmet és a nyilvánosságot. Szó esik arról is, miért hajlamos egységesíteni a hangunkat, és mit tehetsz az egyediséged megőrzéséért.
+2. **Kérdezni és tervezni.** A kommunikációs információigény feltárása, az MI-érettség felmérése és az adatvezérelt közönségismeret abban segít, hogy az eszközhasználat ne öncélú legyen, hanem valódi kommunikációs kérdésre feleljen.
+3. **Alkotni és bevonni.** A szöveg-, kép-, hang- és videóalkotás, a chatbotok, a személyre szabás és a bevonás fejezeteiből megtudod, hogyan dolgozhat ember és gép együtt, és mi marad mindig emberi feladat.
+4. **Mérni és felelősen dönteni.** Az ágensek, az etika és a szabályozás, a szövegelemzés és a mérés fejezetei megmutatják, hogyan építheted be az MI-t a munkádba úgy, hogy az eredmény ellenőrizhető, átlátható és jogszerű legyen.
 
 ## A könyv felépítése
 
-A könyv hét részből és egy záró fejezetből áll ([-@fig-szerkezet]. ábra). Az I. rész a kommunikáció MI-korszakbeli átalakulásáról szól: a gép közvetítő szerepéről, a hangok egységesedéséről és arról, hogyan jutnak el ma az üzenetek az olvasóhoz. A II. rész azt vizsgálja, milyen kérdésekre keres választ a kommunikátor, és mennyire felkészült rá a szervezete. A III. rész a közönség megismerését, ezen belül a szintetikus perszónák lehetőségeit és korlátait tárgyalja. A IV. rész a közös, ember és gép együttműködésében zajló alkotásé: kép, szöveg, hang, videó és párbeszéd. Az V. rész a személyre szabás, a meggyőzés és a bevonás kérdéseit járja körül. A VI. rész az ágensekkel, az etikával és a szabályozással foglalkozik. A VII. rész az adattudomány kommunikációs eszköztárát mutatja be: a szöveg- és diskurzuselemzést, valamint a mérést. A záró fejezet összefoglal, és a következő évek felé tekint.
+A könyv hét részből és egy záró fejezetből áll ([-@fig-szerkezet]. ábra). Az I. rész a kommunikáció MI-korszakbeli átalakulásáról szól: a gép közvetítő szerepéről, a hangok egységesedéséről és arról, hogyan jutnak el ma az üzenetek az olvasóhoz. A II. rész azt vizsgálja, milyen kérdésekre keresel választ, és mennyire felkészült rá a szervezeted. A III. rész a közönség megismerését, ezen belül a szintetikus perszónák lehetőségeit és korlátait tárgyalja. A IV. rész a közös, ember és gép együttműködésében zajló alkotásé: kép, szöveg, hang, videó és párbeszéd. Az V. rész a személyre szabás, a meggyőzés és a bevonás kérdéseit járja körül. A VI. rész az ágensekkel, az etikával és a szabályozással foglalkozik. A VII. rész az adattudomány kommunikációs eszköztárát mutatja be: a szöveg- és diskurzuselemzést, valamint a mérést. A záró fejezet összefoglal, és a következő évek felé tekint.
 
 ![A könyv felépítése. A hét rész a kommunikációs munka ívét követi: a megértéstől és a kérdezéstől az alkotáson és a bevonáson át a felelős döntésig és a mérésig, amelyből új kérdések születnek.](abrak/gen/konyv-szerkezet.svg){#fig-szerkezet width=100%}
 
-Minden fejezet egy kis résztérképpel kezdődik, amely megmutatja, hol tartunk. A fejezetek elején tanulási eredmények és rövid útiterv áll. A végén módszer-összefoglaló, **elgondolkodtató kérdések**, **kutatási kérdések**, önellenőrző kérdések (megoldással) és válogatott továbbolvasnivaló található. A kutatási kérdések mesterszakos dolgozatok, TDK-munkák és szakdolgozatok kiindulópontjai lehetnek.
+Minden fejezet egy kis résztérképpel kezdődik, amely megmutatja, hol tartasz. Utána egy történet következik, majd a tanulási eredmények és egy rövid útiterv. A fejezet végén módszer-összefoglalót, **elgondolkodtató kérdéseket**, **kutatási kérdéseket**, önellenőrző kérdéseket (megoldással) és válogatott továbbolvasnivalót találsz. A kutatási kérdésekből mesterszakos dolgozat, TDK-munka vagy szakdolgozat is születhet.
 
 ## Három futó eset
 
-A módszerek nem elvontan, hanem három szereplő történetén keresztül elevenednek meg, akikkel fejezetről fejezetre újra találkozunk. Egy egyetem, amelynek egyszerre kell megszólítania a tizenhét éves felvételizőt, a szülőt, az ipari partnert és a saját munkatársait, és amelynek híreit ma már gépek is továbbadják. Egy fesztivál, amelyet két nappal a nyitás előtt egy hamis videó próbál lemondatni. És egy családi pékség, ahol egy hónapnyi gépi poszt után már senki sem ismeri fel a sütőmester hangját, miközben egy MI-asszisztens váratlanul új vásárlókat küld az üzletbe. Az első szereplő valós intézmény, akit kizárólag nyilvános információk és általánosított munkamódszerek alapján mutatunk be; a másik kettő kitalált, de helyzeteik ismerősek lesznek minden kommunikációs szakembernek. Részletes leírásuk az [-@sec-esetek]. függelékben található.
+A módszereket nem elvontan, hanem három szereplő történetén keresztül ismered meg, akikkel fejezetről fejezetre újra találkozol. Egy egyetem, amelynek egyszerre kell megszólítania a tizenhét éves felvételizőt, a szülőt, az ipari partnert és a saját munkatársait, és amelynek híreit ma már gépek is továbbadják. Egy fesztivál, amelyet két nappal a nyitás előtt egy hamis videó próbál lemondatni. És egy családi pékség, ahol egy hónapnyi gépi poszt után már senki sem ismeri fel a sütőmester hangját, miközben egy MI-asszisztens váratlanul új vásárlókat küld az üzletbe. Az első szereplő valós intézmény, amelyet kizárólag nyilvános információk és általánosított munkamódszerek alapján mutatunk be. A másik kettő kitalált, de a helyzeteik ismerősek lesznek, ha dolgoztál már kommunikációban. Részletes leírásukat a [-@sec-esetek]. függelékben találod.
+
+A dilemmák szinte mindig ezekben az esetekben jelennek meg. Érdemes mindegyikhez választani egy saját szervezetet is, és fejezetről fejezetre azon is végiggondolni: mit tennél te a helyükben?
 
 ::: {.eset eset="A" title="A – Pannon Egyetem: egy regionális egyetem kommunikációja"}
-Többkampuszos, veszprémi székhelyű egyetem. A kommunikáció egyszerre szól leendő és jelenlegi hallgatóknak, szülőknek, munkatársaknak, ipari partnereknek, a régiónak és a nemzetközi közönségnek. Ezen az eseten követjük végig az információigény feltárását, az MI-érettség felmérését, a perszónákat, a médiaszerkesztőségi munkarendet, a chatbotot és a mérést. A szerkesztőségi gyakorlat a Gyakorlati útmutató esettanulmányában részletesen is szerepel.
+Többkampuszos, veszprémi székhelyű egyetem. A kommunikáció egyszerre szól leendő és jelenlegi hallgatóknak, szülőknek, munkatársaknak, ipari partnereknek, a régiónak és a nemzetközi közönségnek. Ezen az eseten követed végig az információigény feltárását, az MI-érettség felmérését, a perszónákat, a médiaszerkesztőségi munkarendet, a chatbotot és a mérést. A szerkesztőségi gyakorlat a Gyakorlati útmutató esettanulmányában részletesen is szerepel.
 :::
 
 ::: {.eset eset="B" title="B – Fényudvar Fesztivál: kitalált regionális kulturális fesztivál"}
-Kétnapos nyári zenei és művészeti fesztivál egy dunántúli kisvárosban, kis állandó stábbal és sok önkéntessel. Ezen az eseten mutatjuk be a vizuális alkotást, a generatív médiát, a bevonás és a részvétel tervezését, a személyre szabott programajánlást és a válságkommunikációt egy hamisított videó esetén.
+Kétnapos nyári zenei és művészeti fesztivál egy dunántúli kisvárosban, kis állandó stábbal és sok önkéntessel. Ezen az eseten látod a vizuális alkotást, a generatív médiát, a bevonás és a részvétel tervezését, a személyre szabott programajánlást és a válságkommunikációt egy hamisított videó esetén.
 :::
 
 ::: {.eset eset="C" title="C – Kovászház: kitalált családi pékség és márka"}
-Három üzletből és egy webáruházból álló családi pékség, kevés emberrel és szűkös marketingkerettel. Ezen az eseten mutatjuk be a márkahang megőrzését, a generatív keresőkben való megjelenést, a szövegírást, a vásárlói kommentek kezelését, a kampánymérést és az A/B-tesztet.
+Három üzletből és egy webáruházból álló családi pékség, kevés emberrel és szűkös marketingkerettel. Ezen az eseten látod a márkahang megőrzését, a generatív keresőkben való megjelenést, a szövegírást, a vásárlói kommentek kezelését, a kampánymérést és az A/B-tesztet.
 :::
 
 ## Válogatott útvonalak
 
-A fejezetek önállóan is olvashatók. Néhány javasolt útvonal:
+A fejezeteket önállóan is olvashatod. Néhány javasolt útvonal:
 
 | Útvonal | Ajánlott fejezetek |
 |:--|:--|
@@ -60,11 +83,16 @@ A fejezetek önállóan is olvashatók. Néhány javasolt útvonal:
 
 ## A gyakorlati útmutató
 
-A kézikönyvhöz külön kötet tartozik: a [*Gyakorlati útmutató*](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/). Ebben minden fejezethez lépésenként vezetett feladat, böngészőben futó alkalmazás és mintapromptok tartoznak. Az útmutatóban található még adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutató a „vibe codinghoz” (programozás természetes nyelvű utasításokkal) és a marketinghez, projektbank, ötlettár, egy egyetemi médiaszerkesztőség esettanulmánya, valamint egy 29 skillből álló könyvtár. A kézikönyv szövegében a **Gyakorlat** feliratú dobozok jelzik, melyik feladat kapcsolódik az adott részhez. A fejezetekhez órai diasorok és önellenőrző tesztek is készültek; ezek a könyv webhelyének *Órai anyagok* oldalán érhetők el.
+A kézikönyvhöz külön kötet tartozik: a [*Gyakorlati útmutató*](https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/). Ebben minden fejezethez lépésenként vezetett feladat, böngészőben futó alkalmazás és mintapromptok tartoznak. Megtudod belőle azt is, hogyan készül egy MI-asszisztensben konkrétan dokumentum, diasor, táblázat, plakát, rövid film vagy dashboard, és hogyan foglalhatod a bevált munkamódszereidet újrahasznosítható skillekbe. Találsz benne adattudományi műhely Colab-notebookokkal és promptból készülő elemzésekkel, útmutató a „vibe codinghoz” (programozás természetes nyelvű utasításokkal) és a marketinghez, projektbank, ötlettár, egy egyetemi médiaszerkesztőség esettanulmánya, valamint egy 35 skillből álló könyvtár. A kézikönyv szövegében a **Gyakorlat** feliratú dobozok jelzik, melyik feladat kapcsolódik az adott részhez. A fejezetekhez órai diasorok és önellenőrző tesztek is készültek, ezeket a könyv webhelyének *Órai anyagok* oldalán éred el.
 
 ## Jelölések és szóhasználat
 
-A könyv a magyar szakszavakat használja, és első előfordulásukkor megadja az angol megfelelőjüket. Ahol a magyar szaknyelv még nem állapodott meg, ott a leginkább elterjedt alakot választjuk, és jelezzük az angolt. A teljes magyar–angol fogalomtár a [-@sec-fogalomtar]. függelékben található. A kiemelődobozok jelentése:
+A könyv a magyar szakszavakat használja, és első előfordulásukkor megadja az angol megfelelőjüket. Ahol a magyar szaknyelv még nem állapodott meg, ott a leginkább elterjedt alakot választjuk, és jelezzük az angolt. A teljes magyar–angol fogalomtárat a [-@sec-fogalomtar]. függelékben találod. A kiemelődobozok jelentése:
+
+- **Történet:** valós eset a fejezet elején, amelyből a téma kibomlik.
+- **Elv a gyakorlatban:** a nyolc kommunikációs elv egyike, az adott témára alkalmazva.
+- **Dilemma:** helyzet a futó esetekből, ahol két jó szempont két irányba húz, és neked kell döntened.
+- **Nemzetközi jó gyakorlat:** szervezet, amely a témát példaértékűen oldotta meg.
 
 - **Tanulási eredmények:** mit tudsz a fejezet végére.
 - **Fogalom:** pontos meghatározás.
@@ -72,14 +100,14 @@ A könyv a magyar szakszavakat használja, és első előfordulásukkor megadja 
 - **Kidolgozott példa:** lépésenként végigvitt feladat.
 - **Gyakori buktató:** tipikus tévedés, amelyet a gyakorlatban sokszor látni.
 - **Kitekintés:** haladó vagy szomszédos téma.
-- **Mintaprompt:** kipróbált utasítás, amelyet a saját helyzetre lehet szabni.
+- **Mintaprompt:** kipróbált utasítás, amelyet a saját helyzetedre szabhatsz.
 - **Elgondolkodtató kérdések:** vitára szánt felvetések.
 - **Kutatási kérdések:** tudományos vizsgálatra alkalmas kérdések.
 - **Gyakorlat:** a kapcsolódó feladat a gyakorlati útmutatóban.
 - **Önellenőrzés:** kérdések lenyitható megoldással.
 
 ::: {.kitekintes title="Az eszközökről és a jelenről"}
-A könyv elvei eszközfüggetlenek. A kidolgozott példák Claude-dal készültek, de a mintapromptok ChatGPT-ben és Geminiben is használhatók. Az eszközök, a modellek és a szabályozás gyorsan változnak: a könyv a 2026. decemberi állapotot rögzíti, és minden jelenre vonatkozó állítást forrással lát el. A konkrét szolgáltatások neveit, árait és lehetőségeit mindig a gyártó aktuális tájékoztatójából kell ellenőrizni.
+A könyv elvei eszközfüggetlenek. A kidolgozott példák Claude-dal készültek, de a mintapromptok ChatGPT-ben és Geminiben is használhatók. Az eszközök, a modellek és a szabályozás gyorsan változnak: a könyv a 2026. decemberi állapotot rögzíti, és minden jelenre vonatkozó állítást forrással lát el. A konkrét szolgáltatások neveit, árait és lehetőségeit mindig a gyártó aktuális tájékoztatójából ellenőrizd.
 :::
 
 ::: {.kitekintes title="Az MI használatáról a könyv készítésében"}
@@ -92,4 +120,4 @@ A könyv a Pannon Egyetem kommunikáció- és médiatudomány mesterképzéséne
 
 ## Javítások és visszajelzés
 
-A könyv nyílt, folyamatosan javított kiadvány. Hibát, pontatlanságot vagy javaslatot a webes változat oldalain található „Hiba vagy javaslat bejelentése” hivatkozáson keresztül lehet jelezni. Minden kiadás saját DOI-azonosítót kap, így pontosan hivatkozható.
+A könyv nyílt, folyamatosan javított kiadvány. Ha hibát, pontatlanságot találsz, vagy javaslatod van, a webes változat oldalain található „Hiba vagy javaslat bejelentése” hivatkozással jelezd. Minden kiadás saját DOI-azonosítót kap, így pontosan hivatkozható.

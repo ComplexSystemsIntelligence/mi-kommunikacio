@@ -21,7 +21,7 @@ A fejezet végére képes leszel
 - felismerni, mikor nem MI vagy adattudomány kell egy kommunikációs kérdés megválaszolásához.
 :::
 
-A fejezet a kérdéstől halad az adat és a folyamat felé. Először azt tisztázzuk, milyen típusú információra van szüksége egy kommunikációs szervezetnek, és hogyan érlelődik a homályos igényből pontos kérdés, mert ezen múlik, milyen elemzés és eszköz jöhet szóba. Ezután két gyakorlati eszközt mutatunk be: az információigény-térképet és a cél–kérdés–mutató módszert. Végül a CRISP-DM folyamatmodellt alkalmazzuk kommunikációs projektekre, és összekötjük a brit kormányzati kommunikáció kampánytervezési gyakorlatával, mert ez ad keretet az egész könyvben előforduló adatvezérelt munkának.
+A kérdéstől haladunk az adat és a folyamat felé. Először tisztázod, milyen típusú információra van szüksége egy kommunikációs szervezetnek, és hogyan érlelődik a homályos igényből pontos kérdés, mert ezen múlik, milyen elemzés és eszköz jöhet szóba. Ezután két gyakorlati eszközt ismersz meg: az információigény-térképet és a cél–kérdés–mutató módszert. Végül a CRISP-DM folyamatmodellt alkalmazod kommunikációs projektekre, és összekötjük a brit kormányzati kommunikáció kampánytervezési gyakorlatával, mert ez ad keretet az egész könyvben előforduló adatvezérelt munkának.
 
 ## Operatív és kutatási információigény {#sec-informacioigeny-tipusok}
 
@@ -143,6 +143,18 @@ Kommunikációs elemzési projekt elején tartok. Kérdésem: „{{kérdés}}”
 
 ::: {.eset eset="C" title="C – Kovászház: kell-e ide MI?"}
 A pékség tulajdonosa először azt szeretné, hogy „az MI mondja meg, mit posztoljunk”. Az információigény-térkép kitöltése közben kiderül, hogy valójában két kérdés érdekli. (1) „Melyik termékünkről érdemes posztolni, hogy a webáruházban is vegyék?” Erre a webáruház és az Instagram adatainak összevetése felel, nem MI. (2) „Mit írnak rólunk a vásárlók az értékelésekben?” Erre néhány száz értékelés esetén egy nyelvi modell valóban hasznos összefoglalót adhat. Az első kérdéshez egy egyszerű táblázat, a másodikhoz egy jól megírt prompt elég.
+:::
+
+::: {.elv title="Elv a gyakorlatban: ismerd a világképét – a kérdés mögött ember áll"}
+Az információigény-térkép könnyen technikai táblázattá válik, pedig minden sora egy emberről szól, aki dönteni akar valamiről. Clayton Christensen és szerzőtársai ezt a „elvégzendő feladat” (*jobs to be done*) fogalmával írják le: az emberek nem terméket vagy információt keresnek, hanem egy feladatot akarnak elvégezni az életükben, és ehhez „felbérelnek” valamit [@christensen2016jobs]. A felvételizőnek nem pontszámítási táblázat kell, hanem az, hogy merjen dönteni. Ha az információigényt így fogalmazod meg, már a kérdés megmutatja, milyen adat kell, és melyik mutató lesz félrevezető. Ez a második elv lényege: előbb értsd meg, mit akar elérni a másik, csak utána keress hozzá adatot és eszközt.
+:::
+
+::: {.dilemma title="Dilemma: azt mérjük, ami könnyű, vagy azt, ami számít? (A – Pannon Egyetem)"}
+Tegyük fel, hogy a kommunikációs csapat két kérdés közül választhat a következő félévre. Az első: melyik kampánycsatorna hozza a legtöbb kattintást a felvételi oldalra? Erre az adat azonnal megvan, és egy dashboard két nap alatt elkészül. A második: miért választják az egyetemet azok, akik végül ide jelentkeznek, és miért nem azok, akik csak érdeklődtek? Ehhez interjúk, kérdőív és szövegelemzés kell, és az eredmény csak hónapok múlva lesz meg.
+
+Az első kérdés gyors sikert hoz, de lehet, hogy rossz irányba optimalizál. A második drága, de valódi döntést alapoz meg.
+
+Melyiket választanád, ha csak az egyikre van kapacitás? Hogyan érvelnél a vezetés előtt? Melyik kérdés áll közelebb ahhoz a feladathoz, amelyet a felvételiző el akar végezni?
 :::
 
 ::: {.osszefoglalo}

@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - válságkommunikációs tervet készíteni arra az esetre, ha egy szervezetet hamisított tartalom ér.
 :::
 
-Először az alkotói oldalt nézzük meg: mire használható a szintetikus média felelősen. Utána a deepfake jelenségét és a felismerés nehézségeit tárgyaljuk, mert a védekezés ezek ismeretén alapul. Végül a szabályozásról és a válságkommunikációs válaszról lesz szó.
+Először az alkotói oldalt nézzük meg: mire használhatod felelősen a szintetikus médiát. Utána a deepfake jelenségét és a felismerés nehézségeit ismered meg, mert a védekezés ezeken alapul. Végül a szabályozásról és a válságkommunikációs válaszról lesz szó, egy olyan dilemmával, amely egy fesztiválstábot két nappal a nyitás előtt állít döntés elé.
 
 ## Szintetikus hang és videó a kommunikációban {#sec-generativ-media-alkotas}
 
@@ -78,7 +78,7 @@ Az ilyen előzetes tájékoztatás olcsó, és éppen azt a pillanatot erősíti
 ![A pszichológiai beoltás logikája a szervezeti kommunikációban. Az előzetes figyelmeztetés és a gyengített, előre cáfolt minta együtt építi fel a közönség ellenálló képességét, mielőtt a valódi hamisítvány megérkezik.](../abrak/gen/beoltas.svg){#fig-beoltas width=100%}
 
 ::: {.hiba title="Szakértői szemmel felismerem"}
-A kommunikációs szakemberek gyakran túlbecsülik a saját felismerési képességüket. A kísérletek szerint éppen ez a túlzott magabiztosság teszi az embereket sebezhetővé [@kobis2021]. Egy gyanús felvételnél ne a saját ítéletedre hagyatkozz. Kövesd a szervezet ellenőrzési eljárását: kérdezd meg az érintettet hivatalos csatornán, keresd az eredeti forrást, és ellenőrizd az eredetigazolást.
+Valószínűleg te is túlbecsülöd a saját felismerési képességedet, ahogy a legtöbb kommunikációs szakember. A kísérletek szerint éppen ez a túlzott magabiztosság teszi az embereket sebezhetővé [@kobis2021]. Egy gyanús felvételnél ne a saját ítéletedre hagyatkozz. Kövesd a szervezet ellenőrzési eljárását: kérdezd meg az érintettet hivatalos csatornán, keresd az eredeti forrást, és ellenőrizd az eredetigazolást.
 :::
 
 ::: {.jogyakorlat title="Egy kérdés, amelyre a gép nem tudta a választ"}
@@ -125,6 +125,16 @@ Ha egy szervezetet vagy annak vezetőjét hamisított tartalom éri, a gyorsasá
 
 ::: {.eset eset="B" title="B – Fényudvar: a hamis lemondás"}
 Két nappal a fesztivál előtt egy videó kezd terjedni a közösségi médiában, amelyben a fesztiváligazgató bejelenti, hogy a rendezvény „biztonsági okokból” elmarad. A videó szintetikus: az igazgató arca és hangja egy korábbi interjúból származik. A stáb az előre elkészített eljárás szerint jár el. Rögzítik a videót és a terjesztő fiókokat. Az igazgató egy órán belül élő videóban, a fesztivál hivatalos oldalán cáfolja a hírt. A honlap nyitóoldalára és minden csatornára kikerül egy rövid, tényszerű közlemény: „A fesztivált a meghirdetett időpontban megtartjuk. A terjedő videó hamisítvány.” A stáb a platformoknál bejelenti a hamis tartalmat, és értesíti a helyi médiát. Jegyet senki nem kér vissza. A fesztivál után a stáb a tanulságok alapján pontosítja az eljárást, és egy oldalt is létrehoz, amelyen a hivatalos csatornák listája szerepel.
+:::
+
+::: {.elv title="Elv a gyakorlatban: a bizalom lassan épül, és egy délután alatt elfogyhat"}
+A deepfake-válság azért veszélyes, mert a bizalom aszimmetrikus: hosszú évek alatt gyűlik, és egyetlen hamis videó is megrendítheti. Godin engedélyalapú kommunikációról szóló könyve ezt úgy fogalmazza meg, hogy az engedély a kapcsolat tőkéje, és minden csalódás visszavisz az elejére [@godin1999permission]. Válságban ezért az a szervezet áll a legjobban, amelyiknek már előtte volt saját, megbízható csatornája, amelyre a közönsége ösztönösen ránéz, ha bizonytalan. A válságterv első lépése így nem a cáfolat megírása, hanem ennek a csatornának a gondozása békeidőben. A hetedik elv is itt dolgozik: a törzsközönség tagjai a leggyorsabb és leghitelesebb tanúk, ha tudják, hol találják az igazságot.
+:::
+
+::: {.dilemma title="Dilemma: gyors cáfolat vagy biztos cáfolat? (B – Fényudvar)"}
+Két nappal a nyitás előtt egy videó terjed, amelyben a fesztiváligazgató állítólag bejelenti, hogy a fesztivál elmarad. A videó hamisnak tűnik, de a technikai ellenőrzés még tart, és a fellépők egyikének menedzsere is felhívott, hogy mi igaz belőle. Egy órán belül kiadhattok egy rövid közleményt: „A fesztivál megrendezésre kerül, a videó nem tőlünk származik.” Ha viszont kiderülne, hogy a videó egy valódi, de félreértett belső felvétel, a cáfolat hazugság lenne.
+
+Mit írnál az első órában, ami biztosan igaz? Mit tennél a következő három órában? Kinek a hangján szólnál: az igazgatóén, akit a hamis videó utánoz, vagy egy másik, ismert arcén?
 :::
 
 ::: {.osszefoglalo}

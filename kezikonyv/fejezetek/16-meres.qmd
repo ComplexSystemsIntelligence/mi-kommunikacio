@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - promptokkal riportot és dashboardot készíttetni úgy, hogy a számolás kódban történjen, és az eredmény ellenőrizhető legyen.
 :::
 
-A fejezet a mérés alapelveivel kezd, mert a legtöbb mérési hiba abból fakad, hogy rossz dolgot mérünk. Utána a KPI-rendszert építjük fel, majd az A/B-tesztet és az előrejelzést tárgyaljuk. Végül a riportról és a dashboardról lesz szó, és arról, hogyan segíthet ebben a nyelvi modell.
+A mérés alapelveivel kezdünk, mert a legtöbb mérési hiba abból fakad, hogy rossz dolgot mérünk. Utána felépíted a KPI-rendszert, majd megismered az A/B-tesztet. Ezután a hosszú és a rövid táv feszültségéről lesz szó: arról, miért nem elég azt mérni, ami gyorsan látszik. Végül az előrejelzés, a riport és a dashboard jön, és az, hogyan segíthet ebben a nyelvi modell úgy, hogy a számok megbízhatók maradjanak.
 
 ## A mérés alapelvei {#sec-meres-alapelvek}
 
@@ -108,6 +108,20 @@ Az A/B-teszt nemcsak a digitális platformok eszköze. Az Egyesült Királyság 
 - Közintézményben a tesztet és az eredményt is érdemes nyilvánossá tenni: ez a bizalmat erősíti.
 :::
 
+## Hosszú és rövid táv {#sec-meres-hosszu-rovid}
+
+A kommunikáció mérésének egyik legnehezebb kérdése, hogy amit gyorsan mérni tudsz, az többnyire rövid távú hatás: kattintás, kuponbeváltás, regisztráció. A márka emlékezetessége, a bizalom és a közösség viszont lassan változik, és egy negyedéves riportban könnyen láthatatlan marad. Ha csak a gyors mutatókat figyeled, az MI-vel támogatott optimalizálás egyre inkább a rövid távú aktiválás felé tolja a munkát, mert az ott hoz azonnal kimutatható eredményt.
+
+Les Binet és Peter Field brit reklámhatékonysági adatbázis több száz kampányának elemzésével mutatta ki, hogy a két hatás eltérő módon működik [@binet2013long]. A rövid távú aktiválás gyors, de hamar elillanó csúcsot hoz. A hosszú távú márkaépítés lassan, de tartósan emeli az alapszintet. Későbbi elemzéseikben azt találták, hogy a legtöbb kategóriában a kettő egyensúlya hozza a legjobb eredményt, és a keret nagyobb része jellemzően a márkaépítésre jut. Ez az arány azonban kategóriánként és piaci helyzetenként eltér [@binet2017media].
+
+Byron Sharp adatai ehhez egy második szempontot tesznek hozzá. A márkák elsősorban nem a hűséges törzsvásárlók további megnyerésével nőnek, hanem a sok alkalmi vásárló elérésével, akik ritkán vásárolnak a kategóriában [@sharp2010brands]. Sharp szerint ehhez arra van szükség, hogy a márka könnyen eszébe jusson a vásárlónak, és könnyű legyen megtalálni. Ez valódi feszültségben áll Godin javaslatával, aki a legkisebb életképes közönség mélyreható kiszolgálását ajánlja ([-@fig-eleres]. ábra). A mérés szempontjából ez azt jelenti, hogy a KPI-rendszerbe mindkét irányból kell mutató: az elérés szélessége és a kapcsolat mélysége is.
+
+![Mélység vagy elérés? Godin a szűk, jól ismert közönség mélyreható kiszolgálását ajánlja, Sharp adatai szerint a márkák a sok alkalmi vásárló elérésével nőnek. A mérésnek mindkét irányt látnia kell.](../abrak/gen/eleres-vagy-melyseg.svg){#fig-eleres width=100%}
+
+::: {.hiba title="Az optimalizálás csapdája"}
+Az MI-alapú hirdetési és tartalomoptimalizáló rendszerek arra a mutatóra optimalizálnak, amit megadsz nekik. Ha ez a kattintás vagy a konverzió, a rendszer egyre ügyesebben fogja aktiválni azokat, akik amúgy is vásároltak volna, és egyre kevésbé fog új embereket elérni. A rövid távú mutató javul, a márka közben lassan kopik. Ez a Goodhart-törvény egyik leggyakoribb mai formája.
+:::
+
 ## Előrejelzés {#sec-meres-elorejelzes}
 
 Az előrejelző elemzés ([-@sec-informacioigeny]. fejezet, az elemzés négy szintje) a kommunikációban főként tervezési kérdésekre felel: hány látogató, jegy, jelentkező várható; mikor kell beavatkozni. A legegyszerűbb előrejelzések a korábbi évek mintázatára épülnek: ha tudjuk, hogy a korábbi években a fesztivál előtti hat hétben hogyan alakult a jegyeladás, az idei eladásokból becsülhető a végeredmény. A bonyolultabb modellek több tényezőt (időjárás, fellépők, kampányok) is figyelembe vesznek.
@@ -139,6 +153,14 @@ A csatolt platformexportokból ({{felsorolás}}) készíts kétheti kommunikáci
 4. Készíts két ábrát: a fő mutatók alakulása időben és csatornánként.
 5. Írj legfeljebb ötpontos értelmezést és három javaslatot a heti ülésre; az értelmezésben jelöld, mi tény és mi feltevés.
 6. A riportban nem szerepelhet személyes adat (például kommentelők neve). Amit nem lehet kiszámolni: „n. a.”.
+:::
+
+::: {.dilemma title="Dilemma: akciós poszt vagy márkatörténet? (C – Kovászház)"}
+A Kovászház negyedéves marketingkerete egy lehetőséget enged. Az egyik terv akciós posztsorozat a webáruház kuponkódjával: az eredmény két héten belül mérhető lesz a forgalomban. A másik egy rövid videósorozat a kovász történetéről és a sütőmester hajnali munkájáról. Ennek hatása lassan és nehezen mérhető, de a törzsvásárlók évek óta ilyesmit kérnek.
+
+A kuponos sorozat gyors sikert hoz, és jól mutat a negyedéves riportban. A videósorozat a márka emlékezetességét és a hovatartozás érzését építheti, de lehet, hogy semmi sem látszik belőle a következő riportban.
+
+Hogyan osztanád el a keretet? Milyen mutatót választanál a videósorozathoz, amely nem egyszerűen a megtekintések száma? Hogyan mutatnád be a döntést úgy, hogy a lassú hatást is komolyan vegyék?
 :::
 
 ::: {.osszefoglalo}

@@ -10,7 +10,7 @@ Aztán a modell elromlott. A 2012–2013-as influenzaszezonban a Google Flu Tren
 A tanulság minden szövegelemzésre érvényes: a szöveg nyom, nem maga a jelenség. Hogy egy szó, egy hangnem vagy egy téma gyakorisága mit mér valójában, azt minden alkalommal külön, független mércével kell ellenőrizni, és újra kell ellenőrizni, ha a világ vagy az eszköz megváltozik.
 :::
 
-A kommunikációs szakember szövegekkel dolgozik, és szövegekből tájékozódik: sajtócikkekből, kommentekből, értékelésekből, nyílt kérdőíves válaszokból, levelekből, interjúátiratokból. Ezek mennyisége gyakran meghaladja azt, amit ember el tud olvasni. A szövegelemzés módszerei lehetővé teszik, hogy ezekből a nagy szöveggyűjteményekből rendszerezett tudás legyen: milyen hangnemben írnak rólunk, milyen témák foglalkoztatják a közönséget, hogyan változik egy diskurzus. Ez a fejezet a VII. rész, az adattudomány kommunikációs eszköztárának első fejezete. Bemutatja a szövegelemzés fő módszereit a klasszikus eljárásoktól a nagy nyelvi modellekig, és központi kérdésként azt vizsgálja, mikor megbízható a kontrollált modell, és mikor a promptolt elemzés.
+Kommunikációs szakemberként szövegekkel dolgozol, és szövegekből tájékozódsz: sajtócikkekből, kommentekből, értékelésekből, nyílt kérdőíves válaszokból, levelekből, interjúátiratokból. Ezek mennyisége gyakran meghaladja azt, amit ember el tud olvasni. A szövegelemzés módszerei lehetővé teszik, hogy ezekből a nagy szöveggyűjteményekből rendszerezett tudás legyen: milyen hangnemben írnak rólunk, milyen témák foglalkoztatják a közönséget, hogyan változik egy diskurzus. Ez a fejezet a VII. rész, az adattudomány kommunikációs eszköztárának első fejezete. Bemutatja a szövegelemzés fő módszereit a klasszikus eljárásoktól a nagy nyelvi modellekig, és központi kérdésként azt vizsgálja, mikor megbízható a kontrollált modell, és mikor a promptolt elemzés.
 
 ::: {.cel}
 A fejezet végére képes leszel
@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - eldönteni, mikor használj kontrollált modellt, és mikor promptolt nyelvi modellt egy kommunikációs elemzésben.
 :::
 
-A fejezet a módszertani alapelvekkel kezd, mert a szövegelemzés leggyakoribb hibái nem technikaiak, hanem módszertaniak. Ezután a hangulatelemzést és a témafeltárást tárgyaljuk, majd a fejezet központi kérdését: a kontrollált és a promptolt elemzés összevetését. Végül a médiafigyelés gyakorlatáról lesz szó. A módszerek a Gyakorlati útmutató adattudományi műhelyében, Colab-notebookokkal és promptokkal kipróbálhatók.
+A módszertani alapelvekkel kezdünk, mert a szövegelemzés leggyakoribb hibái nem technikaiak, hanem módszertaniak. Ezután a hangulatelemzést és a témafeltárást ismered meg, majd a fejezet központi kérdését: a kontrollált és a promptolt elemzés összevetését. Végül a médiafigyelés gyakorlatáról lesz szó. A módszereket a Gyakorlati útmutató adattudományi műhelyében, Colab-notebookokkal és promptokkal ki is próbálhatod.
 
 ## A szöveg mint adat {#sec-szovegelemzes-alapelvek}
 
@@ -79,7 +79,7 @@ A keretek gépi azonosítása régóta kutatási kihívás, mert a keret ritkán
 
 ## Kontrollált modell vagy promptolt elemzés? {#sec-szovegelemzes-ket-ut}
 
-A kommunikációs szakember előtt ma két út áll a szövegelemzésben ([-@fig-ket-ut]. ábra). Az egyik a **kontrollált modell**: egy rögzített, ismert, megismételhetően futtatható módszer (lexikon, finomhangolt huBERT, LDA), amelyet egy notebookban futtatunk. A másik a **promptolt elemzés**: egy nagy nyelvi modellnek szóban megadjuk a feladatot, a kategóriákat és néhány példát.
+Előtted ma két út áll a szövegelemzésben ([-@fig-ket-ut]. ábra). Az egyik a **kontrollált modell**: egy rögzített, ismert, megismételhetően futtatható módszer (lexikon, finomhangolt huBERT, LDA), amelyet egy notebookban futtatunk. A másik a **promptolt elemzés**: egy nagy nyelvi modellnek szóban megadjuk a feladatot, a kategóriákat és néhány példát.
 
 ![A szövegelemzés két útja. A kontrollált modell és a promptolt nyelvi modell ugyanarra a kérdésre felelhet; mindkét út eredményét ugyanazon a kézzel kódolt mintán kell validálni, és az összevetésük mutatja meg, melyikre lehet építeni.](../abrak/gen/ket-ut.svg){#fig-ket-ut width=100%}
 
@@ -138,6 +138,18 @@ A jó médiafigyelési riport nemcsak számokat ad (hány megjelenés, milyen ar
 
 ::: {.eset eset="C" title="C – Kovászház: kétszáz értékelés"}
 A pékség kétszáz online értékelését a tulajdonos promptolt elemzéssel sorolja be, a fenti mintaprompt szerint. Húsz véletlenszerűen kiválasztott értékelést maga is besorol, és összeveti a gép besorolásával: tizennyolc egyezik. A két eltérés ironikus megjegyzés volt („Persze, a nyolcórás nyitás tényleg korán van…”). A százalékokat táblázatkezelőben számolja ki. Az eredmény: a negatív értékelések kétharmada a szombati délutáni kifogyásról szól. A megoldás nem kommunikációs, hanem szervezési: szombaton több kenyér sül, és előrendelési lehetőség indul. Ezt aztán a kommunikáció is megmutatja.
+:::
+
+::: {.elv title="Elv a gyakorlatban: a hallgatás is kommunikáció"}
+James Grunig kiváló kommunikációról szóló kutatásainak egyik legfontosabb tanulsága, hogy a legjobb szervezetek kétirányúan kommunikálnak: rendszeresen meghallgatják a közönségüket, és a hallottak alapján maguk is változnak [@grunig1984managing]. A szövegelemzés ennek a meghallgatásnak az eszköze, de csak akkor, ha az eredmény valakinek a döntésébe bekerül. A második elv, a világkép megismerése, itt mérhetővé válik: kiderül, milyen szavakkal, milyen keretekben, milyen érzelmekkel beszélnek rólad. A buktató az, ha a hangulatgörbe a riport díszévé válik, és senki sem kérdezi meg, miért fordult meg egy hét alatt.
+:::
+
+::: {.dilemma title="Dilemma: belső jelzés vagy nyilvános válasz? (A – Pannon Egyetem)"}
+Tegyük fel, hogy a heti médiafigyelés és a közösségi kommentek elemzése azt mutatja, hogy két hete egyre több negatív hozzászólás érkezik a kollégiumi körülményekről. A téma még nem jelent meg a sajtóban, és a hozzászólások egy része pontatlan. A kommunikációs csapat két dolgot tehet: belső jelzést küld az illetékes szervezeti egységnek, és vár, vagy nyilvánosan megszólal, elismeri a problémát, és elmondja, mi történik.
+
+A nyilvános válasz felerősítheti a témát, a hallgatás viszont azt üzenheti, hogy a szervezet nem figyel. És a kérdés mögött egy harmadik is ott van: mennyire bízol a hangulatelemzés eredményében, amíg nem nézted meg kézzel a mintát?
+
+Mit tennél először? Milyen validálási lépést végeznél el, mielőtt bármit mondasz? Kinek a hangján szólalnál meg, ha megszólalsz?
 :::
 
 ::: {.osszefoglalo}

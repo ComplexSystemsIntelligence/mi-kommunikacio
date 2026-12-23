@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, l/.style={doboz=25mm, font=\footnotesize, minimum height=17mm, align=center}]
+\node[kiemeltdoboz=25mm, font=\footnotesize, minimum height=17mm, align=center] (1) at (0,0) {\textbf{1. Nagy gondolat}\\csatorna, hossz,\\képarány};
+\node[l] (2) at (3.1,0) {\textbf{2. Forgatókönyv}\\4–7 jelenet,\\felirat, hang};
+\node[l] (3) at (6.2,0) {\textbf{3. Anyagok}\\saját fotó, videó,\\logó, adat};
+\node[l] (4) at (9.3,0) {\textbf{4. Mozgókép}\\animáció a\\jelenetekből};
+\node[l] (5) at (12.4,0) {\textbf{5. Változatok}\\16:9, 9:16, 1:1,\\rövidebb vágás};
+\node[zolddoboz=25mm, font=\footnotesize, minimum height=17mm, align=center] (6) at (15.5,0) {\textbf{6. Jelölés, export}\\MP4, felirat,\\eredetadat};
+\foreach \a/\b in {1/2,2/3,3/4,4/5,5/6} \draw[nyil] (\a)--(\b);
+\node[felirat] at (7.75,-1.6) {fotórealisztikus jelenet, szintetikus hang vagy arc: külön eszköz, hozzájárulás és jelölés (kézikönyv 9. fejezet)};
+\end{tikzpicture}
+\end{document}

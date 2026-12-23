@@ -22,7 +22,7 @@ A fejezet végére képes leszel
 - felügyeleti feljegyzést készíteni egy ágensalapú kommunikációs folyamatról, a kockázatokkal együtt.
 :::
 
-Először az ágens fogalmát és felépítését tárgyaljuk, mert az ágensek kockázatai a felépítésükből következnek. Utána a kommunikációs alkalmazásokat vesszük sorra. A fejezet súlypontja az irányításon van: az emberi felügyelet szintjein, az átadási döntésen és a kockázatokon.
+Először az ágens fogalmát és felépítését ismered meg, mert az ágensek kockázatai a felépítésükből következnek. Utána a kommunikációs alkalmazásokat veszed sorra. A fejezet súlypontja az irányításon van: az emberi felügyelet szintjein, az átadási döntésen és a kockázatokon.
 
 ## Mi az MI-ágens? {#sec-agensek-fogalom}
 
@@ -139,6 +139,16 @@ Jelöld, mely lépések irányulnak a nyilvánosság felé; ezeknél mindig embe
 
 ::: {.eset eset="C" title="C – Kovászház: mit vegyen át az ágens?"}
 A pékség tulajdonosa az átadási térkép segítségével dönt. Átadható: a heti webáruházi és Instagram-adatok összegyűjtése és egy egyszerű táblázat elkészítése. Előkészíthető, jóváhagyással: a heti posztok vázlata a márkahang-útmutató alapján. Emberi feladat marad: a vásárlói panaszokra adott válasz és minden, ami allergénekkel, egészséggel kapcsolatos. Az ágens hozzáfér a táblázathoz és a posztvázlatok mappájához, de nem tud közzétenni, és nem fér hozzá a vásárlók személyes adataihoz.
+:::
+
+::: {.elv title="Elv a gyakorlatban: hosszú táv – amit az ágens megspórol, azt a bizalom fizeti?"}
+Az ágensek gyorsabbá teszik a munkát, és ez rövid távon jól mérhető. A nyolcadik elv azonban arra figyelmeztet, hogy a kommunikáció értéke hosszú távon dől el, olyan mutatókban, amelyek lassan változnak: hírnév, bizalom, közösség [@binet2013long]. Godin ezt a végtelen játék képével írja le: nem egy kört kell megnyerni, hanem játékban maradni [@godin2024strategy; @carse1986games]. Egy ágens, amely éjszaka is válaszol a panaszokra, megnyerheti a reggeli válaszidő-mutatót, de elveszítheti azt a pillanatot, amikor egy ember személyesen kér bocsánatot. Az átadási térképen ezért ne csak a kockázatot és a szabályozottságot nézd, hanem azt is, hol épül vagy fogy a kapcsolat.
+:::
+
+::: {.dilemma title="Dilemma: éjszakai gépi válasz vagy reggeli emberi válasz? (C – Kovászház)"}
+A Kovászház online értékeléseire eddig a tulajdonos válaszolt, általában másnap délelőtt. Egy ágens éjjel-nappal figyelhetné az értékeléseket, és tíz percen belül válaszolhatna a tulajdonos hangján, a hangkorpusz alapján. A pozitív értékeléseknél ez kockázatmentesnek tűnik. A negatívaknál a vásárlók egy része éppen azt értékelné, hogy azonnal választ kap, más része viszont dühösebb lenne, ha kiderülne, hogy gép válaszolt.
+
+Melyik értékeléstípust adnád át, és melyiket nem? Kell-e jelezni, hogy a válasz gépi? Hogyan nézne ki az a jóváhagyási lépés, amely nem öli meg a gyorsaság előnyét?
 :::
 
 ::: {.osszefoglalo}

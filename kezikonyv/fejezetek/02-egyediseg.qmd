@@ -23,7 +23,7 @@ A fejezet végére képes leszel
 - olyan munkafolyamatot tervezni és mérni, amelyben a gép gyorsít, de a szervezet hangja megmarad.
 :::
 
-A fejezet négy lépésben halad. Először a mechanizmust tárjuk fel: miért egységesít a nyelvi modell, mert e nélkül a védekezés is vaktában történne. Utána a bizonyítékokat vesszük sorra: a tartalmi, a kreatív, a kulturális és a véleménybeli egységesedést, valamint a gépi szöveg nyelvi nyomait. A harmadik lépésben az elméleti hátteret adjuk meg a védekezéshez: mi a márkahang, és miért érték a megkülönböztethetőség. Végül a gyakorlati módszerrel zárunk: márkahang-útmutató, hangkorpusz, hangőrző munkafolyamat és a hang mérése, nemzetközi jó gyakorlattal.
+Négy lépésben haladunk. Először megérted a mechanizmust: miért egységesít a nyelvi modell, mert enélkül vaktában védekeznél. Utána a bizonyítékokat veszed sorra: a tartalmi, a kreatív, a kulturális és a véleménybeli egységesedést, valamint a gépi szöveg nyelvi nyomait. A harmadik lépésben megkapod az elméleti hátteret a védekezéshez: mi a márkahang, és miért érték a megkülönböztethetőség. Végül a gyakorlati módszerrel zárunk: márkahang-útmutató, hangkorpusz, hangőrző munkafolyamat és a hang mérése. A fejezet végén a Kovászház dilemmája vár: több poszt vagy saját hang?
 
 ## Miért egységesít a nyelvi modell? {#sec-egyediseg-miert}
 
@@ -197,6 +197,18 @@ A tulajdonos és a sütőmester egy délután alatt megírja a pékség márkaha
 
 ::: {.eset eset="A" title="A – Egy intézmény, sok hang"}
 Egy egyetemnek nem egy hangja van. A felvételizőknek szóló rövid videó, a kutatási eredményről szóló sajtóközlemény és a munkatársi hírlevél másként szól, és ennek így is kell lennie. Az egyetemi márkahang-útmutató ezért közös alapvonásokat rögzít (például: „bizonyítható, amit ígérünk”, „a régió egyeteme”), és célcsoportonként hangnemskálát ad hozzá. A szerkesztőség minden csatornához külön hangkorpuszt tart. A gépnek mindig az adott csatorna korpuszát adják mintának, nem az egyetem összes szövegét, különben a felvételizőknek szóló poszt is a sajtóközlemények hangján szólalna meg.
+:::
+
+::: {.elv title="Elv a gyakorlatban: legyen mesélésre méltó – a szürkeség nem semleges"}
+Godin egyik legtöbbet idézett gondolata, hogy a biztonságos, megszokott üzenet valójában a legkockázatosabb, mert senki sem veszi észre. Az ő metaforájával: a mezőn legelésző barna tehenek közül a lila tehenet veszik észre, és arról mesélnek [@godin2003purple]. A nyelvi modell természeténél fogva a barna tehén felé húz: a legvalószínűbb folytatást adja, vagyis azt, amit már sokan leírtak. Jonah Berger kutatásai szerint az emberek azt adják tovább, ami jó színben tünteti fel őket, erős érzelmet kelt, és van benne egy megjegyezhető történet [@berger2013contagious]. Az egységesített hang egyik feltételnek sem felel meg. Ha tehát a gép segít írni, akkor a te dolgod az, ami miatt az üzenetről mesélni fognak: a különös részlet, a saját szó, a váratlan forma.
+:::
+
+::: {.dilemma title="Dilemma: több poszt vagy saját hang? (C – Kovászház)"}
+A Kovászház egy hónapig gépi posztokkal dolgozott. Az eredmény: naponta jelent meg tartalom, az elérés stabil maradt, a megosztások száma viszont a felére esett, és egy törzsvásárló megírta, hogy „mintha egy lánc lennétek”. A sütőmester hetente legfeljebb két posztot tud saját kezűleg írni, és fotózni is ő fotóz.
+
+Két út áll előttetek. Az egyik: maradjon a napi gépi poszt, de a hanghoz igazított mintakorpusszal és szigorú tiltólistával. A másik: hetente két saját poszt a sütőmestertől, köztük csak rövid, gépi segítséggel írt gyakorlati információk (nyitvatartás, napi kínálat).
+
+Melyik mutatót tartanád döntőnek: az elérést, a megosztást vagy a vásárlók visszajelzését? Mit mondana erről Godin, és mit Byron Sharp, aki szerint a márkának mindenekelőtt könnyen eszébe kell jutnia a vásárlónak [@sharp2010brands]?
 :::
 
 ::: {.osszefoglalo}

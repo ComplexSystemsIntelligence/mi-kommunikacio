@@ -1,0 +1,56 @@
+# D3. Plakát, poszt, weboldal: tervezés a vásznon {#sec-d3 .unnumbered}
+
+::: {.cel}
+Az útmutató végére képes leszel
+
+- plakátot, közösségi képet, meghívót vagy egyszerű nyitóoldalt tervezővásznon készíttetni, több változatban;
+- a szervezet arculatát egyszer rögzíteni, és minden tervben következetesen használni;
+- eldönteni, mikor kell saját fotó, mikor szabad licencű kép, és mikor (jelölve) gépi kép;
+- a tervet nyomdai vagy közösségi formátumra exportálni, és arculati szempontból ellenőrizni.
+:::
+
+A tervezés az a terület, ahol az asszisztens a legtöbbet változott az elmúlt évben. A Claude-ban a vizuális munka egy tervezővásznon zajlik: a gép egymás mellé rakja a változatokat (például egy plakát három irányát, vagy ugyanazt a posztot négy képarányban), te pedig közvetlenül a vásznon is javíthatsz rajtuk. A kész tervet PDF-ként vagy képként töltheted le.
+
+Egy dolgot fontos tisztán látni: a Claude nem fotógenerátor. A terveket elrendezésként, tipográfiaként, színként és grafikaként építi fel, a fotókat viszont te adod hozzá. Fotórealisztikus gépi képhez külön képgenerátor kell, és a kézikönyv [7. fejezete](https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/07-vizualis.html) szerint az ilyen képet jelölni kell, valós eseményt pedig soha nem szabad vele illusztrálni. A legtöbb kommunikációs feladathoz egyébként sem gépi kép kell, hanem jó elrendezés és jó saját fotó.
+
+## Az arculat egyszer, mindenhol
+
+Ha minden kérésben elmondod a színeket és a betűket, előbb-utóbb valamelyiket elfelejted. Rögzítsd egyszer. Erre két út van. Az egyszerűbb az **arculati kártya** (az `arculati-kartya` skill kitöltött mintája): egy rövid fájl a színekkel, betűkkel, logóhasználattal és tiltásokkal, amelyet a projektbe teszel. A teljesebb a **design system**: a Claude-ban ez külön kimenettípus, amely a márka színeit, betűméreteit, térközeit és mintaelemeit egy helyen, böngészhetően tartja, és amelyre minden későbbi terv építhet. Kis szervezetnek elég a kártya, nagyobbnak, sok tervezővel, érdemes a design systemet felépíteni.
+
+::: {.prompt title="Plakát három irányban"}
+Tervezz plakátot a [esemény] eseményhez A3-as álló formátumban, három különböző irányban, egymás mellett a vásznon.
+
+Arculat: a projektben lévő arculati kártya szerint (színek, betűk, logó helye).
+
+Nagy gondolat: [egy mondat]. Kötelező szöveg: [cím, dátum, helyszín, webcím].
+
+Kép: csak a csatolt saját fotókat használd; ha egy irányhoz nem illik fotó, dolgozz tipográfiával és színfelületekkel. Gépi fotót ne készíts.
+
+A három irány: (1) nagy fotó, kevés szöveg; (2) erős tipográfia, fotó nélkül; (3) játékos, közösségi hangulat.
+
+Minden iránynál írd le két mondatban, kinek szól és miért.
+:::
+
+## Ugyanaz a terv minden csatornára
+
+Egy plakátból legalább három változat kell: az eredeti nyomdai, egy négyzetes közösségi kép és egy álló, 9:16-os történet- vagy reels-kép. A tervezővásznon ezeket egymás mellett kérheted. Figyelj arra, hogy a kisebb formátumokban kevesebb szöveg férjen el: a négyzetes képről a helyszín és a webcím maradhat le, a 9:16-osról a hosszabb alcím.
+
+::: {.pelda title="A Fényudvar gyermekprogramjának meghívója (B eset)"}
+A stáb tavalyi fotói közül három használható: gyerekek a homokozónál, egy bűvész, és egy sárkányeregetés naplementében. A kérés: meghívó négy formátumban (A5 szórólap, négyzetes poszt, 9:16-os történet, hírlevélfejléc), az arculati kártya szerint, a sárkányeregetős fotóval. Az első kör után két javítást kérsz: a dátum legyen nagyobb, és a fotón ne takarja a szöveg a gyerekek arcát. A második kör után az `arculat-ellenorzes` skill-lel ellenőrzöd a kontrasztot és a logóhasználatot, és a szórólapot PDF-ben küldöd a nyomdának. Gépi kép nem került a meghívóba, mert a fesztivál valódi hangulatát akartátok megmutatni.
+:::
+
+## Weboldal és nyitóoldal
+
+Egyszerű nyitóoldalt (eseményoldal, kampányoldal, jelentkezési oldal) is tervezhetsz a vásznon. A gép kódként építi fel, ezért működő oldalt kapsz, nem csak képet. Mielőtt élesben használod, nézd meg mobilon is, ellenőrizd az akadálymentességet (kontraszt, alt szöveg, billentyűzettel való kezelhetőség), és ha űrlap van rajta, tisztázd az adatkezelést. Komolyabb honlapnál a terv a kiindulópont, amelyet a webes csapat épít be a szervezet rendszerébe (lásd [C2](../utmutatok/c2-vibe-coding.qmd)).
+
+::: {.hiba title="A hangulat ígéret"}
+A kézikönyv csokoládégyár-története arról szól, mi történik, ha a kép többet ígér, mint amit a helyszín ad. Egy tervben ne használj olyan fotót vagy grafikát, amely nagyobb, szebb, telibb eseményt mutat annál, amit a közönség valójában kap.
+:::
+
+## Ellenőrző szempontok
+
+- Az arculat egy helyen rögzítve van-e (kártya vagy design system), és a terv ezt követi-e?
+- Minden fotó saját vagy szabad licencű-e, forrással?
+- Ha gépi kép szerepel, jelölve van-e, és nem illusztrál-e valós eseményt?
+- Minden csatornára elkészült-e a megfelelő formátum, és olvasható-e a szöveg a kis méretben is?
+- Megfelel-e a terv az akadálymentességi alapoknak (kontraszt, betűméret, alt szöveg)?

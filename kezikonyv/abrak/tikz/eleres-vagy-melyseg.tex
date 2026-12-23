@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{peabra}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[doboz=60mm, minimum height=44mm, align=left, font=\footnotesize, text width=56mm] (g) at (0,0) {\textbf{Mélység: a legkisebb életképes közönség}\\[3pt]
+Szűk, jól ismert kör, akinek a gondját\\pontosan megoldod; ők viszik tovább.\\[3pt]
+\textit{Erős, ha:} kis keret, új kategória,\\közösségépítés, szakmai közönség.\\[3pt]
+\textit{Kockázat:} buborék, a növekedés megáll.\\[3pt]
+{\color{peSzurke}Godin, \textit{This Is Marketing}}};
+\node[kiemeltdoboz=60mm, minimum height=44mm, align=left, font=\footnotesize, text width=56mm] (s) at (7.6,0) {\textbf{Elérés: a sok alkalmi vásárló}\\[3pt]
+A növekedés főleg a ritkán vásárlók\\sokaságából jön; legyél könnyen\\eszébe jutó és könnyen elérhető.\\[3pt]
+\textit{Erős, ha:} széles piac, ismert kategória.\\[3pt]
+\textit{Kockázat:} szürke, felejthető hang.\\[3pt]
+{\color{peSzurke}Sharp, \textit{How Brands Grow}}};
+\draw[ketnyil] (g.east) -- node[above, font=\scriptsize\bfseries, text=peSotet] {dilemma} (s.west);
+\node[felirat, text width=140mm] at (3.8,-3.25) {A két iskola nem zárja ki egymást: Binet és Field elemzése szerint a hosszú távú márkaépítés\\és a rövid távú aktiválás aránya dönt, és ez kategóriánként más.};
+\end{tikzpicture}
+\end{document}

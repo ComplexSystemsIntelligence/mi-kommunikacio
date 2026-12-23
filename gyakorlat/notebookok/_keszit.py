@@ -20,7 +20,7 @@ STILUS = '''import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats
 import pandas as pd
-PE = {"kek": "#285780", "sotet": "#1B3A57", "kiemel": "#E07B39", "zold": "#3E8E63", "piros": "#B83A3A", "lila": "#7A5C99", "szurke": "#6B7280"}
+PE = {"kek": "#285780", "sotet": "#1B3A57", "kiemel": "#00B0B9", "zold": "#3E8E63", "piros": "#B83A3A", "lila": "#00777D", "szurke": "#6B7280"}
 plt.rcParams.update({"figure.figsize": (7.5, 4.2), "axes.grid": True, "grid.color": "#e6e9ee", "axes.spines.top": False,
                      "axes.spines.right": False, "axes.prop_cycle": plt.cycler(color=list(PE.values())), "axes.formatter.use_locale": False})
 def hu(x, sig=3):
@@ -315,7 +315,7 @@ print("""Csatoltam egy CSV-t (fenyudvar_export.csv): egy fesztivál húszhetes k
    ami nincs a fájlban; ha valamit nem lehet kiszámolni, írd meg.""")'''),
 ("md", r"""**2. feladat.** Futtasd le a promptot egy általad választott eszközben! Vesd össze a kapott számokat a fenti `osszeg` táblával. Egyezik minden? Ha nem, mi az eltérés oka (például heti átlag az összegek hányadosa helyett)?
 
-**3. feladat.** Kérd meg a modellt, hogy a dashboardot a **Pannon Egyetem arculati színeivel** (#285780, #E07B39) és akadálymentesen (WCAG 2.2: kontraszt, alternatív szöveg) készítse el! Ellenőrizd az eredményt egy kontrasztmérővel.
+**3. feladat.** Kérd meg a modellt, hogy a dashboardot a **Pannon Egyetem arculati színeivel** (#285780, #00B0B9) és akadálymentesen (WCAG 2.2: kontraszt, alternatív szöveg) készítse el! Ellenőrizd az eredményt egy kontrasztmérővel.
 
 ## Ellenőrző szempontok
 

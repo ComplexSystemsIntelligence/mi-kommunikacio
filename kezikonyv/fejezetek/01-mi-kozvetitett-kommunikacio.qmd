@@ -25,7 +25,7 @@ A fejezet végére képes leszel
 - értelmezni a terület nemzetközi trendjeit és jó gyakorlatait forrásokkal alátámasztva.
 :::
 
-A fejezet öt lépésben halad. Először röviden végigkövetjük, hogyan jutott el a gép a helyesírás-javítótól a szervezet nevében beszélő ágensig, mert a mai helyzet csak a fejlődés ismeretében érthető. Utána az elméleti hátteret tekintjük át: azt a négy kutatási hagyományt, amelyből az MI-közvetített kommunikáció fogalma kinőtt. A harmadik lépésben a gép szerepeit és a beavatkozás fokozatait rendszerezzük, valós esetekkel. A negyedik lépésben a kísérleti bizonyítékokat vesszük sorra, mert a szakmai vitákban gyakran keveredik a remény és a félelem a tényekkel. Végül egy gyakorlatban alkalmazható elemzési módszert, nemzetközi jó gyakorlatokat és a következő évek trendjeit mutatjuk be.
+Öt lépésben haladunk. Először röviden végigkövetheted, hogyan jutott el a gép a helyesírás-javítótól a szervezet nevében beszélő ágensig, mert a mai helyzetet csak a fejlődés ismeretében érted meg igazán. Utána megismered az elméleti hátteret: azt a négy kutatási hagyományt, amelyből az MI-közvetített kommunikáció fogalma kinőtt. A harmadik lépésben rendszerezzük a gép szerepeit és a beavatkozás fokozatait, valós esetekkel. A negyedikben a kísérleti bizonyítékokat veszed sorra, mert a szakmai vitákban gyakran keveredik a remény és a félelem a tényekkel. Végül kapsz egy gyakorlatban is alkalmazható elemzési módszert, nemzetközi jó gyakorlatokat és egy kitekintést a következő évek trendjeire. A fejezet végén egy dilemma vár: döntsd el, mit tennél a Fényudvar helyében.
 
 ## Hogyan jutottunk ide? {#sec-aimc-tortenet}
 
@@ -41,7 +41,7 @@ A történet másik oldala a közönségé. A Reuters Intézet 2026-os *Digital 
 
 ## Elméleti háttér: négy hagyomány találkozása {#sec-aimc-elmelet}
 
-Az MI-közvetített kommunikáció fogalma négy kutatási hagyomány metszéspontjában született ([-@fig-aimc-elmeletek]. ábra). Mindegyik mást tesz hozzá a megértéshez, és mindegyik más kérdést tesz fel a kommunikátornak.
+Az MI-közvetített kommunikáció fogalma négy kutatási hagyomány metszéspontjában született ([-@fig-aimc-elmeletek]. ábra). Mindegyik mást tesz hozzá a megértéshez, és mindegyik más kérdést tesz fel neked mint kommunikátornak.
 
 ![Az MI-közvetített kommunikáció elméleti gyökerei. Négy hagyomány négy kérdése: hogyan jut el az üzenet, hogyan alakítja a csatorna, hogyan reagálunk a gépre mint társas szereplőre, és mikor válik a gép maga is kommunikálóvá.](../abrak/gen/aimc-elmeletek.svg){#fig-aimc-elmeletek width=100%}
 
@@ -110,7 +110,7 @@ A történet tanulsága nem az, hogy a társszerző gép rossz. Ugyanez az eszk�
 
 **Szereplő.** A gép önállóan lép kapcsolatba a közönséggel egy szervezet nevében: chatbotként válaszol, ágensként leveleket küld, kommenteket osztályoz. A feladó már nem írja meg az egyes üzeneteket, hanem szabályokat, hangnemet és határokat ad. A szerep jogi súlyát a kanadai Moffatt-ügy tette világossá: 2024-ben egy brit columbiai vitarendező testület kimondta, hogy az Air Canada felel azért, amit a chatbotja egy gyászoló utasnak a kedvezményes jegyekről tévesen állított, és nem hivatkozhat arra, hogy a chatbot „külön szereplő” [@moffatt2024]. A szereplő szerepben a gép a szervezet hangja, és a szervezet felelőssége.
 
-A négy szerep nem zárja ki egymást. Egy egyetemi hír például születhet úgy, hogy a szerkesztő nyelvi modellel írja (társszerző), majd egy másik eszközzel lerövidíti a közösségi médiára (szerkesztő). A hallgató egy keresőbe épített összefoglalóból értesül róla (szűrő), a kérdésére pedig az egyetem chatbotja válaszol (szereplő). A kommunikátor számára ebből az következik, hogy már nem elég az üzenetet megírni. Azt is végig kell gondolni, hol avatkozik bele gép a láncba, és mit tesz vele.
+A négy szerep nem zárja ki egymást. Egy egyetemi hír például születhet úgy, hogy a szerkesztő nyelvi modellel írja (társszerző), majd egy másik eszközzel lerövidíti a közösségi médiára (szerkesztő). A hallgató egy keresőbe épített összefoglalóból értesül róla (szűrő), a kérdésére pedig az egyetem chatbotja válaszol (szereplő). Számodra ebből az következik, hogy már nem elég megírnod az üzenetet. Azt is végig kell gondolni, hol avatkozik bele gép a láncba, és mit tesz vele.
 
 ::: {.eset eset="A" title="A – Egy egyetemi hír útja"}
 Egy kutatócsoport nemzetközi elismerést kap. A szerkesztőség munkatársa a kutatók rövid összefoglalójából nyelvi modell segítségével írja meg a hírt, majd ugyanazzal az eszközzel elkészíti a Facebook-, Instagram- és LinkedIn-változatot. A honlapra feltöltött cikket egy generatív kereső két mondatban foglalja össze annak, aki rákérdez az egyetem kutatási eredményeire. Egy középiskolás pedig az egyetem chatbotjától kérdezi meg, melyik szakon tanít a díjazott professzor. A láncban négyszer avatkozott be gép, négy különböző szerepben. A szerkesztőségnek mind a négy pontra figyelnie kell: a szöveg pontosságára (társszerző), a csatornaváltozatok hangnemére (szerkesztő), arra, hogy a cikk első bekezdése önmagában is pontos összefoglaló legyen (szűrő), és arra, hogy a chatbot naprakész adatból dolgozzon (szereplő).
@@ -167,7 +167,7 @@ Ez a kommunikációs szakma régi gyakorlatára, a szellemírásra rímel: a vez
 
 Jakesch és munkatársai egy online kísérletben azt vizsgálták, hogyan hat a társíró nyelvi modell arra, amit a résztvevők írnak és gondolnak [@jakesch2023]. A résztvevők egy társadalmi kérdésről írtak véleményt, egy részük olyan írássegéddel, amely szándékosan az egyik álláspont felé hajlott. Az ilyen asszisztenssel írók szövegeiben gyakrabban jelent meg a modell által előnyben részesített álláspont, és a későbbi attitűdmérésben a véleményük is elmozdult abba az irányba. A szerzők ezt **látens meggyőzésnek** nevezik: a hatás nem nyílt érveléssel, hanem az írás folyamatába ágyazott javaslatokkal jön létre.
 
-A kommunikációs szakember két oldalról is érintett. Íróként tudnia kell, hogy a társíró modell nemcsak a stílusát, hanem a gondolatmenetét is befolyásolhatja. Ezért a lényeges állításokat, az üzenet magját érdemes a modell bevonása *előtt*, saját szavakkal rögzíteni. Szervezeti döntéshozóként pedig látnia kell, hogy egy széles körben használt írássegéd beépített hangsúlyai a szervezet teljes kommunikációjára kihathatnak.
+Kommunikációs szakemberként két oldalról is érintett vagy. Íróként tudnia kell, hogy a társíró modell nemcsak a stílusát, hanem a gondolatmenetét is befolyásolhatja. Ezért a lényeges állításokat, az üzenet magját érdemes a modell bevonása *előtt*, saját szavakkal rögzíteni. Szervezeti döntéshozóként pedig látnia kell, hogy egy széles körben használt írássegéd beépített hangsúlyai a szervezet teljes kommunikációjára kihathatnak.
 
 ### Kreativitás és sokszínűség {#sec-aimc-kreativitas}
 
@@ -206,7 +206,7 @@ Gyakori hiba a kísérleti termelékenységi eredményeket („40%-kal gyorsabb�
 
 Az MI-közvetítés nemcsak a feladók munkáját alakítja át, hanem a közönség információszerzését is. A Reuters Intézet 2025-ös *Digital News Report*-ja, amely 48 piac csaknem százezer válaszadójának adatain alapul, kérdezett rá először arra, használnak-e az emberek MI-chatbotokat hírek követésére [@newman2025dnr]. Egy évvel később a heti használók aránya 7%-ról 10%-ra nőtt, a 35 év alattiak körében 16%-ra, miközben csak a válaszadók 1%-a nevezte a chatbotot elsődleges hírforrásának [@egan2026dnr]. Ugyanez az intézet hat ország reprezentatív felmérésében azt is kimutatta, hogy a generatív MI-eszközök heti használata 2024 és 2025 között 18%-ról 34%-ra nőtt [@simon2025genai].
 
-A közönség ugyanakkor szkeptikus maradt az MI hírkészítésben való használatával szemben, és azokat a megoldásokat fogadta el inkább, amelyekben ember is részt vesz [@newman2025dnr]. A két tendencia együtt azt jelenti, hogy a közönség egyre gyakrabban a gépen keresztül találkozik az intézmények, márkák és médiumok üzeneteivel, de a gépi *előállítást* továbbra is gyanakvással fogadja. A kommunikátor számára ebből két feladat következik: a „gépi olvasó” (a kereső, az összefoglaló, az asszisztens) ugyanolyan fontos célközönséggé válik, mint az emberi olvasó ([-@sec-gepen-at]. fejezet), az emberi közönség felé pedig átláthatóan kell kommunikálni a gépi közreműködést.
+A közönség ugyanakkor szkeptikus maradt az MI hírkészítésben való használatával szemben, és azokat a megoldásokat fogadta el inkább, amelyekben ember is részt vesz [@newman2025dnr]. A két tendencia együtt azt jelenti, hogy a közönség egyre gyakrabban a gépen keresztül találkozik az intézmények, márkák és médiumok üzeneteivel, de a gépi *előállítást* továbbra is gyanakvással fogadja. Számodra ebből két feladat következik: a „gépi olvasó” (a kereső, az összefoglaló, az asszisztens) ugyanolyan fontos célközönséggé válik, mint az emberi olvasó ([-@sec-gepen-at]. fejezet), az emberi közönség felé pedig átláthatóan kell kommunikálni a gépi közreműködést.
 
 ::: {.eset eset="C" title="C – Kovászház: honnan tudnak rólunk?"}
 A pékség tulajdonosa megkérdezi a törzsvásárlóit, honnan hallottak a webáruház új kovászos kenyereiről. A válaszok fele a szokásos: Instagram, ajánlás, kirakat. Néhányan azonban azt mondják, hogy egy MI-asszisztenstől kérdezték meg, hol lehet a környéken jó kovászos kenyeret venni, és az a Kovászházat ajánlotta. A tulajdonos nem tudja, miért éppen őket, és azt sem, mit mondott róluk a gép. A közvetítési lánc egyik szeme láthatatlanná vált számára: a gép szűrőként és ajánlóként dönt arról, ki jut el hozzá. Ebből lesz a [-@sec-gepen-at]. fejezet gyakorlati kérdése: hogyan lehet megtudni és befolyásolni, mit mondanak rólunk a generatív keresők?
@@ -281,6 +281,18 @@ A terület gyorsan változik, de néhány irány már most jól látható, és a
 4. **A szöveg egységesedik.** Az írott kommunikáció jelentős része ma már nyelvi modellek közreműködésével készül, és ez nyelvi nyomot hagy. A tudományos szövegek nagy korpuszán például kimutatható, hogy bizonyos „gépies” stílusszavak gyakorisága a nyelvi modellek elterjedése után hirtelen megugrott [@kobak2025]. Doshi és Hauser eredménye szerint ez a tartalmak sokszínűségét is szűkítheti [@doshi2024].
 5. **A szabályozás megérkezik.** Az Európai Unió MI-rendelete (AI Act) a kommunikáció szempontjából legfontosabb átláthatósági kötelezettségeket 2026 augusztusától alkalmazandóvá tette ([-@sec-etika]. fejezet és C. függelék).
 6. **A bizalom felértékelődik.** Ahogy a tartalom előállítása olcsóbbá válik, úgy lesz egyre értékesebb az, ami nem gyártható tömegesen: a hiteles forrás, az ellenőrzött tény, az emberi arc, a valódi közösség. A Klarna irányváltása ennek egyik első, látványos jele.
+
+::: {.elv title="Elv a gyakorlatban: a közönség a hős – és ő dönti el, mi számít emberi gesztusnak"}
+A fejezet elején álló részvétlevél azért bukott el, mert a feladó a saját munkáját tette a középpontba: gyorsan, hibátlanul el akarta küldeni. A címzett viszont azt kereste benne, hogy valaki időt szánt rá. Duarte szavaival: a közönség a hős, te pedig a mentor vagy, aki az útjához ad valamit [@duarte2010resonate]. Ha a gép a láncba kerül, mindig kérdezd meg: a címzett szemében mit jelent, hogy ezt gép írta? Ahol a műfaj értéke az emberi figyelem (részvét, köszönet, bocsánatkérés), ott a gép legfeljebb a vázlatban segíthet. Ahol az érték a gyors és pontos információ (nyitvatartás, határidő), ott a gép a hős útját rövidíti le. Ez a negyedik elvhez is kapcsolódik: a bizalom, amelyet egy ilyen levél elveszít, sokkal lassabban épül vissza, mint amennyi idő a levél megírásával megspórolható [@godin1999permission].
+:::
+
+::: {.dilemma title="Dilemma: köszönőlevél háromszáz önkéntesnek (B – Fényudvar)"}
+A Fényudvar fesztivál után háromszáz önkéntesnek szeretnétek köszönetet mondani. A stáb négy emberből áll, és mindenki kimerült. Az egyik ötlet: a nyelvi modell az önkéntesek beosztásából és a műszaknaplóból mindenkinek személyre szabott levelet ír, amelyben szerepel, melyik színpadnál dolgozott, és mi történt a műszakjában. A másik ötlet: egyetlen rövid, közös levél a fesztiváligazgató saját szavaival, kézzel aláírt fotóval.
+
+Az első változat személyesebbnek *tűnik*, a második személyesebb *gesztus*. Az első jelölés nélkül megtévesztő lehet, jelöléssel viszont furcsán hat. A második kevesebbet mond az egyénről, de nem kell magyarázkodni miatta.
+
+Melyiket választanád, és miért? Van-e harmadik út, például közös levél és egy-egy kézzel írt mondat a csapatvezetőktől? Hogyan kezelnéd, ha egy önkéntes megkérdezi: ezt gép írta?
+:::
 
 ::: {.osszefoglalo}
 **Az MI-közvetített kommunikáció elemzése egy mondatban:** kövesd végig az üzenet útját a feladótól a címzettig, és minden ponton kérdezd meg, ott van-e gép, milyen szerepben és milyen mélyen avatkozik be, mit kíván a műfaj, és ki felel érte.
