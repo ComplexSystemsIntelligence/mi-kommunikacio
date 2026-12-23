@@ -133,7 +133,8 @@ def ellenoriz(bank: dict, refs: dict, fajl: str) -> list[str]:
 def oldal(cim: str, alcim: str, torzs: str, logo: str, extra_head: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(cim)}</title><style>{CSS}</style>{extra_head}</head>
+<title>{html.escape(cim)}</title><style>{CSS}</style>{extra_head}<script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
 <body><nav class="sorozatsav" aria-label="Sorozatnavigáció"><div class="belso-sav"><a class="sav-cim" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">MI a kommunikációban</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/">Kézikönyv</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/">Gyakorlati útmutató</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/" aria-current="page">Órai anyagok</a><a class="sav-fo" href="https://complexsystemsintelligence.github.io/#textbooks">Összes tankönyv</a></div></nav><header>{logo}<div class="szoveg"><h1>{html.escape(cim)}</h1><p>{html.escape(alcim)}</p></div></header>
 {torzs}
 </body></html>
