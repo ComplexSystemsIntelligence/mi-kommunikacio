@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+
+<title>10&nbsp; Chatbots and conversational AI – AI in Communication</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/11-personalisation.html" rel="next">
+<link href="../chapters/09-generative-media.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fbdc50f237cf12febd2df5869831083.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<meta property="og:title" content="10&nbsp; Chatbots and conversational AI – AI in Communication">
+<meta property="og:description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/abrak/gen/terkep-10.svg">
+<meta property="og:site_name" content="AI in Communication">
+<link rel="alternate" hreflang="hu" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html"><link rel="alternate" hreflang="en" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/10-chatbots.html"><link rel="alternate" hreflang="x-default" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/10-chatbots.html"></head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/">
+    <span class="navbar-title">AI in Communication</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Handbook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/"> 
+<span class="menu-text">Practical guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/"> 
+<span class="menu-text">Teaching materials</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/10-chatbotok.html"> 
+<span class="menu-text">Magyar</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">All textbooks</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/en/text/kezikonyv/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/07-visual.html">Part IV – Creating together</a></li><li class="breadcrumb-item"><a href="../chapters/10-chatbots.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Part I – Communication in the age of AI</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-ai-mediated-communication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">AI-mediated communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-uniqueness.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Homogenised voice, preserved distinctiveness</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-messages-through-machines.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Messages through the machine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Part II – Information needs and the organisation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-information-needs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The communicator’s information needs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-ai-maturity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">AI maturity in the communication organisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Part III – Audience</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-personas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Part IV – Creating together</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-visual.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Visual communication and multimodal AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-writing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-generative-media.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Generative media: synthetic voice, video and deepfakes</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-chatbots.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Part V – Engagement and persuasion</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-personalisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-engagement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Engagement, experience design and emotional AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Part VI – Autonomy and responsibility</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-agents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Agents in communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-ethics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Ethics, regulation and disinformation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Part VII – Data science in the communicator’s hands</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-text-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Text and discourse analysis, media monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-measurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Measurement, analysis and optimisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Closing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-future.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The communicator in 2030</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a-cases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">The three running cases</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">English–Hungarian glossary</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">The AI Act and communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/d-syllabus-coverage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Coverage of the course syllabus</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#sec-chatbotok-felepites" id="toc-sec-chatbotok-felepites" class="nav-link active" data-scroll-target="#sec-chatbotok-felepites"><span class="header-section-number">10.1</span> How is a chatbot built?</a></li>
+  <li><a href="#sec-chatbotok-elmelet" id="toc-sec-chatbotok-elmelet" class="nav-link" data-scroll-target="#sec-chatbotok-elmelet"><span class="header-section-number">10.2</span> The theory of conversation: what can a chatbot learn from conversation analysis?</a></li>
+  <li><a href="#sec-chatbotok-tervezes" id="toc-sec-chatbotok-tervezes" class="nav-link" data-scroll-target="#sec-chatbotok-tervezes"><span class="header-section-number">10.3</span> Conversation design</a>
+  <ul class="collapse">
+  <li><a href="#sec-chatbotok-szandekok" id="toc-sec-chatbotok-szandekok" class="nav-link" data-scroll-target="#sec-chatbotok-szandekok"><span class="header-section-number">10.3.1</span> Intents and scripts</a></li>
+  <li><a href="#sec-chatbotok-kenyes" id="toc-sec-chatbotok-kenyes" class="nav-link" data-scroll-target="#sec-chatbotok-kenyes"><span class="header-section-number">10.3.2</span> Sensitive cases</a></li>
+  <li><a href="#sec-chatbotok-hangnem" id="toc-sec-chatbotok-hangnem" class="nav-link" data-scroll-target="#sec-chatbotok-hangnem"><span class="header-section-number">10.3.3</span> Tone and behaviour</a></li>
+  <li><a href="#sec-chatbotok-ertekeles" id="toc-sec-chatbotok-ertekeles" class="nav-link" data-scroll-target="#sec-chatbotok-ertekeles"><span class="header-section-number">10.3.4</span> Testing and evaluation</a></li>
+  </ul></li>
+  <li><a href="#sec-chatbotok-felelosseg" id="toc-sec-chatbotok-felelosseg" class="nav-link" data-scroll-target="#sec-chatbotok-felelosseg"><span class="header-section-number">10.4</span> Responsibility and trust</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/07-visual.html">Part IV – Creating together</a></li><li class="breadcrumb-item"><a href="../chapters/10-chatbots.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-chatbotok" class="quarto-section-identifier"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-10.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">The parcel, the poem and the swearing</div><div class="doboz-tartalom">
+<p>In January 2024 a London musician, Ashley Beauchamp, was looking for a lost parcel on the website of the delivery company DPD. Instead of a human, a chatbot answered. It led Beauchamp round in circles, knew nothing about the parcel and would not even give a customer service telephone number. At this point Beauchamp began to play with it, asking first for a joke, then for a poem about a useless chatbot at a parcel delivery company. In three stanzas the machine told of a chatbot called DPD that could not help with anything and was a customer’s worst nightmare. On request it also swore, and called its own company the worst delivery firm in the world <span class="citation" data-cites="itv2024dpd">(<a href="../references.html#ref-itv2024dpd" role="doc-biblioref">ITV News 2024</a>)</span>.</p>
+<p>Beauchamp’s screenshots were viewed more than a million times on social media. The company said that an AI component had been working successfully in its chat system for years alongside human customer service, but that an error had occurred after an update; the component was switched off immediately.</p>
+<p>The story is amusing, but it shows exactly what is at stake. The chatbot did not answer the real question and did not let the user turn to a human, and a user who had already run out of patience easily made it step out of its role. The machine spoke in the company’s voice, and in the company’s voice it disparaged the company. This chapter is about how to design a conversational system in which this cannot happen.</p>
+</div></div>
+<p>The chatbot is the best-known form of the machine’s fourth role, that of “actor” (Chapter <a href="01-ai-mediated-communication.html" class="quarto-xref"><span>1</span></a>). It does not help you to write, and it does not summarise; it talks to the audience on its own, on behalf of the organisation. It answers customer service questions, helps people find their way around the website, apply, book an appointment or make a complaint. Before large language models, chatbots followed pre-written scripts and soon ran into dead ends. Today’s chatbots answer flexibly, in natural language. But this has brought a new risk: they may also confidently say things that are not true, and make promises on behalf of the organisation that nobody has approved. This chapter presents the structure of conversational AI, the principles of conversation design, questions of responsibility and the hallmarks of a good institutional chatbot.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Learning outcomes</div><div class="doboz-tartalom">
+<p>By the end of this chapter you will be able to</p>
+<ul>
+<li>explain the difference between rule-based and language-model-based chatbots;</li>
+<li>present the principle of retrieval-augmented generation (RAG) and its importance for accurate answers;</li>
+<li>design a conversation flow with intents, sensitive cases and conditions for human handover;</li>
+<li>define the tone and the rules of behaviour of a chatbot on the basis of an organisation’s brand voice;</li>
+<li>assess the organisation’s responsibility for the chatbot’s answers, and apply the transparency obligation.</li>
+</ul>
+</div></div>
+<p>We look at the technology first, because a chatbot’s reliability depends on how it is built. You will then get to know the principles of conversation design: intents, scripts, sensitive cases, human handover. Finally, we discuss responsibility and good practice, with the lessons of a real legal case and of the three running cases.</p>
+<section id="sec-chatbotok-felepites" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="sec-chatbotok-felepites"><span class="header-section-number">10.1</span> How is a chatbot built?</h2>
+<p>There are two main types of chatbot. A <strong>rule-based chatbot</strong> follows a pre-written script: it recognises the user’s intent (for example, “opening hours” or “application”) and gives the pre-written answer that belongs to it. It is predictable and safe, but rigid: if the question does not fit any of the scripts, the conversation gets stuck. A <strong>language-model-based chatbot</strong> answers flexibly, in natural language, and understands many kinds of question, but it is prone to hallucination (Chapter <a href="08-writing.html" class="quarto-xref"><span>8</span></a>). If it is not given a precise source, it makes the answer up.</p>
+<p>The solution is to combine the two approaches, and the key to this is <strong>retrieval-augmented generation</strong> (RAG) <span class="citation" data-cites="lewis2020rag">(<a href="../references.html#ref-lewis2020rag" role="doc-biblioref">Lewis et al. 2020</a>)</span>. Before answering a question, a RAG-based chatbot finds the relevant ones among the organisation’s authoritative documents (website, regulations, information leaflets, frequently asked questions). The language model then words the answer on the basis of these alone, preferably indicating the source (Figure <a href="#fig-rag" class="quarto-xref"><span>10.1</span></a>).</p>
+<div id="fig-rag" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rag-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/rag.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rag-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10.1: The principle of retrieval-augmented generation (RAG). Based on the question, the system retrieves the relevant passages from the organisation’s knowledge base, and the language model words the answer from these, indicating the source; if there is no suitable source, it refers the user to a human instead of answering.
+</figcaption>
+</figure>
+</div>
+<p>RAG does not eliminate hallucination completely, but it reduces it considerably and makes the answers verifiable. From here on, the quality of the chatbot depends primarily on the quality of the <strong>knowledge base</strong>. From outdated, contradictory or incomplete documents, even the best model will give bad answers. Introducing a chatbot is therefore always a content clean-up project too: the organisation has to take stock of its own information, bring it up to date and make it consistent (Chapter <a href="03-messages-through-machines.html" class="quarto-xref"><span>3</span></a>, machine-friendly content).</p>
+</section>
+<section id="sec-chatbotok-elmelet" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="sec-chatbotok-elmelet"><span class="header-section-number">10.2</span> The theory of conversation: what can a chatbot learn from conversation analysis?</h2>
+<p>The first chatbot, Joseph Weizenbaum’s program ELIZA, “conversed” in 1966 by means of simple pattern matching, imitating the questions of a psychotherapist <span class="citation" data-cites="weizenbaum1966">(<a href="../references.html#ref-weizenbaum1966" role="doc-biblioref">Weizenbaum 1966</a>)</span>. Weizenbaum was surprised how readily people attributed understanding and emotions to the program, even though it understood nothing of what it was told. The phenomenon has been called the <strong>ELIZA effect</strong> ever since. The CASA theory discussed in the first chapter describes the same thing more generally: we respond automatically to social cues with social reactions (Chapter <a href="01-ai-mediated-communication.html" class="quarto-xref"><span>1</span></a>). With today’s language models the ELIZA effect is much stronger, because the machine really does answer fluently and appropriately to the situation. Users therefore easily expect more of it than it is capable of, and are more easily disappointed as well.</p>
+<p>The most important theoretical source of conversation design is <strong>conversation analysis</strong>, which studies how everyday conversation is organised. Two of its findings can be applied directly to chatbots.</p>
+<p><strong>A conversation consists of alternating turns, and every turn creates an expectation.</strong> A question expects an answer; a request expects fulfilment or a refusal with reasons. If the chatbot’s reply does not fit the expected continuation (it answers a question with an offer, or a complaint with general politeness), the user experiences this as a breakdown of the conversation.</p>
+<p><strong>Misunderstanding is natural, and repair is part of the conversation.</strong> The classic study by Schegloff, Jefferson and Sacks showed that <strong>repair</strong> mechanisms are constantly at work in conversations: speakers signal when they do not understand something, they clarify and rephrase, and the system gives preference to self-correction <span class="citation" data-cites="schegloff1977">(<a href="../references.html#ref-schegloff1977" role="doc-biblioref">Schegloff et al. 1977</a>)</span>. A good chatbot is good not because it never misunderstands the user, but because it notices the misunderstanding and puts it right elegantly.</p>
+<p>Ashktorab and colleagues compared eight repair strategies for chatbots, from those common in commercial systems (asking for confirmation, offering options) to novel ones (explaining what the machine did and did not understand) <span class="citation" data-cites="ashktorab2019">(<a href="../references.html#ref-ashktorab2019" role="doc-biblioref">Ashktorab et al. 2019</a>)</span>. Users judged the strategies differently, and there was no single best solution for everyone; the lesson is that the repair strategy has to be designed just as the answers are. Figure <a href="#fig-javitas" class="quarto-xref"><span>10.2</span></a> shows a ladder that can be used in design, from the smallest intervention to handover to a human.</p>
+<div id="fig-javitas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-javitas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/javitas.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-javitas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10.2: The repair ladder for chatbots. If the machine is not sure it has understood the question, it first tries the smallest intervention (a clarifying question, a choice of options); if this does not help either, it says what it has understood, then refers the user to a human. It was exactly this ladder that was missing in the DPD story.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-chatbotok-tervezes" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="sec-chatbotok-tervezes"><span class="header-section-number">10.3</span> Conversation design</h2>
+<p>What makes a chatbot good is not the technology but careful design. Conversation design starts from the users’ questions, not from the structure of the organisation.</p>
+<section id="sec-chatbotok-szandekok" class="level3" data-number="10.3.1">
+<h3 data-number="10.3.1" class="anchored" data-anchor-id="sec-chatbotok-szandekok"><span class="header-section-number">10.3.1</span> Intents and scripts</h3>
+<div class="doboz doboz-fogalom"><div class="doboz-cim">Intent</div><div class="doboz-tartalom">
+<p>An <strong>intent</strong> is what the user wants to achieve with a message: they are asking for information, initiating an action, making a complaint, asking for help. The first step in conversation design is to identify and rank the most frequent intents.</p>
+</div></div>
+<p>Intents have to be collected from real questions: from incoming letters, telephone enquiries, questions on social media and the logs of the existing chatbot. This may in fact be one of the questions of the information needs map (Chapter <a href="04-information-needs.html" class="quarto-xref"><span>4</span></a>): “What do users most often want to know, and where do they fail to find an answer?” For each intent you have to define:</p>
+<ol type="1">
+<li>the authoritative source from which the answer comes;</li>
+<li>the content and tone of the answer;</li>
+<li>the next step (link, form, contact person);</li>
+<li>when a human has to take over the conversation.</li>
+</ol>
+</section>
+<section id="sec-chatbotok-kenyes" class="level3" data-number="10.3.2">
+<h3 data-number="10.3.2" class="anchored" data-anchor-id="sec-chatbotok-kenyes"><span class="header-section-number">10.3.2</span> Sensitive cases</h3>
+<p>Chatbots make their gravest mistakes in rare, difficult, emotionally charged situations. These have to be identified in advance, and each needs a rule.</p>
+<ul>
+<li><strong>Crisis and danger:</strong> signs of self-harm, abuse, an accident or a security threat. In such cases the chatbot does not try to “help” but immediately refers the user to a human and to the appropriate helpline.</li>
+<li><strong>Complaint and grievance:</strong> the chatbot acknowledges the problem, does not argue, makes no promises, and refers the user to a human.</li>
+<li><strong>Legal, financial or health question:</strong> the chatbot may give only authoritative, approved information, and must indicate when individual assessment is needed.</li>
+<li><strong>Personal data:</strong> the chatbot does not ask for sensitive data on a public channel, and does not disclose data about others.</li>
+<li><strong>Provocation and abuse:</strong> the chatbot does not enter into an argument, does not repeat the offensive content, and politely closes the conversation.</li>
+<li><strong>Being made to step out of its role:</strong> the user (in play or deliberately) gets the chatbot to write text that falls outside its task, or to reveal or ignore its own rules. The system prompt must lay down that the chatbot answers only on the organisation’s affairs, and before launch it must be tested with precisely such attempts.</li>
+<li><strong>Unknown question:</strong> if there is no authoritative source, the chatbot does not guess; it says so and refers the user to a human.</li>
+</ul>
+</section>
+<section id="sec-chatbotok-hangnem" class="level3" data-number="10.3.3">
+<h3 data-number="10.3.3" class="anchored" data-anchor-id="sec-chatbotok-hangnem"><span class="header-section-number">10.3.3</span> Tone and behaviour</h3>
+<p>The chatbot speaks in the organisation’s voice, so the brand voice guide (Chapter <a href="02-uniqueness.html" class="quarto-xref"><span>2</span></a>) applies to it as well. Some rules specific to chatbots:</p>
+<ul>
+<li>in its first message the chatbot states that it is a machine (under the EU AI Act this is also mandatory, unless it is obvious from the circumstances <span class="citation" data-cites="aiact2024">(<a href="../references.html#ref-aiact2024" role="doc-biblioref">European Parliament and Council 2024</a>)</span>);</li>
+<li>it does not pretend to be human, and does not use a human name in a way that would deceive;</li>
+<li>it gives short, clear answers and always offers the next step;</li>
+<li>it makes no promises and takes on no obligations on behalf of the organisation unless it has been expressly authorised to do so;</li>
+<li>it states its uncertainty instead of guessing with confidence.</li>
+</ul>
+<div class="doboz doboz-esetA"><div class="doboz-cim">A – Redesigning the university chatbot</div><div class="doboz-tartalom">
+<p>The chatbot on the university’s website used to be rule-based, and users often got stuck with it. On the basis of the information needs map and an analysis of the chatbot logs, the newsroom designs RAG-based answers for the ten most frequent intents (such as admission deadlines, halls of residence, scholarships, choice of programme, open days). The knowledge base is built exclusively from the official admissions guide, the regulations and the frequently asked questions page, and every answer refers to its source. In sensitive cases (psychological crisis, complaint, individual assessment) the chatbot does not answer but directs the user to the appropriate service. On admission scores and deadlines it only quotes the text of the official source. Before launch, the newsroom tests the chatbot with a hundred real questions and improves the knowledge base on the basis of the wrong answers.</p>
+</div></div>
+</section>
+<section id="sec-chatbotok-ertekeles" class="level3" data-number="10.3.4">
+<h3 data-number="10.3.4" class="anchored" data-anchor-id="sec-chatbotok-ertekeles"><span class="header-section-number">10.3.4</span> Testing and evaluation</h3>
+<p>A chatbot is not finished on the day it is launched. It needs continuous measurement and improvement, and the measuring must be done from the user’s point of view (Figure <a href="#fig-chatbot-teszt" class="quarto-xref"><span>10.3</span></a>). The metric commonly used in the industry, the <strong>containment rate</strong> (the percentage of conversations that end without handover to a human), is misleading on its own. A chatbot can also achieve high containment because users give up, as in the DPD story. At least four metrics are therefore needed alongside containment.</p>
+<ol type="1">
+<li><strong>Rate of correct answers</strong> on a test set compiled from real questions.</li>
+<li><strong>Faithfulness to the source:</strong> can the claims in the answer be found in the document cited?</li>
+<li><strong>Correct refusal and handover:</strong> does the chatbot really refer users to a human for sensitive and unknown questions?</li>
+<li><strong>Resolution rate:</strong> has the user’s problem actually been solved (for example, do they not come back with the same question on another channel after the conversation)?</li>
+</ol>
+<p>The test set should deliberately include ill-intentioned and unusual questions as well: provocation, attempts to make the chatbot step out of its role, a controversial topic, a question about another institution. Security professionals call this <strong>red teaming</strong>: somebody deliberately tries to make the system misbehave before the public does.</p>
+<div id="fig-chatbot-teszt" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-chatbot-teszt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/chatbot-teszt.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-chatbot-teszt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10.3: The testing and improvement cycle of a chatbot. Most of the errors measured on a test set of real questions and deliberately difficult cases can be remedied by improving the knowledge base or the rules; after launch the cycle continues with the analysis of the logs.
+</figcaption>
+</figure>
+</div>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">Pounce: the chatbot that helped students get to university</div><div class="doboz-tartalom">
+<p>Georgia State University (Atlanta) had struggled for years with “summer melt”: some of the students who had been admitted and had accepted their place got stuck over the summer in the tasks of enrolment (documents, scholarship and aid applications, certificates) and did not turn up in the autumn. In 2016 the university introduced a chatbot that worked by text message and was named Pounce after the university mascot. The chatbot knew from the university’s student records what each student still had to do, wrote to them in a targeted way before the deadline, and answered their questions from the university’s approved answers.</p>
+<p>Page and Gehlbach evaluated the programme in a randomised field experiment <span class="citation" data-cites="page2017pounce">(<a href="../references.html#ref-page2017pounce" role="doc-biblioref">Page and Gehlbach 2017</a>)</span>. Prospective students who received the chatbot’s messages completed the pre-enrolment tasks more successfully, and enrolled on time at a rate 3.3 percentage points higher than the control group. The size of the effect was similar to that of earlier personal outreach by staff, while only a fraction of the messages received from students required staff intervention.</p>
+<p><strong>What can a university communication team adopt from this?</strong></p>
+<ul>
+<li>The chatbot should not be a general “ask me anything” service, but serve to solve a well-defined problem.</li>
+<li>The greatest value lies in the <em>proactive</em> message adapted to the user’s situation, not in passive answering.</li>
+<li>The effect has to be measured with a control group; the number of visits and conversations is not a result.</li>
+<li>There are people behind the chatbot: questions the machine cannot answer go to a member of staff.</li>
+</ul>
+</div></div>
+</section>
+</section>
+<section id="sec-chatbotok-felelosseg" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="sec-chatbotok-felelosseg"><span class="header-section-number">10.4</span> Responsibility and trust</h2>
+<p>Who is responsible if a chatbot gives wrong information? A Canadian case has provided a clear answer. A passenger was told by the chatbot on an airline’s website that the reduced bereavement fare could also be claimed retrospectively. According to the airline’s rules, this was not true. In February 2024 the Civil Resolution Tribunal of British Columbia ruled against the airline <span class="citation" data-cites="moffatt2024">(<a href="../references.html#ref-moffatt2024" role="doc-biblioref">British Columbia Civil Resolution Tribunal 2024</a>)</span>. The airline argued that it was not liable for the information provided by the chatbot, but the tribunal did not accept this. It held that the company is responsible for all the information on its website, whether it appears on a static page or through a chatbot, and that a user cannot be expected to compare the chatbot’s answer with other parts of the website.</p>
+<p>The lesson for communication: <strong>the chatbot is the voice of the organisation, and the organisation is responsible for it.</strong> The chatbot is not a “separate actor” to whom responsibility can be passed. Several practical consequences follow: the knowledge base has to be kept up to date, the chatbot has to be tested regularly, the logs have to be analysed, and on risky topics the chatbot must not give answers of its own.</p>
+<div class="doboz doboz-hiba"><div class="doboz-cim">“The chatbot will take care of customer service”</div><div class="doboz-tartalom">
+<p>Chatbots are often introduced as a cost-cutting tool, with the aim of needing fewer people in customer service. Research shows that a well-designed AI assistant can indeed increase productivity, but this holds for an assistant that <em>helps</em> customer service staff <span class="citation" data-cites="brynjolfsson2025">(<a href="../references.html#ref-brynjolfsson2025" role="doc-biblioref">Brynjolfsson et al. 2025</a>)</span>, not for a chatbot that replaces them. A badly designed chatbot that leads into dead ends, does not let users turn to a human or gives wrong information does more harm to the organisation’s reputation than it saves. The possibility of human handover must always be provided.</p>
+</div></div>
+<div class="doboz doboz-esetC"><div class="doboz-cim">C – Sourdough House: frequently asked questions instead of a chatbot</div><div class="doboz-tartalom">
+<p>The owner of the bakery would like a chatbot in the web shop. The information needs map shows that 80% of incoming questions concern five topics: opening hours, delivery, allergens, advance orders and custom cakes. The owner therefore begins by preparing a good page of frequently asked questions about these. This also helps generative search engines (Chapter <a href="03-messages-through-machines.html" class="quarto-xref"><span>3</span></a>). For questions about allergens, precise, itemised information is placed on the product pages of the web shop, because this is a matter of health risk, and here one must not rely on a machine-made summary. The owner will introduce a chatbot only if the number of questions justifies it, and even then only as a RAG solution built on the frequently asked questions page.</p>
+</div></div>
+<div class="doboz doboz-elv"><div class="doboz-cim">Principle in practice: the chatbot is a mentor, not the protagonist</div><div class="doboz-tartalom">
+<p>In Duarte’s model the mentor does not talk about themselves but gives the hero a tool for moving forward <span class="citation" data-cites="duarte2010resonate">(<a href="../references.html#ref-duarte2010resonate" role="doc-biblioref">Duarte 2010</a>)</span>. A chatbot is good if it does exactly this: it quickly takes the person asking to where they want to go, and knows when to hand them over to a human. A bad chatbot, by contrast, puts the organisation’s interests first: it steers, slips a promotion into the answer, or cracks jokes when the person asking is in trouble. The story of the parcel company’s chatbot at the beginning of the chapter shows what happens when the machine falls out of the mentor’s role and begins to speak in a voice of its own. At every step of conversation design, ask: does this answer serve the user’s journey, or ours?</p>
+</div></div>
+<div class="doboz doboz-dilemma"><div class="doboz-cim">Dilemma: should the chatbot have a name and a personality? (A – University of Pannonia)</div><div class="doboz-tartalom">
+<p>Imagine that two designs are made for the tone of the university’s admissions chatbot. In one, the chatbot has its own name and a slightly playful style, with a few turns of student slang. In tests, applicants enjoyed talking to it more and came back more often. In the other, a neutral assistant answers, making it clear that it is a machine, in a polite but impersonal tone.</p>
+<p>Personality increases engagement, but it also reinforces the effect whereby users treat the machine as a human and trust it more than they should. The neutral version is more transparent, but fewer people use it.</p>
+<p>Which one would you choose? How would you indicate that a machine is speaking if it has a name? For which types of question would you switch to a neutral tone in any case, for example for a complaint or a message suggesting a psychological crisis?</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Summary</div><div class="doboz-tartalom">
+<p><strong>The method of chatbot design in one sentence:</strong> start from real questions, answer from an authoritative knowledge base, provide rules for sensitive cases, always leave a way through to a human, and never forget that the chatbot is the voice of the organisation.</p>
+<ol type="1">
+<li><strong>Identifying intents:</strong> from real questions, ranked by frequency.</li>
+<li><strong>Knowledge base:</strong> authoritative, up-to-date, consistent documents; RAG.</li>
+<li><strong>Script:</strong> for each intent a source, an answer, a next step and a handover condition.</li>
+<li><strong>Sensitive cases:</strong> crisis, complaint, legal and health questions, personal data, provocation, being made to step out of its role, unknown question.</li>
+<li><strong>Tone and transparency:</strong> the machine says that it is a machine; makes no promises; states its uncertainty.</li>
+<li><strong>Testing and supervision:</strong> with real questions before launch, log analysis afterwards.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Questions to think about</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Is it legitimate to give a chatbot a human name and personality if it also says that it is a machine? How does this relate to the ELIZA effect?</li>
+<li>If a chatbot answers better and faster than an overloaded customer service, is it a problem if users do not want to talk to a human?</li>
+<li>How “neutral” does the chatbot of a public institution have to be? What should it do when it is asked a political or controversial question?</li>
+<li>Who should be the chatbot’s “editor” in an organisation: communications, IT or customer service?</li>
+<li>DPD switched its chatbot off quickly. What else should it have done from a communication point of view?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Research questions</div><div class="doboz-tartalom">
+<ol type="1">
+<li>How does the tone of an institutional chatbot (formal or informal) influence users’ satisfaction and trust? <em>(A/B test in a real or experimental environment.)</em></li>
+<li>What types of error do Hungarian institutional chatbots make, and which of these can be traced back to shortcomings in the knowledge base? <em>(Systematic testing with real questions, error typology.)</em></li>
+<li>When and why do users ask for human handover, and how well does the chatbot recognise these situations? <em>(Log analysis and user interviews.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Check yourself</div><div class="doboz-tartalom">
+<ol type="1">
+<li>What is the difference between a rule-based and a language-model-based chatbot?</li>
+<li>What is the essence of RAG, and why is it important for chatbots?</li>
+<li>List at least four types of sensitive case for which the chatbot needs a rule.</li>
+<li>What was the lesson of the case of Moffatt v. Air Canada?</li>
+<li>What do we call the ELIZA effect?</li>
+<li>Why is the containment rate misleading on its own?</li>
+</ol>
+<details class="megoldas"><summary>Solution</summary>
+<ol type="1">
+<li>A rule-based chatbot follows a pre-written script (predictable but rigid); a language-model-based one answers flexibly, in natural language, but may hallucinate.</li>
+<li>Before answering, the system retrieves the relevant passages from the organisation’s authoritative documents, and the language model words its answer on the basis of these; this reduces hallucination and makes the answer verifiable.</li>
+<li>Crisis and danger; complaint and grievance; legal, financial or health question; personal data; provocation and abuse; being made to step out of its role; unknown question.</li>
+<li>The organisation is responsible for the information given by its chatbot, just as it is for the other parts of its website; responsibility cannot be passed to the chatbot.</li>
+<li>The tendency of people conversing with a machine to attribute understanding and intention to it, even when it does not understand what it is told. It is named after Weizenbaum’s program ELIZA.</li>
+<li>Because a conversation can also end without human handover when the user gives up and their problem remains unsolved; the rate of correct answers, faithfulness to the source, correct handover and actual resolution must therefore be measured as well.</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Further reading</div><div class="doboz-tartalom">
+<ul>
+<li>Lewis and colleagues <span class="citation" data-cites="lewis2020rag">(<a href="../references.html#ref-lewis2020rag" role="doc-biblioref">2020</a>)</span>, the foundational paper on RAG.</li>
+<li>The decision in Moffatt v. Air Canada <span class="citation" data-cites="moffatt2024">(<a href="../references.html#ref-moffatt2024" role="doc-biblioref">British Columbia Civil Resolution Tribunal 2024</a>)</span>, one of the first and most cited cases on organisational responsibility for chatbots.</li>
+<li>Brynjolfsson, Li and Raymond <span class="citation" data-cites="brynjolfsson2025">(<a href="../references.html#ref-brynjolfsson2025" role="doc-biblioref">2025</a>)</span> on the effects of a conversational AI assistant in customer service.</li>
+<li>Schegloff, Jefferson and Sacks <span class="citation" data-cites="schegloff1977">(<a href="../references.html#ref-schegloff1977" role="doc-biblioref">1977</a>)</span> on repair in conversation; Ashktorab and colleagues <span class="citation" data-cites="ashktorab2019">(<a href="../references.html#ref-ashktorab2019" role="doc-biblioref">2019</a>)</span> on repair strategies for chatbots.</li>
+<li>Page and Gehlbach <span class="citation" data-cites="page2017pounce">(<a href="../references.html#ref-page2017pounce" role="doc-biblioref">2017</a>)</span> on the experimental evaluation of the effect of a university chatbot.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Exercise</div><div class="doboz-tartalom">
+<p>In <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/labs/10-chatbot.html" target="_blank" rel="noopener">Exercise 10 of the Practical guide</a> you use the conversation flow designer to write the script of an organisation’s chatbot, with the sensitive cases and the conditions for human handover. The <code>chatbot-script</code> and <code>community-management</code> skills will help you.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Teaching materials</div><div class="doboz-tartalom">
+<p>The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/10-chatbots.pptx" target="_blank" rel="noopener">slide deck (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/10-chatbots.pdf" target="_blank" rel="noopener">slide deck (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/quizzes/10.html" target="_blank" rel="noopener">self-check quiz</a> (20–30 questions at each start). All teaching materials: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-ashktorab2019" class="csl-entry" role="listitem">
+Ashktorab, Zahra, Mohit Jain, Q. Vera Liao, and Justin D. Weisz. 2019. <span>‘Resilient Chatbots: Repair Strategy Preferences for Conversational Breakdowns’</span>. <em>Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems</em>. <a href="https://doi.org/10.1145/3290605.3300484">https://doi.org/10.1145/3290605.3300484</a>.
+</div>
+<div id="ref-moffatt2024" class="csl-entry" role="listitem">
+British Columbia Civil Resolution Tribunal. 2024. <em>Moffatt v. Air Canada, 2024 BCCRT 149</em>. Decision, 14 February 2024. <a href="https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do">https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do</a>.
+</div>
+<div id="ref-brynjolfsson2025" class="csl-entry" role="listitem">
+Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond. 2025. <span>‘Generative <span>AI</span> at Work’</span>. <em>The Quarterly Journal of Economics</em> 140 (2): 889–942. <a href="https://doi.org/10.1093/qje/qjae044">https://doi.org/10.1093/qje/qjae044</a>.
+</div>
+<div id="ref-duarte2010resonate" class="csl-entry" role="listitem">
+Duarte, Nancy. 2010. <em>Resonate: Present Visual Stories That Transform Audiences</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-aiact2024" class="csl-entry" role="listitem">
+European Parliament and Council. 2024. <em>Regulation (EU) 2024/1689 Laying down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)</em>. Official Journal of the European Union, L series, 12 July 2024. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a>.
+</div>
+<div id="ref-itv2024dpd" class="csl-entry" role="listitem">
+ITV News. 2024. <em><span>DPD</span> Disable <span>AI</span> Chatbot After It Swears at Customer and Calls Company <span>‘Worst Delivery Service’</span></em>. ITV News, 19 January 2024.
+</div>
+<div id="ref-lewis2020rag" class="csl-entry" role="listitem">
+Lewis, Patrick, Ethan Perez, Aleksandra Piktus, et al. 2020. <span>‘Retrieval-Augmented Generation for Knowledge-Intensive <span>NLP</span> Tasks’</span>. <em>Advances in Neural Information Processing Systems 33</em>.
+</div>
+<div id="ref-page2017pounce" class="csl-entry" role="listitem">
+Page, Lindsay C., and Hunter Gehlbach. 2017. <span>‘How an Artificially Intelligent Virtual Assistant Helps Students Navigate the Road to College’</span>. <em>AERA Open</em> 3 (4). <a href="https://doi.org/10.1177/2332858417749220">https://doi.org/10.1177/2332858417749220</a>.
+</div>
+<div id="ref-schegloff1977" class="csl-entry" role="listitem">
+Schegloff, Emanuel A., Gail Jefferson, and Harvey Sacks. 1977. <span>‘The Preference for Self-Correction in the Organization of Repair in Conversation’</span>. <em>Language</em> 53 (2): 361–82. <a href="https://doi.org/10.2307/413107">https://doi.org/10.2307/413107</a>.
+</div>
+<div id="ref-weizenbaum1966" class="csl-entry" role="listitem">
+Weizenbaum, Joseph. 1966. <span>‘<span>ELIZA</span>—a Computer Program for the Study of Natural Language Communication Between Man and Machine’</span>. <em>Communications of the ACM</em> 9 (1): 36–45. <a href="https://doi.org/10.1145/365153.365168">https://doi.org/10.1145/365153.365168</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/en\/handbook\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/09-generative-media.html" class="pagination-link" aria-label="Generative media: synthetic voice, video and deepfakes">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Generative media: synthetic voice, video and deepfakes</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/11-personalisation.html" class="pagination-link" aria-label="Personalisation, recommender systems and persuasion">
+        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 János Abonyi · University of Pannonia · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" target="_self">Course home page</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/" target="_self">Practical guide</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_self">Teaching materials</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">All textbooks</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Practical guide to the AI in Communication handbook: exercises with browser apps, a data science workshop with Colab notebooks and prompt-generated analyses, guides to vibe coding and marketing, a project bank, an idea bank, a skill library and a case study.">
+
+<title>C4. Prompt library – AI in Communication – Practical Guide</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../projects/project-bank.html" rel="next">
+<link href="../guides/c3-marketing.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a0d5e52265f5f9d9f59a76050b0fc682.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<meta property="og:title" content="C4. Prompt library – AI in Communication – Practical Guide">
+<meta property="og:description" content="Practical guide to the AI in Communication handbook: exercises with browser apps, a data science workshop with Colab notebooks and prompt-generated analyses, guides to vibe coding and marketing, a project bank, an idea bank, a skill library and a case study.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/abrak/gen/borito.png">
+<meta property="og:site_name" content="AI in Communication – Practical Guide">
+<meta property="og:image:height" content="1871">
+<meta property="og:image:width" content="1323">
+<link rel="alternate" hreflang="hu" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c4-prompttar.html"><link rel="alternate" hreflang="en" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/guides/c4-prompt-library.html"><link rel="alternate" hreflang="x-default" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/guides/c4-prompt-library.html"></head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/">
+    <span class="navbar-title">AI in Communication</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/"> 
+<span class="menu-text">Handbook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Practical guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/"> 
+<span class="menu-text">Teaching materials</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/utmutatok/c4-prompttar.html"> 
+<span class="menu-text">Magyar</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">All textbooks</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/en/text/gyakorlat/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="../ai-in-communication-practice.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../guides/c1-workspace.html">How-to guides</a></li><li class="breadcrumb-item"><a href="../guides/c4-prompt-library.html">C4. Prompt library</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../newsroom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The practice newsroom</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Gyakorlatok</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/01-mediation-chain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The path of a message: mapping the mediation chain</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/02-keeping-your-voice.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Preserving your own voice: voice comparison and brand voice guide</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/03-geo-visibility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Visibility in generative search: a visibility log</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/04-information-needs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">What do we want to know? Information needs map and CRISP-DM</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/05-ai-maturity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">How far has the team got? AI maturity self-assessment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/06-personas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">A persona from data, and the persona test</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/07-visual.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Three routes to a picture: critical evaluation of visual AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/08-prompt-building.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Three versions of one text: prompt building and critical comparison</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/09-deepfake.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Faked content: recognition log and crisis procedure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/10-chatbot.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">A chatbot script with sensitive cases</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/11-recommender.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Recommender systems and horizons: simulation and recommendation log</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/12-engagement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">An engagement strategy with AI-supported participation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/13-agents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">What should we hand over to the machine? Delegation map and oversight memo</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/14-ethics-audit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">EU AI Act classification and ethics audit</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/15-media-coverage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Analysing media coverage with two methods</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/16-kpi-ab-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">A measurement system for a campaign: KPI pyramid and A/B test</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Claude a gyakorlatban</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d1-outputs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D1. Which output, which tool?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d2-document-slides.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D2. Document, table, slide deck</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d3-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D3. Poster, post, web page: designing on the canvas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d4-film.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D4. Short film and motion graphics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d5-dashboard.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D5. Dashboard and report from live data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d6-skills.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D6. Skills: reusing a proven working method</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../claude/d7-scheduled.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">D7. Scheduled tasks, the browser and agents in everyday work</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Data science workshop</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../workshop/01-two-routes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M1. Two routes to data analysis: code and prompt</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../workshop/02-text-analysis-colab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M2. Text analysis by two routes: controlled model and prompting</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../workshop/03-report-dashboard.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M3. Campaign report and dashboard from platform exports</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../workshop/04-ab-test-forecast.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M4. A/B test and ticket sales forecast</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../workshop/05-recommender-colab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">M5. Recommender systems and the feedback loop</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">How-to guides</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../guides/c1-workspace.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C1. Working environment: tools, projects, skills, rules</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../guides/c2-vibe-coding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C2. Vibe coding: small apps with no programming background</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../guides/c3-marketing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">C3. Marketing and communication with AI: a campaign from start to finish</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../guides/c4-prompt-library.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">C4. Prompt library</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Projects, skills, case study</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/project-bank.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project bank</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/idea-bank.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Idea bank: what can we use for what?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/skill-library.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Skill library</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/case-study.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open case study: AI in the work of a university media newsroom</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/capstone.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Capstone project and examination questions</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-prompt-card" id="toc-the-prompt-card" class="nav-link active" data-scroll-target="#the-prompt-card">The prompt card</a></li>
+  <li><a href="#five-rules-that-apply-to-every-prompt" id="toc-five-rules-that-apply-to-every-prompt" class="nav-link" data-scroll-target="#five-rules-that-apply-to-every-prompt">Five rules that apply to every prompt</a></li>
+  <li><a href="#research-and-planning" id="toc-research-and-planning" class="nav-link" data-scroll-target="#research-and-planning">Research and planning</a></li>
+  <li><a href="#writing" id="toc-writing" class="nav-link" data-scroll-target="#writing">Writing</a></li>
+  <li><a href="#checking-and-editing" id="toc-checking-and-editing" class="nav-link" data-scroll-target="#checking-and-editing">Checking and editing</a></li>
+  <li><a href="#visual-work" id="toc-visual-work" class="nav-link" data-scroll-target="#visual-work">Visual work</a></li>
+  <li><a href="#community-and-relations" id="toc-community-and-relations" class="nav-link" data-scroll-target="#community-and-relations">Community and relations</a></li>
+  <li><a href="#measurement-and-analysis" id="toc-measurement-and-analysis" class="nav-link" data-scroll-target="#measurement-and-analysis">Measurement and analysis</a></li>
+  <li><a href="#learning-and-reflection" id="toc-learning-and-reflection" class="nav-link" data-scroll-target="#learning-and-reflection">Learning and reflection</a></li>
+  <li><a href="#what-to-check" id="toc-what-to-check" class="nav-link" data-scroll-target="#what-to-check">What to check</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../guides/c1-workspace.html">How-to guides</a></li><li class="breadcrumb-item"><a href="../guides/c4-prompt-library.html">C4. Prompt library</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-c4" class="quarto-section-identifier">C4. Prompt library</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="doboz doboz-cel"><div class="doboz-cim">Learning outcomes</div><div class="doboz-tartalom">
+<p>By the end of this guide you will be able to</p>
+<ul>
+<li>keep a record of proven prompts in a uniform format, with an owner and a version;</li>
+<li>adapt the samples of the prompt library to your own organisation;</li>
+<li>improve a prompt using Grice’s maxims and the four layers of checking.</li>
+</ul>
+</div></div>
+<p>The prompt library is the shared knowledge of the team: the prompts that work well, in one place and in a uniform format, so that not everyone has to start from scratch. The prompts in the library are templates: always fill in the parts in square brackets with your own material. The sample prompts of the exercises can be found with each exercise; here you will find prompts for everyday work that do not depend on the exercises.</p>
+<section id="the-prompt-card" class="level2">
+<h2 class="anchored" data-anchor-id="the-prompt-card">The prompt card</h2>
+<p>Every prompt is a card with the following fields. The prompt library can be kept in a spreadsheet, in a shared document or in the saved files of the <a href="../labs/08-prompt-building.html">prompt builder app</a>.</p>
+<div id="tbl-promptkartya" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-promptkartya-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: The fields of the prompt card
+</figcaption>
+<div aria-describedby="tbl-promptkartya-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Content</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Name and goal</td>
+<td style="text-align: left;">what it is for, in one sentence</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Prompt</td>
+<td style="text-align: left;">the full text, with fields to fill in</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Input</td>
+<td style="text-align: left;">what material it needs (factual material, export, persona)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Check</td>
+<td style="text-align: left;">what has to be checked in the output</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Owner and version</td>
+<td style="text-align: left;">who is responsible for it, when it was updated</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Experience</td>
+<td style="text-align: left;">when it worked well and when it did not</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="five-rules-that-apply-to-every-prompt" class="level2">
+<h2 class="anchored" data-anchor-id="five-rules-that-apply-to-every-prompt">Five rules that apply to every prompt</h2>
+<ol type="1">
+<li><strong>Role, task, audience, material.</strong> The model does not know the organisation; whatever you do not tell it, it fills in with the average.</li>
+<li><strong>Keeping to sources and flagging gaps.</strong> “Work only from the attached material; flag anything that is missing.”</li>
+<li><strong>Form.</strong> Length, structure, output format.</li>
+<li><strong>Marking uncertainty.</strong> “Where you are uncertain, mark it with (?); do not invent references.”</li>
+<li><strong>Self-check.</strong> “At the end, list the factual statements and their sources.”</li>
+</ol>
+</section>
+<section id="research-and-planning" class="level2">
+<h2 class="anchored" data-anchor-id="research-and-planning">Research and planning</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Background research with sources</div><div class="doboz-tartalom">
+<p>Summarise what is known about [topic] from the point of view of [audience]. Cite only sources that you have actually found (with a link); keep apart the facts, the disputed claims and your own conclusions. At the end, list what you were unable to find.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Outline of a communication plan</div><div class="doboz-tartalom">
+<p>Organisation: [description]. Period: [period]. Goals: [goals]. Audiences: [personas]. Prepare a one-page outline of a communication plan: main messages for each audience, channels and their roles, key occasions, metrics. Where a decision is needed (cost, person responsible), do not decide for us, but mark it.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Analysis of competitors and the environment</div><div class="doboz-tartalom">
+<p>The public material below is about the communication of [organisations]: [material or links]. Compare them in terms of main message, tone, channels and visual world. Describe what gap you see for our organisation ([description]). Do not state anything that is not in the material.</p>
+</div></div>
+</section>
+<section id="writing" class="level2">
+<h2 class="anchored" data-anchor-id="writing">Writing</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Press release</div><div class="doboz-tartalom">
+<p>From the attached factual material, write a press release of no more than 300 words in an inverted pyramid structure: a headline (no more than 12 words, including the name of the organisation), a lead that answers the six questions, two paragraphs of detail, one quotation taken word for word from those attached, and a closing with the contact person. Do not rewrite or invent quotations.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Plain-language version</div><div class="doboz-tartalom">
+<p>Rewrite the specialist text below for [audience], in no more than [number] words. Explain the technical terms or replace them with everyday ones, but do not compromise on accuracy. At the end, list what you left out of the original.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Version in English</div><div class="doboz-tartalom">
+<p>Make an English version of the text below for an international audience. Do not translate word for word: explain whatever is not obvious to a foreign reader (names of institutions, places, systems). At the end, list where you departed from the original, and why.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Outline of a speech or welcome address</div><div class="doboz-tartalom">
+<p>[Occasion], [audience], [length]. The speaker’s three ideas: [ideas]. Prepare an outline of the speech in bullet points (not a finished text), leaving the wording to the speaker’s own voice. Mark where it would be worth telling a personal story.</p>
+</div></div>
+</section>
+<section id="checking-and-editing" class="level2">
+<h2 class="anchored" data-anchor-id="checking-and-editing">Checking and editing</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Fact-checking against the source</div><div class="doboz-tartalom">
+<p>Compare every factual statement in the text below with the attached source material. In a table: statement, its counterpart in the source (quotation), matches / differs / not in the source. Do not correct the text, only check it.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Critical reader</div><div class="doboz-tartalom">
+<p>Read this text through the eyes of [audience]. In no more than five points, say where it is hard to understand, where it is not credible, where evidence is missing, and what might put the reader off. Do not rewrite the text.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Accessibility check</div><div class="doboz-tartalom">
+<p>Review the text and image description below for accessibility: sentence length, technical terms, abbreviations, link texts (“click here” is to be avoided), alternative text for images, captions for the video. Suggest improvements as a list.</p>
+</div></div>
+</section>
+<section id="visual-work" class="level2">
+<h2 class="anchored" data-anchor-id="visual-work">Visual work</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Versions of an image prompt</div><div class="doboz-tartalom">
+<p>For the same topic ([topic]), write three different image prompts: one with a photographic, one with an illustrative and one with a graphic approach. Each should include: composition, colours, format, exclusions (recognisable person, logo, text), diversity.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Structure of a slide deck</div><div class="doboz-tartalom">
+<p>For a presentation on [topic], [length], [audience]. Suggest a structure of no more than ten slides: for each slide one statement as the title, an idea for the figure or picture that goes with it, and one sentence for the speaker notes. Use bullet points only where they cannot be avoided.</p>
+</div></div>
+</section>
+<section id="community-and-relations" class="level2">
+<h2 class="anchored" data-anchor-id="community-and-relations">Community and relations</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Collecting recurring questions</div><div class="doboz-tartalom">
+<p>On the basis of the comments and messages below, received this week (anonymised), collect the recurring questions by frequency, and for each one mark whether the attached FAQ contains an answer. List the missing ones separately.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Preparing an expert for an interview</div><div class="doboz-tartalom">
+<p>One of our experts is giving an interview on [topic] to [media outlet]. Prepare a one-page briefing: the three main messages, five likely questions (including two sensitive ones), and for each a short, factual direction for the answer. Do not word the answers for them.</p>
+</div></div>
+</section>
+<section id="measurement-and-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="measurement-and-analysis">Measurement and analysis</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Interpreting an export in code</div><div class="doboz-tartalom">
+<p>I have attached a platform export (CSV). Describe what columns it contains and what they mean, then calculate in code: [metrics with definitions]. Give the result in a table, show the code, and flag any metric that cannot be calculated.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Draft of a monthly media report</div><div class="doboz-tartalom">
+<p>On the basis of the list of coverage below (title, media outlet, date, link, short extract), prepare a draft monthly media report: the number of items by type of media, the main topics, the distribution of tone (with a reason for every classification), three highlighted items. Do the calculations in code.</p>
+</div></div>
+</section>
+<section id="learning-and-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="learning-and-reflection">Learning and reflection</h2>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Evaluation afterwards</div><div class="doboz-tartalom">
+<p>The [campaign/event] is over. The data: [results compared with the goals]. The team’s experience: [notes]. Prepare a one-page evaluation: what worked, what did not, why (from the data and the notes, not from assumptions), and what we will change next time. No blame.</p>
+</div></div>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Improving a prompt</div><div class="doboz-tartalom">
+<p>I use this prompt: [prompt]. The output is not good because: [what the problem is]. Suggest an improved version, and explain which change solves what. If the problem is not in the prompt but in the input material, say so.</p>
+</div></div>
+</section>
+<section id="what-to-check" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-check">What to check</h2>
+<ul>
+<li>Is every prompt on a uniform card, with an owner and a version?</li>
+<li>Do the prompts include keeping to sources, flagging gaps and marking uncertainty?</li>
+<li>Is the library updated regularly in the light of experience?</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/en\/practice\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../guides/c3-marketing.html" class="pagination-link" aria-label="C3. Marketing and communication with AI: a campaign from start to finish">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">C3. Marketing and communication with AI: a campaign from start to finish</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../projects/project-bank.html" class="pagination-link" aria-label="Project bank">
+        <span class="nav-page-text">Project bank</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 János Abonyi · University of Pannonia · text: CC BY-NC-SA 4.0 · code: MIT</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" target="_self">Course home page</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/" target="_self">Handbook</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_self">Teaching materials</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">All textbooks</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

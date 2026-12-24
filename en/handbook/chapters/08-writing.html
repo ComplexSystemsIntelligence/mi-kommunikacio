@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+
+<title>8&nbsp; Writing with large language models – AI in Communication</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/09-generative-media.html" rel="next">
+<link href="../chapters/07-visual.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fbdc50f237cf12febd2df5869831083.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<meta property="og:title" content="8&nbsp; Writing with large language models – AI in Communication">
+<meta property="og:description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/abrak/gen/terkep-08.svg">
+<meta property="og:site_name" content="AI in Communication">
+<link rel="alternate" hreflang="hu" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html"><link rel="alternate" hreflang="en" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/08-writing.html"><link rel="alternate" hreflang="x-default" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/08-writing.html"></head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/">
+    <span class="navbar-title">AI in Communication</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Handbook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/"> 
+<span class="menu-text">Practical guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/"> 
+<span class="menu-text">Teaching materials</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/08-szovegiras.html"> 
+<span class="menu-text">Magyar</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">All textbooks</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/en/text/kezikonyv/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/07-visual.html">Part IV – Creating together</a></li><li class="breadcrumb-item"><a href="../chapters/08-writing.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Part I – Communication in the age of AI</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-ai-mediated-communication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">AI-mediated communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-uniqueness.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Homogenised voice, preserved distinctiveness</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-messages-through-machines.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Messages through the machine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Part II – Information needs and the organisation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-information-needs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The communicator’s information needs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-ai-maturity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">AI maturity in the communication organisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Part III – Audience</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-personas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Part IV – Creating together</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-visual.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Visual communication and multimodal AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-writing.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-generative-media.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Generative media: synthetic voice, video and deepfakes</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-chatbots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Part V – Engagement and persuasion</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-personalisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-engagement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Engagement, experience design and emotional AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Part VI – Autonomy and responsibility</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-agents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Agents in communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-ethics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Ethics, regulation and disinformation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Part VII – Data science in the communicator’s hands</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-text-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Text and discourse analysis, media monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-measurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Measurement, analysis and optimisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Closing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-future.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The communicator in 2030</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a-cases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">The three running cases</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">English–Hungarian glossary</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">The AI Act and communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/d-syllabus-coverage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Coverage of the course syllabus</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#sec-szovegiras-mukodes" id="toc-sec-szovegiras-mukodes" class="nav-link active" data-scroll-target="#sec-szovegiras-mukodes"><span class="header-section-number">8.1</span> How does a large language model work?</a>
+  <ul class="collapse">
+  <li><a href="#sec-szovegiras-korlatok" id="toc-sec-szovegiras-korlatok" class="nav-link" data-scroll-target="#sec-szovegiras-korlatok"><span class="header-section-number">8.1.1</span> The three main limitations</a></li>
+  </ul></li>
+  <li><a href="#sec-szovegiras-folyamat" id="toc-sec-szovegiras-folyamat" class="nav-link" data-scroll-target="#sec-szovegiras-folyamat"><span class="header-section-number">8.2</span> Writing as a process: where does the machine help?</a>
+  <ul class="collapse">
+  <li><a href="#sec-szovegiras-bizonyitekok" id="toc-sec-szovegiras-bizonyitekok" class="nav-link" data-scroll-target="#sec-szovegiras-bizonyitekok"><span class="header-section-number">8.2.1</span> What do the experiments show?</a></li>
+  </ul></li>
+  <li><a href="#sec-szovegiras-promptolas" id="toc-sec-szovegiras-promptolas" class="nav-link" data-scroll-target="#sec-szovegiras-promptolas"><span class="header-section-number">8.3</span> Prompting techniques</a></li>
+  <li><a href="#sec-szovegiras-szintek" id="toc-sec-szovegiras-szintek" class="nav-link" data-scroll-target="#sec-szovegiras-szintek"><span class="header-section-number">8.4</span> Levels of collaboration</a>
+  <ul class="collapse">
+  <li><a href="#sec-szovegiras-ellenorzes" id="toc-sec-szovegiras-ellenorzes" class="nav-link" data-scroll-target="#sec-szovegiras-ellenorzes"><span class="header-section-number">8.4.1</span> Workflow and checking</a></li>
+  </ul></li>
+  <li><a href="#sec-szovegiras-iv" id="toc-sec-szovegiras-iv" class="nav-link" data-scroll-target="#sec-szovegiras-iv"><span class="header-section-number">8.5</span> The big idea and the story arc</a></li>
+  <li><a href="#sec-szovegiras-jeloles" id="toc-sec-szovegiras-jeloles" class="nav-link" data-scroll-target="#sec-szovegiras-jeloles"><span class="header-section-number">8.6</span> Labelling and ethics</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/07-visual.html">Part IV – Creating together</a></li><li class="breadcrumb-item"><a href="../chapters/08-writing.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-szovegiras" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-08.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">Seventy-seven articles</div><div class="doboz-tartalom">
+<p>In January 2023 a search engine optimisation specialist noticed something odd: for months CNET, one of the best-known American technology news sites, had been publishing short articles explaining basic financial concepts under the byline “CNET Money Staff”. That the author was in fact an in-house text-generation system could be discovered only by those who hovered the mouse over the author’s name. Journalists at Futurism took a look at one of the articles, which explained compound interest, and found an error in the very first example: according to the text, someone who deposits ten thousand dollars at three per cent interest <em>earns</em> 10,300 dollars in a year, when in reality it is three hundred.</p>
+<p>The editors then went through every machine-written article. Of the seventy-seven, forty-one had to be corrected: a few in substance, the rest because of incomplete company names, transposed numbers or imprecise wording. Some correction notes said that sentences that were “not entirely original” had been replaced <span class="citation" data-cites="verge2023cnet">(<a href="../references.html#ref-verge2023cnet" role="doc-biblioref">Sato and Roth 2023</a>)</span>. The site suspended the experiment.</p>
+<p>The lesson is not that the machine writes badly. The articles were fluent, well edited and believable, and that is precisely what made them dangerous. The errors slipped through where the workflow assumed that a fluent text is also a correct text, and where readers did not know whose work they were reading. This chapter is about how to reap the benefits of machine writing while the facts, the responsibility and the voice remain in human hands.</p>
+</div></div>
+<p>Writing is the backbone of communication work, and it is also the area that large language models have transformed fastest and most deeply. Press release, post, newsletter, speech, reply, summary, grant application: the machine can draft any of them in a few seconds. In the previous chapters we saw that this help is not neutral: the machine makes voices more uniform, it can shift opinions, and the audience may receive it with suspicion. This chapter concentrates on the practical side. It shows how a language model works, what its limitations are, how to prompt well, what levels of collaboration there are between human and machine, and when the machine’s contribution has to be labelled.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Learning outcomes</div><div class="doboz-tartalom">
+<p>By the end of this chapter you will be able to</p>
+<ul>
+<li>explain in plain terms how large language models work and what their main limitations are (hallucination, currency, context);</li>
+<li>apply the most important prompting techniques (role and context, examples, breaking the task into steps, self-checking);</li>
+<li>distinguish the levels of human–machine collaboration, and choose between them deliberately;</li>
+<li>design a writing workflow in which the facts, the responsibility and the voice remain in human hands;</li>
+<li>decide on labelling the contribution of AI on the basis of genre and context.</li>
+</ul>
+</div></div>
+<p>We begin with how the models work, because without an understanding of the limitations, prompting remains no more than a bag of tricks. The classic model of the writing process will then show you where the machine helps and where it does not, and what the experiments say about this. The techniques of prompting are followed by the levels of collaboration and the workflow. After that we look at what the machine cannot decide for you: what the big idea is, and along what arc you lead your audience through it. Finally, we turn to questions of labelling and ethics.</p>
+<section id="sec-szovegiras-mukodes" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="sec-szovegiras-mukodes"><span class="header-section-number">8.1</span> How does a large language model work?</h2>
+<p>A large language model (LLM) is a neural network that has been trained on an enormous amount of text to predict, from a given context, the next <strong>token</strong>, that is, the next word or part of a word. Today’s models are built on the transformer architecture, whose key is the <strong>attention</strong> mechanism: when processing each word, the model “looks at” which other words in the context are important <span class="citation" data-cites="vaswani2017">(<a href="../references.html#ref-vaswani2017" role="doc-biblioref">Vaswani et al. 2017</a>)</span>. When generating text, the model proceeds token by token: it computes the probability of the possible next tokens, chooses one of them, appends it to the text and repeats the process (Figure <a href="#fig-llm-mukodes" class="quarto-xref"><span>8.1</span></a>).</p>
+<div id="fig-llm-mukodes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-llm-mukodes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/llm-mukodes.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-llm-mukodes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.1: Outline of how a large language model works. From the context, the model computes the probability distribution of the next token, chooses from it, appends the choice to the text and starts again. The randomness of the choice is controlled by the sampling settings.
+</figcaption>
+</figure>
+</div>
+<p>After pre-training alone, the models are fine-tuned in further steps: to follow instructions, to hold a dialogue and, on the basis of human feedback, to give helpful and safe answers. This is what turns the model into an “assistant” that answers questions and carries out tasks. The essence of how it works does not change, however: the model produces probable text; it does not look up facts in a database.</p>
+<section id="sec-szovegiras-korlatok" class="level3" data-number="8.1.1">
+<h3 data-number="8.1.1" class="anchored" data-anchor-id="sec-szovegiras-korlatok"><span class="header-section-number">8.1.1</span> The three main limitations</h3>
+<p><strong>Hallucination.</strong> The model may confidently state something untrue: invented data, a non-existent source, a wrong quotation, an incorrect date. The literature calls this <strong>hallucination</strong> and regards it as one of the best-documented problems of language generation <span class="citation" data-cites="ji2023hallucination">(<a href="../references.html#ref-ji2023hallucination" role="doc-biblioref">Ji et al. 2023</a>)</span>. The cause lies in how the model works: it looks for a probable continuation, and a statement that sounds plausible but is false can also be probable. Hallucination is particularly dangerous where accuracy is essential: names, numbers, dates, quotations, legal and health claims.</p>
+<p><strong>Currency.</strong> The model’s knowledge extends to the date on which its training data was closed. It knows what has happened since only if the system supplements the model with a search engine, attached documents or some other source (Chapter <a href="10-chatbots.html" class="quarto-xref"><span>10</span></a>).</p>
+<p><strong>Context.</strong> The model can “keep in view” only a limited amount of text at a time (this is the <strong>context window</strong>). The context window of today’s models is large, and even the text of several books may fit into it, but the models often pay less attention to details in the middle of very long materials. Moreover, all the model knows about the organisation is what we give it in the prompt or in the attached materials.</p>
+<div class="doboz doboz-hiba"><div class="doboz-cim">Accepting references blindly</div><div class="doboz-tartalom">
+<p>On request, language models also provide references, and these often look entirely plausible: an existing journal, a well-known author, a believable title. They may nevertheless be invented. Never let a reference, a figure or a quotation into a communication piece, a press release or a study unless a human has checked it in the original source. Every reference in this book has been checked in this way.</p>
+</div></div>
+</section>
+</section>
+<section id="sec-szovegiras-folyamat" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="sec-szovegiras-folyamat"><span class="header-section-number">8.2</span> Writing as a process: where does the machine help?</h2>
+<p>Cognitive psychology regards writing not as a single activity but as a system of interlocking subprocesses. According to the highly influential model of Flower and Hayes, the writer alternates between three main processes <span class="citation" data-cites="hayes1981">(<a href="../references.html#ref-hayes1981" role="doc-biblioref">Flower and Hayes 1981</a>)</span>. During <strong>planning</strong>, writers set goals, gather ideas from long-term memory and from sources, and organise them. <strong>Translating</strong>, as the authors call it, turns ideas into sentences. During <strong>reviewing</strong>, the writer rereads and improves the text. The three processes are directed by an internal <strong>monitor</strong>, which decides when each of them is needed; the processes run not one after the other but repeatedly, nested in each other. Two further components of the model are the <strong>task environment</strong> (the assignment, the audience and the text written so far) and the writer’s <strong>long-term memory</strong> (knowledge of the topic, the audience and the genre).</p>
+<p>The model is still useful today because it shows precisely where the contributions of machine and human differ (Figure <a href="#fig-iras-folyamat" class="quarto-xref"><span>8.2</span></a>). A language model is strongest in translating: it turns ideas into text quickly, fluently and in line with the norms of the genre. It also helps well with some parts of planning (gathering ideas, suggesting a structure) and with the surface layers of reviewing (grammar, shortening, clarity). What it lacks are the two “external” components of the model: the machine does not know the task environment (what the organisation wants to achieve, what really happened, who the audience is), and it has no knowledge of its own about the reality of the organisation. In the CNET case it was exactly these two components that were missing: the translating was excellent, but the checking of facts, that is, the deep layer of reviewing, and the monitoring did not work.</p>
+<div id="fig-iras-folyamat" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-iras-folyamat-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/iras-folyamat.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-iras-folyamat-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.2: The cognitive process model of writing <span class="citation" data-cites="hayes1981">(<a href="../references.html#ref-hayes1981" role="doc-biblioref">Flower and Hayes 1981</a>)</span> and the machine’s contribution. The language model is strong in translating and helps with planning and surface-level reviewing; knowledge of the task environment, knowledge of the organisation, fact-checking and monitoring remain human tasks.
+</figcaption>
+</figure>
+</div>
+<section id="sec-szovegiras-bizonyitekok" class="level3" data-number="8.2.1">
+<h3 data-number="8.2.1" class="anchored" data-anchor-id="sec-szovegiras-bizonyitekok"><span class="header-section-number">8.2.1</span> What do the experiments show?</h3>
+<p>By now there are controlled experiments on the effects of machine writing as well. In Noy and Zhang’s preregistered experiment, 453 professionals with degrees (marketers, grant writers, consultants, data analysts, HR professionals) carried out 20–30-minute writing tasks typical of their occupation; half of the participants were given access to a chatbot <span class="citation" data-cites="noy2023">(<a href="../references.html#ref-noy2023" role="doc-biblioref">Noy and Zhang 2023</a>)</span>. Those who used the machine finished in 40 per cent less time on average, and independent evaluators rated their texts 18 per cent better. The differences between participants narrowed: weaker writers improved the most. The authors themselves pointed out the limitation: the tasks did not require precise factual knowledge, or familiarity with the organisation’s goals and audience. In other words, they left out exactly the two components that, according to the cognitive model, the machine cannot supply.</p>
+<p>In the CoAuthor dataset, Lee, Liang and Yang recorded, keystroke by keystroke, more than a thousand writing sessions in which writers could accept, modify or reject the suggestions of a language model <span class="citation" data-cites="lee2022coauthor">(<a href="../references.html#ref-lee2022coauthor" role="doc-biblioref">Lee et al. 2022</a>)</span>. The data show that co-writing is not simply a matter of speed: the machine’s suggestions shape the direction the text takes, and a considerable share of writers do accept them. We saw in the first chapter that this comes at a price: texts written with machine help may be better individually, but taken together they are more alike <span class="citation" data-cites="doshi2024">(<a href="../references.html#ref-doshi2024" role="doc-biblioref">Doshi and Hauser 2024</a>)</span>, and authors feel less ownership of the text, while they often publish it under their own name all the same <span class="citation" data-cites="draxler2024ghostwriter">(<a href="../references.html#ref-draxler2024ghostwriter" role="doc-biblioref">Draxler et al. 2024</a>)</span> (Chapter <a href="01-ai-mediated-communication.html" class="quarto-xref"><span>1</span></a>).</p>
+<div id="tbl-szovegiras-bizonyitekok" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-szovegiras-bizonyitekok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;8.1: Summary of experimental findings on machine writing.
+</figcaption>
+<div aria-describedby="tbl-szovegiras-bizonyitekok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>What do we know?</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Does the machine make writing faster?</td>
+<td>Yes, considerably, for well-defined writing tasks</td>
+<td><span class="citation" data-cites="noy2023">Noy and Zhang (<a href="../references.html#ref-noy2023" role="doc-biblioref">2023</a>)</span></td>
+</tr>
+<tr class="even">
+<td>Does quality improve?</td>
+<td>Surface quality does, mainly for weaker writers</td>
+<td><span class="citation" data-cites="noy2023">Noy and Zhang (<a href="../references.html#ref-noy2023" role="doc-biblioref">2023</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>Who directs the text?</td>
+<td>The machine’s suggestions substantially shape the direction of the text</td>
+<td><span class="citation" data-cites="lee2022coauthor">Lee et al. (<a href="../references.html#ref-lee2022coauthor" role="doc-biblioref">2022</a>)</span></td>
+</tr>
+<tr class="even">
+<td>What happens in the aggregate?</td>
+<td>Individual texts are better, but more alike</td>
+<td><span class="citation" data-cites="doshi2024">Doshi and Hauser (<a href="../references.html#ref-doshi2024" role="doc-biblioref">2024</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>Whose text is it?</td>
+<td>Authors feel less ownership, but publish it under their own name</td>
+<td><span class="citation" data-cites="draxler2024ghostwriter">Draxler et al. (<a href="../references.html#ref-draxler2024ghostwriter" role="doc-biblioref">2024</a>)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-szovegiras-promptolas" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="sec-szovegiras-promptolas"><span class="header-section-number">8.3</span> Prompting techniques</h2>
+<p>The communicative foundations of prompt writing were discussed in Chapter <a href="03-messages-through-machines.html" class="quarto-xref"><span>3</span></a> (Grice’s maxims). Here we sum up the techniques that are most often used and have also been studied in the literature.</p>
+<ol type="1">
+<li><strong>Role and context.</strong> At the beginning of the prompt, state on whose behalf, in what situation and for whom the model is writing. Attach the organisation’s background material (brand voice, fact sheet, personas), or make it available in the knowledge base of a project (<a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/guides/c1-workspace.html" target="_blank" rel="noopener">Guide C1</a>).</li>
+<li><strong>Examples (<em>few-shot</em>).</strong> Two or three good examples of the desired output improve the result a great deal. The ability of large language models to grasp a task from a few examples was demonstrated systematically by Brown and colleagues <span class="citation" data-cites="brown2020fewshot">(<a href="../references.html#ref-brown2020fewshot" role="doc-biblioref"><span class="nocase">Brown et al.</span> 2020</a>)</span>. In communication, the examples may come from the voice corpus (Chapter <a href="02-uniqueness.html" class="quarto-xref"><span>2</span></a>).</li>
+<li><strong>Breaking the task into steps.</strong> For a complex task, ask the model to proceed step by step, or divide the task into several successive prompts (outline, then elaboration, then shortening, then checking). Step-by-step reasoning can improve the results of tasks that require several steps <span class="citation" data-cites="wei2022cot">(<a href="../references.html#ref-wei2022cot" role="doc-biblioref">Wei et al. 2022</a>)</span>.</li>
+<li><strong>Formal requirements.</strong> Specify the length, the structure, the channel and the form of the output (for example a table, a bulleted list, with a headline and a lead).</li>
+<li><strong>Constraints and flagging gaps.</strong> Say what is not allowed (invented data, certain expressions), and ask the model to mark gaps and uncertainties (for example: [MISSING: …], [TO BE CHECKED]).</li>
+<li><strong>Self-checking.</strong> Ask the model to list, after the text, the claims that need to be checked, or to compare the text with the attached fact sheet.</li>
+<li><strong>Iteration.</strong> The first answer is rarely the best. Give specific feedback (“shorter, fewer adjectives, put the main point in the first sentence”) and ask for a new version.</li>
+</ol>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Sample prompt: press release from a fact sheet</div><div class="doboz-tartalom">
+<p>Role: you are a press officer at {{organisation}}.</p>
+<p>Task: write a press release of no more than 300 words from the attached fact sheet.</p>
+<p>Structure: headline (no more than 12 words, including the name of the organisation); lead (the six questions: who, what, when, where, why, how); two explanatory paragraphs; one quotation from the attached quotations, verbatim; a closing with the contact person’s details.</p>
+<p>Rules: use only claims that appear in the fact sheet; do not rephrase or invent quotations; where data is missing: [MISSING: …]; avoid the banned expressions in the brand voice guide.</p>
+<p>Finally: list separately all the names, numbers and dates that appear in the text, together with the corresponding line of the fact sheet, so that they can be checked.</p>
+<p>Fact sheet: {{attached}} · Quotations: {{attached}} · Brand voice guide: {{attached}}</p>
+</div></div>
+</section>
+<section id="sec-szovegiras-szintek" class="level2" data-number="8.4">
+<h2 data-number="8.4" class="anchored" data-anchor-id="sec-szovegiras-szintek"><span class="header-section-number">8.4</span> Levels of collaboration</h2>
+<p>Human and machine can write together at different levels, depending on who provides the content, who writes the text and who is responsible for it (Figure <a href="#fig-egyuttmukodes" class="quarto-xref"><span>8.3</span></a>).</p>
+<div id="fig-egyuttmukodes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-egyuttmukodes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/egyuttmukodes.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-egyuttmukodes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.3: Levels of human–machine collaboration in writing. From left to right the machine’s role in creating the text grows, but at every level a human is responsible for the content, the facts and publication.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><strong>Human writes, machine corrects.</strong> The text is written by a human; the machine improves spelling, grammar and clarity, shortens or translates.</li>
+<li><strong>Human outlines, machine elaborates.</strong> The human sets down the main point, the structure and the facts, the machine turns this into text, and the human edits it.</li>
+<li><strong>Machine drafts, human rewrites.</strong> The machine writes a draft from a fact sheet, and the human reworks it in substance, drawing on their own voice and knowledge.</li>
+<li><strong>Machine writes, human approves.</strong> The machine writes a finished text, and the human checks and approves it. This level is recommended only for well-defined, repetitive, low-risk genres (such as versions for different channels, metadata, routine notices), with a strict checking procedure.</li>
+</ol>
+<p>The choice of level depends on the genre, the risk and how personal the text is. A routine event notice may well be produced at level 4. A message of condolence, a statement in a crisis or a leader’s speech, on the other hand, must stay at level 1 or 2. Here the audience rightly expects real human thought and responsibility behind the text.</p>
+<div class="doboz doboz-esetC"><div class="doboz-cim">C – Sourdough House: replying to a complaint</div><div class="doboz-tartalom">
+<p>In a Google review, a customer complains that the sourdough bread was raw inside. The owner asks the machine to write a reply. It produces a polite but generic text (“We are sorry for the inconvenience, quality is important to us…”). The owner does not send it. Instead, they call the baker, and it turns out that the oven temperature had been fluctuating that day. The owner then writes the reply in person: they apologise, say what happened and offer a fresh loaf. The machine is used only to check the spelling of the owner’s text. Several regular customers add positive comments below the reply. The lesson of the case: in handling complaints, individuality and fact (what really happened) are worth more than perfect wording.</p>
+</div></div>
+<section id="sec-szovegiras-ellenorzes" class="level3" data-number="8.4.1">
+<h3 data-number="8.4.1" class="anchored" data-anchor-id="sec-szovegiras-ellenorzes"><span class="header-section-number">8.4.1</span> Workflow and checking</h3>
+<p>Checking a text written with machine help is not simple proofreading, nor a last step tacked on to the end of the process. Figure <a href="#fig-szovegiras-munkafolyamat" class="quarto-xref"><span>8.4</span></a> shows a workflow in which the human is present both at the beginning (fact sheet, level, prompt) and at the end (checking, labelling, approval), while the machine works in the middle. Checking consists of four layers.</p>
+<div id="fig-szovegiras-munkafolyamat" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-szovegiras-munkafolyamat-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/szovegiras-munkafolyamat.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-szovegiras-munkafolyamat-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.4: Workflow for a text written with machine help. The fact sheet and the level of collaboration are determined by a human; the draft goes through the four layers of checking, and if it gets stuck at any of them, it goes back for revision. Publication is preceded by a decision on labelling and by human approval.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><strong>Fact check:</strong> does every name, number, date, quotation and claim match the source?</li>
+<li><strong>Voice check:</strong> does the text speak in the organisation’s voice, is it free of machine-like phrases (Chapter <a href="02-uniqueness.html" class="quarto-xref"><span>2</span></a>)?</li>
+<li><strong>Purpose check:</strong> does it answer the persona’s question, does it suit the channel (Chapter <a href="06-personas.html" class="quarto-xref"><span>6</span></a>)?</li>
+<li><strong>Risk check:</strong> could it offend or mislead anyone, does it raise a legal or ethical problem?</li>
+</ol>
+<p>Research shows that machine assistance improves the work of less experienced authors the most <span class="citation" data-cites="noy2023 brynjolfsson2025">(<a href="../references.html#ref-noy2023" role="doc-biblioref">Noy and Zhang 2023</a>; <a href="../references.html#ref-brynjolfsson2025" role="doc-biblioref">Brynjolfsson et al. 2025</a>)</span>. This is an opportunity for communication teams: beginners can reach acceptable quality sooner. But it also carries a risk. Junior colleagues who do not learn the basics of the profession cannot judge when the machine is writing badly. When language models had only just begun to spread, Pavlik was already warning that journalism and media education has to integrate these tools deliberately, not by banning them but by teaching their critical use <span class="citation" data-cites="pavlik2023">(<a href="../references.html#ref-pavlik2023" role="doc-biblioref">Pavlik 2023</a>)</span>.</p>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">Human – machine – human: the news agencies' rule</div><div class="doboz-tartalom">
+<p>Newsrooms were the first to lay down in public guidelines how language models may be used. In 2023 Cools and Diakopoulos compared several dozen such guidelines, and in almost all of them they found the same principle: meaningful human oversight before publication <span class="citation" data-cites="cools2023guidelines">(<a href="../references.html#ref-cools2023guidelines" role="doc-biblioref">Cools and Diakopoulos 2023</a>)</span>. The most concise wording came from the Dutch national news agency, ANP: the machine may be used to support editing, provided that a human makes the final check afterwards. They describe the workflow as <strong>human &gt; machine &gt; human</strong>. A human decides on the task and supplies the material, the machine does its work, and a human checks the result and takes responsibility for it.</p>
+<p>The Guardian’s 2023 principles sum up the same idea in three points. Generative AI is used only with human oversight, and only where it serves the quality of the work and the mission of the paper. And if a piece contains significant machine-generated content, a senior editor must approve it, and this is not concealed from the reader <span class="citation" data-cites="guardian2023ai">(<a href="../references.html#ref-guardian2023ai" role="doc-biblioref">Viner and Bateson 2023</a>)</span>.</p>
+<p><strong>What can a university or corporate communication team adopt from this?</strong></p>
+<ul>
+<li>The guidelines should neither ban nor permit in general, but describe the workflow: who supplies the material, who checks, who approves.</li>
+<li>Human checking should be a named responsibility, not “someone will look it over”.</li>
+<li>The rule on labelling should be laid down in advance, not decided case by case.</li>
+</ul>
+</div></div>
+</section>
+</section>
+<section id="sec-szovegiras-iv" class="level2" data-number="8.5">
+<h2 data-number="8.5" class="anchored" data-anchor-id="sec-szovegiras-iv"><span class="header-section-number">8.5</span> The big idea and the story arc</h2>
+<p>A language model words things superbly, but it cannot decide for you what you want to say. If you do not make this decision, the machine fills the gap with the most probable content, and the text will be fluent but nobody will remember it. So before every important text, two questions are worth settling: what is the big idea, and along what arc do you lead the audience through it?</p>
+<div id="fig-foto-08-eloadas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-foto-08-eloadas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../photos/08-eloadas.jpg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-foto-08-eloadas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.5: The audience at a professional event. They are the heroes: if the text is not about their journey, their attention runs out within minutes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lecture_Audience_at_the_2025_New_Jersey_Film_Expo.jpg" target="_blank" rel="noopener">Tzim78</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a>.
+</figcaption>
+</figure>
+</div>
+<div class="doboz doboz-fogalom"><div class="doboz-cim">Big idea</div><div class="doboz-tartalom">
+<p>A single complete sentence that states your position on the topic, and also what is at stake for the audience if they accept or reject it. According to Nancy Duarte it has three requirements: it must express your own point of view, not a general topic; it must contain the stakes, that is, why the audience should care; and it must be a complete sentence, with a subject and a predicate <span class="citation" data-cites="duarte2010resonate">(<a href="../references.html#ref-duarte2010resonate" role="doc-biblioref">Duarte 2010</a>)</span>.</p>
+</div></div>
+<p>An example makes the difference clear. “The university’s sustainability research” is a topic. “If the region’s businesses do not start working with our researchers now, the green investments of the next decade will pass Transdanubia by” is already a big idea. You can argue with it, but you know exactly what it claims and why it matters. (Transdanubia is the western part of Hungary, the university’s home region.) This is what you have to give the machine as well; otherwise the first draft will be about the topic, not about your position.</p>
+<p>By analysing great speeches, Duarte also showed that effective presentations do not proceed in a straight line from introduction to conclusion. Instead, they alternate between two states: <em>what is</em>, the audience’s present situation, and <em>what could be</em>, a better state that can be reached by accepting the big idea (Figure <a href="#fig-sparkline" class="quarto-xref"><span>8.6</span></a>). The tension between the two is what sustains attention. At the end there is a call to action and a picture of what the new state will be like if the audience takes the step <span class="citation" data-cites="duarte2010resonate">(<a href="../references.html#ref-duarte2010resonate" role="doc-biblioref">Duarte 2010</a>)</span>. The same structure works in a three-minute video, a newsletter or a five-slide presentation.</p>
+<div id="fig-sparkline" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sparkline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/sparkline.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sparkline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.6: The story arc after Duarte. A good presentation alternates between the present and the possible future; this tension sustains attention. After the call to action, a picture of the future closes the arc.
+</figcaption>
+</figure>
+</div>
+<p>Besides the arc you need a moment that the audience remembers and passes on. Duarte calls it a memorable moment: it can be a surprising number, a powerful picture, a repeatable sentence or a short scene. According to Chip and Dan Heath’s research, what such messages have in common is that they are simple, unexpected, concrete and credible, they stir emotions, and they are embedded in a story <span class="citation" data-cites="heath2007stick">(<a href="../references.html#ref-heath2007stick" role="doc-biblioref">Heath and Heath 2007</a>)</span>. A machine-made draft almost never contains such a moment, because the machine avoids the unexpected. You have to put it in yourself, usually from your own material: a real quotation, a photo, an observation made on the spot.</p>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Testing the big idea</div><div class="doboz-tartalom">
+<p>I would like to strengthen the draft of the text below. Do not rewrite it.</p>
+<ol type="1">
+<li>State in one sentence what you think the big idea of the text is. If there is none, say so.</li>
+<li>What is at stake for the audience? If this is not clear from the text, point it out.</li>
+<li>Mark the parts where the text speaks about the present (what is) and the parts where it speaks about the possible future (what could be). Do they alternate?</li>
+<li>Is there a memorable moment (a surprising fact, picture, quotation, scene)? Do not invent a new one, just tell me if it is missing.</li>
+<li>What action does the text call for, and is this call clear?</li>
+</ol>
+<p>Audience: [who it is for]. Purpose: [what they should do afterwards].</p>
+<p>Text: [pasted here]</p>
+</div></div>
+<p>The prompt deliberately does not ask for a rewrite. Here the machine is a critical reader, not an author: it shows where a decision is missing, but the decision is yours to make.</p>
+</section>
+<section id="sec-szovegiras-jeloles" class="level2" data-number="8.6">
+<h2 data-number="8.6" class="anchored" data-anchor-id="sec-szovegiras-jeloles"><span class="header-section-number">8.6</span> Labelling and ethics</h2>
+<p>Does a text have to be labelled if it was written with machine help? The answer depends on the genre, the context and the extent of the intervention, and it is partly a legal question too (Chapter <a href="14-ethics.html" class="quarto-xref"><span>14</span></a>). In practice, three questions help you to decide.</p>
+<ol type="1">
+<li><strong>Does it matter to the audience that a human wrote it?</strong> In a personal letter, an opinion piece or a message from a leader, it does. In an event notice, less so.</li>
+<li><strong>How large is the machine’s role?</strong> Spelling correction needs no labelling. A text written by a machine and merely approved by a human does.</li>
+<li><strong>What do the regulations and the organisation’s own policy require?</strong> The EU AI Act makes labelling mandatory in certain cases, in particular for machine-generated texts that inform the public on matters of public interest, unless a human has reviewed the text and taken editorial responsibility for it <span class="citation" data-cites="aiact2024">(<a href="../references.html#ref-aiact2024" role="doc-biblioref">European Parliament and Council 2024</a>)</span>. Many universities and employers have also drawn up policies of their own.</li>
+</ol>
+<p>According to an experiment by Hohenstein and colleagues, audiences judge people more negatively if they suspect them of using AI <span class="citation" data-cites="hohenstein2023">(<a href="../references.html#ref-hohenstein2023" role="doc-biblioref">Hohenstein et al. 2023</a>)</span>. This is not an argument for secrecy. It is secrecy that makes the suspicion strong. Transparent, consistent labelling and the acceptance of responsibility build trust in the long run.</p>
+<div class="doboz doboz-dilemma"><div class="doboz-cim">Dilemma: data or a student's story? (A – University of Pannonia)</div><div class="doboz-tartalom">
+<p>Suppose you use a language model to prepare two draft scripts for the university’s admissions video. The first goes through the most important facts: degree programmes, scholarships, employment data, halls of residence. It is accurate and passed the machine check without a single error. The second follows one day in the life of a single student, from the morning train to the evening lab, and the facts appear only at the end, in captions. The first draft has no big idea; the second does, but the student has to be willing to show their face and share their story.</p>
+<p>Which one would you choose? How would you put the big idea of the second version into one sentence, together with its stakes? What would you watch for so that the story, once polished by the machine, does not lose the student’s own voice, and what has to be cleared with the student before the video is made?</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Summary</div><div class="doboz-tartalom">
+<p><strong>The method of machine writing in one sentence:</strong> keep the main point, the facts and the responsibility in human hands, give the machine a role, material, examples and rules, and check the finished text in four layers.</p>
+<ol type="1">
+<li><strong>Choosing the level:</strong> by genre, risk and how personal the text is.</li>
+<li><strong>Prompt:</strong> role and context, examples, steps, form, constraints, flagging gaps, self-checking.</li>
+<li><strong>Iteration:</strong> specific feedback, new version.</li>
+<li><strong>Checking:</strong> fact, voice, purpose, risk.</li>
+<li><strong>Labelling:</strong> according to the audience’s expectations, the machine’s role and the regulations.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Questions to think about</div><div class="doboz-tartalom">
+<ol type="1">
+<li>If the communication team writes a leader’s speech with the help of a machine and the leader delivers it, whose speech is it? Is the situation different from that of a traditional speechwriter?</li>
+<li>Research shows that beginners benefit most from machine assistance. If this is so, how will beginners learn the profession?</li>
+<li>CNET’s articles were flawlessly fluent, yet the errors slipped through. Why is it harder to notice an error in a well-written text than in a badly written one?</li>
+<li>Is it deception if an organisation does not label the machine’s contribution to a text that a human has carefully reworked?</li>
+<li>Is there a genre of communication in which machine writing should be rejected on principle?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Research questions</div><div class="doboz-tartalom">
+<ol type="1">
+<li>How do the pick-up rate and the tone of Hungarian institutional press releases change after machine assistance is introduced? <em>(Before-and-after comparison with media monitoring data.)</em></li>
+<li>Which checking steps filter out the factual errors of machine-written texts most effectively in a communication team? <em>(Controlled experiment with planted errors.)</em></li>
+<li>How does the writing competence of communication students develop if they use the machine at different levels of collaboration? <em>(Quasi-experimental design with several groups over a semester.)</em></li>
+<li>What proportion of language models’ Hungarian-language outputs on institutional topics contain hallucinations, and how far does an attached fact sheet reduce this? <em>(Systematic generation and fact-checking.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Check yourself</div><div class="doboz-tartalom">
+<ol type="1">
+<li>What is a token, and what does a language model predict?</li>
+<li>What is hallucination, and why does it occur?</li>
+<li>Which technique is called <em>few-shot</em> prompting?</li>
+<li>Which level of collaboration would you recommend for a statement in a crisis, and why?</li>
+<li>Which components of Flower and Hayes’s model can a language model not supply?</li>
+<li>What does the “human &gt; machine &gt; human” workflow mean?</li>
+</ol>
+<details class="megoldas"><summary>Solution</summary>
+<ol type="1">
+<li>A token is a word or part of a word; the model computes the probability distribution of the next token from the context and chooses from it.</li>
+<li>The model confidently states something untrue (invented data, source, quotation). It occurs because the model produces probable text rather than looking up facts, and a statement that sounds believable but is false can also be probable.</li>
+<li>When we give a few examples of the desired output in the prompt, and the model understands the task from these.</li>
+<li>Level 1 or 2 (human writes, machine corrects; or human outlines, machine elaborates), because in a crisis the audience expects real human responsibility and thought, and the risks related to accuracy, tone and legal consequences are high.</li>
+<li>Knowledge of the task environment (purpose, audience, what really happened), knowledge of the organisation, fact-checking as the deep layer of reviewing, and the monitoring that directs the process.</li>
+<li>A human defines the task and supplies the material, the machine does its work, then a human checks the result and takes responsibility for publication.</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Further reading</div><div class="doboz-tartalom">
+<ul>
+<li>Vaswani and colleagues <span class="citation" data-cites="vaswani2017">(<a href="../references.html#ref-vaswani2017" role="doc-biblioref">2017</a>)</span>, the foundational paper of the transformer architecture.</li>
+<li>Ji and colleagues <span class="citation" data-cites="ji2023hallucination">(<a href="../references.html#ref-ji2023hallucination" role="doc-biblioref">2023</a>)</span>, a comprehensive survey of the phenomenon of hallucination.</li>
+<li>Bender and colleagues <span class="citation" data-cites="bender2021">(<a href="../references.html#ref-bender2021" role="doc-biblioref">2021</a>)</span>, a much-cited critical study of the risks of large language models.</li>
+<li>Pavlik <span class="citation" data-cites="pavlik2023">(<a href="../references.html#ref-pavlik2023" role="doc-biblioref">2023</a>)</span> on the relationship between generative AI and media and journalism education.</li>
+<li>Flower and Hayes <span class="citation" data-cites="hayes1981">(<a href="../references.html#ref-hayes1981" role="doc-biblioref">1981</a>)</span> on the cognitive process model of writing; Noy and Zhang <span class="citation" data-cites="noy2023">(<a href="../references.html#ref-noy2023" role="doc-biblioref">2023</a>)</span> and Lee and colleagues <span class="citation" data-cites="lee2022coauthor">(<a href="../references.html#ref-lee2022coauthor" role="doc-biblioref">2022</a>)</span> on the experimental study of machine writing.</li>
+<li>Cools and Diakopoulos <span class="citation" data-cites="cools2023guidelines">(<a href="../references.html#ref-cools2023guidelines" role="doc-biblioref">2023</a>)</span> on the comparison of newsroom AI guidelines.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Exercise</div><div class="doboz-tartalom">
+<p>In <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/labs/08-prompt-building.html" target="_blank" rel="noopener">Exercise 8 of the Practical guide</a> you use the prompt builder app to prepare three versions of a text on the same topic (written on your own, edited with machine help, prompt-engineered) and compare them critically. The <code>prompt-coach</code> and <code>channel-adaptation</code> skills will help you.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Teaching materials</div><div class="doboz-tartalom">
+<p>The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/08-writing.pptx" target="_blank" rel="noopener">slide deck (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/08-writing.pdf" target="_blank" rel="noopener">slide deck (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/quizzes/08.html" target="_blank" rel="noopener">self-check quiz</a> (20–30 questions at each start). All teaching materials: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-bender2021" class="csl-entry" role="listitem">
+Bender, Emily M., Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell. 2021. <span>‘On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?’</span> <em>Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency</em>.
+</div>
+<div id="ref-brown2020fewshot" class="csl-entry" role="listitem">
+<span class="nocase">Brown, Tom B., Benjamin Mann, Nick Ryder, Melanie Subbiah, et al.</span> 2020. <span>‘Language Models Are Few-Shot Learners’</span>. <em>Advances in Neural Information Processing Systems 33</em>.
+</div>
+<div id="ref-brynjolfsson2025" class="csl-entry" role="listitem">
+Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond. 2025. <span>‘Generative <span>AI</span> at Work’</span>. <em>The Quarterly Journal of Economics</em> 140 (2): 889–942. <a href="https://doi.org/10.1093/qje/qjae044">https://doi.org/10.1093/qje/qjae044</a>.
+</div>
+<div id="ref-cools2023guidelines" class="csl-entry" role="listitem">
+Cools, Hannes, and Nicholas Diakopoulos. 2023. <em>Writing Guidelines for the Role of <span>AI</span> in Your Newsroom? Here Are Some, Er, Guidelines for That</em>. Nieman Lab, 11 July 2023. <a href="https://www.niemanlab.org/2023/07/writing-guidelines-for-the-role-of-ai-in-your-newsroom/">https://www.niemanlab.org/2023/07/writing-guidelines-for-the-role-of-ai-in-your-newsroom/</a>.
+</div>
+<div id="ref-doshi2024" class="csl-entry" role="listitem">
+Doshi, Anil R., and Oliver P. Hauser. 2024. <span>‘Generative <span>AI</span> Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content’</span>. <em>Science Advances</em> 10 (28): eadn5290. <a href="https://doi.org/10.1126/sciadv.adn5290">https://doi.org/10.1126/sciadv.adn5290</a>.
+</div>
+<div id="ref-draxler2024ghostwriter" class="csl-entry" role="listitem">
+Draxler, Fiona, Anna Werner, Florian Lehmann, et al. 2024. <span>‘The <span>AI</span> Ghostwriter Effect: When Users Do Not Perceive Ownership of <span>AI</span>-Generated Text but Self-Declare as Authors’</span>. <em>ACM Transactions on Computer-Human Interaction</em> 31 (2): 25:1–40. <a href="https://doi.org/10.1145/3637875">https://doi.org/10.1145/3637875</a>.
+</div>
+<div id="ref-duarte2010resonate" class="csl-entry" role="listitem">
+Duarte, Nancy. 2010. <em>Resonate: Present Visual Stories That Transform Audiences</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-aiact2024" class="csl-entry" role="listitem">
+European Parliament and Council. 2024. <em>Regulation (EU) 2024/1689 Laying down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)</em>. Official Journal of the European Union, L series, 12 July 2024. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a>.
+</div>
+<div id="ref-hayes1981" class="csl-entry" role="listitem">
+Flower, Linda, and John R. Hayes. 1981. <span>‘A Cognitive Process Theory of Writing’</span>. <em>College Composition and Communication</em> 32 (4): 365–87. <a href="https://doi.org/10.2307/356600">https://doi.org/10.2307/356600</a>.
+</div>
+<div id="ref-heath2007stick" class="csl-entry" role="listitem">
+Heath, Chip, and Dan Heath. 2007. <em>Made to Stick: Why Some Ideas Survive and Others Die</em>. Random House.
+</div>
+<div id="ref-hohenstein2023" class="csl-entry" role="listitem">
+Hohenstein, Jess, Rene F. Kizilcec, Dominic DiFranzo, et al. 2023. <span>‘Artificial Intelligence in Communication Impacts Language and Social Relationships’</span>. <em>Scientific Reports</em> 13: 5487. <a href="https://doi.org/10.1038/s41598-023-30938-9">https://doi.org/10.1038/s41598-023-30938-9</a>.
+</div>
+<div id="ref-ji2023hallucination" class="csl-entry" role="listitem">
+Ji, Ziwei, Nayeon Lee, Rita Frieske, et al. 2023. <span>‘Survey of Hallucination in Natural Language Generation’</span>. <em>ACM Computing Surveys</em> 55 (12). <a href="https://doi.org/10.1145/3571730">https://doi.org/10.1145/3571730</a>.
+</div>
+<div id="ref-lee2022coauthor" class="csl-entry" role="listitem">
+Lee, Mina, Percy Liang, and Qian Yang. 2022. <span>‘<span>CoAuthor</span>: Designing a Human-<span>AI</span> Collaborative Writing Dataset for Exploring Language Model Capabilities’</span>. <em>Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems</em>. <a href="https://doi.org/10.1145/3491102.3502030">https://doi.org/10.1145/3491102.3502030</a>.
+</div>
+<div id="ref-noy2023" class="csl-entry" role="listitem">
+Noy, Shakked, and Whitney Zhang. 2023. <span>‘Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence’</span>. <em>Science</em> 381 (6654): 187–92. <a href="https://doi.org/10.1126/science.adh2586">https://doi.org/10.1126/science.adh2586</a>.
+</div>
+<div id="ref-pavlik2023" class="csl-entry" role="listitem">
+Pavlik, John V. 2023. <span>‘Collaborating with <span>ChatGPT</span>: Considering the Implications of Generative Artificial Intelligence for Journalism and Media Education’</span>. <em>Journalism &amp; Mass Communication Educator</em> 78 (1): 84–93. <a href="https://doi.org/10.1177/10776958221149577">https://doi.org/10.1177/10776958221149577</a>.
+</div>
+<div id="ref-verge2023cnet" class="csl-entry" role="listitem">
+Sato, Mia, and Emma Roth. 2023. <em><span>CNET</span> Found Errors in More Than Half of Its <span>AI</span>-Written Stories</em>. The Verge, 25 January 2023.
+</div>
+<div id="ref-vaswani2017" class="csl-entry" role="listitem">
+Vaswani, Ashish, Noam Shazeer, Niki Parmar, et al. 2017. <span>‘Attention Is All You Need’</span>. <em>Advances in Neural Information Processing Systems 30</em>.
+</div>
+<div id="ref-guardian2023ai" class="csl-entry" role="listitem">
+Viner, Katharine, and Anna Bateson. 2023. <em>The Guardian’s Approach to Generative <span>AI</span></em>. The Guardian, 16 June 2023. <a href="https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai">https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai</a>.
+</div>
+<div id="ref-wei2022cot" class="csl-entry" role="listitem">
+Wei, Jason, Xuezhi Wang, Dale Schuurmans, et al. 2022. <span>‘Chain-of-Thought Prompting Elicits Reasoning in Large Language Models’</span>. <em>Advances in Neural Information Processing Systems 35</em>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/en\/handbook\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/07-visual.html" class="pagination-link" aria-label="Visual communication and multimodal AI">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Visual communication and multimodal AI</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/09-generative-media.html" class="pagination-link" aria-label="Generative media: synthetic voice, video and deepfakes">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Generative media: synthetic voice, video and deepfakes</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 János Abonyi · University of Pannonia · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" target="_self">Course home page</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/" target="_self">Practical guide</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_self">Teaching materials</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">All textbooks</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

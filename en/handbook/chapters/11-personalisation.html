@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+
+<title>11&nbsp; Personalisation, recommender systems and persuasion – AI in Communication</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/12-engagement.html" rel="next">
+<link href="../chapters/10-chatbots.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fbdc50f237cf12febd2df5869831083.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<meta property="og:title" content="11&nbsp; Personalisation, recommender systems and persuasion – AI in Communication">
+<meta property="og:description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/abrak/gen/terkep-11.svg">
+<meta property="og:site_name" content="AI in Communication">
+<link rel="alternate" hreflang="hu" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html"><link rel="alternate" hreflang="en" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/11-personalisation.html"><link rel="alternate" hreflang="x-default" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/11-personalisation.html"></head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/">
+    <span class="navbar-title">AI in Communication</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Handbook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/"> 
+<span class="menu-text">Practical guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/"> 
+<span class="menu-text">Teaching materials</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/11-szemelyre-szabas.html"> 
+<span class="menu-text">Magyar</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">All textbooks</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/en/text/kezikonyv/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/11-personalisation.html">Part V – Engagement and persuasion</a></li><li class="breadcrumb-item"><a href="../chapters/11-personalisation.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Part I – Communication in the age of AI</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-ai-mediated-communication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">AI-mediated communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-uniqueness.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Homogenised voice, preserved distinctiveness</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-messages-through-machines.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Messages through the machine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Part II – Information needs and the organisation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-information-needs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The communicator’s information needs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-ai-maturity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">AI maturity in the communication organisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Part III – Audience</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-personas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Part IV – Creating together</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-visual.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Visual communication and multimodal AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-writing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-generative-media.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Generative media: synthetic voice, video and deepfakes</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-chatbots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Part V – Engagement and persuasion</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-personalisation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-engagement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Engagement, experience design and emotional AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Part VI – Autonomy and responsibility</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-agents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Agents in communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-ethics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Ethics, regulation and disinformation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Part VII – Data science in the communicator’s hands</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-text-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Text and discourse analysis, media monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-measurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Measurement, analysis and optimisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Closing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-future.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The communicator in 2030</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a-cases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">The three running cases</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">English–Hungarian glossary</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">The AI Act and communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/d-syllabus-coverage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Coverage of the course syllabus</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#sec-szemelyre-szabas-ajanlo" id="toc-sec-szemelyre-szabas-ajanlo" class="nav-link active" data-scroll-target="#sec-szemelyre-szabas-ajanlo"><span class="header-section-number">11.1</span> How do recommender systems work?</a></li>
+  <li><a href="#sec-szemelyre-szabas-buborek" id="toc-sec-szemelyre-szabas-buborek" class="nav-link" data-scroll-target="#sec-szemelyre-szabas-buborek"><span class="header-section-number">11.2</span> The filter bubble: what do we actually know?</a></li>
+  <li><a href="#sec-szemelyre-szabas-meggyozes" id="toc-sec-szemelyre-szabas-meggyozes" class="nav-link" data-scroll-target="#sec-szemelyre-szabas-meggyozes"><span class="header-section-number">11.3</span> Experiments in machine persuasion</a>
+  <ul class="collapse">
+  <li><a href="#sec-szemelyre-szabas-elm" id="toc-sec-szemelyre-szabas-elm" class="nav-link" data-scroll-target="#sec-szemelyre-szabas-elm"><span class="header-section-number">11.3.1</span> Theoretical background: why does a personalised message work?</a></li>
+  <li><a href="#sec-szemelyre-szabas-kiserletek" id="toc-sec-szemelyre-szabas-kiserletek" class="nav-link" data-scroll-target="#sec-szemelyre-szabas-kiserletek"><span class="header-section-number">11.3.2</span> The experiments</a></li>
+  </ul></li>
+  <li><a href="#sec-szemelyre-szabas-etika" id="toc-sec-szemelyre-szabas-etika" class="nav-link" data-scroll-target="#sec-szemelyre-szabas-etika"><span class="header-section-number">11.4</span> Ethics, data protection and regulation</a>
+  <ul class="collapse">
+  <li><a href="#sec-szemelyre-szabas-adat" id="toc-sec-szemelyre-szabas-adat" class="nav-link" data-scroll-target="#sec-szemelyre-szabas-adat"><span class="header-section-number">11.4.1</span> What data is personalisation built on?</a></li>
+  <li><a href="#law-and-responsible-practice" id="toc-law-and-responsible-practice" class="nav-link" data-scroll-target="#law-and-responsible-practice"><span class="header-section-number">11.4.2</span> Law and responsible practice</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/11-personalisation.html">Part V – Engagement and persuasion</a></li><li class="breadcrumb-item"><a href="../chapters/11-personalisation.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-szemelyre-szabas" class="quarto-section-identifier"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-11.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">A million dollars for a better recommendation</div><div class="doboz-tartalom">
+<p>In October 2006 Netflix, which in those days still sent rented DVDs through the post, announced an open competition: one million dollars to the team that could make the company’s film recommendation algorithm ten per cent more accurate. Contestants could download a hundred million film ratings given by about half a million subscribers, with the names removed and the identifiers replaced by random numbers. Several thousand teams around the world worked on the task. In September 2009 the prize went to an international team that had combined several hundred algorithms.</p>
+<p>The competition ended with two unexpected lessons. The first: Netflix never put the winning solution into service in full. According to the company’s engineers, the additional gain in accuracy did not justify the effort of building it into the live system, and in the meantime the business itself had changed: subscribers were no longer renting films but watching them online, and that called for a different kind of recommendation <span class="citation" data-cites="netflix2012beyond">(<a href="../references.html#ref-netflix2012beyond" role="doc-biblioref">Amatriain and Basilico 2012</a>)</span>. The second: two researchers in Texas, Narayanan and Shmatikov, showed that by comparing some of the “anonymous” data with ratings on a public film website, subscribers could be identified, even from the ratings and dates of just a few films <span class="citation" data-cites="narayanan2008">(<a href="../references.html#ref-narayanan2008" role="doc-biblioref">Narayanan and Shmatikov 2008</a>)</span>. Taste in films turned out to be a far more individual fingerprint than anyone had thought. One subscriber sued; in 2010 Netflix settled and called off the second competition it had planned <span class="citation" data-cites="lohr2010netflix">(<a href="../references.html#ref-lohr2010netflix" role="doc-biblioref">Lohr 2010</a>)</span>.</p>
+<p>Every important question about personalisation is contained in this story: what is worth predicting more accurately in the first place, who decides what a good recommendation is, and what the things we like reveal about us.</p>
+</div></div>
+<div id="fig-foto-11-piac" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-foto-11-piac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../photos/11-piac.jpg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-foto-11-piac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.1: A stallholder and customers at a street market in São Paulo. A good stallholder knows the regulars: personalisation is older than the algorithm, and it depends on trust. Photo: <a href="https://commons.wikimedia.org/wiki/File:Produce_stall_at_the_Sa%C3%BAde_street_market,_S%C3%A3o_Paulo.jpg" target="_blank" rel="noopener">Wilfredo Rodríguez (Wilfredor)</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
+</div>
+<p>Mass communication sent one message to many people. The promise of digital communication was that everyone could be sent the message meant for them, at the right time and through the right channel. Today recommender systems decide which posts, videos, news items or products we see. Large language models, in turn, make it possible to personalise the text of the message as well, down to a single reader. For you this is a powerful tool: a more relevant message, less waste, better results. But the most sensitive boundaries of communication ethics also run here: where does relevant information end, and where does manipulation begin? This chapter presents how recommender systems work, the debate about the filter bubble, and the latest experimental results on machine persuasion.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Learning outcomes</div><div class="doboz-tartalom">
+<p>By the end of this chapter you will be able to</p>
+<ul>
+<li>explain the main types of recommender system (content-based, collaborative, hybrid) and the biases that follow from how they work;</li>
+<li>assess the filter bubble and the echo chamber critically in the light of the research evidence;</li>
+<li>present the latest experimental results on personalised machine persuasion, including their contradictions;</li>
+<li>distinguish relevant personalisation from manipulative targeting;</li>
+<li>plan a personalised campaign that respects data protection and ethical limits.</li>
+</ul>
+</div></div>
+<p>You will first learn how recommender systems work, because the audience’s attention is now largely distributed through them. Then you will go through the filter bubble debate. The experiments on machine persuasion follow, and finally the ethical and practical conclusions, together with a question you have to answer before every personalised message: is it anticipated, personal and relevant?</p>
+<section id="sec-szemelyre-szabas-ajanlo" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="sec-szemelyre-szabas-ajanlo"><span class="header-section-number">11.1</span> How do recommender systems work?</h2>
+<p>A recommender system is an algorithm that uses a user’s past behaviour and characteristics, together with the behaviour of others, to estimate which content or products may interest them, and then offers these in ranked order <span class="citation" data-cites="ricci2022">(<a href="../references.html#ref-ricci2022" role="doc-biblioref">Ricci et al. 2022</a>)</span>. We distinguish three basic types (Figure <a href="#fig-ajanlorendszer" class="quarto-xref"><span>11.2</span></a>).</p>
+<div id="fig-ajanlorendszer" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ajanlorendszer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/ajanlorendszer.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ajanlorendszer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.2: The three basic types of recommender system. A content-based system compares the features of the content with the user’s past interests; a collaborative system draws conclusions from the behaviour of similar users; a hybrid system combines the two.
+</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>Content-based recommendation:</strong> the system compares the features of the content (topic, genre, keywords, style) with what the user has liked before. “Because you watched jazz concerts, here is another jazz concert.”</li>
+<li><strong>Collaborative filtering:</strong> the system draws conclusions from the choices of users who behave similarly. “People who watched this concert also watched that one.”</li>
+<li><strong>Hybrid system:</strong> a combination of the two, used by most large platforms today and supplemented with contextual data (time, place, device) and the recency of the content.</li>
+</ul>
+<p>As for their goal, these systems usually optimise a measurable indicator: clicks, viewing time, reactions, purchases. Several biases follow from this, and they matter for communication.</p>
+<ul>
+<li><strong>Popularity bias:</strong> content that is already popular gets even more exposure, while small players find it harder to become visible.</li>
+<li><strong>Engagement optimisation:</strong> emotionally charged, divisive content often performs better on engagement metrics and is therefore ranked higher.</li>
+<li><strong>Cold start:</strong> little data is available on new content or a new user, so the system finds it hard to recommend the one or serve the other.</li>
+<li><strong>Feedback loop:</strong> the system shows what the user likes, the user likes what they see, and this can narrow their horizon.</li>
+</ul>
+</section>
+<section id="sec-szemelyre-szabas-buborek" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="sec-szemelyre-szabas-buborek"><span class="header-section-number">11.2</span> The filter bubble: what do we actually know?</h2>
+<p>Eli Pariser’s 2011 book popularised the concept of the <strong>filter bubble</strong>: because algorithms personalise what we see, each of us lives in our own invisible information bubble and meets content that differs from our own views less and less often <span class="citation" data-cites="pariser2011">(<a href="../references.html#ref-pariser2011" role="doc-biblioref">Pariser 2011</a>)</span>. The idea was highly influential, but the research evidence is more nuanced. A large-scale study by Bakshy, Messing and Adamic of news consumption among the users of a social media platform showed that encounters with ideologically different content were limited more by users’ own choices and their network of friends than by the algorithmic ranking itself <span class="citation" data-cites="bakshy2015">(<a href="../references.html#ref-bakshy2015" role="doc-biblioref">Bakshy et al. 2015</a>)</span>. At the same time, the study was based on the data of a single platform and carried out with the participation of the platform’s own researchers, so others received its findings with criticism.</p>
+<p>According to the present state of the literature, personalisation <em>may contribute</em> to a narrowing of horizons, but the strength of the effect is disputed, it varies between platforms and user groups, and users’ own choices matter at least as much. Two conclusions follow for you. One is that the filter bubble should not be treated as the explanation for every communication failure. The other is that it has to be reckoned with when we try to reach our own audience: an organisation’s content mainly reaches those who were already in contact with it.</p>
+<div class="doboz doboz-esetB"><div class="doboz-cim">B – Courtyard of Lights: a programme recommender for visitors</div><div class="doboz-tartalom">
+<p>A simple programme recommender runs on the festival website. Visitors mark the genres that interest them, and the system puts together a personal programme on that basis. The crew notices that the system recommends almost nothing but the popular main-stage events, while the more experimental productions on the smaller stages get hardly any attention. This is popularity bias. The crew therefore builds in a “discovery” recommendation: every personal programme also includes one production that differs from the interests the visitor has marked, with a short explanation (“If you love jazz, you may also enjoy Saturday afternoon’s improvised theatre.”). In this way the recommender serves the festival’s mission (new artistic experiences) and not only the clicks.</p>
+</div></div>
+</section>
+<section id="sec-szemelyre-szabas-meggyozes" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="sec-szemelyre-szabas-meggyozes"><span class="header-section-number">11.3</span> Experiments in machine persuasion</h2>
+<section id="sec-szemelyre-szabas-elm" class="level3" data-number="11.3.1">
+<h3 data-number="11.3.1" class="anchored" data-anchor-id="sec-szemelyre-szabas-elm"><span class="header-section-number">11.3.1</span> Theoretical background: why does a personalised message work?</h3>
+<p>According to the most influential model in persuasion research, Petty and Cacioppo’s <strong>Elaboration Likelihood Model</strong> (ELM), persuasion can work along two routes <span class="citation" data-cites="petty1986elm">(<a href="../references.html#ref-petty1986elm" role="doc-biblioref">Petty and Cacioppo 1986</a>)</span>. On the <strong>central route</strong> the recipient thinks the arguments through carefully; if these are strong, the change of opinion will be lasting and resistant. On the <strong>peripheral route</strong> the recipient does not weigh things up but relies on simple cues: the attractiveness of the source, the number of arguments, the opinion of others. Opinions formed in this way are weaker and more short-lived. Which route prevails depends on the recipient’s <strong>motivation</strong> and <strong>ability</strong>. The most important source of motivation is <strong>personal relevance</strong>: if the message is about me, I am more willing to think it through.</p>
+<p>The model explains why personalisation works, and why it cuts both ways (Figure <a href="#fig-elm" class="quarto-xref"><span>11.3</span></a>). Good personalisation increases personal relevance and thereby steers the recipient towards the central route: if the arguments are strong, this is the most honest form of persuasion. Manipulative personalisation, by contrast, bypasses precisely this weighing-up: it creates urgency, plays on fear or social pressure, in other words it strengthens the peripheral cues, often with recipients whose capacity for judgement is limited in the given situation.</p>
+<div id="fig-elm" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-elm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/elm.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-elm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.3: The Elaboration Likelihood Model <span class="citation" data-cites="petty1986elm">(<a href="../references.html#ref-petty1986elm" role="doc-biblioref">Petty and Cacioppo 1986</a>)</span> and the two directions of personalisation. Relevant personalisation works through personal relevance and steers towards the central, deliberative route; manipulative targeting strengthens the peripheral cues and bypasses deliberation.
+</figcaption>
+</figure>
+</div>
+<p>The philosophical analysis by Susser, Roessler and Nissenbaum captures the same difference in conceptual terms: <strong>manipulation</strong> is influence that works <em>covertly</em> and exploits the weaknesses and vulnerabilities in the recipient’s decision-making instead of addressing their capacity for deliberation <span class="citation" data-cites="susser2019">(<a href="../references.html#ref-susser2019" role="doc-biblioref">Susser et al. 2019</a>)</span>. It follows that manipulation lies not in the technology but in the relationship: the same data and the same algorithm can serve either information or manipulation, depending on whether we use them openly and in a way that relies on the recipient’s own judgement.</p>
+</section>
+<section id="sec-szemelyre-szabas-kiserletek" class="level3" data-number="11.3.2">
+<h3 data-number="11.3.2" class="anchored" data-anchor-id="sec-szemelyre-szabas-kiserletek"><span class="header-section-number">11.3.2</span> The experiments</h3>
+<p>Large language models have raised a new question: how persuasive are personalised messages and dialogues written by a machine? The research results partly contradict each other, and that is exactly what makes them interesting.</p>
+<p><strong>A forerunner: psychological targeting.</strong> Matz and colleagues showed, before the age of language models, that advertisements matched to personality traits, with personality estimated from social media behaviour, brought more clicks and purchases in large samples than advertisements that did not match <span class="citation" data-cites="matz2017">(<a href="../references.html#ref-matz2017" role="doc-biblioref">Matz et al. 2017</a>)</span>. The study demonstrated the effectiveness of psychological targeting and, at the same time, its dangers.</p>
+<p><strong>Persuasion in dialogue.</strong> In a preregistered experiment by Salvi and colleagues, participants held short, multi-round debates on social issues, either with another person or with a language model <span class="citation" data-cites="salvi2025">(<a href="../references.html#ref-salvi2025" role="doc-biblioref">Salvi et al. 2025</a>)</span>. When the model had access to a few pieces of sociodemographic data about the participant and could adapt its arguments accordingly, it proved more persuasive than the human in 64.4% of the debate pairs in which the two sides were not equally persuasive. Without personalisation the model’s advantage was smaller and not statistically significant.</p>
+<p><strong>Message-based targeting.</strong> In a large, preregistered experiment (with more than eight thousand participants), Hackenburg and Margetts examined whether persuasion becomes more effective when the language model adapts a political message to the participant’s demographic and political data <span class="citation" data-cites="hackenburg2024">(<a href="../references.html#ref-hackenburg2024" role="doc-biblioref">Hackenburg and Margetts 2024</a>)</span>. They found that the machine-written messages were generally persuasive, but overall the personalised messages were not statistically more persuasive than the non-personalised ones.</p>
+<p><strong>Persuasion for a good cause.</strong> In an experiment by Costello, Pennycook and Rand, more than two thousand participants who believed in a conspiracy theory held a personalised, evidence-based dialogue with a language model that responded to the participant’s own arguments <span class="citation" data-cites="costello2024">(<a href="../references.html#ref-costello2024" role="doc-biblioref">Costello et al. 2024</a>)</span>. On average the conversation reduced belief in the chosen conspiracy theory by about 20%, and the effect was still there two months later.</p>
+<p>Taken together, the three results suggest that the power of machine persuasion comes mainly from <strong>dialogue</strong> and from <strong>responding</strong> to individual arguments, and less from targeting messages on the basis of demographic data. However, these studies were carried out in controlled settings, on particular issues and with particular models, and the field is changing fast. The communication profession therefore has to be cautious in both directions: neither the simplification of “all-powerful machine manipulation” nor that of “ineffective personalisation” is justified.</p>
+<div class="doboz doboz-hiba"><div class="doboz-cim">Confusing relevance with manipulation</div><div class="doboz-tartalom">
+<p>Personalisation is not manipulation by definition. If a university shows information about its engineering programmes to someone who has enquired about engineering programmes, that is relevant information. It becomes manipulation when the personalisation exploits the recipient’s <em>vulnerability</em> (their anxiety, loneliness or financial difficulties), when it is hidden (the recipient does not know why they are seeing this in particular), or when it works against the recipient’s interests. Three questions help to draw the line. Does the recipient know that they are receiving a personalised message? Would we be willing to say publicly which data we used to personalise it? Does it serve the recipient’s interests too?</p>
+</div></div>
+</section>
+</section>
+<section id="sec-szemelyre-szabas-etika" class="level2" data-number="11.4">
+<h2 data-number="11.4" class="anchored" data-anchor-id="sec-szemelyre-szabas-etika"><span class="header-section-number">11.4</span> Ethics, data protection and regulation</h2>
+<section id="sec-szemelyre-szabas-adat" class="level3" data-number="11.4.1">
+<h3 data-number="11.4.1" class="anchored" data-anchor-id="sec-szemelyre-szabas-adat"><span class="header-section-number">11.4.1</span> What data is personalisation built on?</h3>
+<p>The risk of personalisation depends largely on where the data comes from (Figure <a href="#fig-adatlepcso" class="quarto-xref"><span>11.4</span></a>). <strong>Provided data</strong> is what the recipient has told us themselves (an area of interest on a registration form, a subscription to a newsletter topic). <strong>Observed data</strong> comes from their behaviour (what they clicked on, what they read, for how long). <strong>Inferred data</strong> is the machine’s estimate of them (personality, life situation, mood, state of health, financial circumstances). The Netflix story showed that even observed data reveals a surprising amount, while inferred data “knows” things about the recipient that they have never told anyone. The safe default for a communication organisation is therefore to build personalisation on provided data, to use observed data only transparently and in moderation, and to avoid inferred sensitive characteristics.</p>
+<div id="fig-adatlepcso" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-adatlepcso-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/adatlepcso.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-adatlepcso-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.4: The origin of the data and the risk of personalisation. Personalisation based on data provided by the recipient is the least risky and the easiest to stand by; data observed from behaviour calls for transparency; targeting based on sensitive characteristics inferred by a machine is on the borderline of manipulation and unlawfulness.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="law-and-responsible-practice" class="level3" data-number="11.4.2">
+<h3 data-number="11.4.2" class="anchored" data-anchor-id="law-and-responsible-practice"><span class="header-section-number">11.4.2</span> Law and responsible practice</h3>
+<p>Personalisation is built on data, so the rules of data protection largely determine its framework. Under the EU’s General Data Protection Regulation (GDPR), processing personal data requires a legal basis (for example consent or legitimate interest), data subjects must be informed about profiling, and in the case of certain automated decisions they have the right to request human intervention. The EU AI Act includes among its prohibited practices AI systems that use subliminal techniques beyond people’s consciousness or purposefully manipulative or deceptive techniques, or that exploit the vulnerabilities of particular groups (due, for example, to their age, disability, or social or economic situation), and thereby cause or are likely to cause significant harm <span class="citation" data-cites="aiact2024">(<a href="../references.html#ref-aiact2024" role="doc-biblioref">European Parliament and Council 2024</a>)</span>. With the concept of “surveillance capitalism”, Zuboff drew attention to the fact that collecting behavioural data and predicting behaviour have become an economic logic in their own right, one that also threatens personal autonomy <span class="citation" data-cites="zuboff2019">(<a href="../references.html#ref-zuboff2019" role="doc-biblioref">Zuboff 2019</a>)</span>.</p>
+<p>Principles of responsible personalisation for a communication organisation:</p>
+<ol type="1">
+<li><strong>Data minimisation:</strong> collect only as much data as you need to achieve the purpose.</li>
+<li><strong>Transparency:</strong> the recipient knows that they are receiving a personalised message, and on the basis of what data.</li>
+<li><strong>Choice:</strong> it should be possible to switch personalisation off.</li>
+<li><strong>No targeting of vulnerability:</strong> never target vulnerability (anxiety, addiction, dependence).</li>
+<li><strong>Public interest and mission:</strong> personalisation should serve the audience’s interests and the organisation’s mission too, not only short-term metrics.</li>
+</ol>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">A recommender that serves the mission too: the BBC</div><div class="doboz-tartalom">
+<p>For public service media, recommender systems pose a special dilemma. A recommender modelled on commercial platforms optimises engagement, whereas the public service mission requires the audience to encounter the full breadth of the content: the diversity of the news, and programmes that are less popular but valuable. The BBC therefore built the recommenders for its news and audio content (BBC Sounds) in-house, and in 2021 published the principles of responsibility that apply to its machine learning systems <span class="citation" data-cites="macgregor2021bbc">(<a href="../references.html#ref-macgregor2021bbc" role="doc-biblioref">Macgregor 2021</a>)</span>. According to an analysis by the Ada Lovelace Institute, produced in cooperation with the BBC, the greatest challenge of a public service recommender is not technical. Knowledge of public service values lies with the editors, expertise in recommender systems lies with the data scientists, and the two have to be connected; diversity and public service goals must be made measurable, because what cannot be measured cannot be taken into account by the algorithm <span class="citation" data-cites="adalovelace2022psm">(<a href="../references.html#ref-adalovelace2022psm" role="doc-biblioref">Ada Lovelace Institute 2022</a>)</span>.</p>
+<p><strong>What can a university or cultural institution take from this?</strong></p>
+<ul>
+<li>The goal of the recommender must be derived from the mission, not from clicks: what do we want the audience to discover?</li>
+<li>Editors and data scientists decide together what a good recommendation is.</li>
+<li>Diversity and discovery must be measured too (for example, how many different topics, authors and venues reach the user), not only clicks.</li>
+<li>The principles must be made public: this in itself is communication that builds trust.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-esetA"><div class="doboz-cim">A – Personalised recruitment letters</div><div class="doboz-tartalom">
+<p>The university sends a personalised follow-up letter to everyone who registered for the open day. The personalisation is based solely on what applicants themselves provided when they registered: their area of interest and their place of residence (for the information on halls of residence). A sentence at the beginning of the letter says: “We are sending you this information because you registered for our open day.” The letter is written with the help of a language model, based on the personas and the official prospectus (Chapter <a href="06-personas.html" class="quarto-xref"><span>6</span></a>), and every letter can be unsubscribed from with a single click. The newsroom explicitly rules out messages that put pressure on the reader (“only now”, “don’t miss out”), because these would play on the anxiety of secondary school students who are facing a decision.</p>
+</div></div>
+<div class="doboz doboz-elv"><div class="doboz-cim">Principle in practice: anticipated, personal, relevant – and no more</div><div class="doboz-tartalom">
+<p>Godin describes permission-based communication in three words: the message should be anticipated, personal and relevant <span class="citation" data-cites="godin1999permission">(<a href="../references.html#ref-godin1999permission" role="doc-biblioref">Godin 1999</a>)</span>. This standard works very well for personalisation, because all three words are defined from the recipient’s point of view. <em>Anticipated</em>: do they know they will be getting something like this from you? <em>Personal</em>: is it really about them, or have we just inserted their name? <em>Relevant</em>: does it help them now, in this situation? Anything beyond that is no longer service but surveillance. In the closing chapter of <em>Resonate</em>, Duarte warns that the tools of persuasion can also be used for bad ends, and that an effective presentation comes with responsibility <span class="citation" data-cites="duarte2010resonate">(<a href="../references.html#ref-duarte2010resonate" role="doc-biblioref">Duarte 2010</a>)</span>. The experiments on machine persuasion show that this warning is far more pointed today than it was in 2010.</p>
+</div></div>
+<div class="doboz doboz-dilemma"><div class="doboz-cim">Dilemma: an offer “just for you” or a “how do they know?” feeling (C – Sourdough House)</div><div class="doboz-tartalom">
+<p>The loyalty scheme of the Sourdough House webshop knows who buys what, and when. From this, the language model could write a letter that begins: “We’ve noticed you haven’t been in for your rye bread so often lately – is everything all right?” Some of the testers found this a kind gesture, others found it creepy.</p>
+<p>The same data could also produce a simpler, “anticipated” message: once a month, members of the loyalty scheme receive a letter about the new baked goods, and they can set for themselves what interests them.</p>
+<p>Where would you draw the line? Which data would you use, and which would you leave alone even if the law allowed it? How would you ask the customers themselves what they still consider kind?</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Summary</div><div class="doboz-tartalom">
+<p><strong>The method of responsible personalisation in one sentence:</strong> personalise what is relevant to the recipient, with the recipient’s knowledge and with as little data as possible, and never build on their vulnerability.</p>
+<ol type="1">
+<li><strong>Goal:</strong> what information is relevant to whom?</li>
+<li><strong>Data:</strong> what is the minimum needed, and is there a legal basis for it?</li>
+<li><strong>Mechanism:</strong> what recommendation or text version, with what bias?</li>
+<li><strong>Transparency and choice:</strong> a notice and an option to switch it off.</li>
+<li><strong>Ethical test:</strong> does the recipient know, would we say so publicly, does it serve the recipient’s interests?</li>
+<li><strong>Measurement:</strong> trust and mission alongside the short-term metrics.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Questions to think about</div><div class="doboz-tartalom">
+<ol type="1">
+<li>If a machine is more persuasive in a dialogue than a human, is it ethical for a public institution to use it, for example, for health education? And for a political campaign?</li>
+<li>Is a communication organisation responsible for who its content reaches through the platforms’ recommender systems?</li>
+<li>The filter bubble theory is more popular than the evidence warrants. Why might this explanation be so attractive?</li>
+<li>Where is the line between “relevant” and “manipulative” personalisation if both use the same data?</li>
+<li>Netflix did not deploy the winning algorithm. What does this say about what is worth optimising in a recommender system in the first place?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Research questions</div><div class="doboz-tartalom">
+<ol type="1">
+<li>Does a machine-personalised recruitment message increase the intention to apply compared with a non-personalised one, and what is the effect of disclosing the personalisation? <em>(Preregistered A/B experiment.)</em></li>
+<li>How aware are young Hungarians of how recommender systems work, and is this awareness related to the diversity of their news consumption? <em>(Questionnaire and data log study.)</em></li>
+<li>Can the results on machine persuasion in dialogue be replicated in Hungarian and on Hungarian social issues? <em>(Adaptation of the international experimental protocols, with ethical approval.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Check yourself</div><div class="doboz-tartalom">
+<ol type="1">
+<li>What is the difference between content-based and collaborative recommendation?</li>
+<li>What did the study by Bakshy and colleagues show about the filter bubble?</li>
+<li>How did the results of Salvi and colleagues differ from those of Hackenburg and Margetts?</li>
+<li>Which three questions help to separate relevant personalisation from manipulation?</li>
+<li>What are the central and the peripheral routes in the ELM, and which one is relevant personalisation linked to?</li>
+<li>What three origins can the data behind personalisation have, and which is the riskiest?</li>
+</ol>
+<details class="megoldas"><summary>Solution</summary>
+<ol type="1">
+<li>A content-based system compares the features of the content with the user’s past interests; a collaborative one draws conclusions from the behaviour of similar users.</li>
+<li>That encounters with ideologically different content were limited more by users’ own choices and their network of friends than by algorithmic ranking.</li>
+<li>In debates held as dialogues, Salvi and colleagues found that a personalised model can be significantly more persuasive than a human; for message-based political targeting, Hackenburg and Margetts found that personalised messages are not more persuasive overall than non-personalised ones.</li>
+<li>Does the recipient know that they are receiving a personalised message? Would we be willing to say publicly which data we used to personalise it? Does it serve the recipient’s interests too?</li>
+<li>On the central route the recipient weighs up the arguments; on the peripheral route they rely on simple cues. By increasing personal relevance, relevant personalisation steers towards the central route.</li>
+<li>Provided, observed and inferred data; the riskiest is targeting based on sensitive characteristics inferred by a machine.</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Further reading</div><div class="doboz-tartalom">
+<ul>
+<li>Ricci, Rokach and Shapira <span class="citation" data-cites="ricci2022">(<a href="../references.html#ref-ricci2022" role="doc-biblioref">2022</a>)</span>: the handbook of recommender systems.</li>
+<li>Salvi and colleagues <span class="citation" data-cites="salvi2025">(<a href="../references.html#ref-salvi2025" role="doc-biblioref">2025</a>)</span>, Hackenburg and Margetts <span class="citation" data-cites="hackenburg2024">(<a href="../references.html#ref-hackenburg2024" role="doc-biblioref">2024</a>)</span>, and Costello, Pennycook and Rand <span class="citation" data-cites="costello2024">(<a href="../references.html#ref-costello2024" role="doc-biblioref">2024</a>)</span>: three key experiments on machine persuasion, best read together.</li>
+<li>Pariser <span class="citation" data-cites="pariser2011">(<a href="../references.html#ref-pariser2011" role="doc-biblioref">2011</a>)</span> and Zuboff <span class="citation" data-cites="zuboff2019">(<a href="../references.html#ref-zuboff2019" role="doc-biblioref">2019</a>)</span>: two fundamental works in the social critique of personalisation.</li>
+<li>Petty and Cacioppo <span class="citation" data-cites="petty1986elm">(<a href="../references.html#ref-petty1986elm" role="doc-biblioref">1986</a>)</span> on the Elaboration Likelihood Model; Susser, Roessler and Nissenbaum <span class="citation" data-cites="susser2019">(<a href="../references.html#ref-susser2019" role="doc-biblioref">2019</a>)</span> on the concept of manipulation.</li>
+<li>The Ada Lovelace Institute’s report <span class="citation" data-cites="adalovelace2022psm">(<a href="../references.html#ref-adalovelace2022psm" role="doc-biblioref">2022</a>)</span> on the ethics of recommender systems in public service media.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Exercise</div><div class="doboz-tartalom">
+<p>In <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/labs/11-recommender.html" target="_blank" rel="noopener">Exercise 11 of the Practical guide</a> you use the recommender system simulator to try out how the feedback loop narrows the horizon, and you keep a week-long log of recommendations on a platform of your choice. The Colab notebook of the <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/workshop/05-recommender-colab.html" target="_blank" rel="noopener">data science workshop</a> also shows how recommendation works.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Teaching materials</div><div class="doboz-tartalom">
+<p>The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/11-personalisation.pptx" target="_blank" rel="noopener">slide deck (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/11-personalisation.pdf" target="_blank" rel="noopener">slide deck (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/quizzes/11.html" target="_blank" rel="noopener">self-check quiz</a> (20–30 questions at each start). All teaching materials: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-adalovelace2022psm" class="csl-entry" role="listitem">
+Ada Lovelace Institute. 2022. <em>Inform, Educate, Entertain… and Recommend? Exploring the Use and Ethics of Recommendation Systems in Public Service Media</em>. Ada Lovelace Institute.
+</div>
+<div id="ref-netflix2012beyond" class="csl-entry" role="listitem">
+Amatriain, Xavier, and Justin Basilico. 2012. <em>Netflix Recommendations: Beyond the 5 Stars (Part 1)</em>. Netflix Technology Blog, April 2012.
+</div>
+<div id="ref-bakshy2015" class="csl-entry" role="listitem">
+Bakshy, Eytan, Solomon Messing, and Lada A. Adamic. 2015. <span>‘Exposure to Ideologically Diverse News and Opinion on <span>Facebook</span>’</span>. <em>Science</em> 348 (6239): 1130–32.
+</div>
+<div id="ref-costello2024" class="csl-entry" role="listitem">
+Costello, Thomas H., Gordon Pennycook, and David G. Rand. 2024. <span>‘Durably Reducing Conspiracy Beliefs Through Dialogues with <span>AI</span>’</span>. <em>Science</em> 385 (6714): eadq1814.
+</div>
+<div id="ref-duarte2010resonate" class="csl-entry" role="listitem">
+Duarte, Nancy. 2010. <em>Resonate: Present Visual Stories That Transform Audiences</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-aiact2024" class="csl-entry" role="listitem">
+European Parliament and Council. 2024. <em>Regulation (EU) 2024/1689 Laying down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)</em>. Official Journal of the European Union, L series, 12 July 2024. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a>.
+</div>
+<div id="ref-godin1999permission" class="csl-entry" role="listitem">
+Godin, Seth. 1999. <em>Permission Marketing: Turning Strangers into Friends, and Friends into Customers</em>. Simon &amp; Schuster.
+</div>
+<div id="ref-hackenburg2024" class="csl-entry" role="listitem">
+Hackenburg, Kobi, and Helen Margetts. 2024. <span>‘Evaluating the Persuasive Influence of Political Microtargeting with Large Language Models’</span>. <em>Proceedings of the National Academy of Sciences</em> 121 (24): e2403116121. <a href="https://doi.org/10.1073/pnas.2403116121">https://doi.org/10.1073/pnas.2403116121</a>.
+</div>
+<div id="ref-lohr2010netflix" class="csl-entry" role="listitem">
+Lohr, Steve. 2010. <em>Netflix Cancels Contest Plans and Settles Suit</em>. The New York Times, Bits blog, 12 March 2010.
+</div>
+<div id="ref-macgregor2021bbc" class="csl-entry" role="listitem">
+Macgregor, Myrna. 2021. <em>Responsible <span>AI</span> at the <span>BBC</span>: Our Machine Learning Engine Principles</em>. BBC Research &amp; Development, 2021.
+</div>
+<div id="ref-matz2017" class="csl-entry" role="listitem">
+Matz, Sandra C., Michal Kosinski, Gideon Nave, and David J. Stillwell. 2017. <span>‘Psychological Targeting as an Effective Approach to Digital Mass Persuasion’</span>. <em>Proceedings of the National Academy of Sciences</em> 114 (48): 12714–19.
+</div>
+<div id="ref-narayanan2008" class="csl-entry" role="listitem">
+Narayanan, Arvind, and Vitaly Shmatikov. 2008. <span>‘Robust de-Anonymization of Large Sparse Datasets’</span>. <em>2008 IEEE Symposium on Security and Privacy</em>, 111–25. <a href="https://doi.org/10.1109/SP.2008.33">https://doi.org/10.1109/SP.2008.33</a>.
+</div>
+<div id="ref-pariser2011" class="csl-entry" role="listitem">
+Pariser, Eli. 2011. <em>The Filter Bubble: What the Internet Is Hiding from You</em>. Penguin Press.
+</div>
+<div id="ref-petty1986elm" class="csl-entry" role="listitem">
+Petty, Richard E., and John T. Cacioppo. 1986. <span>‘The Elaboration Likelihood Model of Persuasion’</span>. In <em>Advances in Experimental Social Psychology</em>, vol. 19. Academic Press. <a href="https://doi.org/10.1016/S0065-2601(08)60214-2">https://doi.org/10.1016/S0065-2601(08)60214-2</a>.
+</div>
+<div id="ref-ricci2022" class="csl-entry" role="listitem">
+Ricci, Francesco, Lior Rokach, and Bracha Shapira, eds. 2022. <em>Recommender Systems Handbook</em>. 3rd edn. Springer.
+</div>
+<div id="ref-salvi2025" class="csl-entry" role="listitem">
+Salvi, Francesco, Manoel Horta Ribeiro, Riccardo Gallotti, and Robert West. 2025. <span>‘On the Conversational Persuasiveness of <span>GPT-4</span>’</span>. <em>Nature Human Behaviour</em> 9 (8): 1645–53. <a href="https://doi.org/10.1038/s41562-025-02194-6">https://doi.org/10.1038/s41562-025-02194-6</a>.
+</div>
+<div id="ref-susser2019" class="csl-entry" role="listitem">
+Susser, Daniel, Beate Roessler, and Helen Nissenbaum. 2019. <span>‘Technology, Autonomy, and Manipulation’</span>. <em>Internet Policy Review</em> 8 (2). <a href="https://doi.org/10.14763/2019.2.1410">https://doi.org/10.14763/2019.2.1410</a>.
+</div>
+<div id="ref-zuboff2019" class="csl-entry" role="listitem">
+Zuboff, Shoshana. 2019. <em>The Age of Surveillance Capitalism</em>. PublicAffairs.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/en\/handbook\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/10-chatbots.html" class="pagination-link" aria-label="Chatbots and conversational AI">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/12-engagement.html" class="pagination-link" aria-label="Engagement, experience design and emotional AI">
+        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Engagement, experience design and emotional AI</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 János Abonyi · University of Pannonia · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" target="_self">Course home page</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/" target="_self">Practical guide</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_self">Teaching materials</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">All textbooks</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

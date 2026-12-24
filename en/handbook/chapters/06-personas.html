@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+
+<title>6&nbsp; Synthetic personas and data-driven audience modelling – AI in Communication</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/07-visual.html" rel="next">
+<link href="../chapters/05-ai-maturity.html" rel="prev">
+<link href="../assets/logo/pe-favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fbdc50f237cf12febd2df5869831083.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<meta property="og:title" content="6&nbsp; Synthetic personas and data-driven audience modelling – AI in Communication">
+<meta property="og:description" content="Open-access handbook for master’s students of communication and practising communicators: AI-mediated communication, uniqueness and homogenisation, generative search, information needs and AI maturity, synthetic personas, visual and textual creation, generative media and deepfakes, chatbots, personalisation and persuasion, engagement, agents, ethics and regulation, text analysis and measurement.">
+<meta property="og:image" content="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/abrak/gen/terkep-06.svg">
+<meta property="og:site_name" content="AI in Communication">
+<link rel="alternate" hreflang="hu" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html"><link rel="alternate" hreflang="en" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/06-personas.html"><link rel="alternate" hreflang="x-default" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/handbook/chapters/06-personas.html"></head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/">
+    <span class="navbar-title">AI in Communication</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Handbook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/"> 
+<span class="menu-text">Practical guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/"> 
+<span class="menu-text">Teaching materials</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/fejezetek/06-perszonak.html"> 
+<span class="menu-text">Magyar</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://complexsystemsintelligence.github.io/#textbooks"> 
+<span class="menu-text">All textbooks</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/tree/main/en/text/kezikonyv/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="../ai-in-communication.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/06-personas.html">Part III – Audience</a></li><li class="breadcrumb-item"><a href="../chapters/06-personas.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" class="sidebar-logo-link">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../assets/logo/pe-cimer-nevjel-fekvo-kek.svg" alt="AI in Communication – course home page" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Part I – Communication in the age of AI</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-ai-mediated-communication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">AI-mediated communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-uniqueness.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Homogenised voice, preserved distinctiveness</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-messages-through-machines.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Messages through the machine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Part II – Information needs and the organisation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-information-needs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The communicator’s information needs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-ai-maturity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">AI maturity in the communication organisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Part III – Audience</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-personas.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Part IV – Creating together</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-visual.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Visual communication and multimodal AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-writing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Writing with large language models</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-generative-media.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Generative media: synthetic voice, video and deepfakes</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-chatbots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chatbots and conversational AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Part V – Engagement and persuasion</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-personalisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Personalisation, recommender systems and persuasion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-engagement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Engagement, experience design and emotional AI</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Part VI – Autonomy and responsibility</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-agents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Agents in communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-ethics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Ethics, regulation and disinformation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Part VII – Data science in the communicator’s hands</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-text-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Text and discourse analysis, media monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-measurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Measurement, analysis and optimisation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Closing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-future.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The communicator in 2030</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a-cases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">The three running cases</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">English–Hungarian glossary</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c-ai-act.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">The AI Act and communication</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/d-syllabus-coverage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Coverage of the course syllabus</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#sec-perszonak-fogalom" id="toc-sec-perszonak-fogalom" class="nav-link active" data-scroll-target="#sec-perszonak-fogalom"><span class="header-section-number">6.1</span> The concept and types of persona</a></li>
+  <li><a href="#sec-perszonak-vita" id="toc-sec-perszonak-vita" class="nav-link" data-scroll-target="#sec-perszonak-vita"><span class="header-section-number">6.2</span> Can a machine stand in for the target group?</a>
+  <ul class="collapse">
+  <li><a href="#sec-perszonak-argyle" id="toc-sec-perszonak-argyle" class="nav-link" data-scroll-target="#sec-perszonak-argyle"><span class="header-section-number">6.2.1</span> The enthusiastic side: silicon samples</a></li>
+  <li><a href="#sec-perszonak-wang" id="toc-sec-perszonak-wang" class="nav-link" data-scroll-target="#sec-perszonak-wang"><span class="header-section-number">6.2.2</span> The critical side: misportrayal and flattening</a></li>
+  <li><a href="#sec-perszonak-ujabb" id="toc-sec-perszonak-ujabb" class="nav-link" data-scroll-target="#sec-perszonak-ujabb"><span class="header-section-number">6.2.3</span> Newer findings in the debate</a></li>
+  </ul></li>
+  <li><a href="#sec-perszonak-kartya" id="toc-sec-perszonak-kartya" class="nav-link" data-scroll-target="#sec-perszonak-kartya"><span class="header-section-number">6.3</span> A good persona card</a>
+  <ul class="collapse">
+  <li><a href="#sec-perszonak-adatbol" id="toc-sec-perszonak-adatbol" class="nav-link" data-scroll-target="#sec-perszonak-adatbol"><span class="header-section-number">6.3.1</span> From data to persona, with a machine</a></li>
+  </ul></li>
+  <li><a href="#sec-perszonak-validalas" id="toc-sec-perszonak-validalas" class="nav-link" data-scroll-target="#sec-perszonak-validalas"><span class="header-section-number">6.4</span> Validation: how far can we trust a synthetic persona?</a></li>
+  <li><a href="#sec-perszonak-proba" id="toc-sec-perszonak-proba" class="nav-link" data-scroll-target="#sec-perszonak-proba"><span class="header-section-number">6.5</span> The persona test: pre-testing, not research</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/06-personas.html">Part III – Audience</a></li><li class="breadcrumb-item"><a href="../chapters/06-personas.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-perszonak" class="quarto-section-identifier"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Synthetic personas and data-driven audience modelling</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../abrak/gen/terkep-06.svg" class="img-fluid" style="width:100.0%"></p>
+<div class="doboz doboz-tortenet"><div class="doboz-cim">Two hundred thousand tastings, and what they did not show</div><div class="doboz-tartalom">
+<p>In the spring of 1985 Coca-Cola was in an awkward position: for fifteen years it had been slowly but steadily losing its market lead over its main competitor. The company set to work thoroughly. It ran blind tastings with almost two hundred thousand consumers, and the result was clear: most people preferred the new, slightly sweeter recipe, both to the old Coca-Cola and to the competitor. On 23 April 1985 the company announced that, after ninety-nine years, it was changing the recipe of the drink <span class="citation" data-cites="cocacola2012newcoke">(<a href="../references.html#ref-cocacola2012newcoke" role="doc-biblioref">The Coca-Cola Company 2012</a>)</span>.</p>
+<p>What followed became one of the most famous cases in the history of marketing. Thousands of complaints came in by telephone every day, protest groups were formed, and some people stockpiled the old drink. Seventy-nine days later, on 11 July, the company brought back the original recipe under the name Coca-Cola Classic. According to the company’s own retrospective account, there was one thing the tastings had not shown: the attachment consumers felt to their brand, which they would let nobody tamper with, not even its makers.</p>
+<p>Forty years on, the lesson has a new relevance. The tastings measured well what they were meant to measure (taste preference), but not the audience’s real relationship with the product. Synthetic personas hold a similar trap: they answer whatever we ask them quickly, cheaply and in large quantities, and it is easy to forget that their answers come not from human experience but from the statistics of texts.</p>
+</div></div>
+<div id="fig-foto-06-tomeg" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-foto-06-tomeg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../photos/06-tomeg.jpg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-foto-06-tomeg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.1: An afternoon crowd in a pedestrian street. Behind every face there is a different worldview, and a persona captures only one slice of this diversity. Photo: <a href="https://commons.wikimedia.org/wiki/File:Queen_Street_Mall_crowd_Queen_Street_Mall_Brisbane_P1300780.jpg" target="_blank" rel="noopener">John Robert McPherson</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
+</div>
+<p>One of the oldest rules of communication is to know who you are talking to. The persona, a fictional but data-based character that personifies a target group, has been an established tool of communication and product development for decades. AI is changing it from two directions. First, personas can now be built faster and from far more data. Second, large language models allow the persona to “speak”: you can ask it questions, it can comment on a message, it can simulate the reactions of a target group. This is an exciting possibility, but it also raises serious methodological and ethical questions. This chapter presents the classic and data-driven methods of building personas, the scientific debate on synthetic personas, the method of validation and the rules of responsible use.</p>
+<div class="doboz doboz-cel"><div class="doboz-cim">Learning outcomes</div><div class="doboz-tartalom">
+<p>By the end of this chapter you will be able to</p>
+<ul>
+<li>explain the role and structure of personas in communication work;</li>
+<li>distinguish between intuitive, data-driven and synthetic personas;</li>
+<li>present and critically evaluate the research findings for and against synthetic samples;</li>
+<li>check the usability of a synthetic persona or sample with a simple validation procedure;</li>
+<li>prepare a persona card that is based on data and cites its sources;</li>
+<li>pre-test a text or campaign plan with a persona test, and know what has to be checked with the real target group.</li>
+</ul>
+</div></div>
+<p>You will first get to know the concept and types of persona, because the synthetic persona can be understood only from within this tradition. You will then go through the scientific debate: how far can language models stand in for human groups? The practical methods come last: how to build a good persona card, and how to use a persona for pre-testing without mistaking it for research.</p>
+<section id="sec-perszonak-fogalom" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="sec-perszonak-fogalom"><span class="header-section-number">6.1</span> The concept and types of persona</h2>
+<div class="doboz doboz-fogalom"><div class="doboz-cim">Persona</div><div class="doboz-tartalom">
+<p>A <strong>persona</strong> is a fictional personification of an audience segment, based on real data: it has a name, a life situation, goals, questions, obstacles and habits of seeking information. Its purpose is to make the team think of “a real person” during planning and communication, not of an abstract statistical group.</p>
+</div></div>
+<p>The persona method was popularised in software design by Alan Cooper in the late 1990s <span class="citation" data-cites="cooper1999">(<a href="../references.html#ref-cooper1999" role="doc-biblioref">Cooper 1999</a>)</span>, and marketing and communication have since adopted it widely. Pruitt and Adlin’s book described the full life cycle of a persona, from creation through use to review and retirement <span class="citation" data-cites="pruitt2006">(<a href="../references.html#ref-pruitt2006" role="doc-biblioref">Pruitt and Adlin 2006</a>)</span>. This view is still important today. A persona is not a document you finish once, but a tool that needs maintenance and must be reviewed regularly in the light of new data.</p>
+<p>According to the data behind them and whether they can be made to “speak”, personas fall into three types (Figure <a href="#fig-perszona-tipusok" class="quarto-xref"><span>6.2</span></a>).</p>
+<div id="fig-perszona-tipusok" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-perszona-tipusok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/perszona-tipusok.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-perszona-tipusok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.2: The three types of persona. The intuitive persona rests on the team’s experience, the data-driven persona on measured data; the synthetic persona uses a language model to simulate the answers of a segment. Reliability depends on the data behind the persona, not on whether it can be made to speak.
+</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>Intuitive persona.</strong> Built quickly and cheaply from the team’s experience and assumptions. It is useful for getting the thinking started, but it easily mirrors the team’s prejudices.</li>
+<li><strong>Data-driven persona.</strong> Built on measured data: questionnaires, interviews, web analytics, platform data, enrolment or purchase data. Salminen and colleagues reviewed fifteen years of data-driven persona development on the basis of 77 studies <span class="citation" data-cites="salminen2021persona">(<a href="../references.html#ref-salminen2021persona" role="doc-biblioref">Salminen et al. 2021</a>)</span>. They concluded that the field became truly significant with the abundance of online user data and the progress of data science methods. They also warned that organisations should assess realistically whether they are ready to use data-driven personas.</li>
+<li><strong>Synthetic persona.</strong> A language model “plays” the persona: on the basis of the persona’s description (and perhaps the data behind it), the model answers questions, comments on messages and simulates reactions. A synthetic persona can be an extension of a data-driven persona, but it can also be the “machine voice” of mere intuition. The difference between the two cases is enormous.</li>
+</ul>
+</section>
+<section id="sec-perszonak-vita" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="sec-perszonak-vita"><span class="header-section-number">6.2</span> Can a machine stand in for the target group?</h2>
+<p>The debate about synthetic personas is really part of a broader scientific question: can large language models reliably simulate the opinions, decisions and behaviour of human groups? There is no simple answer today, because the research yields contradictory results.</p>
+<section id="sec-perszonak-argyle" class="level3" data-number="6.2.1">
+<h3 data-number="6.2.1" class="anchored" data-anchor-id="sec-perszonak-argyle"><span class="header-section-number">6.2.1</span> The enthusiastic side: silicon samples</h3>
+<p>In a highly influential study, Argyle and colleagues proposed that language models can be studied as proxies for certain human subgroups in social science research <span class="citation" data-cites="argyle2023">(<a href="../references.html#ref-argyle2023" role="doc-biblioref">Argyle et al. 2023</a>)</span>. They “conditioned” the model on the demographic and political characteristics of participants in real surveys, and compared the resulting <strong>silicon samples</strong> with the human answers. They found that, with suitable conditioning, GPT-3 approximated the response distributions of various subgroups well. Moreover, what the model knew was not a surface resemblance; it reflected intricate patterns of ideas, attitudes and social relationships. The authors called this <strong>algorithmic fidelity</strong>.</p>
+</section>
+<section id="sec-perszonak-wang" class="level3" data-number="6.2.2">
+<h3 data-number="6.2.2" class="anchored" data-anchor-id="sec-perszonak-wang"><span class="header-section-number">6.2.2</span> The critical side: misportrayal and flattening</h3>
+<p>Wang, Morgenstern and Dickerson, by contrast, used theoretical argument and a large empirical study with several thousand participants to show that language models that take on a demographic identity can <strong>misportray</strong> and <strong>flatten</strong> identity groups <span class="citation" data-cites="wang2024flatten">(<a href="../references.html#ref-wang2024flatten" role="doc-biblioref">Wang et al. 2024</a>)</span>. By misportrayal they mean that the model tends to answer the way <em>others think</em> a member of the group would answer, rather than the way members of the group really do. Flattening means that the model shows far less variety within a group than there is in reality. According to the authors, these limitations follow from the way the models are currently trained, so newer models will not necessarily eliminate them. They draw particular attention to the harms that affect disadvantaged groups.</p>
+<p>The two positions are not necessarily mutually exclusive. For some tasks (such as estimating the average opinion of large, well-documented groups) synthetic samples may be usable. For others (such as simulating smaller or less documented groups, diversity within a group, or new situations) they are unreliable. If you work for a Hungarian audience, a separate question is how well Hungarian-speaking groups and the Hungarian cultural context are represented in the training data. The cultural homogenization discussed in Chapter 2 <span class="citation" data-cites="agarwal2025">(<a href="../references.html#ref-agarwal2025" role="doc-biblioref">Agarwal et al. 2025</a>)</span> applies here too.</p>
+</section>
+<section id="sec-perszonak-ujabb" class="level3" data-number="6.2.3">
+<h3 data-number="6.2.3" class="anchored" data-anchor-id="sec-perszonak-ujabb"><span class="header-section-number">6.2.3</span> Newer findings in the debate</h3>
+<p>Several later studies have qualified the optimism of Argyle and colleagues. Santurkar and colleagues compared the “opinions” of language models with those of sixty demographic groups on almost fifteen hundred questions from an American public opinion panel <span class="citation" data-cites="santurkar2023">(<a href="../references.html#ref-santurkar2023" role="doc-biblioref">Santurkar et al. 2023</a>)</span>. They found substantial divergence: the opinions of the models differed from those of the US population as a whole about as much as the voters of the two major parties differ from each other on climate change. The divergence persisted even when the model was explicitly asked to answer as a member of a given group. The models reflected the views of certain groups (such as people over 65 and the widowed) particularly poorly.</p>
+<p>Bisbee and colleagues examined whether synthetic answers can be used in place of real survey data <span class="citation" data-cites="bisbee2024">(<a href="../references.html#ref-bisbee2024" role="doc-biblioref">Bisbee et al. 2024</a>)</span>. The averages came surprisingly close to the real survey, but the spread of the synthetic answers was much smaller, the relationships between variables often differed from the real ones, the results were sensitive to small changes in the prompt, and the same question gave a different result over a period of three months. The authors say that this raises serious doubts about the quality, reliability and reproducibility of synthetic survey data.</p>
+<p>Together, the two studies point to an important pattern (Figure <a href="#fig-szintetikus-eloszlas" class="quarto-xref"><span>6.3</span></a>). A synthetic sample often <strong>gets the average right but loses the diversity</strong>: the extreme, the minority, the surprising answers. In a communication campaign, however, these are often the very ones that matter: the critical minority from which a crisis may start, or the surprising need that nobody had thought of.</p>
+<div id="fig-szintetikus-eloszlas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-szintetikus-eloszlas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/szintetikus-eloszlas.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-szintetikus-eloszlas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.3: Distribution of real and synthetic answers to a question on a five-point scale. The average of the synthetic sample is close to the real one, but its spread is smaller and minority opinions disappear from it. (Illustrative figure based on findings in the literature.)
+</figcaption>
+</figure>
+</div>
+<div class="doboz doboz-hiba"><div class="doboz-cim">The synthetic persona as research</div><div class="doboz-tartalom">
+<p>The gravest mistake is to treat the answers of a synthetic persona as real audience research. The “opinion” of a persona is the model’s assumption about what such a person might think, not a measurement. A synthetic persona is good for <strong>pre-testing</strong>: it helps to filter out obvious mistakes, raises questions and puts variants to a quick test. It is not suited to predicting the effect of a campaign or the real opinion of a target group. Before important decisions, always check with real people.</p>
+</div></div>
+<div class="doboz doboz-kitekintes"><div class="doboz-cim">On the claim of “95% agreement”</div><div class="doboz-tartalom">
+<p>In the trade press and in some vendors’ materials you will often read that synthetic audiences agree with real surveys in as many as 90–95% of cases. The conditions of the studies behind such numbers (which questions, which groups, which metric, whose survey) are usually unknown, or the figures are a vendor’s own measurements. Before you accept such a claim, ask who measured what, on whom, and with which metric. An average agreement may, for example, conceal the fact that differences within the group do not show up at all <span class="citation" data-cites="wang2024flatten">(<a href="../references.html#ref-wang2024flatten" role="doc-biblioref">Wang et al. 2024</a>)</span>.</p>
+</div></div>
+</section>
+</section>
+<section id="sec-perszonak-kartya" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="sec-perszonak-kartya"><span class="header-section-number">6.3</span> A good persona card</h2>
+<p>A persona card is useful when every statement on it has a source behind it, and when it indicates clearly what we do not know. The persona card in the Practical guide consists of the following fields:</p>
+<ol type="1">
+<li><strong>Name and a one-sentence description</strong> (an invented name, with no data of a real person).</li>
+<li><strong>Life situation:</strong> age range, type of place of residence, circumstances of life, factors that influence the decision.</li>
+<li><strong>Goals and questions:</strong> what the person wants to achieve, and what questions they have about us.</li>
+<li><strong>Obstacles:</strong> what holds them back, what might put them off.</li>
+<li><strong>Decision stage:</strong> how far they have got with the decision (in choosing a university, for example, the predisposition, search or choice stage of Hossler and Gallagher’s classic model <span class="citation" data-cites="hossler1987">(<a href="../references.html#ref-hossler1987" role="doc-biblioref">Hossler and Gallagher 1987</a>)</span>).</li>
+<li><strong>Channels:</strong> where and how they get their information.</li>
+<li><strong>Metric:</strong> what shows that we have reached and convinced them.</li>
+<li><strong>Sources:</strong> the data source for every line (questionnaire, interview, report, date).</li>
+<li><strong>Open questions:</strong> what the data does not support and still has to be checked.</li>
+</ol>
+<div class="doboz doboz-esetA"><div class="doboz-cim">A – The persona card of “Bence”</div><div class="doboz-tartalom">
+<p>One of the shared personas of the university newsroom is “Bence”, a secondary school student aged 17–18 who lives in a county town and is in the search stage, comparing two or three universities. Bence’s most important questions are: “What work will I be able to do with this degree?”, “What is student life like?” and “How much does a place in the hall of residence cost?” There is a source behind every line of the card: an earlier questionnaire among applicants, the collection of questions from the open days, the self-reported data from enrolment. The “open questions” include, for example, how much Bence is influenced by family, because the existing data gives no answer to this. The newsroom updates the card every six months on the basis of the fortnightly reports and new surveys.</p>
+</div></div>
+<section id="sec-perszonak-adatbol" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="sec-perszonak-adatbol"><span class="header-section-number">6.3.1</span> From data to persona, with a machine</h3>
+<p>A language model is well suited to drafting personas from large amounts of unstructured data (open-ended questionnaire answers, interview transcripts, comments, frequently asked questions). The process is as follows:</p>
+<ol type="1">
+<li>Collect and anonymise the data (no personal data may be fed into the machine, Chapter <a href="14-ethics.html" class="quarto-xref"><span>14</span></a>).</li>
+<li>The model proposes segments and characteristics based on the patterns it finds, with a reference to the source for every statement.</li>
+<li>A human checks the proposal: does it really follow from the data, or did the model “make it up”?</li>
+<li>Elements not supported by the data go under “open questions”.</li>
+</ol>
+<div class="doboz doboz-prompt"><div class="doboz-cim">Sample prompt: a persona card from data</div><div class="doboz-tartalom">
+<p>Using the attached, anonymised data ({{type of data}}), draft a persona card with the attached field structure.</p>
+<ul>
+<li>For every statement, indicate which piece of data it follows from (item number or quotation).</li>
+<li>Anything the data does not support goes into the “Open questions” field; do not fill it in with assumptions.</li>
+<li>Do not use real names or identifiable data.</li>
+<li>At the end, list what additional data would make the card more reliable.</li>
+</ul>
+</div></div>
+</section>
+</section>
+<section id="sec-perszonak-validalas" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="sec-perszonak-validalas"><span class="header-section-number">6.4</span> Validation: how far can we trust a synthetic persona?</h2>
+<p>When an organisation uses a synthetic persona or sample, the question is not whether it is “accurate” in general, but whether it is good enough <em>for the given purpose</em>. This can be checked with a simple four-step validation (Figure <a href="#fig-szintetikus-validalas" class="quarto-xref"><span>6.4</span></a>).</p>
+<div id="fig-szintetikus-validalas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-szintetikus-validalas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../abrak/gen/szintetikus-validalas.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-szintetikus-validalas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.4: The four steps of validating a synthetic persona. Besides the average, the spread, the prompt sensitivity and the stability over time have to be checked as well; if any of them fails, the persona may be used only for generating ideas.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><strong>Comparison with real data.</strong> Have real answers to at least a few questions (a short questionnaire, an earlier survey, interviews), and see whether the average <em>and</em> the spread of the synthetic answers are similar.</li>
+<li><strong>Diversity test.</strong> Ask for many synthetic answers and see whether minority opinions appear. If all the answers are alike, the persona has been flattened.</li>
+<li><strong>Prompt sensitivity.</strong> Rephrase the question in two or three ways. If the result changes substantially, the answer is a property of the prompt rather than of the target group.</li>
+<li><strong>Stability over time.</strong> Repeat the exercise after a few weeks. Models are updated; what is true today may not be true tomorrow.</li>
+</ol>
+<p>A persona that passes all four tests is a good tool for pre-testing and generating ideas. If it fails any of them, it is fit only for collecting ideas, and you need to talk to real people before making a decision.</p>
+<div class="doboz doboz-jogyakorlat"><div class="doboz-cim">A complement, not a substitute (Nielsen Norman Group)</div><div class="doboz-tartalom">
+<p>The Nielsen Norman Group, one of the best-known international centres of expertise in user experience research, has compared synthetic users with real research participants in several studies <span class="citation" data-cites="nngroup2024synthetic">(<a href="../references.html#ref-nngroup2024synthetic" role="doc-biblioref">Nielsen Norman Group 2024</a>)</span>. The essence of its recommendation can be summed up in two sentences. Synthetic users can complement real research but cannot replace it. They can be used for desk research and for formulating hypotheses, but not as the basis for final decisions. In these studies the synthetic answers were often too smooth, too positive and too general, and they lacked the kind of contradictory, surprising detail that makes the accounts of real people valuable. In practice this means that a synthetic persona is useful <em>before</em> research (for sharpening the questions), and never <em>instead of</em> it.</p>
+</div></div>
+</section>
+<section id="sec-perszonak-proba" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="sec-perszonak-proba"><span class="header-section-number">6.5</span> The persona test: pre-testing, not research</h2>
+<p>The main practical benefit of a persona is that you can use it to try out a text, a post or a campaign plan before it reaches the audience. The <strong>persona test</strong> consists of five questions:</p>
+<ol type="1">
+<li><strong>Who is it for?</strong> One primary persona; if there are two, you need two versions.</li>
+<li><strong>What are they asking?</strong> Which of the persona’s questions does the text answer? If none, it is not for them.</li>
+<li><strong>What holds them back?</strong> Length, tone, officialese, missing information.</li>
+<li><strong>Where will it reach them?</strong> The persona’s channel.</li>
+<li><strong>What do we measure?</strong> The persona’s metric.</li>
+</ol>
+<p>A human can carry out the persona test from the card too, but a language model makes it faster and more consistent. In this case the model reads the text “through Bence’s eyes”, on the basis of the card. In good practice the model relies only on the statements on the card, and says so if something cannot be decided from it. The outcome of the test is always a suggestion, not a verdict. The most important claims must be checked with the real target group (with a few interviews, a quick questionnaire or an A/B test).</p>
+<div class="doboz doboz-esetB"><div class="doboz-cim">B – The festival and local families</div><div class="doboz-tartalom">
+<p>The festival crew uses two personas: the “local family” and the “music fan from the capital”. The persona test of a poster text aimed at families with small children shows that the text stresses the music programme, whereas the main question of the family persona is “is there shade, a toilet and something for the children?” The crew rewrites the text, but before printing it they also ask five parents in the parents’ group of the local kindergarten. Two of them say that parking is their most important question. This was not on the persona card, so it is added to the open questions.</p>
+</div></div>
+<div class="doboz doboz-elv"><div class="doboz-cim">Principle in practice: a worldview is not an average</div><div class="doboz-tartalom">
+<p>According to Godin, marketing begins with understanding how the person you want to reach sees the world now: what they believe, what they fear, whose opinion they care about <span class="citation" data-cites="godin2018marketing">(<a href="../references.html#ref-godin2018marketing" role="doc-biblioref">Godin 2018</a>)</span>. This is exactly where a synthetic persona is weak. It gives averages and probable answers, while a worldview often lies in the extremes, in peculiar fears and unspoken desires. Christensen’s concept of the “job to be done” provides a good question for the persona card: in what situation, what progress is this person trying to make, and what is holding them back <span class="citation" data-cites="christensen2016jobs">(<a href="../references.html#ref-christensen2016jobs" role="doc-biblioref">Christensen et al. 2016</a>)</span>? If this line on the card is empty, or contains only a machine’s assumption, the persona is an ornament, not a working tool.</p>
+</div></div>
+<div class="doboz doboz-dilemma"><div class="doboz-cim">Dilemma: a machine pre-test now, or a focus group in two weeks? (A – University of Pannonia)</div><div class="doboz-tartalom">
+<p>Suppose that the three slogan variants of the admissions campaign have to be sent to the printer on Friday. With synthetic personas you would know by the afternoon which variant the machine-made parent and student personas “like” better. A real focus group could be organised in two weeks, but by then you would have missed the printer’s deadline and the campaign would be a week late.</p>
+<p>The machine pre-test is fast, but it may only measure which text looks more like what the model considers probable anyway. The focus group is more reliable, but expensive and slow.</p>
+<p>What would you do? Is there a combination that serves both the deadline and reliability, such as a machine pre-selection down to two variants, followed by a quick trial with a few real students? What would you write in the risk section of the campaign plan?</p>
+</div></div>
+<div class="doboz doboz-osszefoglalo"><div class="doboz-cim">Summary</div><div class="doboz-tartalom">
+<p><strong>The method of persona work in one sentence:</strong> build from data, give a source for every statement, mark what you do not know, use it for pre-testing, and check with real people before important decisions.</p>
+<ol type="1">
+<li><strong>Data collection and anonymisation.</strong></li>
+<li><strong>Card:</strong> nine fields, a source for every line, a separate field for open questions.</li>
+<li><strong>Machine assistance:</strong> proposals for segments and characteristics with sources indicated, checked by a human.</li>
+<li><strong>Validation:</strong> average and spread against real data, diversity test, prompt sensitivity, stability over time.</li>
+<li><strong>Persona test:</strong> five questions; its outcome is a suggestion.</li>
+<li><strong>Real checking and maintenance:</strong> interview, questionnaire, A/B test; regular updates.</li>
+</ol>
+</div></div>
+<div class="doboz doboz-vita"><div class="doboz-cim">Questions to think about</div><div class="doboz-tartalom">
+<ol type="1">
+<li>If a synthetic persona can be “questioned” quickly and cheaply, will organisations become less willing to talk to real people?</li>
+<li>Coca-Cola’s tastings with two hundred thousand real people did not reveal the attachment to the brand either. How much of this can a synthetic persona show, and what can it not?</li>
+<li>Is it ethical to model a disadvantaged group with a synthetic persona when the model has been shown to be capable of flattening the group?</li>
+<li>Whose voice speaks through a synthetic persona: that of the target group, of the model’s training data, or of the communicator who wrote the prompt?</li>
+<li>Is an inaccurate persona that is used more valuable than an accurate survey gathering dust in a drawer?</li>
+</ol>
+</div></div>
+<div class="doboz doboz-kutatas"><div class="doboz-cim">Research questions</div><div class="doboz-tartalom">
+<ol type="1">
+<li>How closely do synthetic personas reproduce the real answers of a Hungarian target group (such as university applicants), and where do they diverge from them most? <em>(The same questionnaire on a real and a synthetic sample, comparing the distributions and the within-group spread.)</em></li>
+<li>Does the persona test improve the performance of communication texts as measured with the real target group? <em>(A/B test with pre-tested and untested versions.)</em></li>
+<li>What biases do personas generated by language models show by gender, age, place of residence and social position? <em>(Content analysis of a large number of generated personas.)</em></li>
+</ol>
+</div></div>
+<div class="doboz doboz-onell"><div class="doboz-cim">Check yourself</div><div class="doboz-tartalom">
+<ol type="1">
+<li>What is the difference between a data-driven and a synthetic persona?</li>
+<li>What do Argyle and colleagues mean by algorithmic fidelity?</li>
+<li>Which two limitations did Wang, Morgenstern and Dickerson demonstrate?</li>
+<li>List the five questions of the persona test.</li>
+<li>What did Bisbee and colleagues find about the average and the spread of synthetic survey answers?</li>
+<li>List the four steps of validating a synthetic persona.</li>
+</ol>
+<details class="megoldas"><summary>Solution</summary>
+<ol type="1">
+<li>A data-driven persona is a description based on measured data; a synthetic persona is “played” by a language model, which simulates its answers. A synthetic persona may be an extension of a data-driven persona, but it may also have no data behind it.</li>
+<li>That a suitably conditioned model can approximate the response distributions of various human subgroups in a fine-grained and demographically correlated way.</li>
+<li>Misportrayal (the model tends to reproduce outsiders’ image of the group) and flattening (the disappearance of variety within the group).</li>
+<li>Who is it for? What are they asking? What holds them back? Where will it reach them? What do we measure?</li>
+<li>The averages came surprisingly close to the real survey, but the spread was much smaller, the relationships differed, and the results were sensitive to the prompt and changed over time.</li>
+<li>Comparison with real data (average and spread), diversity test, examination of prompt sensitivity, check of stability over time.</li>
+</ol>
+</details>
+</div></div>
+<div class="doboz doboz-forras"><div class="doboz-cim">Further reading</div><div class="doboz-tartalom">
+<ul>
+<li>Salminen and colleagues <span class="citation" data-cites="salminen2021persona">(<a href="../references.html#ref-salminen2021persona" role="doc-biblioref">2021</a>)</span> provide a comprehensive literature review of data-driven persona development.</li>
+<li>Argyle and colleagues <span class="citation" data-cites="argyle2023">(<a href="../references.html#ref-argyle2023" role="doc-biblioref">2023</a>)</span> and Wang, Morgenstern and Dickerson <span class="citation" data-cites="wang2024flatten">(<a href="../references.html#ref-wang2024flatten" role="doc-biblioref">2024</a>)</span> are the two poles of the debate on synthetic samples; it is worth reading them together.</li>
+<li>Pruitt and Adlin <span class="citation" data-cites="pruitt2006">(<a href="../references.html#ref-pruitt2006" role="doc-biblioref">2006</a>)</span> on the life cycle of personas.</li>
+<li>Santurkar and colleagues <span class="citation" data-cites="santurkar2023">(<a href="../references.html#ref-santurkar2023" role="doc-biblioref">2023</a>)</span> and Bisbee and colleagues <span class="citation" data-cites="bisbee2024">(<a href="../references.html#ref-bisbee2024" role="doc-biblioref">2024</a>)</span> on the limitations of synthetic opinions and survey data; the recommendation of the Nielsen Norman Group <span class="citation" data-cites="nngroup2024synthetic">(<a href="../references.html#ref-nngroup2024synthetic" role="doc-biblioref">Nielsen Norman Group 2024</a>)</span> on practical use.</li>
+</ul>
+</div></div>
+<div class="doboz doboz-labor"><div class="doboz-cim">Exercise</div><div class="doboz-tartalom">
+<p>In <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/labs/06-personas.html" target="_blank" rel="noopener">Exercise 6 of the Practical guide</a> you prepare a persona card from data, then pre-test a campaign message with a persona test, using the <code>persona-maintenance</code> and <code>persona-test</code> skills.</p>
+</div></div>
+<div class="doboz doboz-orai"><div class="doboz-cim">Teaching materials</div><div class="doboz-tartalom">
+<p>The chapter comes with a slide deck with speaker notes, designed for two 45-minute classes, and a self-check quiz: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/06-personas.pptx" target="_blank" rel="noopener">slide deck (PPTX)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/slides/06-personas.pdf" target="_blank" rel="noopener">slide deck (PDF)</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/quizzes/06.html" target="_blank" rel="noopener">self-check quiz</a> (20–30 questions at each start). All teaching materials: <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_blank" rel="noopener">complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/</a>.</p>
+</div></div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-agarwal2025" class="csl-entry" role="listitem">
+Agarwal, Dhruv, Mor Naaman, and Aditya Vashistha. 2025. <span>‘<span>AI</span> Suggestions Homogenize Writing Toward <span>W</span>estern Styles and Diminish Cultural Nuances’</span>. <em>Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems</em> (Yokohama). <a href="https://doi.org/10.1145/3706598.3713564">https://doi.org/10.1145/3706598.3713564</a>.
+</div>
+<div id="ref-argyle2023" class="csl-entry" role="listitem">
+Argyle, Lisa P., Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, and David Wingate. 2023. <span>‘Out of One, Many: Using Language Models to Simulate Human Samples’</span>. <em>Political Analysis</em> 31 (3): 337–51. <a href="https://doi.org/10.1017/pan.2023.2">https://doi.org/10.1017/pan.2023.2</a>.
+</div>
+<div id="ref-bisbee2024" class="csl-entry" role="listitem">
+Bisbee, James, Joshua D. Clinton, Cassy Dorff, Brenton Kenkel, and Jennifer M. Larson. 2024. <span>‘Synthetic Replacements for Human Survey Data? The Perils of Large Language Models’</span>. <em>Political Analysis</em> 32 (4): 401–16. <a href="https://doi.org/10.1017/pan.2024.5">https://doi.org/10.1017/pan.2024.5</a>.
+</div>
+<div id="ref-christensen2016jobs" class="csl-entry" role="listitem">
+Christensen, Clayton M., Taddy Hall, Karen Dillon, and David S. Duncan. 2016. <span>‘Know Your Customers’ <span>“Jobs to Be Done”</span>’</span>. <em>Harvard Business Review</em> 94 (9): 54–62.
+</div>
+<div id="ref-cooper1999" class="csl-entry" role="listitem">
+Cooper, Alan. 1999. <em>The Inmates Are Running the Asylum</em>. Sams.
+</div>
+<div id="ref-godin2018marketing" class="csl-entry" role="listitem">
+Godin, Seth. 2018. <em>This Is Marketing: You Can’t Be Seen Until You Learn to See</em>. Portfolio.
+</div>
+<div id="ref-hossler1987" class="csl-entry" role="listitem">
+Hossler, Don, and Karen S. Gallagher. 1987. <span>‘Studying Student College Choice: A Three-Phase Model and the Implications for Policymakers’</span>. <em>College and University</em> 62 (3): 207–21.
+</div>
+<div id="ref-nngroup2024synthetic" class="csl-entry" role="listitem">
+Nielsen Norman Group. 2024. <em>Synthetic Users: If, When, and How to Use <span>AI</span>-Generated <span>‘Research’</span></em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/synthetic-users/">https://www.nngroup.com/articles/synthetic-users/</a>.
+</div>
+<div id="ref-pruitt2006" class="csl-entry" role="listitem">
+Pruitt, John, and Tamara Adlin. 2006. <em>The Persona Lifecycle: Keeping People in Mind Throughout Product Design</em>. Morgan Kaufmann.
+</div>
+<div id="ref-salminen2021persona" class="csl-entry" role="listitem">
+Salminen, Joni, Kathleen Guan, Soon-Gyo Jung, and Bernard J. Jansen. 2021. <span>‘A Survey of 15 Years of Data-Driven Persona Development’</span>. <em>International Journal of Human–Computer Interaction</em> 37 (18): 1685–708. <a href="https://doi.org/10.1080/10447318.2021.1908670">https://doi.org/10.1080/10447318.2021.1908670</a>.
+</div>
+<div id="ref-santurkar2023" class="csl-entry" role="listitem">
+Santurkar, Shibani, Esin Durmus, Faisal Ladhak, Cinoo Lee, Percy Liang, and Tatsunori Hashimoto. 2023. <span>‘Whose Opinions Do Language Models Reflect?’</span> <em>Proceedings of the 40th International Conference on Machine Learning</em>, PMLR, vol. 202: 29971–30004.
+</div>
+<div id="ref-cocacola2012newcoke" class="csl-entry" role="listitem">
+The Coca-Cola Company. 2012. <em>New Coke: The Most Memorable Marketing Blunder Ever?</em> Company history page. <a href="https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever">https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever</a>.
+</div>
+<div id="ref-wang2024flatten" class="csl-entry" role="listitem">
+Wang, Angelina, Jamie Morgenstern, and John P. Dickerson. 2024. <em>Large Language Models That Replace Human Participants Can Harmfully Misportray and Flatten Identity Groups</em>. <a href="https://doi.org/10.48550/arXiv.2402.01908">https://doi.org/10.48550/arXiv.2402.01908</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/complexsystemsintelligence\.github\.io\/mi-kommunikacio\/en\/handbook\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/05-ai-maturity.html" class="pagination-link" aria-label="AI maturity in the communication organisation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">AI maturity in the communication organisation</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/07-visual.html" class="pagination-link" aria-label="Visual communication and multimodal AI">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Visual communication and multimodal AI</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 János Abonyi · University of Pannonia · CC BY-NC-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/" target="_self">Course home page</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/practice/" target="_self">Practical guide</a> · <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/en/teaching/" target="_self">Teaching materials</a> · <a href="https://complexsystemsintelligence.github.io/#textbooks" target="_self">All textbooks</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
