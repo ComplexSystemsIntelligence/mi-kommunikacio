@@ -7,15 +7,16 @@ abstract: >-
   MI-közvetített kommunikáció, a hang egységesedése és az egyediség megőrzése, generatív
   keresőoptimalizálás, információigény és MI-érettség, perszónák, vizuális és szöveges alkotás,
   szintetikus média, chatbotok, személyre szabás, bevonás, ágensek, etika és AI Act, szövegelemzés
-  és mérés. Tizenhat böngészős alkalmazással, négy Colab-notebookkal, huszonkilenc skillel,
+  és mérés. Tizenhat böngészős alkalmazással, négy Colab-notebookkal, harmincöt skillel,
   projektbankkal, órai diasorokkal és tesztekkel.
 authors:
   - family-names: Abonyi
     given-names: János
     email: "janos@abonyilab.com"
+    orcid: "https://orcid.org/0000-0001-8593-1493"
     affiliation: "Pannon Egyetem / University of Pannonia"
 version: "1.0.0"
-date-released: "2026-12-05"
+date-released: "2026-12-24"
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/ComplexSystemsIntelligence/mi-kommunikacio"
 url: "https://complexsystemsintelligence.github.io/mi-kommunikacio/"
@@ -40,5 +41,6 @@ preferred-citation:
     city: "Veszprém"
   languages:
     - hu
+    - en
   url: "https://complexsystemsintelligence.github.io/mi-kommunikacio/"
   license: CC-BY-NC-SA-4.0
